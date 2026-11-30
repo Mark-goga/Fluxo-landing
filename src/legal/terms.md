@@ -1,6 +1,6 @@
 # Terms of Use
 
-**Last updated: November 5, 2026**
+**Last updated: November 30, 2026**
 
 These Terms of Use ("Terms") govern your access to and use of **Fluxo**, an educational note-taking and learning application operated by **Markiian Halabut** ("Fluxo", "we", "us", or "our").
 
@@ -24,6 +24,7 @@ Fluxo may provide features relating to:
 * organizing notes into spaces and folders;
 * attaching images, photos, and files and importing documents;
 * AI-generated summaries, quizzes, flashcards, and other practice materials;
+* Ask Fluxo, an assistant inside the note editor that answers questions about your notes and summarises, rewrites, corrects, or translates a note at your request;
 * spaced review and practice;
 * learning statistics, activity tracking, and streaks; and
 * related organizational and study tools.
@@ -116,6 +117,8 @@ You remain responsible for:
 
 Fluxo uses third-party AI providers to generate summaries, quizzes, flashcards, organization suggestions, and other content from your notes.
 
+Ask Fluxo works on the note you have open. It answers questions about your notes, and when your notes do not contain the answer it may add general information that it marks as not coming from your notes. When you ask it to change a note, for example to make it clearer, fix its grammar, or translate it, it edits that note. Ask Fluxo is a study aid: it is not a companion, it does not impersonate real people, and it does not generate images, video, or voice.
+
 AI-generated content is produced automatically. It may be inaccurate, incomplete, outdated, or misleading, even when it sounds confident, and it may not reflect the meaning of your original notes.
 
 You should review AI-generated content before relying on it.
@@ -160,21 +163,21 @@ Fluxo does not guarantee refunds outside the rights provided by applicable law o
 
 ### 8.3 Purchases on the Fluxo website
 
-Subscriptions purchased on the Fluxo website are sold by our online reseller **Paddle.com**, which is the Merchant of Record for these orders. Paddle processes the payment, collects any applicable sales tax, issues the receipt, and handles billing support and refunds.
+Subscriptions purchased on the Fluxo website are sold by our online reseller, which is the Merchant of Record for these orders. The reseller is named on the checkout page and on your receipt. It processes the payment, collects any applicable sales tax, issues the receipt, and handles billing support and refunds.
 
-These purchases are also subject to the [Paddle Buyer Terms](https://www.paddle.com/legal/checkout-buyer-terms).
+These purchases are also subject to the reseller's buyer terms, which are linked on the checkout page.
 
-Unless otherwise stated at the time of purchase, a website subscription renews for additional billing periods until cancelled. You can cancel it through the link in the receipt email from Paddle or at https://paddle.net.
+Unless otherwise stated at the time of purchase, a website subscription renews for additional billing periods until cancelled. You can cancel it in Fluxo under Settings → Your plan → Manage subscription, or through the link in your receipt email.
 
 Deleting your Fluxo account does not automatically cancel a website subscription.
 
-Refunds for website purchases are described in our [Refund Policy](/refund/) and the [Paddle Refund Policy](https://www.paddle.com/legal/refund-policy).
+Refunds for website purchases are described in our [Refund Policy](/refund/) and in the reseller's refund policy.
 
 ### 8.4 RevenueCat
 
 We may use RevenueCat to manage subscription entitlements and synchronize purchase status across platforms.
 
-RevenueCat does not replace Apple, Google, or Paddle as the billing platform for purchases made through them.
+RevenueCat does not replace Apple, Google, or our website reseller as the billing platform for purchases made through them.
 
 ### 8.5 Trials and promotional offers
 
@@ -248,7 +251,7 @@ Fluxo may depend on or integrate with third-party services, including services p
 * TypeSafe AI;
 * Cloudflare;
 * RevenueCat;
-* Paddle;
+* our online reseller for website purchases;
 * Sentry;
 * Google Analytics;
 * Microsoft; and
@@ -437,5 +440,6 @@ If you have questions about these Terms, contact:
 
 **Markiian Halabut**
 **Fluxo**
+Lviv, Ukraine
 Website: https://fluxo.today
 Email: **[fluxo.admin@gmail.com](mailto:fluxo.admin@gmail.com)**

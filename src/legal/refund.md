@@ -1,6 +1,6 @@
 # Refund Policy
 
-**Last updated: November 5, 2026**
+**Last updated: November 30, 2026**
 
 This Refund Policy explains how refunds work for **Fluxo Boost** subscriptions. Fluxo is operated by **Markiian Halabut** ("Fluxo", "we", "us", or "our").
 
@@ -20,20 +20,20 @@ Request a refund through Google Play (https://support.google.com/googleplay/answ
 
 ## 3. Purchases on the Fluxo website
 
-Subscriptions bought on the Fluxo website are sold by our online reseller **Paddle.com**. Paddle is the Merchant of Record for these orders: it processes the payment, issues the receipt, and handles refunds.
+Subscriptions bought on the Fluxo website are sold by our online reseller, which is the Merchant of Record for these orders: it processes the payment, issues the receipt, and handles refunds. The reseller is named on the checkout page and on your receipt.
 
-These purchases are subject to the [Paddle Buyer Terms](https://www.paddle.com/legal/checkout-buyer-terms) and the [Paddle Refund Policy](https://www.paddle.com/legal/refund-policy).
+These purchases are subject to the reseller's buyer terms and refund policy, which are linked on the checkout page.
 
 To request a refund for a website purchase:
 
-* use the link in the receipt email from Paddle, or visit https://paddle.net to find your order; or
-* contact us at **[fluxo.admin@gmail.com](mailto:fluxo.admin@gmail.com)** with the email address you used at checkout, and we will pass your request to Paddle.
+* use the link in your receipt email; or
+* contact us at **[fluxo.admin@gmail.com](mailto:fluxo.admin@gmail.com)** with the email address you used at checkout, and we will pass your request to the reseller.
 
 ## 4. Your statutory rights
 
 Nothing in this policy limits rights you have under mandatory consumer law.
 
-If you live in the European Union, the European Economic Area, Switzerland, or the United Kingdom, you may have a 14-day right to withdraw from a digital subscription and receive a full refund, as described in the Paddle Refund Policy for website purchases and in Apple's and Google's terms for store purchases. Where a subscription starts with a free trial, the withdrawal period for the first payment is counted from the end of the trial, as described in the Paddle Refund Policy.
+If you live in the European Union, the European Economic Area, Switzerland, or the United Kingdom, you may have a 14-day right to withdraw from a digital subscription and receive a full refund, as described in the reseller's refund policy for website purchases and in Apple's and Google's terms for store purchases. Where a website subscription starts with a free trial, the withdrawal period for the first payment is counted as the reseller's refund policy describes.
 
 ## 5. Charged by mistake or something does not work
 
@@ -45,7 +45,7 @@ Fluxo Boost may start with a free trial. If you do not want to be charged, cance
 
 * **App Store:** Settings → your name → Subscriptions on your iPhone or iPad.
 * **Google Play:** Google Play → profile → Payments & subscriptions → Subscriptions.
-* **Website:** the link in the receipt email from Paddle, or https://paddle.net.
+* **Website:** Fluxo → Settings → Your plan → Manage subscription, or the link in your receipt email.
 
 ## 7. Cancelling is not a refund
 
@@ -61,5 +61,6 @@ When a refund is issued, access to Fluxo Boost for the refunded period ends and 
 
 **Markiian Halabut**
 **Fluxo**
+Lviv, Ukraine
 Website: https://fluxo.today
 Email: **[fluxo.admin@gmail.com](mailto:fluxo.admin@gmail.com)**

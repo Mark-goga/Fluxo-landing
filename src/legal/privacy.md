@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: November 23, 2026**
+**Last updated: November 30, 2026**
 
 This Privacy Policy explains how **Fluxo**, operated by **Markiian Halabut** ("Fluxo", "we", "us", or "our"), collects, uses, stores, and shares personal information when you use:
 
@@ -119,11 +119,11 @@ Depending on the platform and configuration, RevenueCat and the relevant app sto
 
 We also keep a record of your AI credit balance and its usage so that we can provide AI features included in your plan.
 
-If you purchase a subscription on the Fluxo website, the order is processed by **Paddle.com**, our online reseller and the Merchant of Record for website orders. Paddle collects the information needed to complete and support the purchase, such as your email address, country, postal code where required, and payment details, and processes it under its own privacy notice.
+If you purchase a subscription on the Fluxo website, the order is processed by our online reseller, the Merchant of Record for website orders, which is named on the checkout page and on your receipt. The reseller collects the information needed to complete and support the purchase, such as your email address, country, postal code where required, and payment details, and processes it under its own privacy notice, which is linked on the checkout page.
 
-We receive from Paddle and RevenueCat the information needed to provide your subscription, such as your email address, the plan purchased, its price and currency, your country, and the subscription's status and renewal dates.
+We receive from the reseller and RevenueCat the information needed to provide your subscription, such as your email address, the plan purchased, its price and currency, your country, and the subscription's status and renewal dates.
 
-We do not receive your complete payment-card details from Apple, Google, Paddle, or RevenueCat.
+We do not receive your complete payment-card details from Apple, Google, the reseller, or RevenueCat.
 
 ### 2.8 Crash and Diagnostic Information
 
@@ -184,7 +184,8 @@ Fluxo offers AI features that turn your notes into study materials and help you 
 
 * summaries;
 * quizzes;
-* flashcards and other practice materials; and
+* flashcards and other practice materials;
+* Ask Fluxo, which answers your questions about a note and summarises, rewrites, corrects, or translates it at your request; and
 * suggestions for the space or folder a note belongs in.
 
 ### 3.1 What we send
@@ -194,7 +195,8 @@ When you use an AI feature, or when a feature that relies on AI runs for a note,
 * the text of the relevant note or notes;
 * note titles and the names of your spaces and folders;
 * the names of files attached to the note;
-* the language of your content; and
+* the language of your content;
+* for Ask Fluxo, the message you write and the last few messages of that conversation, which your device sends with the request (we do not keep the conversation on our servers beyond the AI request records described below); and
 * instructions that describe the requested result.
 
 Images and photos, the contents of attached files, your email address, and your payment information are not included in AI requests. Text from an imported document is included only after it has become part of a note.
@@ -302,11 +304,9 @@ Used to manage subscription status, purchase information, and entitlements acros
 
 Privacy information: https://www.revenuecat.com/privacy/
 
-### Paddle
+### Website reseller
 
-Used to sell and bill subscriptions purchased on the Fluxo website, as our reseller and Merchant of Record.
-
-Privacy information: https://www.paddle.com/legal/privacy
+Used to sell and bill subscriptions purchased on the Fluxo website, as our reseller and Merchant of Record. It is named on the checkout page, and its privacy notice is linked there.
 
 ### Apple
 
@@ -536,6 +536,7 @@ The controller responsible for the personal information described in this Privac
 
 **Markiian Halabut**
 **Fluxo**
+Lviv, Ukraine
 Website: https://fluxo.today
 Email: **[fluxo.admin@gmail.com](mailto:fluxo.admin@gmail.com)**
 
