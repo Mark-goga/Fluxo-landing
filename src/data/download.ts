@@ -17,7 +17,7 @@ export const downloadApp: DownloadApp = {
 
 export const downloadContent: Record<LocaleKey, DownloadContent> = {
   en: {
-    metaTitle: "Download the Fluxo flashcard app for iPhone, Android and web",
+    metaTitle: "Download the flashcard app: iPhone, Android, web",
     metaDescription:
       "Get Fluxo free on the App Store and Google Play, or open it in your browser. Turn notes into quizzes and flashcards and remember them with spaced repetition.",
     breadcrumb: "Download",
@@ -63,7 +63,7 @@ export const downloadContent: Record<LocaleKey, DownloadContent> = {
     ],
   },
   uk: {
-    metaTitle: "Завантажити Fluxo: застосунок для флеш-карток на iPhone, Android і у вебі",
+    metaTitle: "Завантажити флеш-картки: iPhone, Android і веб",
     metaDescription:
       "Встанови Fluxo безкоштовно з App Store чи Google Play або відкрий у браузері. Перетворюй нотатки на тести й флеш-картки та запам'ятовуй їх з інтервальним повторенням.",
     breadcrumb: "Завантажити",
@@ -109,7 +109,7 @@ export const downloadContent: Record<LocaleKey, DownloadContent> = {
     ],
   },
   es: {
-    metaTitle: "Descarga la app de flashcards Fluxo para iPhone, Android y web",
+    metaTitle: "Descarga la app de flashcards: iPhone, Android y web",
     metaDescription:
       "Consigue Fluxo gratis en App Store y Google Play, o ábrelo en tu navegador. Convierte tus apuntes en tests y flashcards y recuérdalos con repetición espaciada.",
     breadcrumb: "Descargar",
@@ -155,7 +155,7 @@ export const downloadContent: Record<LocaleKey, DownloadContent> = {
     ],
   },
   de: {
-    metaTitle: "Fluxo Karteikarten-App für iPhone, Android und Web herunterladen",
+    metaTitle: "Karteikarten-App herunterladen: iPhone, Android, Web",
     metaDescription:
       "Hol dir Fluxo kostenlos im App Store und bei Google Play oder öffne es im Browser. Mach aus Notizen Quizze und Karteikarten und merk sie dir mit Spaced Repetition.",
     breadcrumb: "Download",

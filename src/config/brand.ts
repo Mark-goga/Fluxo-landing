@@ -59,11 +59,11 @@ export const brandTokens: BrandTokens = {
       width: 212,
     },
     {
-      href: "https://foundrlist.com/product/fluxo?utm_source=badge&utm_medium=embed",
-      imageUrl: "https://foundrlist.com/api/badge/fluxo?theme=dark",
-      imageUrlLight: "https://foundrlist.com/api/badge/fluxo?theme=light",
-      alt: "Fluxo — Featured on FoundrList",
-      width: 150,
+      href: "https://www.productlaunchify.com/projects/fluxo",
+      imageUrl: "https://www.productlaunchify.com/images/badges/powered-by-dark.svg",
+      imageUrlLight: "https://www.productlaunchify.com/images/badges/powered-by-light.svg",
+      alt: "Featured on Product Launchify",
+      width: 231,
     },
   ],
 };
