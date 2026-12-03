@@ -65,5 +65,12 @@ export const brandTokens: BrandTokens = {
       alt: "Featured on Product Launchify",
       width: 231,
     },
+    {
+      href: "https://www.indietools.app/products/fluxo",
+      imageUrl: "https://www.indietools.app/badges/listed-on-indietools-dark.png",
+      imageUrlLight: "https://www.indietools.app/badges/listed-on-indietools-light.png",
+      alt: "Listed on IndieTools",
+      width: 176,
+    },
   ],
 };
