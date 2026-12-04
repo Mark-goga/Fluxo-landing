@@ -1,0 +1,375 @@
+---
+import ToolPage from "@site/components/tools/ToolPage.astro";
+import QuizPlayer from "@site/components/tools/QuizPlayer.astro";
+import SaveToFluxo from "@site/components/tools/SaveToFluxo.astro";
+import Breadcrumb from "@kit/components/Breadcrumb.astro";
+import FaqAccordion from "@kit/components/FaqAccordion.astro";
+import { decks } from "@site/data/decks";
+import { deckCopyUk } from "@site/data/tools/deck-copy-uk";
+import { nmtTaskCopyUk } from "@site/data/tools/nmt-tests-copy-uk";
+import {
+  SOURCE_LABEL_UK,
+  UPDATED_ISO,
+  UPDATED_UK,
+  curveUk,
+  nmtQuizLabelsUk,
+  officialCopyUk,
+  officialPathUk,
+  relatedUk,
+  subjectsUk,
+  toolPaths,
+} from "@site/data/tools/shared-uk";
+import { officialTests, officialYears } from "@site/data/nmt-official";
+import type { OfficialTask } from "@site/data/nmt-official/schema";
+import { officialMockSet, officialPool } from "@site/lib/tools/mixed-sets";
+import { FULL_SET, TOPIC_SET } from "@site/lib/tools/nmt-tasks";
+import { answerText, statsText } from "@site/lib/tools/official-tasks";
+import { pluralUk } from "@site/lib/tools/deck-practice";
+import { seededRandom } from "@site/lib/tools/random";
+import { learningResourceLd } from "@site/lib/tools/structured-data";
+
+const LETTERS = ["А", "Б", "В", "Г", "Д"];
+const TRAINING_LABEL = "Тренувальне завдання";
+const pool = officialPool(officialTests.filter((test) => test.subject === "history"));
+const years = officialYears("history");
+const yearSpan = `${years.at(-1)}–${years[0]}`;
+const firstSet = officialMockSet(pool, seededRandom(`nmt-history-mock@${pool.length}`), officialCopyUk);
+const fullCount = firstSet.length;
+const topicCount = Object.values(TOPIC_SET).reduce((sum, count) => sum + count, 0);
+
+const topics = decks.dates.topics.map((topic) => ({
+  key: topic.key,
+  title: topic.title,
+  range: topic.range,
+  official: pool.filter((entry) => entry.task.topic === topic.key).length,
+  dates: topic.items.length,
+  persons: decks.persons.topics.find((other) => other.key === topic.key)?.items.length ?? 0,
+}));
+
+// One real task of each kind with its key and the participants' answers, as plain HTML.
+const exampleOf = (kind: OfficialTask["kind"]) =>
+  pool.find((entry) => entry.task.kind === kind && entry.task.stats && !entry.task.media.length && ![...entry.task.options, ...entry.task.rows].some((item) => item.media));
+
+const taskKinds = [
+  {
+    kind: "single" as const,
+    count: FULL_SET.single,
+    title: "З однією правильною відповіддю",
+    text: "Чотири варіанти А–Г, правильний один. Таких завдань найбільше. Читай усі варіанти до кінця: неправильні часто беруть з того самого століття.",
+  },
+  {
+    kind: "match" as const,
+    count: FULL_SET.match,
+    title: "На встановлення відповідності",
+    text: "Чотири рядки 1–4 і п'ять варіантів А–Д, один з яких зайвий. Почни з пари, у якій певен, і далі вибирай серед літер, що залишились.",
+  },
+  {
+    kind: "order" as const,
+    count: FULL_SET.order,
+    title: "На встановлення послідовності",
+    text: "Чотири події треба розставити від найдавнішої до найпізнішої. Спершу знайди першу й останню, тоді розстав дві середні.",
+  },
+  {
+    kind: "three" as const,
+    count: FULL_SET.three,
+    title: "З вибором трьох відповідей із семи",
+    text: "Сім варіантів, правильних три. Спершу відкинь те, що належить до інших століть, і вибирай серед того, що залишилось.",
+  },
+];
+
+const metaTitle = "Тести НМТ-2027 з історії України по темах онлайн";
+const metaDescription = `Тести НМТ з історії України онлайн: пробний тест з реальних завдань НМТ ${yearSpan} і тести з ${topics.length} тем програми. Ключі УЦОЯО, безкоштовно, без реєстрації.`;
+
+const faq = [
+  {
+    question: "Це справжні завдання НМТ?",
+    answer: `Пробний тест — так: його складено з ${pool.length} офіційних завдань НМТ ${yearSpan} років із ключами з відкритих звітів і демоваріантів УЦОЯО. У тестах з тем спершу йдуть офіційні завдання цього періоду, а решту добирають тренувальні завдання на дати й персоналії, і вони так і позначені.`,
+  },
+  {
+    question: "Скільки завдань у тесті НМТ з історії України?",
+    answer:
+      "За моделлю НМТ-2026 — 30: 20 з однією правильною відповіддю, 4 на відповідність, 3 на послідовність і 3 з вибором трьох відповідей із семи. Пробний тест на цій сторінці має ту саму будову.",
+  },
+  {
+    question: "Де пройти пробний тест НМТ з історії України?",
+    answer: `Онлайн, на цій сторінці: ${fullCount} реальних завдань НМТ у форматі тестування, щоразу новий набір, без реєстрації. Офіційне пробне тестування організовує УЦОЯО, умови й дати — на його сайті.`,
+  },
+  {
+    question: "Які теми з історії України будуть на НМТ?",
+    answer: `Увесь курс історії України, від найдавніших часів до початку XXI століття: з 2025 року тест охоплює всю програму. Тут є тести з усіх ${topics.length} тем програми, по ${topicCount} завдань у кожному.`,
+  },
+  {
+    question: "Чи можна пройти тест НМТ з історії онлайн безкоштовно?",
+    answer: "Так. Пробний тест і тести з тем працюють у браузері, без реєстрації і без обмежень на кількість спроб.",
+  },
+  {
+    question: "Що робити, якщо помилок багато?",
+    answer:
+      "Вивчи дати й персоналії цього періоду картками, а через кілька днів пройди тест з тієї самої теми ще раз. Так видно, що лишилось у пам'яті, а не що ти щойно прочитав.",
+  },
+];
+
+const pageData = JSON.stringify({
+  dates: decks.dates,
+  persons: decks.persons,
+  pool,
+  copy: nmtTaskCopyUk,
+  officialCopy: officialCopyUk,
+  trainingLabel: TRAINING_LABEL,
+  practice: deckCopyUk,
+  quizLabels: nmtQuizLabelsUk,
+  letters: LETTERS,
+}).replace(/</g, "\\u003c");
+
+const jsonLd = learningResourceLd({
+  type: "Quiz",
+  name: metaTitle,
+  description: metaDescription,
+  path: toolPaths.tests,
+  subject: "Історія України",
+  resourceTypes: ["Practice test", "Quiz"],
+  basedOn: subjectsUk.history.source,
+  dateModified: UPDATED_ISO,
+});
+---
+
+<ToolPage locale="uk" title={metaTitle} description={metaDescription} routePath={toolPaths.tests} jsonLd={jsonLd}>
+  <div data-test-page>
+    <script type="application/json" data-test-json set:html={pageData} />
+    <section class="tl-hero">
+      <div class="tl-wrap tl-hero-grid tests-hero">
+        <div class="tl-hero-copy">
+          <Breadcrumb items={[{ label: "Fluxo", href: "/uk/" }, { label: "НМТ", href: toolPaths.hub }, { label: "Історія України", href: toolPaths.history }, { label: "Тести" }]} />
+          <span class="tl-eyebrow">НМТ-2027 · Історія України</span>
+          <h1 class="tl-h1">Тести НМТ з історії України <em>по темах</em></h1>
+          <p class="tl-lead">
+            Пробний тест у форматі НМТ зі справжніх завдань {yearSpan} років і тести з кожної з {topics.length} тем програми. Ключі — з офіційних
+            звітів і демоваріантів УЦОЯО, а після відповіді видно, як відповідали учасники НМТ. Онлайн, безкоштовно і без реєстрації.
+          </p>
+          <p class="tl-meta">
+            Оновлено {UPDATED_UK} · Завдання й ключі: <a href="https://testportal.gov.ua/ofzvit/" rel="noopener" target="_blank">звіти й демоваріанти УЦОЯО {yearSpan}</a> · Теми: <a href={subjectsUk.history.source} rel="noopener" target="_blank">{SOURCE_LABEL_UK}</a>
+          </p>
+          <div class="tl-actions">
+            <a class="tl-btn tl-btn--primary" href="#test">Пройти пробний тест</a>
+            <a class="tl-btn tl-btn--ghost" href="#topics">Обрати тему</a>
+          </div>
+        </div>
+
+        <div class="tl-facts tl-sheet">
+          <p class="tl-kicker">Пробний тест · реальні завдання НМТ</p>
+          <ul class="tl-facts-list" role="list">
+            {taskKinds.map((kind) => (
+              <li>
+                <span class="tl-num">{kind.count}</span>
+                <span>{kind.title.toLowerCase()}</span>
+              </li>
+            ))}
+          </ul>
+          <p class="tl-facts-note">Будова — за моделлю НМТ-2026. Модель 2027 ще не затверджена: оновимо, щойно УЦОЯО її опублікує.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tl-section" id="test">
+      <div class="tl-wrap tl-play">
+        <div class="tl-play-aside">
+          <div class="tl-section-head">
+            <h2 class="tl-h2">Пробний тест НМТ з історії України онлайн</h2>
+            <p>
+              {fullCount} завдань у тому самому порядку, що й на НМТ, щоразу інші: їх вибрано з {pool.length} офіційних завдань {yearSpan} років.
+              Щоб потренувати один період, обери тему.
+            </p>
+          </div>
+          <label class="tl-field">
+            <span class="tl-field-label">Тема тесту</span>
+            <select class="tl-select" data-test-topic-select>
+              <option value="" data-short="Пробний тест">Усі теми · пробний тест на {fullCount} завдань</option>
+              {topics.map((topic, index) => (
+                <option value={topic.key} data-short={topic.title}>{index + 1}. {topic.title}</option>
+              ))}
+            </select>
+          </label>
+          <p class="tl-meta tests-saved">Відповіді зберігаються в цьому браузері: тест можна закрити й продовжити пізніше.</p>
+        </div>
+        <QuizPlayer title="Пробний тест" labels={nmtQuizLabelsUk} letters={firstSet[0]?.letters ?? LETTERS} first={firstSet[0]} total={fullCount} />
+      </div>
+    </section>
+
+    <section class="tl-section" id="topics">
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">Тести НМТ з історії України за темами</h2>
+          <p>Теми йдуть у порядку програми НМТ. У тесті з теми спершу офіційні завдання НМТ з цього періоду, а решту до {topicCount} добирають тренувальні завдання на дати й персоналії.</p>
+        </div>
+        <ol class="tl-rows" role="list">
+          {topics.map((topic, index) => (
+            <li class="tl-row tl-sheet tests-topic" id={topic.key}>
+              <span class="tl-row-num tl-num">{index + 1}</span>
+              <div>
+                <h3 class="tl-row-title">{topic.title}</h3>
+                <p class="tl-row-meta">
+                  {topic.range}
+                  {topic.official > 0 && ` · ${topic.official} ${pluralUk(topic.official, { one: "офіційне завдання", few: "офіційні завдання", many: "офіційних завдань" })}`}
+                  {` · ${topic.dates} ${pluralUk(topic.dates, { one: "дата", few: "дати", many: "дат" })}`}
+                  {topic.persons > 0 && ` · ${topic.persons} ${pluralUk(topic.persons, { one: "постать", few: "постаті", many: "постатей" })}`}
+                </p>
+              </div>
+              <button class="tl-btn tl-btn--quiet tl-btn--sm tl-row-go" type="button" data-test-topic={topic.key} aria-label={`Почати тест: ${topic.title}`}>
+                <span class="tl-row-go-label">Почати тест</span>
+                <svg class="tl-row-go-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </button>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">Які завдання є в тесті НМТ з історії</h2>
+          <p>Чотири типи завдань і як підходити до кожного. Під кожним — справжнє завдання НМТ з ключем і відповідями учасників.</p>
+        </div>
+        <div class="tests-kinds">
+          {taskKinds.map((kind) => {
+            const example = exampleOf(kind.kind);
+            const task = example?.task;
+            return (
+              <article class="tests-kind tl-sheet">
+                <p class="tests-kind-count"><span class="tl-num">{kind.count}</span> у пробному тесті</p>
+                <h3 class="tl-h3">{kind.title}</h3>
+                <p>{kind.text}</p>
+                {example && task && (
+                  <div class="tl-task tl-task--inset">
+                    <p class="tl-task-source">{example.test.title}, завдання № {task.number}</p>
+                    <p class="tl-task-q">{task.prompt}</p>
+                    {task.rows.length > 0 && (
+                      <ol class="tl-choices" role="list">
+                        {task.rows.map((row) => (
+                          <li><b>{row.label}</b><span>{row.text}</span></li>
+                        ))}
+                      </ol>
+                    )}
+                    <ul class="tl-choices" role="list">
+                      {task.options.map((option) => (
+                        <li><b>{option.label}</b><span>{option.text}</span></li>
+                      ))}
+                    </ul>
+                    <details class="tl-answer">
+                      <summary>Відповідь</summary>
+                      <p><b>{answerText(task)}</b> · {statsText(task, officialCopyUk)}</p>
+                    </details>
+                  </div>
+                )}
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+
+    <section class="tl-section" id="years">
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">Офіційні тести НМТ з історії за роками</h2>
+          <p>Усі опубліковані варіанти й демоваріанти НМТ {yearSpan} років з ключами УЦОЯО: пройти онлайн або переглянути всі завдання з відповідями.</p>
+        </div>
+        <div class="tl-related">
+          {years.map((year) => (
+            <a class="tl-sheet" href={officialPathUk(year)}>
+              <span class="tl-related-kind">Офіційні завдання</span>
+              <h3>НМТ-{year} з історії України</h3>
+              <p>{pool.filter((entry) => entry.test.slug.startsWith(`history-${year}-`)).length} завдань з відповідями.</p>
+              <span class="tl-related-go">Пройти →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap">
+        <SaveToFluxo
+          eyebrow="Після тесту"
+          title="Тест показує, що плутаєш. <em>Картки — щоб запам'ятати</em>"
+          text="Вивчи дати й персоналії потрібного періоду картками. Збережи свої конспекти у Fluxo, і він нагадає повторити саме тоді, коли почнеш забувати."
+          cta="Вчити дати картками"
+          ctaHref={toolPaths.dates}
+          fineprint="Безкоштовно і без реєстрації. Зберегти свій конспект у Fluxo можна одним входом через Google, Apple або пошту."
+          curve={curveUk}
+        />
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap tl-faq">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">Часті питання про тести НМТ з історії</h2>
+        </div>
+        <FaqAccordion items={faq} />
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">Ще до НМТ</h2>
+        </div>
+        <div class="tl-related">
+          {[relatedUk.history, relatedUk.dates, relatedUk.persons, relatedUk.hub].map((link) => (
+            <a class="tl-sheet" href={link.href}>
+              <span class="tl-related-kind">{link.kind}</span>
+              <h3>{link.title}</h3>
+              <p>{link.text}</p>
+              <span class="tl-related-go">{link.go} →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  </div>
+</ToolPage>
+
+<script>
+  import { mountNmtTestPage } from "@site/lib/tools/nmt-test-page";
+
+  document.querySelectorAll<HTMLElement>("[data-test-page]").forEach(mountNmtTestPage);
+</script>
+
+<style>
+  .tests-hero {
+    align-items: center;
+  }
+
+  .tests-saved {
+    margin-top: 0;
+  }
+
+  .tests-topic {
+    scroll-margin-top: 96px;
+  }
+
+  .tests-kinds {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+    gap: 16px;
+  }
+
+  .tests-kind {
+    padding: var(--tl-pad);
+    display: grid;
+    gap: 10px;
+    align-content: start;
+    font-size: var(--tl-text-sm);
+  }
+
+  .tests-kind-count {
+    font-size: var(--tl-text-xs);
+    color: var(--tl-ink-3);
+  }
+
+  .tests-kind-count .tl-num {
+    color: var(--tl-violet);
+    font-size: var(--tl-text-md);
+  }
+</style>

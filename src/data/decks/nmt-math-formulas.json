@@ -1,0 +1,241 @@
+{
+  "slug": "nmt-math-formulas",
+  "version": 1,
+  "subject": "math",
+  "kind": "formula",
+  "title": "Формули НМТ з математики",
+  "source": { "label": "Програма НМТ з математики (УЦОЯО)", "url": "https://testportal.gov.ua/matematyka-2026/" },
+  "verifiedAt": null,
+  "topics": [
+    {
+      "key": "powers-roots",
+      "title": "Степені і корені",
+      "range": "12 формул",
+      "items": [
+        { "key": "power-product", "front": "Добуток степенів з однаковою основою", "back": "aᵐ · aⁿ = aᵐ⁺ⁿ", "extra": "a > 0", "hint": "у довідці НМТ" },
+        { "key": "power-quotient", "front": "Частка степенів з однаковою основою", "back": "aᵐ : aⁿ = aᵐ⁻ⁿ", "extra": "a ≠ 0", "hint": "у довідці НМТ" },
+        { "key": "power-power", "front": "Степінь степеня", "back": "(aᵐ)ⁿ = aᵐ·ⁿ", "hint": "у довідці НМТ" },
+        { "key": "power-of-product", "front": "Степінь добутку", "back": "(a · b)ⁿ = aⁿ · bⁿ", "hint": "у довідці НМТ" },
+        { "key": "power-of-quotient", "front": "Степінь частки", "back": "(a / b)ⁿ = aⁿ / bⁿ", "extra": "b ≠ 0", "hint": "у довідці НМТ" },
+        { "key": "power-negative", "front": "Степінь із від'ємним цілим показником", "back": "a⁻ⁿ = 1 / aⁿ", "extra": "a ≠ 0", "hint": "у довідці НМТ" },
+        { "key": "power-zero", "front": "Нульовий степінь числа", "back": "a⁰ = 1", "extra": "a ≠ 0", "hint": "у довідці НМТ" },
+        { "key": "power-rational", "front": "Степінь із раціональним показником", "back": "a^(m/n) = ⁿ√(aᵐ)", "extra": "a > 0, n ∈ ℕ, n ≥ 2", "hint": "у довідці НМТ" },
+        { "key": "root-of-product", "front": "Корінь з добутку", "back": "ⁿ√(a · b) = ⁿ√a · ⁿ√b", "extra": "a ≥ 0, b ≥ 0" },
+        { "key": "root-of-quotient", "front": "Корінь з частки", "back": "ⁿ√(a / b) = ⁿ√a / ⁿ√b", "extra": "a ≥ 0, b > 0" },
+        { "key": "root-to-power", "front": "Степінь кореня", "back": "(ⁿ√a)ᵐ = ⁿ√(aᵐ)", "extra": "a ≥ 0" },
+        { "key": "root-of-square", "front": "Арифметичний квадратний корінь з квадрата", "back": "√(a²) = |a|", "extra": "для будь-якого дійсного a" }
+      ]
+    },
+    {
+      "key": "logarithms",
+      "title": "Логарифми",
+      "range": "10 формул",
+      "items": [
+        { "key": "log-definition", "front": "Означення логарифма", "back": "logₐ b = c ⇔ aᶜ = b", "extra": "a > 0, a ≠ 1, b > 0", "hint": "у довідці НМТ" },
+        { "key": "log-of-product", "front": "Логарифм добутку", "back": "logₐ(x·y) = logₐx + logₐy", "extra": "x > 0, y > 0", "hint": "у довідці НМТ" },
+        { "key": "log-of-quotient", "front": "Логарифм частки", "back": "logₐ(x / y) = logₐx − logₐy", "extra": "x > 0, y > 0", "hint": "у довідці НМТ" },
+        { "key": "log-of-power", "front": "Логарифм степеня", "back": "logₐ(xⁿ) = n · logₐx", "extra": "x > 0", "hint": "у довідці НМТ" },
+        { "key": "log-base-change", "front": "Формула переходу до іншої основи", "back": "logₐb = log_c b / log_c a", "extra": "a,b,c > 0; a ≠ 1, c ≠ 1", "hint": "у довідці НМТ" },
+        { "key": "log-of-one", "front": "Логарифм одиниці", "back": "logₐ1 = 0", "extra": "a > 0, a ≠ 1", "hint": "у довідці НМТ" },
+        { "key": "log-of-base", "front": "Логарифм основи за собою", "back": "logₐa = 1", "extra": "a > 0, a ≠ 1", "hint": "у довідці НМТ" },
+        { "key": "log-identity", "front": "Основна логарифмічна тотожність", "back": "a^(logₐb) = b", "extra": "a > 0, a ≠ 1, b > 0" },
+        { "key": "log-reciprocal-base", "front": "Логарифм за оберненою основою", "back": "log_(1/a) b = −logₐb", "extra": "a > 0, a ≠ 1, b > 0" },
+        { "key": "lg-ln-notation", "front": "Десятковий і натуральний логарифми", "back": "lg x = log₁₀x; ln x = log_e x", "extra": "e ≈ 2,718…" }
+      ]
+    },
+    {
+      "key": "abbreviated-multiplication",
+      "title": "Формули скороченого множення",
+      "range": "7 формул",
+      "items": [
+        { "key": "square-of-sum", "front": "Квадрат суми двох виразів", "back": "(a + b)² = a² + 2ab + b²", "hint": "у довідці НМТ" },
+        { "key": "square-of-difference", "front": "Квадрат різниці двох виразів", "back": "(a − b)² = a² − 2ab + b²", "hint": "у довідці НМТ" },
+        { "key": "difference-of-squares", "front": "Різниця квадратів", "back": "a² − b² = (a − b)(a + b)", "hint": "у довідці НМТ" },
+        { "key": "sum-of-cubes", "front": "Сума кубів", "back": "a³ + b³ = (a + b)(a² − ab + b²)" },
+        { "key": "difference-of-cubes", "front": "Різниця кубів", "back": "a³ − b³ = (a − b)(a² + ab + b²)" },
+        { "key": "cube-of-sum", "front": "Куб суми двох виразів", "back": "(a + b)³ = a³ + 3a²b + 3ab² + b³" },
+        { "key": "cube-of-difference", "front": "Куб різниці двох виразів", "back": "(a − b)³ = a³ − 3a²b + 3ab² − b³" }
+      ]
+    },
+    {
+      "key": "quadratic-equations",
+      "title": "Квадратні рівняння і модуль",
+      "range": "7 формул",
+      "items": [
+        { "key": "quadratic-discriminant", "front": "Дискримінант квадратного рівняння", "back": "D = b² − 4ac", "extra": "для ax² + bx + c = 0, a ≠ 0", "hint": "у довідці НМТ" },
+        { "key": "quadratic-roots", "front": "Корені квадратного рівняння", "back": "x = (−b ± √D) / (2a)", "extra": "якщо D ≥ 0", "hint": "у довідці НМТ" },
+        { "key": "quadratic-factoring", "front": "Розклад квадратного тричлена на множники", "back": "ax² + bx + c = a(x − x₁)(x − x₂)", "extra": "x₁, x₂ — корені рівняння", "hint": "у довідці НМТ" },
+        { "key": "vieta-sum", "front": "Теорема Вієта: сума коренів", "back": "x₁ + x₂ = −b / a", "extra": "для ax² + bx + c = 0" },
+        { "key": "vieta-product", "front": "Теорема Вієта: добуток коренів", "back": "x₁ · x₂ = c / a", "extra": "для ax² + bx + c = 0" },
+        { "key": "modulus-definition", "front": "Означення модуля числа", "back": "|a| = a, якщо a ≥ 0; |a| = −a, якщо a < 0", "hint": "у довідці НМТ" },
+        { "key": "modulus-equation", "front": "Розв'язання рівняння з модулем", "back": "|x| = a (a > 0) ⇔ x = a або x = −a" }
+      ]
+    },
+    {
+      "key": "progressions",
+      "title": "Прогресії",
+      "range": "8 формул",
+      "items": [
+        { "key": "ap-nth-term", "front": "n-й член арифметичної прогресії", "back": "aₙ = a₁ + (n − 1)d", "extra": "d — різниця прогресії", "hint": "у довідці НМТ" },
+        { "key": "ap-sum-via-ends", "front": "Сума n членів арифметичної прогресії", "back": "Sₙ = ((a₁ + aₙ) / 2) · n", "hint": "у довідці НМТ" },
+        { "key": "ap-sum-via-d", "front": "Сума n членів через перший член і різницю", "back": "Sₙ = ((2a₁ + (n − 1)d) / 2) · n", "hint": "у довідці НМТ" },
+        { "key": "ap-mean-property", "front": "Характеристична властивість арифметичної прогресії", "back": "aₙ = (aₙ₋₁ + aₙ₊₁) / 2" },
+        { "key": "gp-nth-term", "front": "n-й член геометричної прогресії", "back": "bₙ = b₁ · qⁿ⁻¹", "extra": "q — знаменник прогресії, b₁ ≠ 0, q ≠ 0", "hint": "у довідці НМТ" },
+        { "key": "gp-sum", "front": "Сума n членів геометричної прогресії", "back": "Sₙ = b₁(qⁿ − 1) / (q − 1)", "extra": "q ≠ 1", "hint": "у довідці НМТ" },
+        { "key": "gp-mean-property", "front": "Характеристична властивість геометричної прогресії", "back": "bₙ² = bₙ₋₁ · bₙ₊₁", "extra": "для членів прогресії одного знака" },
+        { "key": "gp-infinite-sum", "front": "Сума нескінченної спадної геометричної прогресії", "back": "S = b₁ / (1 − q)", "extra": "|q| < 1" }
+      ]
+    },
+    {
+      "key": "combinatorics-probability",
+      "title": "Комбінаторика, ймовірність і статистика",
+      "range": "11 формул",
+      "items": [
+        { "key": "factorial-definition", "front": "Означення факторіала", "back": "n! = 1 · 2 · 3 · … · n", "extra": "0! = 1", "hint": "у довідці НМТ" },
+        { "key": "permutations-count", "front": "Кількість перестановок з n елементів", "back": "Pₙ = n!", "hint": "у довідці НМТ" },
+        { "key": "arrangements-count", "front": "Кількість розміщень із n по k", "back": "Aₙᵏ = n! / (n − k)!", "extra": "вибір k з n з урахуванням порядку", "hint": "у довідці НМТ" },
+        { "key": "combinations-count", "front": "Кількість комбінацій із n по k", "back": "Cₙᵏ = n! / (k!(n − k)!)", "extra": "вибір k з n без урахування порядку", "hint": "у довідці НМТ" },
+        { "key": "classical-probability", "front": "Класична ймовірність події", "back": "P(A) = k / n", "extra": "k — сприятливі, n — усі рівноможливі наслідки", "hint": "у довідці НМТ" },
+        { "key": "probability-bounds", "front": "Межі значень імовірності", "back": "0 ≤ P(A) ≤ 1" },
+        { "key": "probability-opposite", "front": "Імовірність протилежної події", "back": "P(Ā) = 1 − P(A)" },
+        { "key": "probability-sum-incompatible", "front": "Імовірність суми несумісних подій", "back": "P(A ∪ B) = P(A) + P(B)", "extra": "якщо A і B несумісні" },
+        { "key": "probability-product-independent", "front": "Імовірність добутку незалежних подій", "back": "P(A ∩ B) = P(A) · P(B)", "extra": "якщо A і B незалежні" },
+        { "key": "arithmetic-mean-sample", "front": "Середнє арифметичне вибірки", "back": "x̄ = (x₁ + x₂ + … + xₙ) / n" },
+        { "key": "mode-and-median", "front": "Мода і медіана вибірки", "back": "мода — найчастіше значення; медіана — середнє впорядкованого ряду" }
+      ]
+    },
+    {
+      "key": "trigonometry",
+      "title": "Тригонометрія",
+      "range": "14 формул",
+      "items": [
+        { "key": "trig-unit-circle-def", "front": "Означення синуса і косинуса на одиничному колі", "back": "sin α = y, cos α = x", "extra": "для точки (x;y) одиничного кола" },
+        { "key": "trig-tan-def", "front": "Означення тангенса кута", "back": "tg α = sin α / cos α", "extra": "cos α ≠ 0" },
+        { "key": "trig-cot-def", "front": "Означення котангенса кута", "back": "ctg α = cos α / sin α", "extra": "sin α ≠ 0" },
+        { "key": "trig-main-identity", "front": "Основна тригонометрична тотожність", "back": "sin²α + cos²α = 1", "hint": "у довідці НМТ" },
+        { "key": "trig-tan-cot-product", "front": "Добуток тангенса і котангенса", "back": "tg α · ctg α = 1", "extra": "sin α ≠ 0, cos α ≠ 0" },
+        { "key": "trig-one-plus-tan2", "front": "Тотожність одиниця плюс тангенс у квадраті", "back": "1 + tg²α = 1 / cos²α", "extra": "cos α ≠ 0", "hint": "у довідці НМТ" },
+        { "key": "trig-one-plus-cot2", "front": "Тотожність одиниця плюс котангенс у квадраті", "back": "1 + ctg²α = 1 / sin²α", "extra": "sin α ≠ 0" },
+        { "key": "trig-double-sin", "front": "Синус подвійного кута", "back": "sin 2α = 2 sin α cos α", "hint": "у довідці НМТ" },
+        { "key": "trig-double-cos", "front": "Косинус подвійного кута", "back": "cos 2α = cos²α − sin²α", "extra": "= 1 − 2sin²α = 2cos²α − 1", "hint": "у довідці НМТ" },
+        { "key": "trig-reduction-90", "front": "Формули зведення для кута 90° + α", "back": "sin(90° + α) = cos α; cos(90° + α) = −sin α", "hint": "у довідці НМТ" },
+        { "key": "trig-reduction-180", "front": "Формули зведення для кута 180° − α", "back": "sin(180° − α) = sin α; cos(180° − α) = −cos α", "hint": "у довідці НМТ" },
+        { "key": "trig-addition-formulas", "front": "Формули синуса і косинуса суми (різниці) кутів", "back": "sin(α±β)=sinαcosβ±cosαsinβ; cos(α±β)=cosαcosβ∓sinαsinβ" },
+        { "key": "trig-table-sin-cos", "front": "Таблиця значень sin і cos для 0°, 30°, 45°, 60°, 90°", "back": "sin: 0; 1/2; √2/2; √3/2; 1 — cos: 1; √3/2; √2/2; 1/2; 0", "hint": "у довідці НМТ" },
+        { "key": "trig-table-tan", "front": "Таблиця значень tg для 0°, 30°, 45°, 60°", "back": "tg: 0; √3/3; 1; √3", "extra": "при 90° тангенс не існує", "hint": "у довідці НМТ" }
+      ]
+    },
+    {
+      "key": "derivative",
+      "title": "Похідна",
+      "range": "14 формул",
+      "items": [
+        { "key": "derivative-power-rule", "front": "Похідна степеневої функції", "back": "(xⁿ)′ = n · xⁿ⁻¹", "hint": "у довідці НМТ" },
+        { "key": "derivative-constant", "front": "Похідна сталої", "back": "c′ = 0", "hint": "у довідці НМТ" },
+        { "key": "derivative-sqrt", "front": "Похідна функції квадратного кореня", "back": "(√x)′ = 1 / (2√x)", "extra": "x > 0", "hint": "у довідці НМТ" },
+        { "key": "derivative-reciprocal", "front": "Похідна функції 1/x", "back": "(1/x)′ = −1 / x²", "extra": "x ≠ 0", "hint": "у довідці НМТ" },
+        { "key": "derivative-sin", "front": "Похідна синуса", "back": "(sin x)′ = cos x", "hint": "у довідці НМТ" },
+        { "key": "derivative-cos", "front": "Похідна косинуса", "back": "(cos x)′ = −sin x", "hint": "у довідці НМТ" },
+        { "key": "derivative-tan", "front": "Похідна тангенса", "back": "(tg x)′ = 1 / cos²x", "hint": "у довідці НМТ" },
+        { "key": "derivative-exp", "front": "Похідна показникової функції eˣ", "back": "(eˣ)′ = eˣ", "hint": "у довідці НМТ" },
+        { "key": "derivative-ln", "front": "Похідна натурального логарифма", "back": "(ln x)′ = 1 / x", "extra": "x > 0", "hint": "у довідці НМТ" },
+        { "key": "derivative-sum-rule", "front": "Похідна суми функцій", "back": "(u + v)′ = u′ + v′", "hint": "у довідці НМТ" },
+        { "key": "derivative-product-rule", "front": "Похідна добутку функцій", "back": "(u · v)′ = u′v + uv′", "hint": "у довідці НМТ" },
+        { "key": "derivative-quotient-rule", "front": "Похідна частки функцій", "back": "(u / v)′ = (u′v − uv′) / v²", "extra": "v ≠ 0", "hint": "у довідці НМТ" },
+        { "key": "derivative-chain-rule", "front": "Похідна складеної функції", "back": "(f(g(x)))′ = f′(g(x)) · g′(x)" },
+        { "key": "tangent-line-equation", "front": "Рівняння дотичної до графіка функції в точці", "back": "y = f(x₀) + f′(x₀)(x − x₀)" }
+      ]
+    },
+    {
+      "key": "integral",
+      "title": "Первісна та інтеграл",
+      "range": "8 формул",
+      "items": [
+        { "key": "antiderivative-power", "front": "Первісна степеневої функції", "back": "∫xⁿdx = xⁿ⁺¹ / (n + 1) + C", "extra": "n ≠ −1", "hint": "у довідці НМТ" },
+        { "key": "antiderivative-reciprocal", "front": "Первісна функції 1/x", "back": "∫(1/x)dx = ln|x| + C", "extra": "x ≠ 0" },
+        { "key": "antiderivative-exp", "front": "Первісна показникової функції eˣ", "back": "∫eˣdx = eˣ + C", "hint": "у довідці НМТ" },
+        { "key": "antiderivative-sin", "front": "Первісна синуса", "back": "∫sin x dx = −cos x + C", "hint": "у довідці НМТ" },
+        { "key": "antiderivative-cos", "front": "Первісна косинуса", "back": "∫cos x dx = sin x + C", "hint": "у довідці НМТ" },
+        { "key": "antiderivative-constant", "front": "Первісна сталої", "back": "∫C dx = Cx + C₁" },
+        { "key": "newton-leibniz", "front": "Формула Ньютона–Лейбніца", "back": "∫ₐᵇ f(x)dx = F(b) − F(a)", "extra": "F — первісна функції f", "hint": "у довідці НМТ" },
+        { "key": "curvilinear-trapezoid-area", "front": "Площа криволінійної трапеції через інтеграл", "back": "S = ∫ₐᵇ f(x)dx", "extra": "f(x) ≥ 0 на відрізку [a;b]" }
+      ]
+    },
+    {
+      "key": "planimetry-triangles",
+      "title": "Планіметрія: трикутники",
+      "range": "12 формул",
+      "items": [
+        { "key": "triangle-area-base-height", "front": "Площа трикутника через основу і висоту", "back": "S = (1/2) · a · h", "extra": "h — висота, проведена до сторони a", "hint": "у довідці НМТ" },
+        { "key": "triangle-area-two-sides-angle", "front": "Площа трикутника через дві сторони і кут між ними", "back": "S = (1/2) · a · b · sin γ", "hint": "у довідці НМТ" },
+        { "key": "triangle-heron-formula", "front": "Формула Герона для площі трикутника", "back": "S = √(p(p − a)(p − b)(p − c))", "extra": "p = (a + b + c) / 2", "hint": "у довідці НМТ" },
+        { "key": "triangle-sine-law", "front": "Теорема синусів", "back": "a / sin A = b / sin B = c / sin C = 2R", "extra": "R — радіус описаного кола", "hint": "у довідці НМТ" },
+        { "key": "triangle-cosine-law", "front": "Теорема косинусів", "back": "c² = a² + b² − 2ab · cos C", "hint": "у довідці НМТ" },
+        { "key": "pythagorean-theorem", "front": "Теорема Піфагора", "back": "c² = a² + b²", "extra": "c — гіпотенуза прямокутного трикутника", "hint": "у довідці НМТ" },
+        { "key": "triangle-angle-sum", "front": "Сума кутів трикутника", "back": "∠A + ∠B + ∠C = 180°" },
+        { "key": "triangle-midline", "front": "Середня лінія трикутника", "back": "m = (1/2) · a", "extra": "паралельна стороні a і вдвічі менша за неї" },
+        { "key": "triangle-inradius", "front": "Радіус вписаного кола трикутника", "back": "r = S / p", "extra": "p — півпериметр трикутника" },
+        { "key": "triangle-circumradius", "front": "Радіус описаного кола трикутника", "back": "R = (a · b · c) / (4S)" },
+        { "key": "triangle-median-length", "front": "Довжина медіани трикутника", "back": "mₐ² = (2b² + 2c² − a²) / 4" },
+        { "key": "similar-triangles-area-ratio", "front": "Відношення площ подібних трикутників", "back": "S₁ / S₂ = k²", "extra": "k — коефіцієнт подібності" }
+      ]
+    },
+    {
+      "key": "planimetry-quadrilaterals-circle",
+      "title": "Планіметрія: чотирикутники і коло",
+      "range": "13 формул",
+      "items": [
+        { "key": "rectangle-area", "front": "Площа прямокутника", "back": "S = a · b", "extra": "для квадрата S = a²" },
+        { "key": "parallelogram-area-base-height", "front": "Площа паралелограма через основу і висоту", "back": "S = a · h", "hint": "у довідці НМТ" },
+        { "key": "parallelogram-area-sides-angle", "front": "Площа паралелограма через сторони і кут", "back": "S = a · b · sin α", "hint": "у довідці НМТ" },
+        { "key": "rhombus-area-diagonals", "front": "Площа ромба через діагоналі", "back": "S = (1/2) · d₁ · d₂", "hint": "у довідці НМТ" },
+        { "key": "trapezoid-area", "front": "Площа трапеції", "back": "S = ((a + b) / 2) · h", "extra": "a, b — основи, h — висота", "hint": "у довідці НМТ" },
+        { "key": "trapezoid-midline", "front": "Середня лінія трапеції", "back": "m = (a + b) / 2" },
+        { "key": "circle-circumference", "front": "Довжина кола", "back": "C = 2πR" },
+        { "key": "circle-area", "front": "Площа круга", "back": "S = πR²" },
+        { "key": "circle-equation", "front": "Рівняння кола", "back": "(x − a)² + (y − b)² = R²", "extra": "центр (a;b), радіус R", "hint": "у довідці НМТ" },
+        { "key": "circle-arc-length", "front": "Довжина дуги кола", "back": "l = (πRα) / 180°", "extra": "α — градусна міра дуги" },
+        { "key": "circle-sector-area", "front": "Площа кругового сектора", "back": "S = (πR²α) / 360°" },
+        { "key": "inscribed-angle-theorem", "front": "Теорема про вписаний кут", "back": "вписаний кут дорівнює половині відповідного центрального кута" },
+        { "key": "polygon-angle-sum", "front": "Сума кутів опуклого n-кутника", "back": "Sₙ = (n − 2) · 180°", "extra": "кут правильного n-кутника = Sₙ / n" }
+      ]
+    },
+    {
+      "key": "stereometry",
+      "title": "Стереометрія: об'єми і площі поверхонь",
+      "range": "13 формул",
+      "items": [
+        { "key": "cuboid-volume", "front": "Об'єм прямокутного паралелепіпеда", "back": "V = a · b · c" },
+        { "key": "cube-volume", "front": "Об'єм куба", "back": "V = a³" },
+        { "key": "prism-volume", "front": "Об'єм призми", "back": "V = S_осн · h", "extra": "S_осн — площа основи", "hint": "у довідці НМТ" },
+        { "key": "prism-lateral-surface", "front": "Бічна поверхня прямої призми", "back": "S_бічн = P_осн · h", "extra": "P_осн — периметр основи", "hint": "у довідці НМТ" },
+        { "key": "pyramid-volume", "front": "Об'єм піраміди", "back": "V = (1/3) · S_осн · h", "hint": "у довідці НМТ" },
+        { "key": "pyramid-lateral-surface", "front": "Бічна поверхня правильної піраміди", "back": "S_бічн = (1/2) · P_осн · l", "extra": "l — апофема", "hint": "у довідці НМТ" },
+        { "key": "cylinder-volume", "front": "Об'єм циліндра", "back": "V = πR²h", "hint": "у довідці НМТ" },
+        { "key": "cylinder-lateral-surface", "front": "Бічна поверхня циліндра", "back": "S_бічн = 2πRh", "extra": "повна поверхня S = 2πR(R + h)", "hint": "у довідці НМТ" },
+        { "key": "cone-volume", "front": "Об'єм конуса", "back": "V = (1/3)πR²h", "hint": "у довідці НМТ" },
+        { "key": "cone-lateral-surface", "front": "Бічна поверхня конуса", "back": "S_бічн = πRl", "extra": "l — твірна; повна S = πR(R + l)", "hint": "у довідці НМТ" },
+        { "key": "sphere-volume", "front": "Об'єм кулі", "back": "V = (4/3)πR³", "hint": "у довідці НМТ" },
+        { "key": "sphere-surface-area", "front": "Площа поверхні сфери", "back": "S = 4πR²", "hint": "у довідці НМТ" },
+        { "key": "cone-slant-height", "front": "Зв'язок твірної, висоти і радіуса конуса", "back": "l² = R² + h²", "extra": "теорема Піфагора для осьового перерізу" }
+      ]
+    },
+    {
+      "key": "coordinates-vectors",
+      "title": "Координати і вектори",
+      "range": "10 формул",
+      "items": [
+        { "key": "segment-midpoint", "front": "Координати середини відрізка", "back": "x = (x₁ + x₂)/2; y = (y₁ + y₂)/2", "hint": "у довідці НМТ" },
+        { "key": "distance-between-points", "front": "Відстань між двома точками", "back": "d = √((x₂ − x₁)² + (y₂ − y₁)²)", "hint": "у довідці НМТ" },
+        { "key": "vector-coords-from-points", "front": "Координати вектора за координатами точок", "back": "AB (x₂ − x₁; y₂ − y₁)", "extra": "A(x₁;y₁), B(x₂;y₂)", "hint": "у довідці НМТ" },
+        { "key": "vector-length", "front": "Довжина (модуль) вектора", "back": "|a| = √(x² + y²)", "hint": "у довідці НМТ" },
+        { "key": "vector-sum-coords", "front": "Сума векторів у координатах", "back": "a + b = (x₁ + x₂; y₁ + y₂)" },
+        { "key": "vector-dot-product-coords", "front": "Скалярний добуток векторів через координати", "back": "a · b = x₁x₂ + y₁y₂", "hint": "у довідці НМТ" },
+        { "key": "vector-dot-product-angle", "front": "Скалярний добуток через довжини векторів і кут", "back": "a · b = |a| · |b| · cos φ" },
+        { "key": "vectors-collinearity", "front": "Умова колінеарності векторів", "back": "a ∥ b ⇔ x₁/x₂ = y₁/y₂", "extra": "для ненульових координат" },
+        { "key": "vectors-perpendicularity", "front": "Умова перпендикулярності векторів", "back": "a ⊥ b ⇔ a · b = 0" },
+        { "key": "vector-triangle-rule", "front": "Правило трикутника для додавання векторів", "back": "AB + BC = AC", "extra": "сума векторів також — діагональ паралелограма" }
+      ]
+    }
+  ]
+}

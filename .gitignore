@@ -6,3 +6,5 @@ dist_archive/
 .env.local
 .idea/
 .env
+
+scripts/nmt/.cache/

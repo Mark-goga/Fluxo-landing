@@ -1,0 +1,572 @@
+---
+// OG covers for the tool pages, drawn in HTML so they use the brand fonts (rsvg-convert, which
+// the blog covers use, has neither Roboto Flex nor Asap Condensed). Dev only: open
+// /og/<cover>/ and screenshot #og at 1200x630 into public/assets/covers/<cover>.png.
+import { brandTokens } from "@site/config/brand";
+import { covers, type Cover } from "@site/data/tools/covers";
+
+export function getStaticPaths() {
+  if (import.meta.env.PROD) return [];
+  return covers.map((cover) => ({ params: { cover: cover.id }, props: { cover } }));
+}
+
+const { cover } = Astro.props as { cover: Cover };
+const weeks = [5, 4, 4, 5, 4, 3];
+const months = ["гру", "січ", "лют", "бер", "кві", "тра"];
+---
+
+<!doctype html>
+<html lang={cover.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href={brandTokens.googleFontsUrl} />
+    <title>{cover.id}</title>
+  </head>
+  <body>
+    <div id="og" class:list={["og", `og--${cover.visual}`]}>
+      <div class="copy">
+        <img class="logo" src="/assets/logo-fluxo-white.png" alt="" />
+        <p class="eyebrow">{cover.eyebrow}</p>
+        <h1 class="title">{cover.title}</h1>
+        <p class="foot"><span>fluxo.today</span>{cover.footnote}</p>
+      </div>
+
+      <div class="art">
+        {cover.visual === "weeks" && (
+          <div class="card card--weeks">
+            <p class="kicker">План до НМТ-2027</p>
+            <div class="weeks">
+              {months.map((month, row) => (
+                <div class="week-row">
+                  <span>{month}</span>
+                  {Array.from({ length: weeks[row] }, (_, col) => (
+                    <i class:list={[row === 0 && col === 0 && "now", row === 5 && col === weeks[5] - 1 && "exam", ((row === 4 && col === 3) || (row === 5 && col < weeks[5] - 1)) && "review"]} />
+                  ))}
+                </div>
+              ))}
+            </div>
+            <p class="legend"><b class="l-now" />сьогодні <b class="l-review" />повторення <b class="l-exam" />іспит</p>
+          </div>
+        )}
+
+        {cover.visual === "history" && (
+          <>
+            <div class="card card--portrait card--back"><span class="face">БХ</span></div>
+            <div class="card card--year card--front"><p class="kicker">Козацька доба</p><span class="year"><mark>1648</mark></span><p class="hint">Що сталося?</p></div>
+          </>
+        )}
+
+        {cover.visual === "year" && (
+          <>
+            <div class="card card--answer card--back"><p class="kicker kicker--y">Відповідь</p><p class="answer">Початок Національно-визвольної війни</p></div>
+            <div class="card card--year card--front"><p class="kicker">Козацька доба</p><span class="year"><mark>1648</mark></span><p class="hint">Що сталося? Переверни картку</p></div>
+          </>
+        )}
+
+        {cover.visual === "persons" && (
+          <>
+            <div class="card card--portrait card--back"><span class="face">ІМ</span><span class="name">Іван Мазепа</span></div>
+            <div class="card card--portrait card--front"><p class="kicker">Хто це?</p><span class="face face--big">БХ</span><span class="name">Богдан Хмельницький</span><span class="sub">гетьман 1648–1657</span></div>
+          </>
+        )}
+
+        {cover.visual === "stress" && (
+          <>
+            <div class="card card--word card--back"><p class="kicker">Іменник</p><span class="word">фарт<mark>у</mark>х</span></div>
+            <div class="card card--word card--front"><p class="kicker">Де наголос?</p><span class="word">кропив<mark class="acc">а</mark></span><p class="hint">як трава</p></div>
+          </>
+        )}
+
+        {cover.visual === "generator" && (
+          <>
+            <div class="card card--notes card--back">
+              <p class="kicker">Конспект</p>
+              <p class="note-text">У 1649 році уклали Зборівський договір: реєстр у 40 тисяч козаків…</p>
+              <i class="line" /><i class="line" /><i class="line short" />
+            </div>
+            <div class="card card--quiz card--front">
+              <p class="kicker kicker--v">Тест з конспекту</p>
+              <p class="q">Який договір встановив реєстр у 40 тисяч?</p>
+              <p class="opt">Білоцерківський</p>
+              <p class="opt opt--ok">Зборівський <b>✓</b></p>
+              <p class="opt">Гадяцький</p>
+            </div>
+          </>
+        )}
+
+        {cover.visual === "cards" && (
+          <>
+            <div class="card card--notes card--back">
+              <p class="kicker">Your notes</p>
+              <p class="note-text">The Calvin cycle runs in the stroma. It uses ATP and NADPH…</p>
+              <i class="line" /><i class="line" /><i class="line short" />
+            </div>
+            <div class="mini mini--1"><p class="mq">Where does the Calvin cycle run?</p><p class="ma">In the stroma</p></div>
+            <div class="mini mini--2"><p class="mq">Which pigment absorbs light?</p><p class="ma">Chlorophyll</p></div>
+            <div class="mini mini--3"><p class="mq">RuBisCO</p><p class="ma">Fixes carbon dioxide</p></div>
+          </>
+        )}
+      </div>
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  @font-face {
+    font-family: "Asap Condensed";
+    src: url("/assets/AsapCondensed-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    background: #222;
+  }
+
+  .og {
+    --violet: #4c27e3;
+    --marker: #ffe45c;
+    --ink: #0e0e0e;
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 600px 1fr;
+    font-family: "Roboto Flex", system-ui, sans-serif;
+    color: #fff;
+    background:
+      radial-gradient(90% 120% at 100% 0%, rgba(255, 255, 255, 0.18), transparent 55%),
+      radial-gradient(60% 80% at 80% 110%, rgba(10, 4, 60, 0.45), transparent 60%),
+      linear-gradient(150deg, #5a36f0 0%, #4c27e3 45%, #2f15a8 100%);
+  }
+
+  .og::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1.5px, transparent 1.5px);
+    background-size: 28px 28px;
+    mask-image: linear-gradient(90deg, transparent 40%, #000);
+    pointer-events: none;
+  }
+
+  .copy {
+    position: relative;
+    z-index: 2;
+    padding: 64px 0 60px 72px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logo {
+    height: 34px;
+    width: auto;
+    align-self: flex-start;
+    filter: brightness(0) invert(1);
+  }
+
+  .eyebrow {
+    margin-top: auto;
+    font: 600 24px/1 "Asap Condensed", sans-serif;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--marker);
+  }
+
+  .title {
+    margin-top: 18px;
+    font-size: 64px;
+    font-weight: 480;
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  .foot {
+    margin-top: 34px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.72);
+  }
+
+  .foot span {
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    font-weight: 500;
+  }
+
+  .art {
+    position: relative;
+    z-index: 2;
+  }
+
+  .card {
+    position: absolute;
+    border-radius: 30px;
+    background: #fff;
+    color: var(--ink);
+    box-shadow: 0 30px 70px rgba(10, 4, 60, 0.4), 0 6px 16px rgba(10, 4, 60, 0.2);
+    padding: 34px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card--front {
+    left: 40px;
+    top: 150px;
+    width: 470px;
+    height: 330px;
+    transform: rotate(-3deg);
+  }
+
+  .card--back {
+    left: 120px;
+    top: 80px;
+    width: 440px;
+    height: 300px;
+    transform: rotate(5deg);
+    opacity: 0.96;
+  }
+
+  .kicker {
+    font: 600 18px/1 "Asap Condensed", sans-serif;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(14, 14, 14, 0.45);
+  }
+
+  .kicker--y {
+    color: var(--marker);
+  }
+
+  .kicker--v {
+    color: var(--violet);
+  }
+
+  .hint {
+    margin-top: auto;
+    font-size: 20px;
+    color: rgba(14, 14, 14, 0.45);
+  }
+
+  mark {
+    color: inherit;
+    background: linear-gradient(transparent 60%, var(--marker) 60%, var(--marker) 90%, transparent 90%);
+  }
+
+  .year {
+    margin-top: auto;
+    font: 600 168px/0.9 "Asap Condensed", sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .card--answer {
+    background: linear-gradient(150deg, #6a4bff, #3a1fb8);
+    color: #fff;
+  }
+
+  .answer {
+    margin-top: auto;
+    font-size: 34px;
+    font-weight: 480;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  .card--portrait {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .face {
+    width: 112px;
+    height: 140px;
+    border-radius: 18px;
+    display: grid;
+    place-items: center;
+    font: 600 44px/1 "Asap Condensed", sans-serif;
+    color: #3a1fb0;
+    background:
+      repeating-linear-gradient(135deg, transparent 0 8px, rgba(14, 14, 14, 0.06) 8px 9px),
+      #ece7ff;
+  }
+
+  .face--big {
+    margin-top: 8px;
+  }
+
+  .name {
+    font-size: 30px;
+    font-weight: 520;
+    letter-spacing: -0.02em;
+    margin-top: auto;
+  }
+
+  .og--persons .card--front .name {
+    margin-top: 6px;
+  }
+
+  .og--persons .card--front {
+    left: 44px;
+    height: 380px;
+    top: 200px;
+  }
+
+  .sub {
+    font-size: 20px;
+    color: rgba(14, 14, 14, 0.5);
+  }
+
+  .og--history .card--back,
+  .og--persons .card--back {
+    left: 210px;
+    top: 34px;
+    width: 340px;
+    height: 300px;
+  }
+
+  .og--history .card--front {
+    left: 44px;
+    top: 230px;
+    height: 320px;
+  }
+
+  .og--history .card--back .face {
+    margin-bottom: 10px;
+  }
+
+  .word {
+    margin-top: auto;
+    font-size: 96px;
+    font-weight: 420;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+  }
+
+  .word mark {
+    background: var(--marker);
+    border-radius: 10px;
+    padding: 0 2px;
+  }
+
+  .card--back .word {
+    font-size: 72px;
+    opacity: 0.4;
+  }
+
+  .acc {
+    position: relative;
+  }
+
+  .acc::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0.02em;
+    width: 0.09em;
+    height: 0.26em;
+    border-radius: 0.05em;
+    background: currentColor;
+    transform: translateX(-10%) rotate(38deg);
+  }
+
+  .card--weeks {
+    left: 40px;
+    top: 92px;
+    width: 500px;
+    height: 446px;
+    transform: rotate(-2deg);
+    gap: 18px;
+  }
+
+  .weeks {
+    display: grid;
+    gap: 10px;
+  }
+
+  .week-row {
+    display: grid;
+    grid-template-columns: 52px repeat(5, 1fr);
+    gap: 8px;
+    align-items: center;
+  }
+
+  .week-row span {
+    font: 600 18px/1 "Asap Condensed", sans-serif;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(14, 14, 14, 0.45);
+  }
+
+  .week-row i {
+    height: 34px;
+    border-radius: 8px;
+    background: #ece7ff;
+  }
+
+  .week-row i.now {
+    background: var(--violet);
+  }
+
+  .week-row i.review {
+    background: repeating-linear-gradient(135deg, #ece7ff 0 6px, transparent 6px 11px);
+    box-shadow: inset 0 0 0 1px #ece7ff;
+  }
+
+  .week-row i.exam {
+    background: var(--marker);
+  }
+
+  .legend {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+    color: rgba(14, 14, 14, 0.5);
+  }
+
+  .legend b {
+    width: 18px;
+    height: 12px;
+    border-radius: 3px;
+    margin-left: 10px;
+  }
+
+  .legend b:first-child {
+    margin-left: 0;
+  }
+
+  .l-now {
+    background: var(--violet);
+  }
+
+  .l-review {
+    background: repeating-linear-gradient(135deg, #ddd3ff 0 3px, transparent 3px 5px);
+    box-shadow: inset 0 0 0 1px #ddd3ff;
+  }
+
+  .l-exam {
+    background: var(--marker);
+  }
+
+  .card--notes {
+    gap: 14px;
+  }
+
+  .note-text {
+    font-size: 22px;
+    line-height: 1.45;
+    color: rgba(14, 14, 14, 0.7);
+  }
+
+  .line {
+    display: block;
+    height: 12px;
+    border-radius: 6px;
+    background: #eeeef2;
+  }
+
+  .line.short {
+    width: 60%;
+  }
+
+  .og--generator .card--back,
+  .og--cards .card--back {
+    left: -10px;
+    top: 44px;
+    width: 380px;
+    height: 330px;
+    transform: rotate(-5deg);
+  }
+
+  .card--quiz {
+    left: 170px;
+    top: 220px;
+    width: 400px;
+    height: 370px;
+    transform: rotate(3deg);
+    gap: 12px;
+  }
+
+  .q {
+    font-size: 25px;
+    font-weight: 480;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    margin-bottom: 4px;
+  }
+
+  .opt {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-radius: 14px;
+    border: 1.5px solid rgba(14, 14, 14, 0.12);
+    font-size: 20px;
+    color: rgba(14, 14, 14, 0.55);
+  }
+
+  .opt--ok {
+    border-color: #138a55;
+    background: #e3f5ec;
+    color: var(--ink);
+  }
+
+  .opt--ok b {
+    color: #138a55;
+  }
+
+  .mini {
+    position: absolute;
+    width: 300px;
+    padding: 22px 24px;
+    border-radius: 22px;
+    background: #fff;
+    color: var(--ink);
+    box-shadow: 0 24px 50px rgba(10, 4, 60, 0.38);
+  }
+
+  .mq {
+    font-size: 21px;
+    font-weight: 540;
+    line-height: 1.25;
+  }
+
+  .ma {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1.5px dashed rgba(14, 14, 14, 0.15);
+    font-size: 19px;
+    color: rgba(14, 14, 14, 0.6);
+  }
+
+  .mini--1 {
+    left: 270px;
+    top: 196px;
+    transform: rotate(4deg);
+  }
+
+  .mini--2 {
+    left: 230px;
+    top: 330px;
+    transform: rotate(-2deg);
+  }
+
+  .mini--3 {
+    left: 290px;
+    top: 458px;
+    transform: rotate(3deg);
+  }
+</style>

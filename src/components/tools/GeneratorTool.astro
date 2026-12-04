@@ -1,0 +1,459 @@
+---
+// The generator widget (FEATURE-PAGES.md §12, model 1: result first). Before the first
+// generation the result pane shows the page's sample; lib/tools/generator-widget.ts takes it
+// from there: Turnstile, the request, the players and the link that saves the result.
+import QuizPlayer from "./QuizPlayer.astro";
+import FlashcardStage from "./FlashcardStage.astro";
+import { siteConfig } from "@kit/config/site";
+import { webAppLinks } from "@site/config/stores";
+import { resultCards, resultQuestions } from "@site/lib/tools/generator-result";
+import type { GeneratorTool } from "@site/data/tools/types";
+
+interface Props {
+  tool: GeneratorTool;
+  locale: string;
+}
+
+const MAX_CHARS = 6000;
+
+const { tool, locale } = Astro.props;
+const { copy, sample } = tool;
+const firstQuestion = resultQuestions(sample, "sample")[0];
+const firstCard = resultCards(sample, "sample", copy.runtime.cardHint)[0];
+const fmt = (n: number) => n.toLocaleString(copy.numberLocale);
+---
+
+<div
+  class="gt"
+  data-generator
+  data-state="idle"
+  data-api={siteConfig.leadsApiUrl}
+  data-site-key={siteConfig.turnstileSiteKey}
+  data-locale={locale}
+  data-page={tool.page}
+  data-app-url={webAppLinks.signUp}
+  data-limit={MAX_CHARS}
+  data-number-locale={copy.numberLocale}
+  data-letters={tool.letters.join("")}
+  data-default-kind={tool.defaultKind}
+  data-copy={JSON.stringify(copy.runtime)}
+  data-sample={JSON.stringify(sample)}
+>
+  <div class="gt-input tl-sheet">
+    <div class="gt-input-head">
+      <label class="gt-label" for={`gt-notes-${tool.page}`}>{copy.notesLabel}</label>
+      <div class="gt-input-tools">
+        <button type="button" class="gt-link" data-gt="paste">{copy.pasteExample}</button>
+        <button type="button" class="gt-link" data-gt="clear">{copy.clear}</button>
+      </div>
+    </div>
+    <textarea
+      id={`gt-notes-${tool.page}`}
+      class="gt-textarea"
+      rows="14"
+      spellcheck="false"
+      placeholder={copy.placeholder}
+      data-gt="text"
+      data-clarity-mask="true"
+    ></textarea>
+    <div class="gt-meter" aria-hidden="true"><span data-gt="meter"></span></div>
+    <p class="gt-counter"><span class="tl-num" data-gt="count">0</span> / <span class="tl-num">{fmt(MAX_CHARS)}</span> {copy.counter}</p>
+    <p class="gt-hint" data-gt="hint" hidden>{copy.runtime.tooShortHint}</p>
+
+    <div class="gt-options">
+      <fieldset class="gt-field">
+        <legend>{copy.modeLabel}</legend>
+        <div class="gt-seg" role="radiogroup">
+          <button type="button" role="radio" data-gt-kind="quiz" aria-checked={tool.defaultKind === "quiz" ? "true" : "false"}>{copy.modeQuiz}</button>
+          <button type="button" role="radio" data-gt-kind="flashcards" aria-checked={tool.defaultKind === "flashcards" ? "true" : "false"}>{copy.modeCards}</button>
+        </div>
+      </fieldset>
+    </div>
+
+    <button type="button" class="tl-btn tl-btn--primary gt-submit" data-gt="submit" disabled>
+      <svg class="gt-spark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" /></svg>
+      <span data-gt="submit-label">{copy.runtime.submit[tool.defaultKind]}</span>
+    </button>
+    <div class="gt-failure" data-gt="failure" role="alert" hidden>
+      <p data-gt="failure-text"></p>
+      <a class="tl-btn tl-btn--primary tl-btn--sm" data-gt="failure-cta" data-web-app-link hidden></a>
+    </div>
+    <p class="gt-privacy">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+      {copy.privacy}
+    </p>
+    <div class="gt-captcha" data-gt="captcha"></div>
+  </div>
+
+  <div class="gt-result" data-gt-result>
+    <div class="gt-result-head">
+      <p class="gt-ready"><span class="gt-pulse" aria-hidden="true"></span><span data-gt="result-label">{copy.runtime.sample}</span></p>
+      <div class="gt-tabs" role="tablist">
+        <button type="button" role="tab" class="tl-chip" aria-selected={tool.defaultKind === "quiz" ? "true" : "false"} data-gt-tab="quiz">
+          {copy.tabQuiz} <small>{sample.quiz.questions.length}</small>
+        </button>
+        <button type="button" role="tab" class="tl-chip" aria-selected={tool.defaultKind === "flashcards" ? "true" : "false"} data-gt-tab="flashcards">
+          {copy.tabCards} <small>{sample.flashcards.cards.length}</small>
+        </button>
+      </div>
+    </div>
+
+    <div class="gt-panel" data-gt-panel="quiz" data-filled="true" hidden={tool.defaultKind !== "quiz"}>
+      <QuizPlayer title={copy.quizTitle} labels={copy.runtime.quizLabels} letters={tool.letters} first={firstQuestion} total={sample.quiz.questions.length} />
+      <div class="gt-empty">
+        <p>{copy.emptyQuiz}</p>
+        <button type="button" class="tl-btn tl-btn--primary tl-btn--sm" data-gt-make="quiz">{copy.makeQuiz}</button>
+      </div>
+    </div>
+
+    <div class="gt-panel" data-gt-panel="flashcards" data-filled="true" hidden={tool.defaultKind !== "flashcards"}>
+      <FlashcardStage first={firstCard} kind="text" total={sample.flashcards.cards.length} labels={copy.cardLabels} />
+      <div class="gt-empty">
+        <p>{copy.emptyCards}</p>
+        <button type="button" class="tl-btn tl-btn--primary tl-btn--sm" data-gt-make="flashcards">{copy.makeCards}</button>
+      </div>
+    </div>
+
+    <p class="gt-warning">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01" /><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" /></svg>
+      {copy.aiWarning}
+    </p>
+    <div class="gt-save" data-gt="save" hidden>
+      <div class="gt-save-actions">
+        <a class="tl-btn tl-btn--primary" data-gt="save-link" href={webAppLinks.signUp}>{copy.saveCta}</a>
+        <button type="button" class="tl-btn tl-btn--quiet" data-gt="again">{copy.regenerate}</button>
+      </div>
+      <p class="gt-save-note">{copy.saveNote}</p>
+      <p class="gt-quota" data-gt="quota"></p>
+    </div>
+  </div>
+</div>
+
+<script>
+  import { mountGenerator } from "@site/lib/tools/generator-widget";
+
+  document.querySelectorAll<HTMLElement>("[data-generator]").forEach(mountGenerator);
+</script>
+
+<style>
+  .gt {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: 18px;
+    align-items: start;
+  }
+
+  .gt-input {
+    padding: clamp(18px, 2.4vw, 26px);
+    display: grid;
+    gap: 14px;
+    background: var(--tl-sheet);
+  }
+
+  .gt-input-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .gt-label {
+    font: 600 14px/1 var(--tl-display);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--tl-ink);
+  }
+
+  .gt-input-tools {
+    display: flex;
+    gap: 14px;
+  }
+
+  .gt-link {
+    border: 0;
+    background: none;
+    color: var(--tl-violet);
+    font: 500 14px/1 "Roboto Flex", system-ui, sans-serif;
+    cursor: pointer;
+    padding: 4px 0;
+  }
+
+  .gt-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .gt-textarea {
+    width: 100%;
+    resize: vertical;
+    min-height: 300px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    border: 1px solid var(--tl-line-strong);
+    background: var(--tl-paper);
+    color: var(--tl-ink);
+    font: 400 15.5px/1.6 "Roboto Flex", system-ui, sans-serif;
+  }
+
+  .gt-textarea {
+    scrollbar-width: thin;
+    scrollbar-color: var(--tl-line-strong) transparent;
+  }
+
+  .gt-textarea:focus {
+    outline: none;
+    border-color: var(--tl-violet);
+    box-shadow: 0 0 0 4px var(--tl-violet-soft);
+  }
+
+  .gt-meter {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--tl-line);
+    overflow: hidden;
+    margin-top: -4px;
+  }
+
+  .gt-meter span {
+    display: block;
+    height: 100%;
+    background: var(--tl-violet);
+    border-radius: 2px;
+  }
+
+  .gt-counter {
+    margin-top: -6px;
+    font-size: 13px;
+    color: var(--tl-ink-3);
+  }
+
+  .gt-counter .tl-num {
+    font-size: 14px;
+    color: var(--tl-ink-2);
+  }
+
+  .gt-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+  }
+
+  .gt-field {
+    border: 0;
+    display: grid;
+    gap: 8px;
+  }
+
+  .gt-field legend {
+    font-size: 13px;
+    color: var(--tl-ink-3);
+    margin-bottom: 8px;
+  }
+
+  .gt-seg {
+    display: inline-flex;
+    padding: 4px;
+    gap: 4px;
+    border-radius: 12px;
+    background: var(--tl-paper);
+    border: 1px solid var(--tl-line);
+  }
+
+  .gt-seg button {
+    min-height: 36px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: var(--tl-ink-2);
+    font: 500 14px/1 "Roboto Flex", system-ui, sans-serif;
+    cursor: pointer;
+  }
+
+  .gt-seg button[aria-checked="true"] {
+    background: var(--tl-sheet);
+    color: var(--tl-ink);
+    box-shadow: 0 1px 3px rgba(8, 3, 27, 0.12);
+  }
+
+  .gt-submit {
+    width: 100%;
+    min-height: 56px;
+    font-size: 18px;
+  }
+
+  .gt-privacy {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--tl-ink-3);
+  }
+
+  .gt-privacy svg {
+    flex-shrink: 0;
+    margin-top: 3px;
+  }
+
+  .gt-result {
+    scroll-margin-top: 120px;
+    display: grid;
+    gap: 14px;
+  }
+
+  .gt-result-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .gt-ready {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: var(--tl-ink-2);
+  }
+
+  .gt-pulse {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--tl-ok);
+    box-shadow: 0 0 0 0 var(--tl-ok);
+    animation: gt-pulse 2.4s ease-out infinite;
+  }
+
+  @keyframes gt-pulse {
+    0% {
+      box-shadow: 0 0 0 0 rgba(19, 138, 85, 0.45);
+    }
+
+    70%,
+    100% {
+      box-shadow: 0 0 0 10px rgba(19, 138, 85, 0);
+    }
+  }
+
+  .gt-tabs {
+    display: flex;
+    gap: 8px;
+  }
+
+  .gt-warning {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--tl-marker) 26%, transparent);
+    color: var(--tl-ink);
+    font-size: 14.5px;
+  }
+
+  .gt-warning svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .gt-save {
+    display: grid;
+    gap: 10px;
+    padding-top: 6px;
+  }
+
+  .gt-save-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .gt-save-note {
+    font-size: 15px;
+    color: var(--tl-ink);
+  }
+
+  .gt-quota {
+    font-size: 13px;
+    color: var(--tl-ink-3);
+  }
+
+  @media (max-width: 980px) {
+    .gt {
+      grid-template-columns: 1fr;
+    }
+  }
+
+
+  .gt-hint {
+    margin-top: -6px;
+    font-size: 13px;
+    color: var(--tl-ink-3);
+  }
+
+  .gt[data-over="true"] .gt-counter,
+  .gt[data-over="true"] .gt-counter .tl-num {
+    color: var(--tl-bad);
+  }
+
+  .gt[data-over="true"] .gt-meter span {
+    background: var(--tl-bad);
+  }
+
+  .gt-submit:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  .gt[data-state="loading"] .gt-spark {
+    animation: gt-spin 1.2s linear infinite;
+  }
+
+  .gt[data-state="loading"] .gt-result {
+    opacity: 0.45;
+    pointer-events: none;
+    transition: opacity 200ms ease;
+  }
+
+  @keyframes gt-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .gt-failure {
+    display: grid;
+    gap: 10px;
+    justify-items: start;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: var(--tl-bad-soft);
+    color: var(--tl-ink);
+    font-size: 14.5px;
+  }
+
+  .gt [hidden] {
+    display: none !important;
+  }
+
+  .gt-captcha:empty {
+    display: none;
+  }
+
+  .gt-panel[data-filled="true"] .gt-empty,
+  .gt-panel[data-filled="false"] > :not(.gt-empty) {
+    display: none;
+  }
+
+  .gt-empty {
+    display: grid;
+    gap: 12px;
+    justify-items: start;
+    padding: 24px;
+    border-radius: 20px;
+    border: 1px dashed var(--tl-line-strong);
+    color: var(--tl-ink-2);
+  }
+</style>

@@ -1,0 +1,310 @@
+// The generator widget on tool pages (plans/fluxo-feature-pages §3.2): paste text, get a quiz
+// or flashcards made by the same prompts as the app, practise them right here, then save the
+// result into Fluxo through the web app's /claim screen. The pasted text never reaches
+// analytics: events carry only the kind, a length bucket and the failure code. The pasted text,
+// the last result and the progress in it stay in this browser's localStorage, so a reload
+// keeps the work.
+import { z } from "zod";
+import { toolGenerateControllerGenerateResponse } from "@site/api/tools/fluxo-tools.zod";
+import { mountCards } from "./card-player";
+import { resultCards, resultQuestions, type GeneratorResult } from "./generator-result";
+import { mountQuiz, type QuizLabels } from "./quiz-player";
+import { savedState } from "./saved";
+import { generateTool, ToolRequestError, type GeneratedTool, type ToolFailure, type ToolKind } from "./tools-api";
+import { createTurnstile } from "./turnstile";
+
+const PRACTICE_MIN_LETTERS = 30;
+
+const copySchema = z.object({
+  submit: z.object({ quiz: z.string(), flashcards: z.string() }),
+  generating: z.string(),
+  sample: z.string(),
+  ready: z.string(),
+  cardHint: z.string(),
+  quota: z.string(),
+  quotaLeft: z.string(),
+  quotaEmpty: z.string(),
+  tooShortHint: z.string(),
+  signInCta: z.string(),
+  failures: z.record(z.string(), z.string()),
+  quizLabels: z.record(z.string(), z.string()),
+});
+
+type WidgetCopy = z.infer<typeof copySchema>;
+
+const questionSchema = z.object({
+  type: z.enum(["single", "multiple", "trueFalse"]),
+  question: z.string(),
+  options: z.array(z.string()),
+  correct: z.array(z.number()),
+  explanation: z.string(),
+});
+
+const sampleSchema = z.object({
+  text: z.string(),
+  quiz: z.object({ questions: z.array(questionSchema) }),
+  flashcards: z.object({ cards: z.array(z.object({ front: z.string(), back: z.string() })) }),
+});
+
+type Result = GeneratorResult;
+
+const kindSchema = z.enum(["quiz", "flashcards"]);
+
+const savedWorkSchema = z.object({
+  text: z.string(),
+  kind: kindSchema,
+  tab: kindSchema,
+  lastText: z.string(),
+  response: toolGenerateControllerGenerateResponse.nullable(),
+});
+
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
+const track = (event: string, params: Record<string, string | number>) => window.gtag?.("event", event, params);
+
+const lengthBucket = (length: number) => (length < 500 ? "short" : length < 2000 ? "medium" : "long");
+
+const letters = (text: string) => text.replace(/\s/g, "").length;
+
+const part = <T extends HTMLElement>(root: HTMLElement, name: string): T => {
+  const element = root.querySelector<T>(`[data-gt="${name}"]`);
+  if (!element) throw new Error(`generator part "${name}" is missing`);
+  return element;
+};
+
+export const mountGenerator = (root: HTMLElement) => {
+  const data = root.dataset;
+  const copy: WidgetCopy = copySchema.parse(JSON.parse(data.copy ?? "{}"));
+  const sample = sampleSchema.parse(JSON.parse(data.sample ?? "{}"));
+  const maxChars = Number(data.limit);
+  const apiBase = data.api ?? "";
+  const page = data.page ?? "";
+  const locale = data.locale ?? "en";
+  const appUrl = data.appUrl ?? "";
+  const numberFormat = new Intl.NumberFormat(data.numberLocale);
+
+  const parts = {
+    text: part<HTMLTextAreaElement>(root, "text"),
+    count: part(root, "count"),
+    meter: part(root, "meter"),
+    paste: part<HTMLButtonElement>(root, "paste"),
+    clear: part<HTMLButtonElement>(root, "clear"),
+    submit: part<HTMLButtonElement>(root, "submit"),
+    submitLabel: part(root, "submit-label"),
+    hint: part(root, "hint"),
+    failure: part(root, "failure"),
+    failureText: part(root, "failure-text"),
+    failureCta: part<HTMLAnchorElement>(root, "failure-cta"),
+    resultLabel: part(root, "result-label"),
+    save: part(root, "save"),
+    saveLink: part<HTMLAnchorElement>(root, "save-link"),
+    quota: part(root, "quota"),
+    again: part<HTMLButtonElement>(root, "again"),
+    captcha: part(root, "captcha"),
+  };
+  const kindButtons = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-gt-kind]"));
+  const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-gt-tab]"));
+  const panels = Array.from(root.querySelectorAll<HTMLElement>("[data-gt-panel]"));
+  const makeButtons = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-gt-make]"));
+  const quizRoot = root.querySelector<HTMLElement>("[data-quiz-player]");
+  const cardsRoot = root.querySelector<HTMLElement>("[data-card-player]");
+  if (!quizRoot || !cardsRoot) return;
+
+  const turnstile = createTurnstile(data.siteKey ?? "", parts.captcha);
+  let kind: ToolKind = data.defaultKind === "quiz" ? "quiz" : "flashcards";
+  let tab: ToolKind = kind;
+  let result: Result = sample;
+  let resultKey = "sample";
+  let draft: GeneratedTool | null = null;
+  let busy = false;
+  let lastText = "";
+
+  const savedWork = savedState(`generator:${page}`, savedWorkSchema);
+  const quizSlot = () => `generator:${page}:${resultKey}`;
+  const persist = () => savedWork.write({ text: parts.text.value, kind, tab, lastText, response: draft });
+
+  const quiz = mountQuiz(quizRoot, {
+    labels: copy.quizLabels as QuizLabels,
+    letters: Array.from(data.letters ?? "ABCDE"),
+    onAgain: () => quiz.load(resultQuestions(result, resultKey), { key: quizSlot() }),
+    onMistakesAgain: (keys) =>
+      quiz.load(
+        resultQuestions(result, resultKey).filter((question) => keys.includes(question.key)),
+        { key: quizSlot(), set: keys },
+      ),
+  });
+  const cards = mountCards(cardsRoot, { save: `generator:${page}` });
+
+  const showTab = (next: ToolKind) => {
+    tab = next;
+    tabs.forEach((button) => button.setAttribute("aria-selected", String(button.dataset.gtTab === next)));
+    panels.forEach((panel) => {
+      panel.hidden = panel.dataset.gtPanel !== next;
+      const filled = next === "quiz" ? Boolean(result.quiz) : Boolean(result.flashcards);
+      panel.dataset.filled = String(filled);
+    });
+    if (draft) parts.saveLink.href = saveHref(draft.draftId, next);
+    persist();
+  };
+
+  const saveHref = (draftId: string, open: ToolKind) => {
+    const url = new URL(`/claim/${draftId}`, appUrl);
+    url.searchParams.set("open", open);
+    url.searchParams.set("utm_source", "fluxo.today");
+    url.searchParams.set("utm_medium", "tool");
+    url.searchParams.set("utm_campaign", page.replace(/\//g, "-"));
+    return url.href;
+  };
+
+  const renderResult = () => {
+    if (result.quiz) {
+      const questions = resultQuestions(result, resultKey);
+      const resumed = quiz.resume(quizSlot(), (set) => {
+        const only = z.array(z.string()).safeParse(set);
+        return only.success ? questions.filter((question) => only.data.includes(question.key)) : questions;
+      });
+      if (!resumed) quiz.load(questions, { key: quizSlot() });
+    }
+    if (result.flashcards) cards.load(resultCards(result, resultKey, copy.cardHint), resultKey);
+    tabs.forEach((button) => {
+      const count = button.querySelector("small");
+      const value = button.dataset.gtTab === "quiz" ? result.quiz?.questions.length : result.flashcards?.cards.length;
+      if (count) count.textContent = value ? String(value) : "+";
+    });
+  };
+
+  const setKind = (next: ToolKind) => {
+    kind = next;
+    kindButtons.forEach((button) => button.setAttribute("aria-checked", String(button.dataset.gtKind === next)));
+    parts.submitLabel.textContent = copy.submit[next];
+    persist();
+  };
+
+  const refreshInput = () => {
+    const length = parts.text.value.length;
+    parts.count.textContent = numberFormat.format(length);
+    parts.meter.style.width = `${Math.min(100, (length / maxChars) * 100)}%`;
+    const tooLong = length > maxChars;
+    const tooShort = letters(parts.text.value) < PRACTICE_MIN_LETTERS;
+    root.dataset.over = String(tooLong);
+    parts.submit.disabled = busy || tooLong || tooShort;
+    parts.hint.hidden = !tooShort || length === 0;
+  };
+
+  const showFailure = (failure: ToolFailure | null) => {
+    parts.failure.hidden = failure === null;
+    if (failure === null) return;
+    parts.failureText.textContent = copy.failures[failure] ?? copy.failures.generic ?? "";
+    parts.failureCta.hidden = failure !== "limit" && failure !== "busy";
+  };
+
+  const showQuota = (used: number, limit: number) => {
+    const left = Math.max(0, limit - used);
+    parts.quota.textContent =
+      left === 0 ? copy.quotaEmpty : `${copy.quota.replace("{limit}", String(limit))} ${copy.quotaLeft.replace("{left}", String(left))}`;
+  };
+
+  const generate = async (wanted: ToolKind, text = parts.text.value) => {
+    if (busy) return;
+    busy = true;
+    root.dataset.state = "loading";
+    parts.submitLabel.textContent = copy.generating;
+    showFailure(null);
+    refreshInput();
+    track("tool_generate", { page, kind: wanted, length: lengthBucket(text.length) });
+    try {
+      const token = await turnstile.token().catch(() => {
+        throw new ToolRequestError("captcha");
+      });
+      const response = await generateTool(apiBase, { text, kind: wanted, locale, page, turnstileToken: token });
+      draft = response;
+      lastText = text;
+      result = response;
+      resultKey = response.draftId;
+      root.dataset.state = "result";
+      parts.resultLabel.textContent = copy.ready;
+      parts.save.hidden = false;
+      showQuota(response.usage.used, response.usage.limit);
+      renderResult();
+      showTab(response.kind);
+      track("tool_result", { page, kind: response.kind });
+      root.querySelector<HTMLElement>("[data-gt-result]")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch (error) {
+      const failure = error instanceof ToolRequestError ? error.failure : "generic";
+      root.dataset.state = draft ? "result" : "idle";
+      showFailure(failure);
+      track("tool_error", { page, kind: wanted, code: failure });
+    } finally {
+      busy = false;
+      setKind(kind);
+      refreshInput();
+    }
+  };
+
+  parts.text.addEventListener("focus", () => turnstile.warm(), { once: true });
+  parts.text.addEventListener("input", () => {
+    refreshInput();
+    persist();
+  });
+  parts.paste.addEventListener("click", () => {
+    parts.text.value = sample.text;
+    refreshInput();
+    persist();
+    parts.text.focus();
+  });
+  parts.clear.addEventListener("click", () => {
+    parts.text.value = "";
+    refreshInput();
+    persist();
+    parts.text.focus();
+  });
+  kindButtons.forEach((button) => button.addEventListener("click", () => setKind(button.dataset.gtKind === "quiz" ? "quiz" : "flashcards")));
+  tabs.forEach((button) => button.addEventListener("click", () => showTab(button.dataset.gtTab === "quiz" ? "quiz" : "flashcards")));
+  makeButtons.forEach((button) =>
+    button.addEventListener("click", () => {
+      const wanted = button.dataset.gtMake === "quiz" ? "quiz" : "flashcards";
+      if (!draft) {
+        setKind(wanted);
+        parts.text.focus();
+        return;
+      }
+      void generate(wanted, lastText);
+    }),
+  );
+  parts.submit.addEventListener("click", () => void generate(kind));
+  parts.again.addEventListener("click", () => {
+    parts.text.focus();
+    parts.text.select();
+    parts.text.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+  parts.saveLink.addEventListener("click", () => track("tool_save_click", { page, kind: tab }));
+
+  parts.failureCta.href = new URL("/", appUrl).href;
+  parts.failureCta.textContent = copy.signInCta;
+  parts.resultLabel.textContent = copy.sample;
+  root.dataset.state = "idle";
+  const saved = savedWork.read();
+  if (saved) {
+    parts.text.value = saved.text;
+    kind = saved.kind;
+    tab = saved.tab;
+    lastText = saved.lastText;
+    if (saved.response) {
+      draft = saved.response;
+      result = saved.response;
+      resultKey = saved.response.draftId;
+      root.dataset.state = "result";
+      parts.resultLabel.textContent = copy.ready;
+      parts.save.hidden = false;
+      showQuota(saved.response.usage.used, saved.response.usage.limit);
+    }
+  }
+  setKind(kind);
+  renderResult();
+  showTab(saved ? tab : kind);
+  refreshInput();
+};

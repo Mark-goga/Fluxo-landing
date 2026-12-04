@@ -1,0 +1,106 @@
+---
+// The tool link after a blog article's body (mapping in src/data/tools/article-links.ts).
+// Renders nothing for an unmapped article or an unpublished target page.
+import { articleToolLinks } from "@site/data/tools/article-links";
+import { isLinkable } from "@site/data/tools/pages";
+
+interface Props {
+  locale: string;
+  slug: string;
+}
+
+const { locale, slug } = Astro.props;
+const link = articleToolLinks[`${locale}/${slug}`];
+const visible = link && isLinkable(link.href);
+---
+
+{visible && (
+  <aside class="atl" aria-label={link.eyebrow}>
+    <span class="atl-eyebrow">{link.eyebrow}</span>
+    <p class="atl-title"><a href={link.href} data-clarity-event={`article_tool_${slug}`}>{link.title}</a></p>
+    <p class="atl-text">{link.text}</p>
+    <span class="atl-cta" aria-hidden="true">{link.cta} →</span>
+  </aside>
+)}
+
+<style>
+  .atl {
+    position: relative;
+    display: grid;
+    gap: 8px;
+    max-width: 860px;
+    margin: 48px auto 0;
+    padding: 24px 26px;
+    border-radius: 20px;
+    background:
+      radial-gradient(120% 140% at 100% 0%, rgba(255, 255, 255, 0.16), transparent 55%),
+      linear-gradient(150deg, #5a36f0 0%, #4c27e3 50%, #3a1fb8 100%);
+    color: rgba(255, 255, 255, 0.82);
+    box-shadow: 0 16px 40px rgba(76, 39, 227, 0.22);
+  }
+
+  .atl:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 46px rgba(76, 39, 227, 0.3);
+  }
+
+  .atl-eyebrow {
+    font: 600 13px/1 "Asap Condensed", "Roboto Flex", sans-serif;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #ffe45c;
+  }
+
+  .atl-title {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+  }
+
+  .atl-title a {
+    color: #fff;
+    text-decoration: none;
+  }
+
+  /* The whole card is the link; the title carries the anchor text. */
+  .atl-title a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+  }
+
+  .atl-title a:focus-visible {
+    outline: none;
+  }
+
+  .atl:has(a:focus-visible) {
+    outline: 2px solid #ffe45c;
+    outline-offset: 3px;
+  }
+
+  .atl-text {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.5;
+  }
+
+  .atl-cta {
+    justify-self: start;
+    margin-top: 6px;
+    padding: 10px 16px;
+    border-radius: 12px;
+    background: #fff;
+    color: #2a1395;
+    font-weight: 560;
+    font-size: 15px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .atl:hover {
+      transform: none;
+    }
+  }
+</style>

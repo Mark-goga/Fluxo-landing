@@ -14,7 +14,12 @@
     "test": "node --test landing-kit/src/scripts/*.test.mjs",
     "contracts:generate": "orval --config landing-kit/orval.config.ts",
     "contracts:check": "npm run contracts:generate && git diff --exit-code -- landing-kit/src/api/generated",
-    "contracts:sync": "node landing-kit/src/scripts/pull-mindai-spec.mjs"
+    "contracts:sync": "node landing-kit/src/scripts/pull-mindai-spec.mjs",
+    "contracts:tools": "orval --config orval.tools.config.ts",
+    "test:tools": "tsx --test src/lib/tools/*.test.ts src/data/nmt-official/*.test.ts",
+    "nmt:import": "tsx scripts/nmt/import.ts",
+    "nmt:verify": "tsx scripts/nmt/verify.ts",
+    "nmt:inspect": "tsx scripts/nmt/inspect.ts"
   },
   "dependencies": {
     "@astrojs/mdx": "^7.0.5",

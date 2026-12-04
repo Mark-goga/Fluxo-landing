@@ -1,6 +1,25 @@
 import { siteConfig, type LocaleKey } from "@kit/config/site";
 import { brandProfiles } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
+import { NOTES_TO_FLASHCARDS_PATH, isLinkable } from "@site/data/tools/pages";
+import { officialPathUk, toolPaths } from "@site/data/tools/shared-uk";
+import { officialYears } from "@site/data/nmt-official";
+
+// Tool and NMT pages join the site-wide navigation only once they are published
+// (src/data/tools/pages.ts); the dev server shows them for review.
+const linkable = <T extends { href: string }>(links: T[]): T[] => links.filter((link) => isLinkable(link.href));
+
+const nmtFooterLinks = linkable([
+  { label: "Скільки днів до НМТ-2027", href: toolPaths.hub },
+  { label: "Підготовка до НМТ з історії України", href: toolPaths.history },
+  { label: "Тести НМТ з історії України", href: toolPaths.tests },
+  ...officialYears("history").slice(0, 1).map((year) => ({ label: `НМТ-${year} з історії: завдання з відповідями`, href: officialPathUk(year) })),
+  { label: "Дати з історії України", href: toolPaths.dates },
+  { label: "Персоналії з історії України", href: toolPaths.persons },
+  { label: "Наголоси НМТ", href: toolPaths.stress },
+  { label: "Формули НМТ з математики", href: toolPaths.formulas },
+  { label: "Генератор тестів і флеш-карток", href: toolPaths.generator },
+]);
 
 type Link = {
   label: string;
@@ -446,6 +465,7 @@ export const landingContent = {
             { label: "Pricing", href: "#pricing" },
             { label: "FAQs", href: "#faq" },
             { label: "Download", href: "/download/" },
+            ...linkable([{ label: "Notes to flashcards", href: NOTES_TO_FLASHCARDS_PATH }]),
             { label: "App Store", href: storeLinks.appStore },
             { label: "Google Play", href: storeLinks.googlePlay },
           ],
@@ -544,6 +564,7 @@ export const landingContent = {
       nav: [
         { label: "Можливості", href: "#features" },
         { label: "Тарифи", href: "#pricing" },
+        ...linkable([{ label: "НМТ", href: toolPaths.hub }]),
         { label: "Блог", href: "/uk/blog/" },
         { label: "Про нас", href: "/uk/about/" },
       ],
@@ -783,6 +804,7 @@ export const landingContent = {
             { label: "Як вчитися, працюючи на повну ставку?", href: "/uk/blog/how-to-study-while-working-full-time/" },
           ],
         },
+        ...(nmtFooterLinks.length ? [{ title: "НМТ-2027", links: nmtFooterLinks }] : []),
       ],
       consentPreferences: "Налаштування cookie",
       copyright: `© 2026 ${siteConfig.name}. Усі права захищені`,

@@ -1,0 +1,266 @@
+---
+// The forgetting curve with and without spaced reviews: the one picture of what Fluxo adds
+// to a one-off generator. Reviews land where recall drops to ~60%, so each gap doubles.
+interface Props {
+  labels: [string, string, string, string, string];
+  withLabel: string;
+  withoutLabel: string;
+  ariaLabel: string;
+  tone?: "light" | "violet";
+}
+
+const { labels, withLabel, withoutLabel, ariaLabel, tone = "light" } = Astro.props;
+
+const W = 720;
+const H = 220;
+const TOP = 16;
+const BOTTOM = 14;
+const DAYS = 32;
+const reviews = [0, 2, 6, 14, 30];
+const gaps = [2, 4, 8, 16, 2];
+const halfLives = gaps.map((gap) => (gap * Math.LN2) / -Math.log(0.6));
+
+// Square-root time axis: the first days, where most forgetting happens, get the room.
+const share = (day: number) => Math.sqrt(day / DAYS);
+const x = (day: number) => share(day) * W;
+const y = (recall: number) => TOP + (1 - recall) * (H - TOP - BOTTOM);
+
+const withPoints: string[] = [];
+reviews.forEach((start, index) => {
+  const end = index < reviews.length - 1 ? reviews[index + 1] : DAYS;
+  for (let day = start; day <= end + 0.001; day += 0.2) {
+    const recall = Math.pow(0.5, (day - start) / halfLives[index]);
+    withPoints.push(`${x(day).toFixed(1)},${y(recall).toFixed(1)}`);
+  }
+  if (index < reviews.length - 1) withPoints.push(`${x(end).toFixed(1)},${y(1).toFixed(1)}`);
+});
+
+const withoutPoints: string[] = [];
+for (let day = 0; day <= DAYS + 0.001; day += 0.25) {
+  withoutPoints.push(`${x(day).toFixed(1)},${y(Math.pow(0.5, day / halfLives[0])).toFixed(1)}`);
+}
+
+const areaPath = `M0,${y(0)} L${withPoints.join(" L")} L${W},${y(0)} Z`;
+---
+
+<figure class:list={["rc", `rc--${tone}`]} data-return-curve>
+  <div class="rc-legend" aria-hidden="true">
+    <span class="rc-key rc-key--with">{withLabel}</span>
+    <span class="rc-key rc-key--without">{withoutLabel}</span>
+  </div>
+  <div class="rc-plot">
+    <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img" aria-label={ariaLabel}>
+      <defs>
+        <linearGradient id="rc-fill" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stop-color="currentColor" stop-opacity="0.18" />
+          <stop offset="1" stop-color="currentColor" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      {[0.25, 0.5, 0.75].map((level) => (
+        <line class="rc-grid" x1="0" x2={W} y1={y(level)} y2={y(level)} />
+      ))}
+      <line class="rc-axis" x1="0" x2={W} y1={y(0)} y2={y(0)} />
+      <path class="rc-area" d={areaPath} fill="url(#rc-fill)" />
+      <polyline class="rc-without" points={withoutPoints.join(" ")} pathLength="1" />
+      <polyline class="rc-with" points={withPoints.join(" ")} pathLength="1" />
+    </svg>
+    {reviews.map((day, index) => (
+      <span class="rc-dot" style={`left:${share(day) * 100}%; top:${(y(1) / H) * 100}%; --i:${index}`} aria-hidden="true" />
+    ))}
+  </div>
+  <ol class="rc-days" aria-hidden="true">
+    {reviews.map((day, index) => (
+      <li style={`left:${share(day) * 100}%; --i:${index}`}>{labels[index]}</li>
+    ))}
+  </ol>
+</figure>
+
+<script>
+  const curves = document.querySelectorAll<HTMLElement>("[data-return-curve]");
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-drawn");
+        observer.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.35 },
+  );
+  curves.forEach((curve) => observer.observe(curve));
+</script>
+
+<style>
+  .rc {
+    --rc-line: var(--tl-violet);
+    --rc-muted: var(--tl-ink-3);
+    --rc-grid: var(--tl-line);
+    --rc-dot: var(--tl-violet);
+    --rc-dot-ring: var(--tl-paper);
+    --rc-label: var(--tl-ink-2);
+    margin: 0;
+    display: grid;
+    gap: 14px;
+    color: var(--rc-line);
+  }
+
+  .rc--violet {
+    --rc-line: #ffffff;
+    --rc-muted: rgba(255, 255, 255, 0.45);
+    --rc-grid: rgba(255, 255, 255, 0.12);
+    --rc-dot: var(--tl-marker);
+    --rc-dot-ring: rgba(255, 228, 92, 0.25);
+    --rc-label: rgba(255, 255, 255, 0.78);
+  }
+
+  .rc-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 14px;
+    color: var(--rc-label);
+  }
+
+  .rc-key {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .rc-key::before {
+    content: "";
+    width: 22px;
+    height: 0;
+    border-top: 3px solid var(--rc-line);
+    border-radius: 2px;
+  }
+
+  .rc-key--without::before {
+    border-top: 2px dashed var(--rc-muted);
+  }
+
+  .rc-plot {
+    position: relative;
+    aspect-ratio: 720 / 220;
+  }
+
+  .rc-plot svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+
+  .rc-grid {
+    stroke: var(--rc-grid);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .rc-axis {
+    stroke: var(--rc-muted);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .rc-with,
+  .rc-without {
+    fill: none;
+    vector-effect: non-scaling-stroke;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+
+  .rc-with {
+    stroke: var(--rc-line);
+    stroke-width: 3;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    transition: stroke-dashoffset 1800ms cubic-bezier(0.45, 0, 0.2, 1);
+  }
+
+  .rc-without {
+    stroke: var(--rc-muted);
+    stroke-width: 2;
+    stroke-dasharray: 0.012 0.012;
+    opacity: 0;
+    transition: opacity 600ms ease 200ms;
+  }
+
+  .rc-area {
+    color: var(--rc-line);
+    opacity: 0;
+    transition: opacity 900ms ease 1200ms;
+  }
+
+  .rc-dot {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    margin: -7px 0 0 -7px;
+    border-radius: 50%;
+    background: var(--rc-dot);
+    box-shadow: 0 0 0 5px var(--rc-dot-ring);
+    transform: scale(0);
+    transition: transform 360ms cubic-bezier(0.3, 1.6, 0.5, 1) calc(200ms + var(--i) * 300ms);
+  }
+
+  .rc-days {
+    position: relative;
+    list-style: none;
+    height: 20px;
+    margin: 0 0 4px;
+    font-size: 13px;
+    color: var(--rc-label);
+  }
+
+  .rc-days li {
+    position: absolute;
+    top: 0;
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+
+  .rc-days li:first-child {
+    transform: none;
+  }
+
+  .rc-days li:last-child {
+    transform: translateX(-85%);
+  }
+
+  .is-drawn .rc-with {
+    stroke-dashoffset: 0;
+  }
+
+  .is-drawn .rc-without,
+  .is-drawn .rc-area {
+    opacity: 1;
+  }
+
+  .is-drawn .rc-dot {
+    transform: scale(1);
+  }
+
+  @media (max-width: 560px) {
+    .rc-days li:nth-child(2) {
+      display: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rc-with {
+      stroke-dashoffset: 0;
+    }
+
+    .rc-without,
+    .rc-area {
+      opacity: 1;
+    }
+
+    .rc-dot {
+      transform: scale(1);
+    }
+  }
+</style>

@@ -6,9 +6,12 @@ export const appStoreListing = `https://apps.apple.com/app/fluxo-learn-remember/
 
 // The web app. Its root sends a signed-in visitor home and a new one into onboarding
 // (resuming where they stopped), so it is the sign-up entry; sign-in has its own screen.
+// WEB_APP_URL points the links at a local web app while testing; production uses the default.
+const webAppUrl = (import.meta.env.WEB_APP_URL || "https://app.fluxo.today").replace(/\/+$/, "");
+
 export const webAppLinks = {
-  signUp: "https://app.fluxo.today/",
-  signIn: "https://app.fluxo.today/onboarding/sign-in",
+  signUp: `${webAppUrl}/`,
+  signIn: `${webAppUrl}/onboarding/sign-in`,
 };
 
 // App store links used throughout the landing: footer buttons, modal,

@@ -3,6 +3,7 @@ import { absoluteUrl, supportedLocales } from "@kit/config/site";
 import type { LocaleKey } from "@kit/config/site";
 import { aboutPath } from "@site/data/about";
 import { downloadSitemapUrls } from "@kit/lib/download";
+import { toolPages } from "@site/data/tools/pages";
 
 // The kit's sitemap knows nothing about site-specific pages, so append the localized
 // About and Download pages (with hreflang alternates) to whatever it generates.
@@ -40,8 +41,20 @@ const legalUrls = ["/terms/", "/refund/"]
   )
   .join("\n");
 
+// Tool and NMT pages join the sitemap only once published (src/data/tools/pages.ts).
+const toolUrls = toolPages
+  .filter((page) => page.published)
+  .map(
+    (page) => `  <url>
+    <loc>${absoluteUrl(page.path)}</loc>
+    <changefreq>weekly</changefreq>
+    <priority>${page.priority}</priority>
+  </url>`,
+  )
+  .join("\n");
+
 export async function GET() {
   const response = await kitSitemap();
-  const xml = (await response.text()).replace("</urlset>", `${aboutUrls}\n${downloadUrls}\n${legalUrls}\n</urlset>`);
+  const xml = (await response.text()).replace("</urlset>", `${aboutUrls}\n${downloadUrls}\n${legalUrls}\n${toolUrls}\n</urlset>`);
   return new Response(xml, { headers: response.headers });
 }

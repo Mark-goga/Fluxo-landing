@@ -1,0 +1,199 @@
+---
+// Tool page template (FEATURE-PAGES.md §14): exact-query H1, widget, how it works, tips,
+// honest limits, FAQ, related links. One generator page per site language.
+import ToolPage from "./ToolPage.astro";
+import GeneratorTool from "./GeneratorTool.astro";
+import SaveToFluxo from "./SaveToFluxo.astro";
+import Breadcrumb from "@kit/components/Breadcrumb.astro";
+import FaqAccordion from "@kit/components/FaqAccordion.astro";
+import type { LocaleKey } from "@kit/config/site";
+import type { GeneratorTool as GeneratorToolData } from "@site/data/tools/types";
+import type { RelatedLink } from "@site/data/tools/shared-uk";
+import { generatorPaths } from "@site/data/tools/pages";
+import { webApplicationLd } from "@site/lib/tools/structured-data";
+
+type Curve = { labels: [string, string, string, string, string]; withLabel: string; withoutLabel: string; ariaLabel: string };
+
+export type GeneratorPageContent = {
+  locale: LocaleKey;
+  routePath: string;
+  metaTitle: string;
+  metaDescription: string;
+  breadcrumbs: { label: string; href?: string }[];
+  eyebrow: string;
+  titleHtml: string;
+  lead: string;
+  facts: string[];
+  tool: GeneratorToolData;
+  save: { eyebrow: string; title: string; text: string; cta: string; fineprint: string; curve: Curve };
+  steps: { title: string; items: { title: string; text: string }[] };
+  tips: { title: string; text: string; items: { title: string; text: string }[] };
+  limits: { title: string; items: { value: string; title: string; text: string }[] };
+  faqTitle: string;
+  faq: { question: string; answer: string }[];
+  relatedTitle: string;
+  related: RelatedLink[];
+};
+
+interface Props {
+  page: GeneratorPageContent;
+}
+
+const { page } = Astro.props;
+const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDescription, path: page.routePath, inLanguage: page.locale });
+---
+
+<ToolPage locale={page.locale} title={page.metaTitle} description={page.metaDescription} routePath={page.routePath} translations={generatorPaths} jsonLd={jsonLd}>
+  <section class="tl-hero gp-hero">
+    <div class="tl-wrap gp-hero-grid">
+      <div class="tl-hero-copy">
+        <Breadcrumb items={page.breadcrumbs} />
+        <span class="tl-eyebrow">{page.eyebrow}</span>
+        <h1 class="tl-h1" set:html={page.titleHtml} />
+        <p class="tl-lead">{page.lead}</p>
+      </div>
+      <ul class="gp-facts" role="list">
+        {page.facts.map((fact) => (
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
+            {fact}
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div class="tl-wrap gp-tool" id="tool">
+      <GeneratorTool tool={page.tool} locale={page.locale} />
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap">
+      <SaveToFluxo {...page.save} ctaHref="#tool" />
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">{page.steps.title}</h2>
+      </div>
+      <ol class="tl-steps">
+        {page.steps.items.map((step, index) => (
+          <li class:list={["tl-step tl-sheet", index === page.steps.items.length - 1 && "tl-step--fluxo"]}>
+            <h3 class="tl-h3">{step.title}</h3>
+            <p>{step.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap tl-split">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">{page.tips.title}</h2>
+        <p>{page.tips.text}</p>
+      </div>
+      <ul class="tl-tips" role="list">
+        {page.tips.items.map((tip) => (
+          <li>
+            <h3>{tip.title}</h3>
+            <p>{tip.text}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">{page.limits.title}</h2>
+      </div>
+      <div class="tl-limits">
+        {page.limits.items.map((limit) => (
+          <div class="tl-limit tl-sheet">
+            <span class="tl-num">{limit.value}</span>
+            <h3 class="tl-h3">{limit.title}</h3>
+            <p>{limit.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap tl-faq">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">{page.faqTitle}</h2>
+      </div>
+      <FaqAccordion items={page.faq} />
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">{page.relatedTitle}</h2>
+      </div>
+      <div class="tl-related">
+        {page.related.map((link) => (
+          <a class="tl-sheet" href={link.href}>
+            <span class="tl-related-kind">{link.kind}</span>
+            <h3>{link.title}</h3>
+            <p>{link.text}</p>
+            <span class="tl-related-go">{link.go} →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</ToolPage>
+
+<style>
+  .gp-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 32px;
+    align-items: end;
+  }
+
+  .gp-hero-grid .tl-h1 {
+    margin-bottom: 14px;
+  }
+
+  .gp-facts {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+    padding-bottom: 6px;
+    font-size: 15px;
+    color: var(--tl-ink);
+  }
+
+  .gp-facts li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .gp-facts svg {
+    color: var(--tl-ok);
+  }
+
+  .gp-tool {
+    margin-top: clamp(28px, 3vw, 40px);
+  }
+
+  @media (max-width: 860px) {
+    .gp-hero-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .gp-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+    }
+  }
+</style>

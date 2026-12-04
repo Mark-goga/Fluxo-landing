@@ -1,0 +1,453 @@
+// The test on tool and deck pages: one question at a time, single or several right answers,
+// an explanation after each answer and a result with the mistakes at the end. Questions come
+// in as safe HTML (deck-practice.ts builds them, the generator escapes the AI's text).
+// NMT tasks add two answer forms: `order` (pick every option in order; `correct` lists them
+// in the right order) and `rows` (matching: one option per row; `correct[row]` is its option).
+// `media` are pictures under the prompt; an option or a row may hold its own (media.ts).
+// A test loaded with a save slot keeps its progress in localStorage (saved.ts): a reload
+// returns to the same question with the same answers. The slot also stores `set`, the
+// caller's own description of how to rebuild the questions, so a random set comes back
+// identical instead of being stored whole.
+import { z } from "zod";
+import { hasMedia, mediaHtml, type QuizMedia } from "./media";
+import { savedState } from "./saved";
+
+export type PlayableQuestion = {
+  key: string;
+  prompt: string;
+  media?: QuizMedia[];
+  options: string[];
+  correct: number[];
+  explanation: string;
+  multiple?: boolean;
+  order?: boolean;
+  rows?: string[];
+  letters?: string[];
+};
+
+export type QuizLabels = {
+  question: string;
+  of: string;
+  next: string;
+  check: string;
+  finish: string;
+  right: string;
+  wrong: string;
+  score: string;
+  multiple: string;
+  order?: string;
+  match?: string;
+  result: string;
+  again: string;
+  mistakesAgain: string;
+  mistakesTitle: string;
+  perfect: string;
+  zoomClose?: string;
+};
+
+export type QuizAnswer = { key: string; ok: boolean; prompt: string; answer: string };
+
+export type QuizSlot = { key: string; set?: unknown };
+
+const savedQuizSchema = z.object({
+  set: z.unknown(),
+  keys: z.array(z.string()),
+  index: z.number().int().min(0),
+  picks: z.array(z.array(z.number().int().nullable())),
+  pending: z.array(z.number().int().nullable()),
+  done: z.boolean(),
+});
+
+const savedQuiz = (key: string) => savedState(`quiz:${key}`, savedQuizSchema);
+
+type Options = {
+  labels: QuizLabels;
+  letters: string[];
+  onAnswer?: (answer: QuizAnswer) => void;
+  onAgain?: () => void;
+  onMistakesAgain?: (keys: string[]) => void;
+};
+
+const part = <T extends HTMLElement>(root: HTMLElement, name: string): T => {
+  const element = root.querySelector<T>(`[data-qp="${name}"]`);
+  if (!element) throw new Error(`quiz part "${name}" is missing`);
+  return element;
+};
+
+const sameSet = (a: number[], b: number[]) => a.length === b.length && a.every((value) => b.includes(value));
+const sameList = (a: number[], b: number[]) => a.length === b.length && a.every((value, position) => b[position] === value);
+
+const isMatch = (question: PlayableQuestion) => Boolean(question.rows?.length);
+const needsCheck = (question: PlayableQuestion) => Boolean(question.multiple || question.order || isMatch(question));
+
+const rightAnswer = (question: PlayableQuestion, letters: string[]): string => {
+  if (question.rows) {
+    return question.rows
+      .map((row, position) => `${position + 1} — ${letters[question.correct[position] ?? -1] ?? ""} ${question.options[question.correct[position] ?? -1] ?? ""}`)
+      .join("; ");
+  }
+  return question.correct.map((position) => question.options[position]).join(question.order ? " → " : ", ");
+};
+
+export const mountQuiz = (root: HTMLElement, options: Options) => {
+  const { labels, letters } = options;
+  const parts = {
+    body: part(root, "body"),
+    progress: part(root, "progress"),
+    pos: part(root, "pos"),
+    total: part(root, "total"),
+    scoreOk: part(root, "score-ok"),
+    scoreAll: part(root, "score-all"),
+    question: part(root, "question"),
+    media: part(root, "media"),
+    note: part(root, "note"),
+    list: part(root, "options"),
+    explain: part(root, "explain"),
+    verdict: part(root, "verdict"),
+    explanation: part(root, "explanation"),
+    check: part<HTMLButtonElement>(root, "check"),
+    next: part<HTMLButtonElement>(root, "next"),
+    result: part(root, "result"),
+    resultScore: part(root, "result-score"),
+    mistakes: part(root, "mistakes"),
+    again: part<HTMLButtonElement>(root, "again"),
+    mistakesAgain: part<HTMLButtonElement>(root, "mistakes-again"),
+  };
+
+  let questions: PlayableQuestion[] = [];
+  let index = 0;
+  let picked: number[] = [];
+  let answers: QuizAnswer[] = [];
+  let answeredPicks: (number | null)[][] = [];
+  let done = false;
+  let slot: QuizSlot | null = null;
+
+  const current = () => questions[index];
+
+  const optionButtons = () => Array.from(parts.list.querySelectorAll<HTMLButtonElement>(".qp-option"));
+  const lettersOf = (question: PlayableQuestion) => question.letters ?? letters;
+
+  const optionsHtml = (question: PlayableQuestion) => {
+    const marks = lettersOf(question);
+    if (isMatch(question)) {
+      const choices = question.options
+        .map((option, position) => `<li class="qp-static"><span class="qp-letter">${marks[position] ?? position + 1}</span><span class="qp-text">${option}</span></li>`)
+        .join("");
+      const rows = (question.rows ?? [])
+        .map(
+          (row, rowIndex) =>
+            `<div class="qp-match-row" data-row="${rowIndex}"><span class="qp-match-num">${rowIndex + 1}</span><span class="qp-match-text">${row}</span><span class="qp-match-cells">${question.options
+              .map((_, position) => `<button class="qp-cell" type="button" data-row="${rowIndex}" data-index="${position}" aria-pressed="false" aria-label="${rowIndex + 1} — ${marks[position] ?? position + 1}">${marks[position] ?? position + 1}</button>`)
+              .join("")}</span></div>`,
+        )
+        .join("");
+      return `${choices}<li class="qp-match">${rows}</li>`;
+    }
+    return question.options
+      .map(
+        (option, position) =>
+          `<li><button class="qp-option" type="button" data-index="${position}" aria-pressed="false"><span class="qp-letter">${marks[position] ?? position + 1}</span><span class="qp-text">${option}</span><span class="qp-verdict" aria-hidden="true"></span></button></li>`,
+      )
+      .join("");
+  };
+
+  const markOrder = () => {
+    optionButtons().forEach((button) => {
+      const place = picked.indexOf(Number(button.dataset.index));
+      button.classList.toggle("is-picked", place >= 0);
+      button.setAttribute("aria-pressed", String(place >= 0));
+      const verdict = button.querySelector<HTMLElement>(".qp-verdict");
+      if (verdict) verdict.dataset.place = place >= 0 ? String(place + 1) : "";
+    });
+  };
+
+  const matchPicks: number[] = [];
+
+  const chosenOf = (question: PlayableQuestion): (number | null)[] =>
+    isMatch(question) ? (question.rows ?? []).map((_, row) => matchPicks[row] ?? null) : [...picked];
+
+  const persist = () => {
+    if (!slot || questions.length === 0) return;
+    const question = current();
+    const answered = answers.length > index;
+    savedQuiz(slot.key).write({
+      set: slot.set ?? null,
+      keys: questions.map((entry) => entry.key),
+      index,
+      picks: answeredPicks,
+      pending: question && !answered && !done ? chosenOf(question) : [],
+      done,
+    });
+  };
+
+  const ready = (question: PlayableQuestion) => {
+    if (isMatch(question)) return (question.rows ?? []).every((_, row) => matchPicks[row] !== undefined);
+    if (question.order) return picked.length === question.options.length;
+    return picked.length > 0;
+  };
+
+  const renderProgress = () => {
+    parts.progress.innerHTML = questions
+      .map((_, position) => {
+        const answer = answers[position];
+        const state = answer ? (answer.ok ? "is-ok" : "is-bad") : position === index ? "is-current" : "";
+        return `<li class="${state}"></li>`;
+      })
+      .join("");
+    const ok = answers.filter((answer) => answer.ok).length;
+    parts.scoreOk.textContent = String(ok);
+    parts.scoreAll.textContent = String(answers.length);
+  };
+
+  const render = () => {
+    const question = current();
+    if (!question) return;
+    picked = [];
+    parts.body.hidden = false;
+    parts.result.hidden = true;
+    parts.pos.textContent = String(index + 1);
+    parts.total.textContent = String(questions.length);
+    matchPicks.length = 0;
+    parts.question.innerHTML = question.prompt;
+    parts.media.innerHTML = (question.media ?? []).map((media) => mediaHtml(media)).join("");
+    parts.media.hidden = !question.media?.length;
+    const note = isMatch(question) ? labels.match : question.order ? labels.order : question.multiple ? labels.multiple : undefined;
+    parts.note.hidden = !note;
+    parts.note.textContent = note ?? "";
+    parts.list.classList.toggle("qp-options--match", isMatch(question));
+    parts.list.classList.toggle("qp-options--media", question.options.some(hasMedia) || (question.rows ?? []).some(hasMedia));
+    parts.list.innerHTML = optionsHtml(question);
+    parts.explain.hidden = true;
+    parts.check.hidden = !needsCheck(question);
+    parts.check.disabled = true;
+    parts.next.hidden = true;
+    renderProgress();
+    persist();
+  };
+
+  const isRight = (question: PlayableQuestion) =>
+    isMatch(question)
+      ? sameList(matchPicks, question.correct)
+      : question.order
+        ? sameList(picked, question.correct)
+        : sameSet(picked, question.correct);
+
+  const answerOf = (question: PlayableQuestion, ok: boolean): QuizAnswer => ({
+    key: question.key,
+    ok,
+    prompt: question.prompt,
+    answer: rightAnswer(question, lettersOf(question)),
+  });
+
+  // Paints the checked state of the current question from `picked` / `matchPicks`.
+  const paintReveal = (question: PlayableQuestion, ok: boolean) => {
+    if (isMatch(question)) {
+      parts.list.querySelectorAll<HTMLButtonElement>(".qp-cell").forEach((cell) => {
+        cell.disabled = true;
+        const row = Number(cell.dataset.row);
+        const position = Number(cell.dataset.index);
+        const right = question.correct[row] === position;
+        cell.classList.toggle("is-picked", matchPicks[row] === position);
+        cell.classList.toggle("is-right", right);
+        cell.classList.toggle("is-wrong", matchPicks[row] === position && !right);
+      });
+    } else {
+      if (question.order) markOrder();
+      optionButtons().forEach((button, position) => {
+        button.disabled = true;
+        const right = question.order ? picked[question.correct.indexOf(position)] === position : question.correct.includes(position);
+        const chosen = picked.includes(position);
+        button.classList.toggle("is-right", right);
+        button.classList.toggle("is-wrong", question.order ? !right : chosen && !right);
+        button.classList.toggle("is-dim", !question.order && !chosen && !right);
+      });
+    }
+    parts.verdict.textContent = ok ? labels.right : labels.wrong;
+    parts.explain.dataset.state = ok ? "ok" : "bad";
+    parts.explanation.innerHTML = question.explanation;
+    parts.explain.hidden = false;
+    parts.check.hidden = true;
+    parts.next.hidden = false;
+    parts.next.textContent = index === questions.length - 1 ? labels.finish : labels.next;
+  };
+
+  const reveal = () => {
+    const question = current();
+    if (!question || answers.length > index) return;
+    const ok = isRight(question);
+    answeredPicks = [...answeredPicks, chosenOf(question)];
+    const answer = answerOf(question, ok);
+    answers = [...answers, answer];
+    paintReveal(question, ok);
+    renderProgress();
+    persist();
+    options.onAnswer?.(answer);
+    parts.next.focus({ preventScroll: true });
+  };
+
+  // Puts a stored choice back into `picked` / `matchPicks` for the current question.
+  const restoreChoice = (question: PlayableQuestion, chosen: (number | null)[]) => {
+    if (isMatch(question)) {
+      chosen.forEach((value, row) => {
+        if (value !== null) matchPicks[row] = value;
+      });
+      parts.list.querySelectorAll<HTMLButtonElement>(".qp-cell").forEach((cell) => {
+        const on = matchPicks[Number(cell.dataset.row)] === Number(cell.dataset.index);
+        cell.classList.toggle("is-picked", on);
+        cell.setAttribute("aria-pressed", String(on));
+      });
+    } else {
+      picked = chosen.filter((value): value is number => value !== null && value < question.options.length);
+      if (question.order) markOrder();
+      else
+        optionButtons().forEach((button) => {
+          const on = picked.includes(Number(button.dataset.index));
+          button.classList.toggle("is-picked", on);
+          button.setAttribute("aria-pressed", String(on));
+        });
+    }
+    parts.check.disabled = !ready(question);
+  };
+
+  const showResult = () => {
+    done = true;
+    const ok = answers.filter((answer) => answer.ok).length;
+    const wrong = answers.filter((answer) => !answer.ok);
+    parts.body.hidden = true;
+    parts.result.hidden = false;
+    parts.resultScore.textContent = labels.result.replace("{ok}", String(ok)).replace("{all}", String(answers.length));
+    parts.mistakes.innerHTML = wrong.length
+      ? `<p class="qp-mistakes-title">${labels.mistakesTitle}</p><ul>${wrong
+          .map((answer) => `<li><span>${answer.prompt}</span><b>${answer.answer}</b></li>`)
+          .join("")}</ul>`
+      : `<p class="qp-perfect">${labels.perfect}</p>`;
+    parts.mistakesAgain.hidden = wrong.length === 0 || !options.onMistakesAgain;
+    parts.again.hidden = !options.onAgain;
+    renderProgress();
+    persist();
+  };
+
+  parts.list.addEventListener("click", (event) => {
+    const question = current();
+    if (!question) return;
+    const cell = (event.target as HTMLElement).closest<HTMLButtonElement>(".qp-cell");
+    if (cell && !cell.disabled && isMatch(question)) {
+      const row = Number(cell.dataset.row);
+      matchPicks[row] = Number(cell.dataset.index);
+      parts.list.querySelectorAll<HTMLButtonElement>(`.qp-cell[data-row="${row}"]`).forEach((other) => {
+        const on = other === cell;
+        other.classList.toggle("is-picked", on);
+        other.setAttribute("aria-pressed", String(on));
+      });
+      parts.check.disabled = !ready(question);
+      persist();
+      return;
+    }
+    const button = (event.target as HTMLElement).closest<HTMLButtonElement>(".qp-option");
+    if (!button || button.disabled) return;
+    const position = Number(button.dataset.index);
+    if (!needsCheck(question)) {
+      picked = [position];
+      reveal();
+      return;
+    }
+    picked = picked.includes(position) ? picked.filter((value) => value !== position) : [...picked, position];
+    if (question.order) markOrder();
+    else {
+      button.classList.toggle("is-picked", picked.includes(position));
+      button.setAttribute("aria-pressed", String(picked.includes(position)));
+    }
+    parts.check.disabled = !ready(question);
+    persist();
+  });
+
+  // A picture in the task opens full size: maps and documents are unreadable at column width.
+  const zoom = root.querySelector<HTMLDialogElement>("[data-qp-zoom]");
+  const zoomImage = zoom?.querySelector("img");
+  parts.media.addEventListener("click", (event) => {
+    const image = (event.target as HTMLElement).closest("img");
+    if (!image || !zoom || !zoomImage) return;
+    zoomImage.src = image.currentSrc || image.src;
+    zoomImage.alt = image.alt;
+    zoom.showModal();
+  });
+  zoom?.addEventListener("click", () => zoom.close());
+
+  parts.check.addEventListener("click", reveal);
+
+  parts.next.addEventListener("click", () => {
+    if (index >= questions.length - 1) {
+      showResult();
+      return;
+    }
+    index += 1;
+    render();
+  });
+
+  parts.again.addEventListener("click", () => options.onAgain?.());
+  parts.mistakesAgain.addEventListener("click", () =>
+    options.onMistakesAgain?.(answers.filter((answer) => !answer.ok).map((answer) => answer.key)),
+  );
+
+  const start = (next: PlayableQuestion[], nextSlot: QuizSlot | null) => {
+    questions = next;
+    slot = nextSlot;
+    index = 0;
+    answers = [];
+    answeredPicks = [];
+    done = false;
+  };
+
+  return {
+    // A new set from the first question. With a slot, the set replaces what the slot held.
+    load(next: PlayableQuestion[], nextSlot?: QuizSlot) {
+      start(next, nextSlot ?? null);
+      render();
+    },
+    // Brings back the set stored in the slot `key`, if `build` can rebuild exactly the same
+    // questions from its `set`. Returns false when there is nothing to resume.
+    resume(key: string, build: (set: unknown) => PlayableQuestion[] | null): boolean {
+      const store = savedQuiz(key);
+      const saved = store.read();
+      if (!saved) return false;
+      const rebuilt = build(saved.set);
+      const sameSetOf = rebuilt && rebuilt.length === saved.keys.length && rebuilt.every((question, position) => question.key === saved.keys[position]);
+      if (!rebuilt || !sameSetOf || saved.picks.length > rebuilt.length) {
+        store.clear();
+        return false;
+      }
+      start(rebuilt, { key, set: saved.set });
+      answeredPicks = saved.picks;
+      answers = saved.picks.map((chosen, position) => {
+        const question = rebuilt[position] as PlayableQuestion;
+        index = position;
+        picked = [];
+        matchPicks.length = 0;
+        if (isMatch(question))
+          chosen.forEach((value, row) => {
+            if (value !== null) matchPicks[row] = value;
+          });
+        else picked = chosen.filter((value): value is number => value !== null);
+        return answerOf(question, isRight(question));
+      });
+      if (saved.done && answers.length === rebuilt.length) {
+        index = rebuilt.length - 1;
+        showResult();
+        return true;
+      }
+      index = Math.min(saved.index, rebuilt.length - 1, answers.length);
+      render();
+      const question = current();
+      if (!question) return true;
+      const answeredHere = saved.picks[index];
+      if (answeredHere) {
+        restoreChoice(question, answeredHere);
+        paintReveal(question, answers[index]?.ok ?? false);
+      } else if (saved.pending.length) {
+        restoreChoice(question, saved.pending);
+      }
+      persist();
+      return true;
+    },
+  };
+};

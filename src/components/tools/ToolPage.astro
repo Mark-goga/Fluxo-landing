@@ -1,0 +1,103 @@
+---
+// Shell for the tool and NMT deck pages: site header and footer. Indexing follows the page's
+// switch in src/data/tools/pages.ts (noindex and out of the sitemap until published).
+import PageLayout from "@kit/layouts/PageLayout.astro";
+import Header from "@kit/components/Header.astro";
+import Footer from "@kit/components/Footer.astro";
+import LeadModal from "@kit/components/LeadModal.astro";
+import { landingContent, localeMeta, type LanguageOption } from "@site/data/locales";
+import { storeLinks } from "@site/config/stores";
+import { absoluteUrl, siteConfig, type LocaleKey } from "@kit/config/site";
+import { withBrandSuffix } from "@kit/lib/page-title";
+import { isLinkable, isPublished, toolPage } from "@site/data/tools/pages";
+import "@site/styles/tools.css";
+
+interface Props {
+  locale: LocaleKey;
+  title: string;
+  description: string;
+  routePath: string;
+  translations?: Partial<Record<LocaleKey, string>>;
+  jsonLd?: Record<string, unknown>;
+}
+
+const { locale, title, description, routePath, translations = { [locale]: routePath }, jsonLd } = Astro.props;
+const content = landingContent[locale];
+const page = toolPage(routePath);
+const translated = (Object.entries(translations) as [LocaleKey, string][]).filter(([, path]) => isLinkable(path) || path === routePath);
+const languageNav: LanguageOption[] = translated.map(([key, href]) => ({
+  locale: key,
+  code: localeMeta[key].code,
+  name: localeMeta[key].name,
+  href,
+}));
+const alternates = isPublished(routePath)
+  ? [
+      ...translated.filter(([, path]) => isPublished(path)).map(([key, href]) => ({ hreflang: key, href: absoluteUrl(href) })),
+      ...(translations.en && isPublished(translations.en) ? [{ hreflang: "x-default", href: absoluteUrl(translations.en) }] : []),
+    ]
+  : undefined;
+---
+
+<PageLayout
+  title={withBrandSuffix(title, siteConfig.name)}
+  description={description}
+  canonicalPath={routePath}
+  routePath={routePath}
+  lang={locale}
+  robots={isPublished(routePath) ? "index, follow" : "noindex, follow"}
+  alternates={alternates}
+  openGraphImage={page ? `/assets/covers/${page.cover}.png` : undefined}
+  openGraphImageAlt={page?.coverAlt}
+  openGraphImageWidth={1200}
+  openGraphImageHeight={630}
+  openGraphImageType="image/png"
+  twitterCard="summary_large_image"
+>
+  <Header content={content} routePath={routePath} languageNav={languageNav} />
+  <main class="tl">
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", ...jsonLd }).replace(/</g, "\\u003c")} />}
+    <slot />
+  </main>
+  <Footer content={content} routePath={routePath} />
+  <LeadModal content={content} routePath={routePath} storeLinks={storeLinks} />
+</PageLayout>
+
+<script>
+  import { cardsPerDay } from "@site/lib/tools/deck-practice";
+
+  // The page is static: the build-time number is a fallback, the visitor's own date wins.
+  // A plan line ("N cards a day") follows the same days and disappears once the exam is here.
+  const DAY = 86_400_000;
+  const today = new Date();
+  const start = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
+  const daysTo = (date: string | undefined) => Math.round((Date.parse(`${date}T00:00:00Z`) - start) / DAY);
+  document.querySelectorAll<HTMLElement>("[data-days-to]").forEach((el) => {
+    el.textContent = String(Math.max(0, daysTo(el.dataset.daysTo)));
+  });
+  document.querySelectorAll<HTMLElement>("[data-per-day]").forEach((el) => {
+    const perDay = cardsPerDay(Number(el.dataset.perDay), daysTo(el.dataset.examDate));
+    if (perDay === null) el.closest<HTMLElement>("[data-exam-plan]")?.setAttribute("hidden", "");
+    else el.textContent = String(perDay);
+  });
+
+  // A chip rail fades its right edge only while there is more to scroll, and keeps the
+  // pressed chip in view (a topic restored from the last visit may sit far to the right).
+  document.querySelectorAll<HTMLElement>(".tl-rail").forEach((rail) => {
+    const mark = () => rail.classList.toggle("is-end", rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 2);
+    const reveal = () => {
+      const pressed = rail.querySelector<HTMLElement>("[aria-pressed='true']");
+      if (pressed && rail.scrollWidth > rail.clientWidth) {
+        const box = rail.getBoundingClientRect();
+        const chip = pressed.getBoundingClientRect();
+        if (chip.left < box.left || chip.right > box.right - 40) rail.scrollLeft = Math.max(0, chip.left - box.left + rail.scrollLeft - 24);
+      }
+      mark();
+    };
+    rail.addEventListener("scroll", mark, { passive: true });
+    new ResizeObserver(mark).observe(rail);
+    new MutationObserver(reveal).observe(rail, { subtree: true, attributeFilter: ["aria-pressed"] });
+    reveal();
+  });
+</script>
+

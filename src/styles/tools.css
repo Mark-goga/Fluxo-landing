@@ -1,0 +1,1083 @@
+/* Tool and NMT deck pages (mockups, seo/fluxo/FEATURE-PAGES.md §11).
+   Everything is scoped under .tl so the home page styles stay untouched.
+
+   One system for every subject page:
+   - one container (.tl-wrap, never narrowed with max-width; narrow the content inside it);
+   - one type scale (--tl-text-*) and one kicker style (.tl-kicker / --tl-kicker);
+   - one card surface (.tl-sheet, padding --tl-pad, radius --tl-radius);
+   - one control size (--tl-control, --tl-control-sm) for buttons, options and chips;
+   - layouts: .tl-hero-grid (copy + sheet), .tl-play (aside + player), .tl-split (head + list),
+     .tl-rail (one row of chips that scrolls inside the container). */
+
+.tl {
+  --tl-paper: #f3f3f3;
+  --tl-sheet: #ffffff;
+  --tl-sheet-glass: rgba(255, 255, 255, 0.62);
+  --tl-ink: #0e0e0e;
+  --tl-ink-2: rgba(14, 14, 14, 0.68);
+  --tl-ink-3: rgba(14, 14, 14, 0.46);
+  --tl-line: rgba(14, 14, 14, 0.08);
+  --tl-line-strong: rgba(14, 14, 14, 0.14);
+  --tl-violet: #4c27e3;
+  --tl-violet-hover: #3d1fb6;
+  --tl-violet-soft: #ece7ff;
+  --tl-violet-ink: #3a1fb0;
+  --tl-marker: #ffe45c;
+  --tl-marker-ink: #0e0e0e;
+  --tl-ok: #138a55;
+  --tl-ok-soft: #e3f5ec;
+  --tl-bad: #c93636;
+  --tl-bad-soft: #fbe8e8;
+  --tl-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 6px 18px rgba(8, 3, 27, 0.06);
+  --tl-shadow-lift: 0 24px 60px rgba(32, 12, 110, 0.16), 0 4px 12px rgba(8, 3, 27, 0.06);
+  --tl-radius: 24px;
+  --tl-radius-sm: 14px;
+  --tl-radius-xs: 10px;
+  --tl-gutter: clamp(20px, 6vw, 9vw);
+  --tl-max: 1200px;
+  --tl-measure: 68ch;
+  --tl-pad: clamp(20px, 2.4vw, 28px);
+  --tl-gap: 14px;
+  --tl-control: 52px;
+  --tl-control-sm: 44px;
+  --tl-display: "Asap Condensed", "Roboto Flex", system-ui, sans-serif;
+  --tl-body: "Roboto Flex", system-ui, sans-serif;
+  --tl-text-xs: 13px;
+  --tl-text-sm: 15px;
+  --tl-text-md: 17px;
+  --tl-text-lg: 20px;
+  --tl-kicker: 600 13px/1.2 var(--tl-display);
+
+  color: var(--tl-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+  padding-bottom: 40px;
+}
+
+html[data-theme="dark"] .tl {
+  --tl-paper: #0a0716;
+  --tl-sheet: #151129;
+  --tl-sheet-glass: rgba(255, 255, 255, 0.04);
+  --tl-ink: #f5f2ff;
+  --tl-ink-2: rgba(245, 242, 255, 0.72);
+  --tl-ink-3: rgba(245, 242, 255, 0.46);
+  --tl-line: rgba(255, 255, 255, 0.08);
+  --tl-line-strong: rgba(255, 255, 255, 0.16);
+  --tl-violet: #8f72ff;
+  --tl-violet-hover: #a58dff;
+  --tl-violet-soft: rgba(143, 114, 255, 0.16);
+  --tl-violet-ink: #c9bbff;
+  --tl-marker: #e8cd3a;
+  --tl-ok: #4cc98d;
+  --tl-ok-soft: rgba(76, 201, 141, 0.14);
+  --tl-bad: #f07272;
+  --tl-bad-soft: rgba(240, 114, 114, 0.14);
+  --tl-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  --tl-shadow-lift: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* The site sets overflow-x: hidden on html and body, which turns body into a scroll
+   container and breaks position: sticky. clip trims the same overflow without that. */
+html:has(.tl),
+html:has(.tl) body {
+  overflow-x: clip;
+}
+
+.tl-wrap {
+  width: min(var(--tl-max), calc(100% - 2 * var(--tl-gutter)));
+  margin-inline: auto;
+}
+
+.tl :where(h1, h2, h3) {
+  color: var(--tl-ink);
+  font-family: "Roboto Flex", system-ui, sans-serif;
+}
+
+.tl :focus-visible {
+  outline: 2px solid var(--tl-violet);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ── Type ── */
+.tl-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 14px/1 var(--tl-display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tl-violet);
+}
+
+.tl-eyebrow::before {
+  content: "";
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+.tl-h1 {
+  font-size: clamp(40px, 5vw, 68px);
+  font-weight: 420;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  margin: 18px 0 20px;
+  text-wrap: balance;
+}
+
+.tl-h1 em {
+  font-style: normal;
+  color: var(--tl-violet);
+}
+
+.tl-h2 {
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 450;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.tl-h3 {
+  font-size: var(--tl-text-lg);
+  font-weight: 560;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.tl-lead {
+  font-size: clamp(17px, 1.4vw, 19px);
+  max-width: 34em;
+  text-wrap: pretty;
+}
+
+.tl-meta {
+  margin-top: 14px;
+  font-size: var(--tl-text-xs);
+  line-height: 1.6;
+  color: var(--tl-ink-3);
+  max-width: var(--tl-measure);
+}
+
+/* The small uppercase label above a card title or a block: one look on every page. */
+.tl-kicker {
+  font: var(--tl-kicker);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tl-violet);
+}
+
+.tl-measure {
+  max-width: var(--tl-measure);
+}
+
+.tl-meta a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--tl-line-strong);
+  text-underline-offset: 3px;
+}
+
+.tl-meta a:hover {
+  color: var(--tl-violet);
+}
+
+.tl-num {
+  font-family: var(--tl-display);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+  color: var(--tl-ink);
+}
+
+.tl-mark {
+  background: linear-gradient(transparent 58%, var(--tl-marker) 58%, var(--tl-marker) 92%, transparent 92%);
+  padding: 0 0.08em;
+  color: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* Light text on a full yellow stripe is unreadable: in the dark theme the marker is a thin,
+   translucent underline and the text keeps its colour. */
+html[data-theme="dark"] .tl-mark,
+html[data-theme="dark"] .tl .fs-mark {
+  background: linear-gradient(transparent 74%, color-mix(in srgb, var(--tl-marker) 55%, transparent) 74%, color-mix(in srgb, var(--tl-marker) 55%, transparent) 92%, transparent 92%);
+}
+
+/* Stress mark drawn in CSS: the site's Roboto Flex subset has no combining acute (U+0301),
+   so a combining mark falls back to another font and drifts off its vowel. */
+.acc {
+  position: relative;
+  display: inline-block;
+}
+
+.acc::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0.02em;
+  width: 0.09em;
+  height: 0.26em;
+  border-radius: 0.05em;
+  background: currentColor;
+  transform: translateX(-10%) rotate(38deg);
+}
+
+/* ── Sections ── */
+.tl-section {
+  padding-block: clamp(56px, 8vw, 104px) 0;
+}
+
+.tl-section-head {
+  display: grid;
+  gap: 14px;
+  margin-bottom: clamp(24px, 3vw, 40px);
+  max-width: 46em;
+}
+
+.tl-section-head p {
+  text-wrap: pretty;
+}
+
+/* ── Buttons ── */
+.tl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: var(--tl-control);
+  padding: 0 22px;
+  border-radius: var(--tl-radius-sm);
+  border: 0;
+  font: 500 var(--tl-text-md)/1 var(--tl-body);
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tl-btn--primary {
+  background: var(--tl-violet);
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(76, 39, 227, 0.28);
+}
+
+.tl-btn--primary:hover {
+  background: var(--tl-violet-hover);
+  transform: translateY(-1px);
+}
+
+.tl-btn--ghost {
+  background: var(--tl-sheet);
+  color: var(--tl-ink);
+  box-shadow: var(--tl-shadow);
+}
+
+.tl-btn--ghost:hover {
+  transform: translateY(-1px);
+}
+
+.tl-btn--quiet {
+  background: transparent;
+  color: var(--tl-ink);
+  border: 1px solid var(--tl-line-strong);
+}
+
+.tl-btn--quiet:hover {
+  background: var(--tl-sheet-glass);
+}
+
+.tl-btn--sm {
+  min-height: var(--tl-control-sm);
+  padding: 0 16px;
+  font-size: var(--tl-text-sm);
+  border-radius: 12px;
+}
+
+.tl-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+  transform: none;
+  box-shadow: none;
+}
+
+@media (max-width: 520px) {
+  .tl-hero .tl-actions .tl-btn {
+    flex: 1 1 100%;
+  }
+}
+
+.tl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ── Sheet (card surface) ── */
+.tl-sheet {
+  background: var(--tl-sheet-glass);
+  border: 1px solid var(--tl-sheet);
+  border-radius: var(--tl-radius);
+  box-shadow: var(--tl-shadow);
+}
+
+html[data-theme="dark"] .tl-sheet {
+  border-color: var(--tl-line);
+}
+
+/* ── Hero ── */
+.tl-hero {
+  padding-top: clamp(28px, 4vw, 56px);
+}
+
+.tl-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.tl-hero-copy .crumb {
+  margin-bottom: 26px;
+}
+
+.tl-hero-copy .tl-actions {
+  margin-top: 28px;
+}
+
+@media (max-width: 960px) {
+  .tl-hero-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Chips ── */
+.tl-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tl-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--tl-line-strong);
+  color: var(--tl-ink);
+  background: transparent;
+  font: 500 14px/1 var(--tl-body);
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.tl-chip:hover {
+  background: var(--tl-sheet-glass);
+}
+
+.tl-chip[aria-pressed="true"],
+.tl-chip[aria-selected="true"],
+.tl-chip.is-active {
+  background: var(--tl-ink);
+  border-color: var(--tl-ink);
+  color: var(--tl-paper);
+}
+
+.tl-chip small {
+  font: 600 13px/1 var(--tl-display);
+  opacity: 0.6;
+}
+
+/* One row of chips that scrolls sideways inside its column. The column must allow it to be
+   narrower than its content (min-width: 0), which every layout below does. The fade on the
+   edge says there is more. */
+.tl-rail {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  padding: 2px 0 6px;
+  mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent);
+}
+
+.tl-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.tl-rail > * {
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
+
+.tl-rail.is-end {
+  mask-image: none;
+}
+
+/* The pressed chip in a filter rail: the page's accent, not ink, so it reads as "selected". */
+.tl-rail .tl-chip[aria-pressed="true"] {
+  background: var(--tl-violet);
+  border-color: var(--tl-violet);
+  color: #fff;
+}
+
+/* ── Two-column tips ── */
+.tl-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 5vw, 80px);
+  align-items: start;
+}
+
+.tl-split > :first-child {
+  position: sticky;
+  top: 112px;
+}
+
+/* A test with its explanation: the aside holds the heading, the switches (topic, variant)
+   and the mistakes; the player takes the wider column. Every test on every subject uses it. */
+.tl-play {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 5vw, 80px);
+  align-items: start;
+}
+
+.tl-play-aside {
+  position: sticky;
+  top: 112px;
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+
+.tl-play-aside .tl-section-head {
+  margin-bottom: 0;
+}
+
+.tl-field {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.tl-field-label {
+  font: var(--tl-kicker);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tl-ink-3);
+}
+
+.tl-select {
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--tl-control-sm);
+  padding: 0 44px 0 14px;
+  border-radius: var(--tl-radius-sm);
+  border: 1px solid var(--tl-line-strong);
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='m1 1.5 5 5 5-5' stroke='%23888' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+      no-repeat right 16px center,
+    var(--tl-sheet);
+  color: var(--tl-ink);
+  font: 400 var(--tl-text-sm)/1.3 var(--tl-body);
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+.tl-select:hover {
+  border-color: var(--tl-violet);
+}
+
+@media (max-width: 860px) {
+  .tl-play {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tl-play-aside {
+    position: static;
+  }
+}
+
+.tl-tips {
+  list-style: none;
+  display: grid;
+  gap: 0;
+}
+
+.tl-tips li {
+  display: grid;
+  gap: 6px;
+  padding: 22px 0;
+  border-top: 1px solid var(--tl-line-strong);
+}
+
+.tl-tips li:last-child {
+  border-bottom: 1px solid var(--tl-line-strong);
+}
+
+.tl-tips h3 {
+  font-size: var(--tl-text-lg);
+  font-weight: 560;
+  letter-spacing: -0.01em;
+}
+
+.tl-tips p {
+  max-width: 38em;
+  text-wrap: pretty;
+}
+
+@media (max-width: 860px) {
+  .tl-split {
+    grid-template-columns: 1fr;
+  }
+
+  .tl-split > :first-child {
+    position: static;
+  }
+}
+
+/* ── Honest limits ── */
+.tl-limits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.tl-limit {
+  padding: 22px;
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.tl-limit .tl-num {
+  font-size: 34px;
+  line-height: 1;
+}
+
+@media (max-width: 860px) {
+  .tl-limits {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── FAQ inside tool pages ── */
+.tl-faq {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 5vw, 80px);
+  align-items: start;
+}
+
+.tl-faq .faq-list {
+  margin: 0;
+  max-width: none;
+}
+
+@media (max-width: 860px) {
+  .tl-faq {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Related ── */
+.tl-related {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.tl-related a {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  padding: var(--tl-pad);
+  text-decoration: none;
+  color: var(--tl-ink-2);
+  font-size: var(--tl-text-sm);
+  min-height: 170px;
+}
+
+.tl-related a:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--tl-shadow-lift);
+}
+
+.tl-related .tl-related-kind {
+  font: var(--tl-kicker);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tl-violet);
+}
+
+.tl-related h3 {
+  font-size: var(--tl-text-lg);
+  font-weight: 540;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.tl-related .tl-related-go {
+  margin-top: auto;
+  color: var(--tl-ink);
+  font-weight: 500;
+  font-size: var(--tl-text-sm);
+}
+
+.tl-related a:hover .tl-related-go {
+  color: var(--tl-violet);
+}
+
+/* ── Steps (a real sequence) ── */
+.tl-steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  counter-reset: step;
+}
+
+.tl-step {
+  padding: 24px;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  counter-increment: step;
+}
+
+.tl-step::before {
+  content: counter(step);
+  font: 600 44px/1 var(--tl-display);
+  color: var(--tl-violet);
+}
+
+.tl-step--fluxo {
+  background: var(--tl-violet);
+  border-color: var(--tl-violet);
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.tl-step--fluxo h3 {
+  color: #fff;
+}
+
+.tl-step--fluxo::before {
+  color: var(--tl-marker);
+}
+
+@media (max-width: 860px) {
+  .tl-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Deck cards (NMT hub and subject pages) ── */
+.decks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.deck {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: var(--tl-pad);
+  min-height: 260px;
+  text-decoration: none;
+  color: var(--tl-ink-2);
+  border-radius: var(--tl-radius);
+}
+
+a.deck:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--tl-shadow-lift);
+}
+
+.deck-kind {
+  font: var(--tl-kicker);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tl-violet);
+}
+
+.deck-sample {
+  margin: 18px 0 auto;
+  font-size: 84px;
+  line-height: 1;
+  min-height: 110px;
+}
+
+.deck-sample--word {
+  font: 420 56px/1.4 "Roboto Flex", system-ui, sans-serif;
+  letter-spacing: -0.035em;
+  color: var(--tl-ink);
+}
+
+.deck-stress {
+  background: var(--tl-marker);
+  border-radius: 8px;
+  padding: 0 2px;
+}
+
+.deck-faces {
+  display: flex;
+  margin: 26px 0 auto;
+  min-height: 102px;
+}
+
+.deck-faces span {
+  width: 72px;
+  height: 88px;
+  margin-right: -14px;
+  border-radius: 14px;
+  border: 3px solid var(--tl-sheet);
+  display: grid;
+  place-items: center;
+  font: 600 24px/1 var(--tl-display);
+  color: var(--tl-violet-ink);
+  background:
+    repeating-linear-gradient(135deg, transparent 0 7px, var(--tl-line) 7px 8px),
+    var(--tl-violet-soft);
+}
+
+.deck-faces span:nth-child(2) {
+  transform: rotate(-4deg) translateY(4px);
+}
+
+.deck-faces span:nth-child(3) {
+  transform: rotate(3deg);
+}
+
+.deck-title {
+  color: var(--tl-ink);
+  font-size: 26px;
+  font-weight: 480;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.deck-meta {
+  font-size: var(--tl-text-sm);
+}
+
+.deck--soon {
+  min-height: 0;
+  border: 1.5px dashed var(--tl-line-strong);
+  align-content: end;
+}
+
+.deck--soon .deck-kind {
+  color: var(--tl-ink-3);
+}
+
+.deck--generator {
+  background: var(--tl-ink);
+  color: rgba(255, 255, 255, 0.7);
+  align-content: end;
+  min-height: 0;
+}
+
+html[data-theme="dark"] .deck--generator {
+  background: var(--tl-violet);
+}
+
+.deck--generator .deck-kind {
+  color: var(--tl-marker);
+}
+
+.deck--generator .deck-title {
+  color: #fff;
+}
+
+.deck-go {
+  margin-top: 10px;
+  color: #fff;
+  font-weight: 500;
+}
+
+@media (max-width: 960px) {
+  .decks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .decks {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Facts sheet (the hero's right column: what the test or the page holds) ── */
+.tl-facts {
+  padding: var(--tl-pad);
+  display: grid;
+  gap: 18px;
+  align-content: start;
+  background: var(--tl-sheet);
+  box-shadow: var(--tl-shadow-lift);
+}
+
+.tl-facts-list {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.tl-facts-list li {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 10px;
+  font-size: var(--tl-text-sm);
+  line-height: 1.4;
+  color: var(--tl-ink);
+}
+
+.tl-facts-list .tl-num {
+  font-size: 26px;
+  line-height: 1;
+  color: var(--tl-violet);
+}
+
+.tl-facts-list a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--tl-line-strong);
+  text-underline-offset: 3px;
+}
+
+.tl-facts-list a:hover {
+  color: var(--tl-violet);
+}
+
+.tl-facts-note {
+  font-size: var(--tl-text-xs);
+  line-height: 1.5;
+  color: var(--tl-ink-3);
+}
+
+/* ── Task (an official NMT task as text: the year page list, examples on the tests page) ── */
+.tl-task {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  font-size: var(--tl-text-sm);
+  color: var(--tl-ink-2);
+}
+
+.tl-task--inset {
+  margin-top: 6px;
+  padding: 16px;
+  border-radius: var(--tl-radius-sm);
+  background: var(--tl-paper);
+}
+
+.tl-task-source {
+  font-size: var(--tl-text-xs);
+  color: var(--tl-ink-3);
+}
+
+.tl-task-q {
+  max-width: var(--tl-measure);
+  color: var(--tl-ink);
+  font-size: 16px;
+  font-weight: 450;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.tl-task figure {
+  margin: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.tl-task img {
+  display: block;
+  max-width: min(100%, 440px);
+  height: auto;
+  border-radius: var(--tl-radius-xs);
+  background: #fff;
+}
+
+.tl-task figcaption {
+  font-size: var(--tl-text-xs);
+  color: var(--tl-ink-3);
+}
+
+.tl-choices {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  max-width: var(--tl-measure);
+}
+
+.tl-choices li {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 6px;
+  line-height: 1.45;
+}
+
+.tl-choices b {
+  color: var(--tl-violet);
+  font-weight: 600;
+}
+
+.tl-choices img {
+  max-height: 160px;
+  width: auto;
+  margin: 4px 0;
+}
+
+.tl-choices--media {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  max-width: none;
+}
+
+.tl-answer summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  color: var(--tl-violet);
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+
+.tl-answer summary::-webkit-details-marker {
+  display: none;
+}
+
+.tl-answer summary::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 160ms ease;
+}
+
+.tl-answer[open] summary::before {
+  transform: rotate(45deg);
+}
+
+.tl-answer p {
+  margin-top: 4px;
+  padding: 10px 14px;
+  border-radius: var(--tl-radius-xs);
+  background: var(--tl-ok-soft);
+  color: var(--tl-ink);
+  line-height: 1.5;
+}
+
+.tl-answer p b {
+  color: var(--tl-ok);
+}
+
+/* ── Row (a card in a list with one action) ──
+   The action button stretches over the whole row, so the row is one big target; on a phone
+   the button shrinks to an arrow beside the title. */
+.tl-rows {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.tl-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 16px var(--tl-pad);
+}
+
+.tl-row:hover {
+  box-shadow: var(--tl-shadow-lift);
+}
+
+.tl-row-num {
+  font-size: 22px;
+  color: var(--tl-violet);
+}
+
+.tl-row-title {
+  color: var(--tl-ink);
+  font-size: var(--tl-text-md);
+  font-weight: 540;
+  line-height: 1.3;
+  text-wrap: pretty;
+}
+
+.tl-row-meta {
+  margin-top: 4px;
+  font-size: var(--tl-text-xs);
+  color: var(--tl-ink-3);
+}
+
+.tl-row-go::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.tl-row-go-icon {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .tl-row {
+    grid-template-columns: 28px minmax(0, 1fr) 40px;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .tl-row-num {
+    font-size: 19px;
+  }
+
+  .tl-row-go {
+    width: 40px;
+    min-height: 40px;
+    padding: 0;
+    border-radius: 50%;
+  }
+
+  .tl-row-go-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .tl-row-go-icon {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl *,
+  .tl *::before,
+  .tl *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

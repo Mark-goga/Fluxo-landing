@@ -1,0 +1,279 @@
+---
+// One template for every NMT deck (dates, persons, stress, formulas): a new deck is a JSON
+// file in src/data/decks and a page copy file. The table, the cards and the test all come
+// from that one file; lib/tools/deck-page.ts draws new cards and test sets in the browser.
+import ToolPage from "./ToolPage.astro";
+import FlashcardStage from "./FlashcardStage.astro";
+import ExamCountdown from "./ExamCountdown.astro";
+import QuizPlayer from "./QuizPlayer.astro";
+import DeckTable from "./DeckTable.astro";
+import SaveToFluxo from "./SaveToFluxo.astro";
+import Breadcrumb from "@kit/components/Breadcrumb.astro";
+import FaqAccordion from "@kit/components/FaqAccordion.astro";
+import { decks } from "@site/data/decks";
+import { deckItems } from "@site/data/decks/deck-schema";
+import { deckCopyUk } from "@site/data/tools/deck-copy-uk";
+import {
+  curveUk,
+  examUk,
+  flashcardLabelsUk,
+  quizLabelsUk,
+  UPDATED_ISO,
+  UPDATED_UK,
+  SOURCE_LABEL_UK,
+  relatedUk,
+  subjectsUk,
+  toolPaths,
+} from "@site/data/tools/shared-uk";
+import { cardsPerDay, deckCards, deckGroups, deckQuiz, pluralUk } from "@site/lib/tools/deck-practice";
+import { seededRandom } from "@site/lib/tools/random";
+import type { DeckContent } from "@site/data/tools/types";
+import { learningResourceLd } from "@site/lib/tools/structured-data";
+
+interface Props {
+  deck: DeckContent;
+}
+
+const TEST_SIZE = 20;
+const LETTERS = ["А", "Б", "В", "Г", "Д"];
+const DAY = 86_400_000;
+
+const { deck } = Astro.props;
+const data = decks[deck.deck];
+const items = deckItems(data);
+const cards = deckCards(data, deckCopyUk);
+const firstQuiz = deckQuiz(data, TEST_SIZE, seededRandom(`${data.slug}@${data.version}`), deckCopyUk);
+const groups = deckGroups(data, deckCopyUk);
+const routePath = toolPaths[deck.slug];
+const subject = subjectsUk[deck.subject];
+const today = new Date();
+const daysLeft = Math.round((Date.parse(`${examUk.examDate}T00:00:00Z`) - Date.UTC(today.getFullYear(), today.getMonth(), today.getDate())) / DAY);
+const perDay = cardsPerDay(items.length, daysLeft) ?? 0;
+const itemsLabel = `${items.length} ${pluralUk(items.length, deck.itemsWord)}`;
+const planHtml = `<b>${itemsLabel}</b> → <b><span data-per-day="${items.length}" data-exam-date="${examUk.examDate}">${perDay}</span> на день</b>, щоб до іспиту пройти кожну двічі.`;
+const verified = data.verifiedAt
+  ? `Звірено з програмою ${data.verifiedAt}.`
+  : "Перед публікацією кожен пункт звіряє людина з програмою.";
+const tableSource = `Джерело: ${data.source.label}. ${verified}`;
+const pageData = JSON.stringify({ deck: data, cards, copy: deckCopyUk, quizLabels: quizLabelsUk, letters: LETTERS }).replace(/</g, "\\u003c");
+const jsonLd = learningResourceLd({
+  type: "LearningResource",
+  name: deck.metaTitle,
+  description: deck.metaDescription,
+  path: routePath,
+  subject: subject.label,
+  resourceTypes: ["Flashcards", "Quiz"],
+  basedOn: data.source.url,
+  dateModified: UPDATED_ISO,
+});
+const breadcrumbs = [
+  { label: "Fluxo", href: "/uk/" },
+  { label: "НМТ", href: toolPaths.hub },
+  ...("href" in subject ? [{ label: subject.label, href: subject.href }] : []),
+  { label: deck.breadcrumb },
+];
+---
+
+<ToolPage locale="uk" title={deck.metaTitle} description={deck.metaDescription} routePath={routePath} jsonLd={jsonLd}>
+  <div data-deck-page>
+    <script type="application/json" data-deck-json set:html={pageData} />
+    <section class="tl-hero">
+      <div class="tl-wrap tl-hero-grid">
+        <div class="tl-hero-copy">
+          <Breadcrumb items={breadcrumbs} />
+          <span class="tl-eyebrow">{deck.eyebrow}</span>
+          <h1 class="tl-h1" set:html={deck.titleHtml} />
+          <p class="tl-lead">{deck.lead}</p>
+          <p class="tl-meta">
+            Оновлено {UPDATED_UK} · Джерело: <a href={data.source.url} rel="noopener" target="_blank">{SOURCE_LABEL_UK}</a>
+          </p>
+          <div class="tl-actions">
+            <a class="tl-btn tl-btn--primary" href="#test">{deck.primaryCta}</a>
+            <a class="tl-btn tl-btn--ghost" href={toolPaths.generator}>{deck.secondaryCta}</a>
+          </div>
+        </div>
+        <div class="deck-stage" id="cards">
+          <div class="tl-rail deck-topics" role="group" aria-label="Тема">
+            <button class="tl-chip" type="button" data-deck-topic="" aria-pressed="true">Усі <small>{items.length}</small></button>
+            {data.topics.map((topic) => (
+              <button class="tl-chip" type="button" data-deck-topic={topic.title} aria-pressed="false">
+                {topic.title} <small>{topic.items.length}</small>
+              </button>
+            ))}
+          </div>
+          <FlashcardStage first={cards[0]} kind={deck.cardKind} total={cards.length} labels={flashcardLabelsUk} />
+        </div>
+      </div>
+      <div class="tl-wrap deck-countdown">
+        <ExamCountdown {...examUk} planHtml={planHtml} planLink={{ label: "Порахувати свій план", href: `${toolPaths.hub}#plan` }} />
+      </div>
+    </section>
+
+    <section class="tl-section" id="test">
+      <div class="tl-wrap tl-play">
+        <div class="tl-play-aside">
+          <div class="tl-section-head">
+            <h2 class="tl-h2">{deck.test.title}</h2>
+            <p>{deck.test.text}</p>
+          </div>
+          <div class="deck-mistakes tl-sheet" data-deck-mistakes-box hidden>
+            <p class="deck-mistakes-title">Помилки в цьому тесті <span class="tl-num" data-deck-mistakes-count>0</span></p>
+            <ul role="list" data-deck-mistakes></ul>
+            <button class="tl-btn tl-btn--quiet tl-btn--sm" type="button" data-deck-mistakes-again>Повторити помилки</button>
+          </div>
+        </div>
+        <QuizPlayer title={deck.test.quizTitle} labels={quizLabelsUk} letters={LETTERS} first={firstQuiz[0]} total={firstQuiz.length} />
+      </div>
+    </section>
+
+    <section class="tl-section" id="all">
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">{deck.table.title}</h2>
+          <p>{deck.table.text}</p>
+        </div>
+        <DeckTable groups={groups} columns={deck.table.columns} keyStyle={deck.table.keyStyle} source={tableSource} />
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap">
+        <SaveToFluxo
+          eyebrow={deck.save.eyebrow}
+          title={deck.save.title}
+          text={deck.save.text}
+          cta={deck.save.cta}
+          ctaHref={toolPaths.generator}
+          fineprint="Безкоштовно і без реєстрації: встав конспект, отримай тест і картки. Зберегти їх у Fluxo можна одним входом через Google, Apple або пошту."
+          curve={curveUk}
+        />
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap tl-split">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">{deck.tips.title}</h2>
+          <p>{deck.tips.text}</p>
+        </div>
+        <ul class="tl-tips" role="list">
+          {deck.tips.items.map((tip) => (
+            <li>
+              <h3>{tip.title}</h3>
+              <p set:html={tip.text} />
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap tl-faq">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">{deck.faqTitle}</h2>
+        </div>
+        <FaqAccordion items={deck.faq} />
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">Ще до НМТ</h2>
+        </div>
+        <div class="tl-related">
+          {deck.related.map((key) => {
+            const link = relatedUk[key];
+            return (
+              <a class="tl-sheet" href={link.href}>
+                <span class="tl-related-kind">{link.kind}</span>
+                <h3>{link.title}</h3>
+                <p>{link.text}</p>
+                <span class="tl-related-go">{link.go} →</span>
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  </div>
+</ToolPage>
+
+<script>
+  import { mountDeckPage } from "@site/lib/tools/deck-page";
+
+  document.querySelectorAll<HTMLElement>("[data-deck-page]").forEach(mountDeckPage);
+</script>
+
+<style>
+  .deck-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    min-width: 0;
+  }
+
+  .deck-topics {
+    width: min(100%, 540px);
+    justify-self: center;
+  }
+
+  .deck-countdown {
+    margin-top: clamp(32px, 4vw, 56px);
+  }
+
+  .deck-mistakes {
+    padding: var(--tl-pad);
+    display: grid;
+    gap: 14px;
+    justify-items: start;
+  }
+
+  .deck-mistakes[hidden] {
+    display: none !important;
+  }
+
+  .deck-mistakes-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font: var(--tl-kicker);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--tl-bad);
+  }
+
+  .deck-mistakes-title .tl-num {
+    display: inline-grid;
+    place-items: center;
+    min-width: 22px;
+    height: 22px;
+    border-radius: 11px;
+    background: var(--tl-bad-soft);
+    color: var(--tl-bad);
+    font-size: 14px;
+  }
+
+  .deck-mistakes ul {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+    width: 100%;
+    max-height: 320px;
+    overflow-y: auto;
+  }
+
+  .deck-mistakes :global(li) {
+    display: grid;
+    gap: 2px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--tl-line);
+    font-size: var(--tl-text-sm);
+  }
+
+  .deck-mistakes :global(li b) {
+    font-weight: 600;
+    color: var(--tl-ok);
+  }
+
+</style>

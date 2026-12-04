@@ -1,7 +1,12 @@
 ---
 import Page, { getStaticPaths as kitGetStaticPaths } from "@kit/pages/[locale]/blog/[slug].astro";
 import { storeLinks } from "@site/config/stores";
+import ArticleToolLink from "@site/components/tools/ArticleToolLink.astro";
 
 export const getStaticPaths = kitGetStaticPaths;
+
+const { entry } = Astro.props;
 ---
-<Page {...Astro.props} storeLinks={storeLinks} />
+<Page {...Astro.props} storeLinks={storeLinks}>
+  <ArticleToolLink slot="article-end" locale={entry.data.locale} slug={entry.data.slug} />
+</Page>

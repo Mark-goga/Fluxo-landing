@@ -1283,6 +1283,23 @@ html:not([data-theme="dark"]) .footer-store-btn[data-store-label="App Store"] im
   color: white;
 }
 
+/* Long link labels (the NMT column) wrap inside a column instead of pushing the row past the
+   page edge; columns move to the next line when the row runs out of room. */
+.footer-cols {
+  flex-wrap: wrap;
+  row-gap: 40px;
+  min-width: 0;
+}
+
+.footer-cols > * {
+  min-width: 0;
+  max-width: 240px;
+}
+
+.footer-links li a {
+  white-space: normal;
+}
+
 .footer-bottom {
   padding-top: 32px;
   display: flex;

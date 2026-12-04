@@ -1,0 +1,155 @@
+---
+interface Props {
+  label: string;
+  daysWord: string;
+  note: string;
+  planHtml: string;
+  planLink?: { label: string; href: string };
+  months: string[];
+  examDate: string;
+  startDate?: string;
+}
+
+const { label, daysWord, note, planHtml, planLink, months, examDate, startDate = "2026-12-02" } = Astro.props;
+const DAY = 86_400_000;
+const start = new Date(`${startDate}T00:00:00Z`).getTime();
+const exam = new Date(`${examDate}T00:00:00Z`).getTime();
+const days = Math.round((exam - start) / DAY);
+---
+
+<div class="ec tl-sheet" data-exam-plan>
+  <div class="ec-count">
+    <span class="ec-label">{label}</span>
+    <span class="ec-days"><span class="tl-num">≈</span><span class="tl-num" data-days-to={examDate}>{days}</span> {daysWord}</span>
+    <span class="ec-note">{note}</span>
+  </div>
+  <div class="ec-plan">
+    <p set:html={planHtml} />
+    {planLink && <a href={planLink.href}>{planLink.label} →</a>}
+  </div>
+  <ol class="ec-months" aria-hidden="true">
+    {months.map((month, index) => (
+      <li class:list={[index === 0 && "is-now", index === months.length - 1 && "is-exam"]}>{month}</li>
+    ))}
+  </ol>
+</div>
+
+<style>
+  .ec[hidden] {
+    display: none;
+  }
+
+  .ec {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 16px 28px;
+    padding: 20px 22px 18px;
+    align-items: center;
+  }
+
+  .ec-count {
+    display: grid;
+    gap: 4px;
+  }
+
+  .ec-label,
+  .ec-note {
+    font-size: 13px;
+    color: var(--tl-ink-3);
+  }
+
+  .ec-days {
+    font-size: 17px;
+    color: var(--tl-ink-2);
+  }
+
+  .ec-days .tl-num {
+    font-size: 44px;
+    line-height: 1;
+    color: var(--tl-violet);
+  }
+
+  .ec-plan {
+    display: grid;
+    gap: 6px;
+    padding-left: 24px;
+    border-left: 1px solid var(--tl-line-strong);
+    font-size: 15.5px;
+    color: var(--tl-ink-2);
+  }
+
+  .ec-plan :global(b) {
+    color: var(--tl-ink);
+    font-weight: 600;
+  }
+
+  .ec-plan a {
+    color: var(--tl-violet);
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 15px;
+  }
+
+  .ec-plan a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .ec-months {
+    grid-column: 1 / -1;
+    list-style: none;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 4px;
+  }
+
+  .ec-months li {
+    position: relative;
+    padding-top: 12px;
+    font: 600 12px/1 var(--tl-display);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--tl-ink-3);
+  }
+
+  .ec-months li::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    border-radius: 3px;
+    background: var(--tl-line-strong);
+  }
+
+  .ec-months li.is-now::before {
+    background: linear-gradient(90deg, var(--tl-violet) 8%, var(--tl-line-strong) 8%);
+  }
+
+  .ec-months li.is-now {
+    color: var(--tl-violet);
+  }
+
+  .ec-months li.is-exam::before {
+    background: var(--tl-marker);
+  }
+
+  .ec-months li.is-exam {
+    color: var(--tl-ink);
+  }
+
+  @media (max-width: 640px) {
+    .ec {
+      grid-template-columns: 1fr;
+    }
+
+    .ec-plan {
+      padding-left: 0;
+      border-left: 0;
+      padding-top: 14px;
+      border-top: 1px solid var(--tl-line-strong);
+    }
+  }
+</style>
