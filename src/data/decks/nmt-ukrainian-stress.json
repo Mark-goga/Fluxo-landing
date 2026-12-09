@@ -1,0 +1,1303 @@
+{
+  "slug": "nmt-ukrainian-stress",
+  "version": 1,
+  "subject": "ukrainian",
+  "kind": "stress",
+  "title": "Наголоси НМТ",
+  "source": {
+    "label": "Програма ЗНО/НМТ з української мови (Додаток: «Перелік слів із нормативним наголосом»), затверджена наказом МОН України від 26.06.2018 № 696",
+    "url": "https://testportal.gov.ua/programe/"
+  },
+  "verifiedAt": null,
+  "topics": [
+    {
+      "key": "nouns-1",
+      "title": "Іменники, частина 1",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "ahronomiia",
+          "front": "агрономія",
+          "back": "агронОмія"
+        },
+        {
+          "key": "alfavit",
+          "front": "алфавіт",
+          "back": "алфАвіт і алфавІт"
+        },
+        {
+          "key": "arkushyk",
+          "front": "аркушик",
+          "back": "Аркушик"
+        },
+        {
+          "key": "asymetriia",
+          "front": "асиметрія",
+          "back": "асиметрІя"
+        },
+        {
+          "key": "beshket",
+          "front": "бешкет",
+          "back": "бЕшкет"
+        },
+        {
+          "key": "blahovist",
+          "front": "благовіст",
+          "back": "блАговіст"
+        },
+        {
+          "key": "borodavka",
+          "front": "бородавка",
+          "back": "борОдавка"
+        },
+        {
+          "key": "boiazn",
+          "front": "боязнь",
+          "back": "боЯзнь"
+        },
+        {
+          "key": "biuleten",
+          "front": "бюлетень",
+          "back": "бюлетЕнь"
+        },
+        {
+          "key": "vahy",
+          "front": "ваги (у множині)",
+          "back": "вАги (у множині)",
+          "hint": "родовий відмінок: без вагИ"
+        },
+        {
+          "key": "vantazhivka",
+          "front": "вантажівка",
+          "back": "вантажІвка"
+        },
+        {
+          "key": "vyhoda",
+          "front": "вигода (користь)",
+          "back": "вИгода (користь)",
+          "hint": "а в знач. «зручність» — вигОда"
+        },
+        {
+          "key": "vyhoda-2",
+          "front": "вигода (зручність)",
+          "back": "вигОда (зручність)",
+          "hint": "а в знач. «користь» — вИгода"
+        },
+        {
+          "key": "vydannia",
+          "front": "видання",
+          "back": "видАння"
+        },
+        {
+          "key": "vymoha",
+          "front": "вимога",
+          "back": "вимОга"
+        },
+        {
+          "key": "vypadok",
+          "front": "випадок",
+          "back": "вИпадок"
+        },
+        {
+          "key": "vytrata",
+          "front": "витрата",
+          "back": "вИтрата"
+        },
+        {
+          "key": "vidhomin",
+          "front": "відгомін",
+          "back": "вІдгомін"
+        },
+        {
+          "key": "vidomist",
+          "front": "відомість (список)",
+          "back": "вІдомість (список)",
+          "hint": "а в знач. «дані, повідомлення» — відОмість"
+        },
+        {
+          "key": "vidomist-2",
+          "front": "відомість (повідомлення, дані, популярність)",
+          "back": "відОмість (повідомлення, дані, популярність)",
+          "hint": "а в знач. «список» — вІдомість"
+        }
+      ]
+    },
+    {
+      "key": "nouns-2",
+      "title": "Іменники, частина 2",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "virshi",
+          "front": "вірші",
+          "back": "вІрші"
+        },
+        {
+          "key": "vitchym",
+          "front": "вітчим",
+          "back": "вітчИм"
+        },
+        {
+          "key": "halmo",
+          "front": "гальмо (однина)",
+          "back": "гальмО (однина)",
+          "hint": "множина — гАльма"
+        },
+        {
+          "key": "halma",
+          "front": "гальма (множина)",
+          "back": "гАльма (множина)",
+          "hint": "однина — гальмО"
+        },
+        {
+          "key": "hliadach",
+          "front": "глядач",
+          "back": "глядАч"
+        },
+        {
+          "key": "horoshyna",
+          "front": "горошина",
+          "back": "горошИна"
+        },
+        {
+          "key": "hrabli",
+          "front": "граблі",
+          "back": "граблІ"
+        },
+        {
+          "key": "hurtozhytok",
+          "front": "гуртожиток",
+          "back": "гуртОжиток"
+        },
+        {
+          "key": "danyna",
+          "front": "данина",
+          "back": "данИна"
+        },
+        {
+          "key": "detsymetr",
+          "front": "дециметр",
+          "back": "децимЕтр",
+          "hint": "одиниці на -метр: наголос на Е"
+        },
+        {
+          "key": "deshchytsia",
+          "front": "дещиця",
+          "back": "дЕщиця"
+        },
+        {
+          "key": "dzherelo",
+          "front": "джерело",
+          "back": "джерелО"
+        },
+        {
+          "key": "dialoh",
+          "front": "діалог",
+          "back": "діалОг"
+        },
+        {
+          "key": "dobutok",
+          "front": "добуток",
+          "back": "добУток"
+        },
+        {
+          "key": "dovidnyk",
+          "front": "довідник",
+          "back": "довІдник"
+        },
+        {
+          "key": "dohmat",
+          "front": "догмат",
+          "back": "дОгмат"
+        },
+        {
+          "key": "donka",
+          "front": "донька",
+          "back": "дОнька"
+        },
+        {
+          "key": "dochka",
+          "front": "дочка",
+          "back": "дочкА"
+        },
+        {
+          "key": "drova",
+          "front": "дрова",
+          "back": "дрОва"
+        },
+        {
+          "key": "ekspert",
+          "front": "експерт",
+          "back": "експЕрт"
+        }
+      ]
+    },
+    {
+      "key": "nouns-3",
+      "title": "Іменники, частина 3",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "ieretyk",
+          "front": "єретик",
+          "back": "єретИк"
+        },
+        {
+          "key": "zhaliuzi",
+          "front": "жалюзі",
+          "back": "жалюзІ"
+        },
+        {
+          "key": "zavdannia",
+          "front": "завдання",
+          "back": "завдАння"
+        },
+        {
+          "key": "zahadka",
+          "front": "загадка",
+          "back": "зАгадка"
+        },
+        {
+          "key": "zakladka",
+          "front": "закладка (у книзі)",
+          "back": "зАкладка (у книзі)",
+          "hint": "а «закладання» (дія) — заклАдка"
+        },
+        {
+          "key": "zakrutka",
+          "front": "закрутка",
+          "back": "зАкрутка"
+        },
+        {
+          "key": "zaponka",
+          "front": "запонка",
+          "back": "зАпонка"
+        },
+        {
+          "key": "zarobitok",
+          "front": "заробіток",
+          "back": "заробІток"
+        },
+        {
+          "key": "zastavka",
+          "front": "заставка",
+          "back": "зАставка"
+        },
+        {
+          "key": "zastibka",
+          "front": "застібка",
+          "back": "зАстібка"
+        },
+        {
+          "key": "zibrannia",
+          "front": "зібрання",
+          "back": "зібрАння"
+        },
+        {
+          "key": "zubozhinnia",
+          "front": "зубожіння",
+          "back": "зубОжіння"
+        },
+        {
+          "key": "industriia",
+          "front": "індустрія",
+          "back": "індУстрія"
+        },
+        {
+          "key": "kambala",
+          "front": "камбала",
+          "back": "кАмбала"
+        },
+        {
+          "key": "kataloh",
+          "front": "каталог",
+          "back": "каталОг"
+        },
+        {
+          "key": "kvartal",
+          "front": "квартал",
+          "back": "квартАл"
+        },
+        {
+          "key": "kyshka",
+          "front": "кишка",
+          "back": "кИшка"
+        },
+        {
+          "key": "kilometr",
+          "front": "кілометр",
+          "back": "кіломЕтр",
+          "hint": "одиниці на -метр: наголос на Е"
+        },
+        {
+          "key": "koleso",
+          "front": "колесо",
+          "back": "кОлесо"
+        },
+        {
+          "key": "koliia",
+          "front": "колія",
+          "back": "кОлія"
+        }
+      ]
+    },
+    {
+      "key": "nouns-4",
+      "title": "Іменники, частина 4",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "kropyva",
+          "front": "кропива",
+          "back": "кропивА",
+          "hint": "як травА"
+        },
+        {
+          "key": "kulinariia",
+          "front": "кулінарія",
+          "back": "кулінАрія"
+        },
+        {
+          "key": "kuriatyna",
+          "front": "курятина",
+          "back": "кУрятина"
+        },
+        {
+          "key": "late",
+          "front": "лате",
+          "back": "лАте"
+        },
+        {
+          "key": "lystopad",
+          "front": "листопад",
+          "back": "листопАд"
+        },
+        {
+          "key": "litopys",
+          "front": "літопис",
+          "back": "літОпис"
+        },
+        {
+          "key": "liustro",
+          "front": "люстро",
+          "back": "лЮстро"
+        },
+        {
+          "key": "marketynh",
+          "front": "маркетинг",
+          "back": "мАркетинг"
+        },
+        {
+          "key": "merezha",
+          "front": "мережа",
+          "back": "мерЕжа"
+        },
+        {
+          "key": "metalurhiia",
+          "front": "металургія",
+          "back": "металУргія"
+        },
+        {
+          "key": "milimetr",
+          "front": "міліметр",
+          "back": "мілімЕтр",
+          "hint": "одиниці на -метр: наголос на Е"
+        },
+        {
+          "key": "navchannia",
+          "front": "навчання",
+          "back": "навчАння"
+        },
+        {
+          "key": "napii",
+          "front": "напій",
+          "back": "напІй"
+        },
+        {
+          "key": "nachynka",
+          "front": "начинка",
+          "back": "нАчинка"
+        },
+        {
+          "key": "nenavyst",
+          "front": "ненависть",
+          "back": "ненАвисть"
+        },
+        {
+          "key": "nizdria",
+          "front": "ніздря",
+          "back": "нІздря"
+        },
+        {
+          "key": "obitsianka",
+          "front": "обіцянка",
+          "back": "обіцЯнка"
+        },
+        {
+          "key": "obrannia",
+          "front": "обрання",
+          "back": "обрАння"
+        },
+        {
+          "key": "obruch",
+          "front": "обруч (іменник)",
+          "back": "обрУч (іменник)"
+        },
+        {
+          "key": "oznaka",
+          "front": "ознака",
+          "back": "ознАка"
+        }
+      ]
+    },
+    {
+      "key": "nouns-5",
+      "title": "Іменники, частина 5",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "olen",
+          "front": "олень",
+          "back": "Олень"
+        },
+        {
+          "key": "oseter",
+          "front": "осетер",
+          "back": "осетЕр"
+        },
+        {
+          "key": "otaman",
+          "front": "отаман",
+          "back": "отАман"
+        },
+        {
+          "key": "otset",
+          "front": "оцет",
+          "back": "Оцет"
+        },
+        {
+          "key": "pavych",
+          "front": "павич",
+          "back": "павИч"
+        },
+        {
+          "key": "parter",
+          "front": "партер",
+          "back": "партЕр"
+        },
+        {
+          "key": "perekys",
+          "front": "перекис",
+          "back": "перЕкис"
+        },
+        {
+          "key": "pereliak",
+          "front": "переляк",
+          "back": "перелЯк"
+        },
+        {
+          "key": "perepad",
+          "front": "перепад",
+          "back": "перЕпад"
+        },
+        {
+          "key": "perepys",
+          "front": "перепис",
+          "back": "перЕпис"
+        },
+        {
+          "key": "piala",
+          "front": "піала",
+          "back": "піалА"
+        },
+        {
+          "key": "piddanyi-2",
+          "front": "підданий (іменник, істота)",
+          "back": "піддАний (іменник, істота)",
+          "hint": "дієприкметник (дія) — пІдданий"
+        },
+        {
+          "key": "piznannia",
+          "front": "пізнання",
+          "back": "пізнАння"
+        },
+        {
+          "key": "pitseriia",
+          "front": "піцерія",
+          "back": "піцЕрія"
+        },
+        {
+          "key": "podruha",
+          "front": "подруга",
+          "back": "пОдруга"
+        },
+        {
+          "key": "poznachka",
+          "front": "позначка",
+          "back": "пОзначка"
+        },
+        {
+          "key": "pomylka",
+          "front": "помилка",
+          "back": "пОмилка і помИлка"
+        },
+        {
+          "key": "pomishchyk",
+          "front": "поміщик",
+          "back": "помІщик"
+        },
+        {
+          "key": "poniattia",
+          "front": "поняття",
+          "back": "понЯття"
+        },
+        {
+          "key": "prymorozok",
+          "front": "приморозок",
+          "back": "прИморозок"
+        }
+      ]
+    },
+    {
+      "key": "nouns-6",
+      "title": "Іменники, частина 6",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "prychip",
+          "front": "причіп",
+          "back": "прИчіп"
+        },
+        {
+          "key": "prodil",
+          "front": "проділ",
+          "back": "прОділ"
+        },
+        {
+          "key": "promizhok",
+          "front": "проміжок",
+          "back": "промІжок"
+        },
+        {
+          "key": "psevdonim",
+          "front": "псевдонім",
+          "back": "псевдонІм"
+        },
+        {
+          "key": "remin",
+          "front": "ремінь (пояс)",
+          "back": "рЕмінь (пояс)",
+          "hint": "а «вичинена шкіра» — ремІнь"
+        },
+        {
+          "key": "resheto",
+          "front": "решето",
+          "back": "рЕшето"
+        },
+        {
+          "key": "rivnyna",
+          "front": "рівнина",
+          "back": "рівнИна"
+        },
+        {
+          "key": "rozpirka",
+          "front": "розпірка",
+          "back": "рОзпірка"
+        },
+        {
+          "key": "rukopys",
+          "front": "рукопис",
+          "back": "рукОпис"
+        },
+        {
+          "key": "ruslo",
+          "front": "русло",
+          "back": "руслО"
+        },
+        {
+          "key": "santymetr",
+          "front": "сантиметр",
+          "back": "сантимЕтр",
+          "hint": "одиниці на -метр: наголос на Е"
+        },
+        {
+          "key": "sverdlo",
+          "front": "свердло",
+          "back": "свЕрдло"
+        },
+        {
+          "key": "seredyna",
+          "front": "середина",
+          "back": "серЕдина"
+        },
+        {
+          "key": "secha",
+          "front": "сеча",
+          "back": "сЕча"
+        },
+        {
+          "key": "symetriia",
+          "front": "симетрія",
+          "back": "симетрІя"
+        },
+        {
+          "key": "slyna",
+          "front": "слина",
+          "back": "слИна"
+        },
+        {
+          "key": "solomynka",
+          "front": "соломинка",
+          "back": "соломИнка"
+        },
+        {
+          "key": "statuia",
+          "front": "статуя",
+          "back": "стАтуя"
+        },
+        {
+          "key": "techiia",
+          "front": "течія",
+          "back": "течіЯ"
+        },
+        {
+          "key": "travestiia",
+          "front": "травестія",
+          "back": "травестІя"
+        }
+      ]
+    },
+    {
+      "key": "nouns-7",
+      "title": "Іменники, частина 7",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "tryzub",
+          "front": "тризуб",
+          "back": "тризУб"
+        },
+        {
+          "key": "tulub",
+          "front": "тулуб",
+          "back": "тУлуб"
+        },
+        {
+          "key": "upodobannia",
+          "front": "уподобання",
+          "back": "уподОбання"
+        },
+        {
+          "key": "fartukh",
+          "front": "фартух",
+          "back": "фартУх"
+        },
+        {
+          "key": "fenomen",
+          "front": "феномен",
+          "back": "фенОмен"
+        },
+        {
+          "key": "folha",
+          "front": "фольга",
+          "back": "фОльга"
+        },
+        {
+          "key": "forzats",
+          "front": "форзац",
+          "back": "фОрзац"
+        },
+        {
+          "key": "khaos",
+          "front": "хаос (у міфології: стихія)",
+          "back": "хАос (у міфології: стихія)",
+          "hint": "побутове «безлад» — хаОс; словники тут розходяться"
+        },
+        {
+          "key": "khaos-2",
+          "front": "хаос (безлад)",
+          "back": "хаОс (безлад)",
+          "hint": "у міфології — хАос; словники тут розходяться"
+        },
+        {
+          "key": "tsaryna",
+          "front": "царина",
+          "back": "цАрина"
+        },
+        {
+          "key": "tsement",
+          "front": "цемент",
+          "back": "цемЕнт"
+        },
+        {
+          "key": "tsentner",
+          "front": "центнер",
+          "back": "цЕнтнер"
+        },
+        {
+          "key": "tsinnyk",
+          "front": "цінник",
+          "back": "ціннИк"
+        },
+        {
+          "key": "chytannia",
+          "front": "читання",
+          "back": "читАння"
+        },
+        {
+          "key": "chornozem",
+          "front": "чорнозем",
+          "back": "чорнОзем"
+        },
+        {
+          "key": "chornoslyv",
+          "front": "чорнослив",
+          "back": "чорнОслив"
+        },
+        {
+          "key": "shliakhoprovid",
+          "front": "шляхопровід",
+          "back": "шляхопровІд"
+        },
+        {
+          "key": "shofer",
+          "front": "шофер",
+          "back": "шофЕр"
+        },
+        {
+          "key": "shchelepa",
+          "front": "щелепа",
+          "back": "щЕлепа"
+        },
+        {
+          "key": "shchyptsi",
+          "front": "щипці",
+          "back": "щИпці"
+        }
+      ]
+    },
+    {
+      "key": "adjectives-1",
+      "title": "Прикметники, частина 1",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "bahatorazovyi",
+          "front": "багаторазовий",
+          "back": "багаторазОвий"
+        },
+        {
+          "key": "bezpryntsypnyi",
+          "front": "безпринципний",
+          "back": "безпринцИпний"
+        },
+        {
+          "key": "blyzkyi",
+          "front": "близький",
+          "back": "близькИй"
+        },
+        {
+          "key": "bolotystyi",
+          "front": "болотистий",
+          "back": "болотИстий"
+        },
+        {
+          "key": "burshtynovyi",
+          "front": "бурштиновий",
+          "back": "бурштинОвий"
+        },
+        {
+          "key": "vesnianyi",
+          "front": "весняний",
+          "back": "веснЯний і веснянИй"
+        },
+        {
+          "key": "vyzvolnyi",
+          "front": "визвольний",
+          "back": "визвОльний"
+        },
+        {
+          "key": "vyraznyi",
+          "front": "виразний",
+          "back": "вирАзний"
+        },
+        {
+          "key": "vyshyvanyi",
+          "front": "вишиваний",
+          "back": "вишИваний"
+        },
+        {
+          "key": "virshovyi",
+          "front": "віршовий",
+          "back": "віршовИй"
+        },
+        {
+          "key": "dobovyi",
+          "front": "добовий",
+          "back": "добовИй"
+        },
+        {
+          "key": "zairzhavilyi",
+          "front": "заіржавілий",
+          "back": "заіржАвілий"
+        },
+        {
+          "key": "zamizhnia",
+          "front": "заміжня",
+          "back": "замІжня"
+        },
+        {
+          "key": "zruchnyi",
+          "front": "зручний",
+          "back": "зрУчний"
+        },
+        {
+          "key": "kopchenyi",
+          "front": "копчений (дієприкметник)",
+          "back": "кОпчений (дієприкметник)",
+          "hint": "прикметник (запах) — копчЕний"
+        },
+        {
+          "key": "kopchenyi-2",
+          "front": "копчений (прикметник)",
+          "back": "копчЕний (прикметник)",
+          "hint": "дієприкметник (дія) — кОпчений"
+        },
+        {
+          "key": "korysnyi",
+          "front": "корисний",
+          "back": "корИсний"
+        },
+        {
+          "key": "kosyi",
+          "front": "косий",
+          "back": "кОсий"
+        },
+        {
+          "key": "kotryi",
+          "front": "котрий",
+          "back": "котрИй"
+        },
+        {
+          "key": "krytsevyi",
+          "front": "крицевий",
+          "back": "крицЕвий"
+        }
+      ]
+    },
+    {
+      "key": "adjectives-2",
+      "title": "Прикметники, частина 2",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "mahisterskyi",
+          "front": "магістерський",
+          "back": "магістЕрський"
+        },
+        {
+          "key": "naskriznyi",
+          "front": "наскрізний",
+          "back": "нАскрізний"
+        },
+        {
+          "key": "nenavysnyi",
+          "front": "ненависний",
+          "back": "ненАвисний"
+        },
+        {
+          "key": "novyi",
+          "front": "новий",
+          "back": "новИй",
+          "hint": "як малИй"
+        },
+        {
+          "key": "odnorazovyi",
+          "front": "одноразовий",
+          "back": "одноразОвий"
+        },
+        {
+          "key": "optovyi",
+          "front": "оптовий",
+          "back": "оптОвий"
+        },
+        {
+          "key": "pekarskyi",
+          "front": "пекарський",
+          "back": "пЕкарський"
+        },
+        {
+          "key": "piddanyi",
+          "front": "підданий (дієприкметник)",
+          "back": "пІдданий (дієприкметник)",
+          "hint": "іменник (підданець) — піддАний"
+        },
+        {
+          "key": "pidlitkovyi",
+          "front": "підлітковий",
+          "back": "пІдлітковий"
+        },
+        {
+          "key": "pitnyi",
+          "front": "пітний",
+          "back": "пітнИй"
+        },
+        {
+          "key": "poriadkovyi",
+          "front": "порядковий",
+          "back": "порядкОвий"
+        },
+        {
+          "key": "rynkovyi",
+          "front": "ринковий",
+          "back": "рИнковий"
+        },
+        {
+          "key": "rozdribnyi",
+          "front": "роздрібний",
+          "back": "роздрібнИй"
+        },
+        {
+          "key": "silskohospodarskyi",
+          "front": "сільськогосподарський",
+          "back": "сільськогосподАрський"
+        },
+        {
+          "key": "stovidsotkovyi",
+          "front": "стовідсотковий",
+          "back": "стовідсОтковий"
+        },
+        {
+          "key": "tekstovyi",
+          "front": "текстовий",
+          "back": "текстовИй"
+        },
+        {
+          "key": "tyhrovyi",
+          "front": "тигровий",
+          "back": "тИгровий"
+        },
+        {
+          "key": "tysovyi",
+          "front": "тисовий",
+          "back": "тисОвий"
+        },
+        {
+          "key": "timianyi",
+          "front": "тім’яний",
+          "back": "тім’янИй"
+        },
+        {
+          "key": "ukrainskyi",
+          "front": "український",
+          "back": "украЇнський"
+        }
+      ]
+    },
+    {
+      "key": "adjectives-3",
+      "title": "Прикметники, частина 3",
+      "range": "7 слів",
+      "items": [
+        {
+          "key": "urochystyi",
+          "front": "урочистий",
+          "back": "урочИстий"
+        },
+        {
+          "key": "fakhovyi",
+          "front": "фаховий",
+          "back": "фаховИй",
+          "hint": "наголос на останньому складі"
+        },
+        {
+          "key": "charivnyi",
+          "front": "чарівний",
+          "back": "чарівнИй"
+        },
+        {
+          "key": "cherhovyi",
+          "front": "черговий",
+          "back": "черговИй"
+        },
+        {
+          "key": "shovkovyi",
+          "front": "шовковий",
+          "back": "шовкОвий"
+        },
+        {
+          "key": "shchodobovyi",
+          "front": "щодобовий",
+          "back": "щодобовИй"
+        },
+        {
+          "key": "iarmarkovyi",
+          "front": "ярмарковий",
+          "back": "ярмаркОвий"
+        }
+      ]
+    },
+    {
+      "key": "verbs-1",
+      "title": "Дієслова, частина 1",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "vysity",
+          "front": "висіти",
+          "back": "вИсіти"
+        },
+        {
+          "key": "vidvezty",
+          "front": "відвезти",
+          "back": "відвезтИ"
+        },
+        {
+          "key": "vidvesty",
+          "front": "відвести",
+          "back": "відвестИ"
+        },
+        {
+          "key": "vidnesty",
+          "front": "віднести",
+          "back": "віднестИ"
+        },
+        {
+          "key": "dyvliachys",
+          "front": "дивлячись",
+          "back": "дИвлячись"
+        },
+        {
+          "key": "dychavity",
+          "front": "дичавіти",
+          "back": "дичАвіти"
+        },
+        {
+          "key": "dovezty",
+          "front": "довезти",
+          "back": "довезтИ"
+        },
+        {
+          "key": "dovesty",
+          "front": "довести",
+          "back": "довестИ"
+        },
+        {
+          "key": "donesty",
+          "front": "донести",
+          "back": "донестИ"
+        },
+        {
+          "key": "zavezty",
+          "front": "завезти",
+          "back": "завезтИ"
+        },
+        {
+          "key": "zavesty",
+          "front": "завести",
+          "back": "завестИ"
+        },
+        {
+          "key": "zairzhavity",
+          "front": "заіржавіти",
+          "back": "заіржАвіти"
+        },
+        {
+          "key": "zakinchyty",
+          "front": "закінчити",
+          "back": "закінчИти"
+        },
+        {
+          "key": "zalyshyty",
+          "front": "залишити",
+          "back": "залишИти"
+        },
+        {
+          "key": "zanesty",
+          "front": "занести",
+          "back": "занестИ"
+        },
+        {
+          "key": "zastoporyty",
+          "front": "застопорити",
+          "back": "застОпорити"
+        },
+        {
+          "key": "zobrazyty",
+          "front": "зобразити",
+          "back": "зобразИти"
+        },
+        {
+          "key": "kinchyty",
+          "front": "кінчити",
+          "back": "кінчИти"
+        },
+        {
+          "key": "kroity",
+          "front": "кроїти",
+          "back": "крОїти",
+          "hint": "не плутати з \"кроЇти\""
+        },
+        {
+          "key": "nanesty",
+          "front": "нанести",
+          "back": "нанестИ"
+        }
+      ]
+    },
+    {
+      "key": "verbs-2",
+      "title": "Дієслова, частина 2",
+      "range": "10 слів",
+      "items": [
+        {
+          "key": "nenavydity",
+          "front": "ненавидіти",
+          "back": "ненАвидіти"
+        },
+        {
+          "key": "nesty",
+          "front": "нести",
+          "back": "нестИ"
+        },
+        {
+          "key": "perevezty",
+          "front": "перевезти",
+          "back": "перевезтИ"
+        },
+        {
+          "key": "perevesty",
+          "front": "перевести",
+          "back": "перевестИ"
+        },
+        {
+          "key": "perenesty",
+          "front": "перенести",
+          "back": "перенестИ"
+        },
+        {
+          "key": "pomovchaty",
+          "front": "помовчати",
+          "back": "помОвчати"
+        },
+        {
+          "key": "pryvezty",
+          "front": "привезти",
+          "back": "привезтИ"
+        },
+        {
+          "key": "pryvesty",
+          "front": "привести",
+          "back": "привестИ"
+        },
+        {
+          "key": "prynesty",
+          "front": "принести",
+          "back": "принестИ"
+        },
+        {
+          "key": "strybaty",
+          "front": "стрибати",
+          "back": "стрибАти"
+        }
+      ]
+    },
+    {
+      "key": "adverbs-1",
+      "title": "Прислівники",
+      "range": "13 слів",
+      "items": [
+        {
+          "key": "bosonizh",
+          "front": "босоніж",
+          "back": "босОніж"
+        },
+        {
+          "key": "dano",
+          "front": "дано",
+          "back": "дАно"
+        },
+        {
+          "key": "de-iure",
+          "front": "де-юре",
+          "back": "де-Юре"
+        },
+        {
+          "key": "zavzhdy",
+          "front": "завжди",
+          "back": "зАвжди",
+          "hint": "наголос на першому складі"
+        },
+        {
+          "key": "zavchasu",
+          "front": "завчасу",
+          "back": "завчасУ"
+        },
+        {
+          "key": "zvysoka",
+          "front": "звисока",
+          "back": "звИсока"
+        },
+        {
+          "key": "zdaleka",
+          "front": "здалека",
+          "back": "здАлека"
+        },
+        {
+          "key": "zozla",
+          "front": "зозла",
+          "back": "зОзла"
+        },
+        {
+          "key": "zrannia",
+          "front": "зрання",
+          "back": "зрАння"
+        },
+        {
+          "key": "mabut",
+          "front": "мабуть",
+          "back": "мАбуть і мабУть"
+        },
+        {
+          "key": "poseredyni",
+          "front": "посередині",
+          "back": "посерЕдині"
+        },
+        {
+          "key": "razom",
+          "front": "разом",
+          "back": "рАзом"
+        },
+        {
+          "key": "useredyni",
+          "front": "усередині",
+          "back": "усерЕдині"
+        }
+      ]
+    },
+    {
+      "key": "numerals-1",
+      "title": "Числівники",
+      "range": "3 слів",
+      "items": [
+        {
+          "key": "odynadtsiat",
+          "front": "одинадцять",
+          "back": "одинАдцять",
+          "hint": "наголос на -Адцять"
+        },
+        {
+          "key": "simdesiat",
+          "front": "сімдесят",
+          "back": "сімдесЯт"
+        },
+        {
+          "key": "chotyrnadtsiat",
+          "front": "чотирнадцять",
+          "back": "чотирнАдцять",
+          "hint": "наголос на -Адцять"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+---
+import ToolPage from "@site/components/tools/ToolPage.astro";
+import ReturnCurve from "@site/components/tools/ReturnCurve.astro";
+import Breadcrumb from "@kit/components/Breadcrumb.astro";
+import FaqAccordion from "@kit/components/FaqAccordion.astro";
+import { UPDATED_UK, appHrefUk, curveUk, examUk, nmtOverviewSource, officialPathUk, toolPaths } from "@site/data/tools/shared-uk";
+import { officialYears } from "@site/data/nmt-official";
+import { decks as deckData } from "@site/data/decks";
+import { deckItems } from "@site/data/decks/deck-schema";
+
+const sizeOf = (id: keyof typeof deckData) => deckItems(deckData[id]).length;
+const periodsOf = (id: keyof typeof deckData) => deckData[id].topics.length;
+
+const DAY = 86_400_000;
+const today = new Date("2026-12-02T00:00:00Z");
+const exam = new Date(`${examUk.examDate}T00:00:00Z`);
+const days = Math.round((exam.getTime() - today.getTime()) / DAY);
+const weeks = Math.ceil(days / 7);
+const monthNames = ["січ", "лют", "бер", "кві", "тра", "чер", "лип", "сер", "вер", "жов", "лис", "гру"];
+const weekMonths: { label: string; weeks: { isNow: boolean; isReview: boolean; isExam: boolean }[] }[] = [];
+for (let index = 0; index < weeks; index += 1) {
+  const start = new Date(today.getTime() + index * 7 * DAY);
+  const label = monthNames[start.getUTCMonth()];
+  if (weekMonths.at(-1)?.label !== label) weekMonths.push({ label, weeks: [] });
+  weekMonths.at(-1)!.weeks.push({ isNow: index === 0, isReview: index >= weeks - 4 && index < weeks - 1, isExam: index === weeks - 1 });
+}
+
+const decks = [
+  { id: "dates", cards: sizeOf("dates"), label: "Дати з історії", on: true },
+  { id: "stress", cards: sizeOf("stress"), label: "Наголоси", on: true },
+  { id: "persons", cards: sizeOf("persons"), label: "Персоналії", on: false },
+  { id: "formulas", cards: sizeOf("formulas"), label: "Формули з математики", on: false },
+  { id: "notes", cards: 120, label: "Свій конспект", on: false },
+];
+const learnDays = days - 21;
+const initialCards = decks.filter((deck) => deck.on).reduce((sum, deck) => sum + deck.cards, 0);
+const initialNew = Math.ceil(initialCards / learnDays);
+
+const faq = [
+  { question: "Що потрібно здавати на НМТ-2027?", answer: "За моделлю НМТ-2026 — чотири тести: українська мова, математика й історія України обов'язкові, четвертий — на вибір (українська література, іноземна мова, біологія, хімія, фізика або географія). Модель 2027 ще не затверджена." },
+  { question: "Коли НМТ-2027?", answer: "УЦОЯО ще не оголосив дату. Лічильник рахує до 20 травня 2027 — у 2026 році основна сесія тривала з 20 травня до 25 червня. Дату оновимо, щойно МОН її затвердить." },
+  { question: "Як рахується план?", answer: "Беремо всі картки вибраних колод і ділимо на дні до іспиту, залишивши останні три тижні тільки на повторення. Повторення додаються за розкладом: що краще знаєш, то рідше картка повертається." },
+  { question: "А якщо почну пізно?", answer: "План перерахується: нових карток на день стане більше. Якщо до іспиту менше місяця, краще взяти одну колоду і пройти її, ніж три — наполовину." },
+  { question: "Чи можна підготуватися до НМТ безкоштовно?", answer: "Колоди НМТ, тести і план на цьому сайті безкоштовні й без реєстрації. Щоб Fluxo нагадував повторювати твої конспекти, потрібен вхід, теж безкоштовний." },
+];
+---
+
+<ToolPage
+  locale="uk"
+  title="Скільки днів до НМТ-2027: лічильник і план підготовки"
+  description="Скільки днів до НМТ-2027 і скільки карток на день вчити, щоб устигнути: лічильник, план підготовки і безкоштовні колоди з історії, української та математики."
+  routePath={toolPaths.hub}
+>
+  <section class="tl-hero">
+    <div class="tl-wrap tl-hero-grid hub-hero">
+      <div class="tl-hero-copy">
+        <Breadcrumb items={[{ label: "Fluxo", href: "/uk/" }, { label: "НМТ" }]} />
+        <span class="tl-eyebrow">НМТ-2027</span>
+        <h1 class="tl-h1">Скільки днів до НМТ-2027 <em>і як усе встигнути</em></h1>
+        <p class="tl-lead">Лічильник днів до НМТ-2027, план підготовки на кожен день і готові колоди з історії України, української мови та математики. Без реєстрації.</p>
+        <p class="tl-meta">
+          Оновлено {UPDATED_UK} · Джерело: <a href={nmtOverviewSource} rel="noopener" target="_blank">«Основне про НМТ» на сайті УЦОЯО</a>
+        </p>
+        <div class="tl-actions">
+          <a class="tl-btn tl-btn--primary" href="#plan">Порахувати мій план</a>
+          <a class="tl-btn tl-btn--ghost" href="#decks">Колоди НМТ</a>
+        </div>
+      </div>
+
+      <div class="hub-count tl-sheet">
+        <div class="hub-count-top">
+          <span class="hub-days tl-num" data-days-to={examUk.examDate}>{days}</span>
+          <span class="hub-days-label">днів<br />до НМТ-2027</span>
+        </div>
+        <p class="hub-count-note">Орієнтовно до 20 травня · дату НМТ-2027 ще не затвердили</p>
+        <ol class="hub-weeks" aria-label={`${weeks} тижнів до іспиту`}>
+          {weekMonths.map((month) => (
+            <li class="hub-month">
+              <span class="hub-month-label">{month.label}</span>
+              {month.weeks.map((week) => (
+                <span class:list={["hub-week", week.isNow && "is-now", week.isReview && "is-review", week.isExam && "is-exam"]} />
+              ))}
+            </li>
+          ))}
+        </ol>
+        <ul class="hub-legend" role="list">
+          <li class="is-now">цей тиждень</li>
+          <li class="is-learn">вчиш нове</li>
+          <li class="is-review">лише повторення</li>
+          <li class="is-exam">іспит</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="tl-section" id="plan">
+    <div class="tl-wrap">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">План підготовки до НМТ: скільки вчити на день</h2>
+        <p>Обери, що вчиш. План залишає останні три тижні на повторення: нового в них нічого, тільки те, що вже знаєш.</p>
+      </div>
+
+      <div class="plan tl-sheet" data-plan data-exam-date={examUk.examDate}>
+        <div class="plan-input">
+          <p class="plan-label">Що вчиш до НМТ</p>
+          <div class="tl-chips">
+            {decks.map((deck) => (
+              <button type="button" class="tl-chip" aria-pressed={deck.on ? "true" : "false"} data-cards={deck.cards} data-plan-chip={`deck:${deck.label}`}>
+                {deck.label} <small>{deck.cards}</small>
+              </button>
+            ))}
+          </div>
+          <p class="plan-label">Коли починаєш</p>
+          <div class="tl-chips">
+            <button type="button" class="tl-chip" aria-pressed="true" data-plan-chip="start:today">Сьогодні</button>
+            <button type="button" class="tl-chip" aria-pressed="false" data-plan-chip="start:new-year">З нового року</button>
+          </div>
+        </div>
+
+        <div class="plan-result">
+          <p class="plan-big"><span class="tl-num" data-plan-new>{initialNew}</span> нових карток на день</p>
+          <p class="plan-sub">≈ <span data-plan-min>{initialNew * 2 + 4}</span> хв разом з повтореннями · <span data-plan-total>{initialCards}</span> карток до 29 квітня</p>
+          <div class="plan-bars" aria-hidden="true">
+            {Array.from({ length: weeks }, (_, index) => {
+              const reviewShare = Math.min(1, 0.25 + index * 0.05);
+              const isReview = index >= weeks - 4;
+              return (
+                <span class:list={["plan-bar", isReview && "is-review"]} style={`--h:${isReview ? 0.62 : 0.5 + reviewShare * 0.45}; --r:${isReview ? 1 : reviewShare}`} />
+              );
+            })}
+          </div>
+          <div class="plan-bars-legend" aria-hidden="true">
+            <span class="is-new">нові картки</span>
+            <span class="is-rev">повторення</span>
+          </div>
+          <a class="tl-btn tl-btn--primary" href={appHrefUk} data-web-app-link>Почати план у Fluxo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tl-section" id="decks">
+    <div class="tl-wrap">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">Колоди НМТ за предметами</h2>
+        <p>Кожна колода — це таблиця, флеш-картки і тест на одній сторінці. Дані беремо тільки з чинної програми УЦОЯО.</p>
+      </div>
+
+      <div class="subject">
+        <div class="subject-head">
+          <h3 class="tl-h3">Історія України</h3>
+          <a href={toolPaths.history}>Усе з історії України →</a>
+        </div>
+        <div class="decks">
+          <a class="deck tl-sheet" href={toolPaths.dates}>
+            <span class="deck-kind">Колода</span>
+            <span class="deck-sample tl-num"><span class="tl-mark">1648</span></span>
+            <span class="deck-title">Дати</span>
+            <span class="deck-meta">{sizeOf("dates")} карток · {periodsOf("dates")} періодів</span>
+          </a>
+          <a class="deck tl-sheet" href={toolPaths.persons}>
+            <span class="deck-kind">Колода</span>
+            <span class="deck-faces" aria-hidden="true"><span>БХ</span><span>ІМ</span><span>МГ</span><span>ЯМ</span></span>
+            <span class="deck-title">Персоналії</span>
+            <span class="deck-meta">{sizeOf("persons")} постатей · хто є хто</span>
+          </a>
+          <a class="deck tl-sheet" href={toolPaths.tests}>
+            <span class="deck-kind">Тести</span>
+            <span class="deck-sample tl-num"><span class="tl-mark">30</span></span>
+            <span class="deck-title">Тести за темами</span>
+            <span class="deck-meta">пробний тест з реальних завдань · {periodsOf("dates")} тем</span>
+          </a>
+          <a class="deck tl-sheet" href={officialPathUk(officialYears("history")[0] ?? 2025)}>
+            <span class="deck-kind">Офіційні завдання</span>
+            <span class="deck-sample tl-num"><span class="tl-mark">{officialYears("history")[0]}</span></span>
+            <span class="deck-title">НМТ минулих років</span>
+            <span class="deck-meta">{officialYears("history").at(-1)}–{officialYears("history")[0]} · з відповідями</span>
+          </a>
+          <div class="deck deck--soon">
+            <span class="deck-kind">Скоро</span>
+            <span class="deck-title">Терміни і поняття</span>
+            <span class="deck-meta">гетьманщина, автономія, універсал…</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="subject">
+        <div class="subject-head">
+          <h3 class="tl-h3">Українська мова</h3>
+        </div>
+        <div class="decks">
+          <a class="deck tl-sheet" href={toolPaths.stress}>
+            <span class="deck-kind">Колода</span>
+            <span class="deck-sample deck-sample--word">кропив<span class="deck-stress">а</span></span>
+            <span class="deck-title">Наголоси</span>
+            <span class="deck-meta">{sizeOf("stress")} слів з переліку · тренажер</span>
+          </a>
+          <div class="deck deck--soon">
+            <span class="deck-kind">Скоро</span>
+            <span class="deck-title">Правопис</span>
+            <span class="deck-meta">префікси, суфікси, складні слова</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="subject">
+        <div class="subject-head">
+          <h3 class="tl-h3">Математика</h3>
+        </div>
+        <div class="decks">
+          <a class="deck tl-sheet" href={toolPaths.formulas}>
+            <span class="deck-kind">Колода</span>
+            <span class="deck-sample deck-sample--word">a² + b² = c²</span>
+            <span class="deck-title">Формули</span>
+            <span class="deck-meta">{sizeOf("formulas")} формул · що є в довідці НМТ</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="subject">
+        <div class="subject-head">
+          <h3 class="tl-h3">Будь-який предмет</h3>
+        </div>
+        <div class="decks">
+          <div class="deck deck--soon">
+            <span class="deck-kind">Скоро · англійська</span>
+            <span class="deck-title">Неправильні дієслова</span>
+            <span class="deck-meta">три форми, тест і картки</span>
+          </div>
+          <a class="deck deck--generator" href={toolPaths.generator}>
+            <span class="deck-kind">Свій конспект</span>
+            <span class="deck-title">Зроби колоду зі свого конспекту</span>
+            <span class="deck-meta">Встав текст з будь-якого предмета — отримаєш тест і картки за 20 секунд</span>
+            <span class="deck-go">Генератор тестів →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap tl-split">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">Як самостійно підготуватися до НМТ-2027</h2>
+        <p>Чотири кроки для будь-якого предмета. Порядок важить більше, ніж кількість годин.</p>
+      </div>
+      <ol class="tl-tips hub-steps" role="list">
+        <li>
+          <h3>Дізнайся формат</h3>
+          <p>За моделлю 2026 року НМТ — це чотири тести: українська мова, математика й історія України обов'язкові, четвертий предмет обираєш сам. Модель 2027 ще не затверджена, тож стеж за оновленнями УЦОЯО.</p>
+        </li>
+        <li>
+          <h3>Почни з того, що треба пам'ятати</h3>
+          <p>Дати, персоналії, наголоси, формули — це база, яку логікою не виведеш. Її вчать потроху щодня: 5–10 хвилин карток з грудня дають більше, ніж вихідні над підручником у травні.</p>
+        </li>
+        <li>
+          <h3>З березня — тести за темами</h3>
+          <p>Коли база вже в пам'яті, переходь до тестів за темами, а у квітні — до демоваріантів і тестів минулих років на час. Так тренуєш формат завдань, а не лише факти.</p>
+        </li>
+        <li>
+          <h3>Останні три тижні — тільки повторення</h3>
+          <p>Нового вже не бери, повторюй те, що починаєш забувати. Для цього план вище й залишає три тижні без нових карток.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap hub-why">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">Чому не варто вчити все за тиждень до іспиту</h2>
+        <p>Те, що прочитав один раз, за два тижні майже зникає з пам'яті. Повторення в момент, коли починаєш забувати, повертає знання, і наступного разу воно згасає повільніше. Тому 5 хвилин щодня з грудня дають більше, ніж ночі в травні.</p>
+        <a class="tl-btn tl-btn--ghost" href={appHrefUk} data-web-app-link>Хай Fluxo нагадує</a>
+      </div>
+      <div class="hub-curve tl-sheet">
+        <ReturnCurve {...curveUk} />
+      </div>
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap tl-faq">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">Часті питання про НМТ-2027</h2>
+      </div>
+      <FaqAccordion items={faq} />
+    </div>
+  </section>
+</ToolPage>
+
+<script>
+  import { z } from "zod";
+  import { savedState } from "@site/lib/tools/saved";
+
+  // The chosen decks and start survive a reload; the chip's label is its stored identity.
+  const savedPlan = savedState("nmt-plan", z.array(z.string()));
+
+  document.querySelectorAll<HTMLElement>("[data-plan]").forEach((root) => {
+    const exam = Date.parse(`${root.dataset.examDate}T00:00:00Z`);
+    const DAY = 86_400_000;
+    const REVIEW_DAYS = 21;
+    // Days for new cards: from the chosen start to the exam, minus three weeks of review only.
+    const learnDays = () => {
+      const now = new Date();
+      const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+      const fromNewYear = root.querySelector("[data-plan-chip='start:new-year'][aria-pressed='true']");
+      const start = fromNewYear ? Math.max(today, Date.UTC(now.getFullYear() + (now.getMonth() === 0 ? 0 : 1), 0, 1)) : today;
+      return Math.max(1, Math.round((exam - start) / DAY) - REVIEW_DAYS);
+    };
+    const chips = Array.from(root.querySelectorAll<HTMLButtonElement>(".tl-chip"));
+    const nameOf = (chip: HTMLElement) => chip.dataset.planChip ?? "";
+    const update = () => {
+      const total = Array.from(root.querySelectorAll<HTMLElement>("[data-cards][aria-pressed='true']")).reduce(
+        (sum, chip) => sum + Number(chip.dataset.cards),
+        0,
+      );
+      const perDay = total === 0 ? 0 : Math.ceil(total / learnDays());
+      root.querySelector("[data-plan-new]")!.textContent = String(perDay);
+      root.querySelector("[data-plan-min]")!.textContent = String(perDay === 0 ? 0 : perDay * 2 + 4);
+      root.querySelector("[data-plan-total]")!.textContent = String(total);
+    };
+    const saved = savedPlan.read();
+    if (saved) chips.forEach((chip) => chip.setAttribute("aria-pressed", String(saved.includes(nameOf(chip)))));
+    chips.forEach((chip) =>
+      chip.addEventListener("click", () => {
+        if (chip.dataset.cards) {
+          chip.setAttribute("aria-pressed", String(chip.getAttribute("aria-pressed") !== "true"));
+        } else {
+          chip.parentElement?.querySelectorAll(".tl-chip").forEach((other) => other.setAttribute("aria-pressed", String(other === chip)));
+        }
+        savedPlan.write(chips.filter((other) => other.getAttribute("aria-pressed") === "true").map(nameOf));
+        update();
+      }),
+    );
+    update();
+  });
+</script>
+
+<style>
+  .hub-hero {
+    align-items: stretch;
+  }
+
+  .hub-hero .tl-hero-copy {
+    align-self: center;
+  }
+
+  .hub-count {
+    padding: var(--tl-pad);
+    display: grid;
+    gap: 16px;
+    background: var(--tl-sheet);
+    box-shadow: var(--tl-shadow-lift);
+  }
+
+  .hub-count-top {
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+  }
+
+  .hub-days {
+    font-size: clamp(110px, 13vw, 176px);
+    line-height: 0.78;
+    color: var(--tl-violet);
+    letter-spacing: -0.03em;
+  }
+
+  .hub-days-label {
+    padding-bottom: 6px;
+    font-size: 18px;
+    line-height: 1.25;
+    color: var(--tl-ink);
+  }
+
+  .hub-count-note {
+    font-size: var(--tl-text-xs);
+    color: var(--tl-ink-3);
+  }
+
+  .hub-weeks {
+    list-style: none;
+    display: grid;
+    gap: 6px;
+    padding-top: 4px;
+  }
+
+  .hub-month {
+    display: grid;
+    grid-template-columns: 40px repeat(5, minmax(0, 1fr));
+    gap: 6px;
+    align-items: center;
+  }
+
+  .hub-month-label {
+    font: 600 12px/1 var(--tl-display);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--tl-ink-3);
+  }
+
+  .hub-week {
+    height: 22px;
+    border-radius: 6px;
+    background: var(--tl-violet-soft);
+  }
+
+  .hub-week.is-now {
+    background: var(--tl-violet);
+  }
+
+  .hub-week.is-review {
+    background: repeating-linear-gradient(135deg, var(--tl-violet-soft) 0 5px, transparent 5px 9px);
+    box-shadow: inset 0 0 0 1px var(--tl-violet-soft);
+  }
+
+  .hub-week.is-exam {
+    background: var(--tl-marker);
+  }
+
+  .hub-legend {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    font-size: 13px;
+    color: var(--tl-ink-3);
+  }
+
+  .hub-legend li {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .hub-legend li::before {
+    content: "";
+    width: 12px;
+    height: 9px;
+    border-radius: 3px;
+    background: var(--tl-violet-soft);
+  }
+
+  .hub-legend .is-now::before {
+    background: var(--tl-violet);
+  }
+
+  .hub-legend .is-review::before {
+    background: repeating-linear-gradient(135deg, var(--tl-violet-soft) 0 2px, transparent 2px 4px);
+    outline: 1px solid var(--tl-violet-soft);
+  }
+
+  .hub-legend .is-exam::before {
+    background: var(--tl-marker);
+  }
+
+  .plan {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    background: var(--tl-sheet);
+    overflow: hidden;
+  }
+
+  .plan-input {
+    padding: var(--tl-pad);
+    min-width: 0;
+    display: grid;
+    gap: 14px;
+    align-content: start;
+  }
+
+  .plan-label {
+    font: var(--tl-kicker);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--tl-ink);
+  }
+
+  .plan-label:not(:first-child) {
+    margin-top: 14px;
+  }
+
+  .plan-result {
+    padding: var(--tl-pad);
+    min-width: 0;
+    display: grid;
+    gap: 14px;
+    align-content: start;
+    justify-items: start;
+    background: var(--tl-violet-soft);
+  }
+
+  .plan-big {
+    font-size: 22px;
+    color: var(--tl-ink);
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .plan-big .tl-num {
+    font-size: 88px;
+    line-height: 0.85;
+    color: var(--tl-violet);
+  }
+
+  .plan-sub {
+    font-size: var(--tl-text-sm);
+  }
+
+  .plan-bars {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    margin-top: 8px;
+  }
+
+  .plan-bar {
+    flex: 1;
+    height: calc(var(--h) * 100%);
+    border-radius: 3px 3px 0 0;
+    background: linear-gradient(to top, var(--tl-violet) 0 calc(var(--r) * 100%), color-mix(in srgb, var(--tl-violet) 35%, transparent) calc(var(--r) * 100%));
+  }
+
+  .plan-bars-legend {
+    display: flex;
+    gap: 16px;
+    font-size: 13px;
+    color: var(--tl-ink-3);
+  }
+
+  .plan-bars-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .plan-bars-legend span::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    background: color-mix(in srgb, var(--tl-violet) 35%, transparent);
+  }
+
+  .plan-bars-legend .is-rev::before {
+    background: var(--tl-violet);
+  }
+
+  .plan-result .tl-btn {
+    margin-top: 8px;
+  }
+
+  .subject + .subject {
+    margin-top: 36px;
+  }
+
+  .subject-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 2px solid var(--tl-ink);
+  }
+
+  .subject-head a {
+    color: var(--tl-violet);
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .subject-head a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .hub-steps {
+    counter-reset: step;
+  }
+
+  .hub-steps li {
+    counter-increment: step;
+  }
+
+  .hub-steps h3::before {
+    content: counter(step) ".\00a0";
+    color: var(--tl-violet);
+    font-family: var(--tl-display);
+  }
+
+  .hub-why {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(24px, 5vw, 80px);
+    align-items: center;
+  }
+
+  .hub-why .tl-section-head {
+    justify-items: start;
+  }
+
+  .hub-curve {
+    padding: 26px 26px 14px;
+    background: var(--tl-sheet);
+  }
+
+  @media (max-width: 960px) {
+    .plan,
+    .hub-why {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media (max-width: 520px) {
+    .plan-big {
+      flex-wrap: wrap;
+      row-gap: 4px;
+    }
+
+    .plan-big .tl-num {
+      font-size: 72px;
+    }
+
+    .subject-head {
+      flex-direction: column;
+      gap: 6px;
+    }
+  }
+</style>

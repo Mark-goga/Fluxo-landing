@@ -128,5 +128,16 @@
       "source": "/go/:slug/",
       "destination": "https://api.fluxo.today/l/:slug"
     }
+  ],
+  "headers": [
+    {
+      "source": "/nmt/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=2592000"
+        }
+      ]
+    }
   ]
 }

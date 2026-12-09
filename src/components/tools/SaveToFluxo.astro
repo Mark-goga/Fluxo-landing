@@ -1,0 +1,152 @@
+---
+import ReturnCurve from "./ReturnCurve.astro";
+
+interface Props {
+  eyebrow: string;
+  title: string;
+  text: string;
+  cta: string;
+  ctaHref: string;
+  secondary?: string;
+  fineprint: string;
+  curve: {
+    labels: [string, string, string, string, string];
+    withLabel: string;
+    withoutLabel: string;
+    ariaLabel: string;
+  };
+}
+
+const { eyebrow, title, text, cta, ctaHref, secondary, fineprint, curve } = Astro.props;
+---
+
+<section class="stf" aria-labelledby="stf-title">
+  <div class="stf-copy">
+    <span class="stf-eyebrow">{eyebrow}</span>
+    <h2 id="stf-title" class="stf-title" set:html={title} />
+    <p class="stf-text">{text}</p>
+    <div class="stf-actions">
+      <a class="stf-cta" href={ctaHref} data-web-app-link={ctaHref.startsWith("http") ? "" : undefined}>
+        {cta}
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+      </a>
+      {secondary && <button class="stf-secondary" type="button">{secondary}</button>}
+    </div>
+    <p class="stf-fine">{fineprint}</p>
+  </div>
+  <div class="stf-curve">
+    <ReturnCurve {...curve} tone="violet" />
+  </div>
+</section>
+
+<style>
+  .stf {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: clamp(28px, 4vw, 56px);
+    align-items: center;
+    padding: clamp(28px, 4vw, 52px);
+    border-radius: 32px;
+    background:
+      radial-gradient(120% 140% at 100% 0%, rgba(255, 255, 255, 0.16), transparent 55%),
+      linear-gradient(150deg, #5a36f0 0%, #4c27e3 45%, #2f15a8 100%);
+    color: rgba(255, 255, 255, 0.8);
+    overflow: hidden;
+    box-shadow: 0 30px 70px rgba(76, 39, 227, 0.28);
+  }
+
+  .stf-eyebrow {
+    font: 600 14px/1 var(--tl-display);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--tl-marker);
+  }
+
+  .stf-title {
+    margin: 14px 0 14px;
+    color: #fff;
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 450;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  .stf-title :global(em) {
+    font-style: normal;
+    color: var(--tl-marker);
+  }
+
+  .stf-text {
+    max-width: 30em;
+    text-wrap: pretty;
+  }
+
+  .stf-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 26px;
+  }
+
+  .stf-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 54px;
+    padding: 0 22px;
+    border-radius: 14px;
+    background: #fff;
+    color: #2a1395;
+    font: 560 17px/1 "Roboto Flex", system-ui, sans-serif;
+    text-decoration: none;
+    box-shadow: 0 10px 26px rgba(10, 4, 50, 0.25);
+  }
+
+  .stf-cta:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 30px rgba(10, 4, 50, 0.32);
+  }
+
+  .stf-cta:focus-visible,
+  .stf-secondary:focus-visible {
+    outline: 2px solid var(--tl-marker);
+    outline-offset: 3px;
+  }
+
+  .stf-secondary {
+    min-height: 54px;
+    padding: 0 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: transparent;
+    color: #fff;
+    font: 500 16px/1 "Roboto Flex", system-ui, sans-serif;
+    cursor: pointer;
+  }
+
+  .stf-secondary:hover {
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .stf-fine {
+    margin-top: 16px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.62);
+  }
+
+  .stf-curve {
+    padding: 22px 22px 10px;
+    border-radius: 22px;
+    background: rgba(10, 4, 50, 0.22);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  @media (max-width: 900px) {
+    .stf {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

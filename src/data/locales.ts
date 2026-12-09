@@ -1,6 +1,22 @@
 import { siteConfig, type LocaleKey } from "@kit/config/site";
+import type { WebAppAuthCopy } from "@kit/lib/web-app-auth";
 import { brandProfiles } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
+import { NOTES_TO_FLASHCARDS_PATH } from "@site/data/tools/pages";
+import { officialPathUk, toolPaths } from "@site/data/tools/shared-uk";
+import { officialYears } from "@site/data/nmt-official";
+
+const nmtFooterLinks = [
+  { label: "Скільки днів до НМТ-2027", href: toolPaths.hub },
+  { label: "Підготовка до НМТ з історії України", href: toolPaths.history },
+  { label: "Тести НМТ з історії України", href: toolPaths.tests },
+  ...officialYears("history").slice(0, 1).map((year) => ({ label: `НМТ-${year} з історії: завдання з відповідями`, href: officialPathUk(year) })),
+  { label: "Дати з історії України", href: toolPaths.dates },
+  { label: "Персоналії з історії України", href: toolPaths.persons },
+  { label: "Наголоси НМТ", href: toolPaths.stress },
+  { label: "Формули НМТ з математики", href: toolPaths.formulas },
+  { label: "Генератор тестів і флеш-карток", href: toolPaths.generator },
+];
 
 type Link = {
   label: string;
@@ -151,6 +167,8 @@ export type LandingContent = {
     placeholder?: string;
     submit?: string;
   };
+  /** Words of the web app sign-in dialog (landing-kit WebAppAuthDialog). */
+  webAppAuth?: WebAppAuthCopy;
   toast: {
     success: string;
     error: string;
@@ -422,6 +440,49 @@ export const landingContent = {
       appStoreLabel: "App Store",
       googlePlayLabel: "Google Play",
     },
+    webAppAuth: {
+      signIn: {
+        title: "Welcome back",
+        subtitle: "Your notes are right where you left them",
+        submit: "Sign in",
+        apple: "Sign in with Apple",
+        google: "Sign in with Google",
+        switchPrompt: "Don't have an account?",
+        switchAction: "Sign up",
+      },
+      signUp: {
+        title: "Create your account",
+        subtitle: "Your notes stay safe and follow you to every device",
+        submit: "Create account",
+        apple: "Continue with Apple",
+        google: "Continue with Google",
+        switchPrompt: "Already have an account?",
+        switchAction: "Sign in",
+      },
+      saveSubtitle: "Keep this result in Fluxo, and it reminds you to review it tomorrow",
+      or: "or",
+      email: "Email",
+      password: "Password",
+      showPassword: "Show password",
+      hidePassword: "Hide password",
+      close: "Close",
+      legal: "By continuing, you agree to our {terms} and accept our {privacy}.",
+      terms: "Terms of Service",
+      privacy: "Privacy Policy",
+      problems: {
+        emailInvalid: "Enter a valid email",
+        passwordShort: "Use at least 8 characters",
+      },
+      failures: {
+        invalidCredentials: "Wrong email or password",
+        emailTaken: "This email already has an account. Sign in instead.",
+        otherSignIn: "This email signs in with Apple or Google. Use that button above.",
+        rateLimited: "Too many attempts. Wait a minute and try again.",
+        unavailable: "This sign-in is not available right now. Use email instead.",
+        network: "No connection. Check your internet and try again.",
+        generic: "Something went wrong. Please try again.",
+      },
+    },
     toast: {
       success: "Thanks! You're on the early-access list.",
       error: "Something went wrong. Please try again.",
@@ -446,6 +507,7 @@ export const landingContent = {
             { label: "Pricing", href: "#pricing" },
             { label: "FAQs", href: "#faq" },
             { label: "Download", href: "/download/" },
+            { label: "Notes to flashcards", href: NOTES_TO_FLASHCARDS_PATH },
             { label: "App Store", href: storeLinks.appStore },
             { label: "Google Play", href: storeLinks.googlePlay },
           ],
@@ -544,6 +606,7 @@ export const landingContent = {
       nav: [
         { label: "Можливості", href: "#features" },
         { label: "Тарифи", href: "#pricing" },
+        { label: "НМТ", href: toolPaths.hub },
         { label: "Блог", href: "/uk/blog/" },
         { label: "Про нас", href: "/uk/about/" },
       ],
@@ -731,6 +794,49 @@ export const landingContent = {
       appStoreLabel: "App Store",
       googlePlayLabel: "Google Play",
     },
+    webAppAuth: {
+      signIn: {
+        title: "З поверненням",
+        subtitle: "Ваші нотатки там, де ви їх залишили",
+        submit: "Увійти",
+        apple: "Увійти з Apple",
+        google: "Увійти з Google",
+        switchPrompt: "Немає акаунта?",
+        switchAction: "Зареєструватися",
+      },
+      signUp: {
+        title: "Створіть акаунт",
+        subtitle: "Ваші нотатки в безпеці й доступні на кожному пристрої",
+        submit: "Створити акаунт",
+        apple: "Продовжити з Apple",
+        google: "Продовжити з Google",
+        switchPrompt: "Вже маєте акаунт?",
+        switchAction: "Увійти",
+      },
+      saveSubtitle: "Збережіть цей результат у Fluxo — він нагадає повторити його завтра",
+      or: "або",
+      email: "Email",
+      password: "Пароль",
+      showPassword: "Показати пароль",
+      hidePassword: "Сховати пароль",
+      close: "Закрити",
+      legal: "Продовжуючи, ви погоджуєтеся з нашими {terms} і приймаєте нашу {privacy}.",
+      terms: "Умовами використання",
+      privacy: "Політику конфіденційності",
+      problems: {
+        emailInvalid: "Введіть коректний email",
+        passwordShort: "Щонайменше 8 символів",
+      },
+      failures: {
+        invalidCredentials: "Неправильний email або пароль",
+        emailTaken: "Цей email уже має акаунт. Увійдіть у нього.",
+        otherSignIn: "Цей email входить через Apple або Google. Скористайтеся кнопкою вище.",
+        rateLimited: "Забагато спроб. Зачекайте хвилину й спробуйте ще раз.",
+        unavailable: "Цей спосіб входу зараз недоступний. Увійдіть через email.",
+        network: "Немає з’єднання. Перевірте інтернет і спробуйте ще раз.",
+        generic: "Щось пішло не так. Спробуйте ще раз.",
+      },
+    },
     toast: {
       success: "Дякуємо! Ти у списку раннього доступу.",
       error: "Щось пішло не так. Спробуй ще раз.",
@@ -783,6 +889,7 @@ export const landingContent = {
             { label: "Як вчитися, працюючи на повну ставку?", href: "/uk/blog/how-to-study-while-working-full-time/" },
           ],
         },
+        ...(nmtFooterLinks.length ? [{ title: "НМТ-2027", links: nmtFooterLinks }] : []),
       ],
       consentPreferences: "Налаштування cookie",
       copyright: `© 2026 ${siteConfig.name}. Усі права захищені`,
@@ -1041,6 +1148,49 @@ export const landingContent = {
       downloadOn: "Descárgalo en",
       appStoreLabel: "App Store",
       googlePlayLabel: "Google Play",
+    },
+    webAppAuth: {
+      signIn: {
+        title: "Bienvenido de nuevo",
+        subtitle: "Tus notas siguen donde las dejaste",
+        submit: "Iniciar sesión",
+        apple: "Iniciar sesión con Apple",
+        google: "Iniciar sesión con Google",
+        switchPrompt: "¿No tienes cuenta?",
+        switchAction: "Regístrate",
+      },
+      signUp: {
+        title: "Crea tu cuenta",
+        subtitle: "Tus notas quedan a salvo y te acompañan en todos tus dispositivos",
+        submit: "Crear cuenta",
+        apple: "Continuar con Apple",
+        google: "Continuar con Google",
+        switchPrompt: "¿Ya tienes cuenta?",
+        switchAction: "Inicia sesión",
+      },
+      saveSubtitle: "Guarda este resultado en Fluxo y te recordará repasarlo mañana",
+      or: "o",
+      email: "Correo electrónico",
+      password: "Contraseña",
+      showPassword: "Mostrar contraseña",
+      hidePassword: "Ocultar contraseña",
+      close: "Cerrar",
+      legal: "Al continuar, aceptas nuestros {terms} y nuestra {privacy}.",
+      terms: "Términos del servicio",
+      privacy: "Política de privacidad",
+      problems: {
+        emailInvalid: "Introduce un correo válido",
+        passwordShort: "Usa al menos 8 caracteres",
+      },
+      failures: {
+        invalidCredentials: "Correo o contraseña incorrectos",
+        emailTaken: "Este correo ya tiene una cuenta. Inicia sesión.",
+        otherSignIn: "Este correo inicia sesión con Apple o Google. Usa ese botón de arriba.",
+        rateLimited: "Demasiados intentos. Espera un minuto y vuelve a intentarlo.",
+        unavailable: "Este inicio de sesión no está disponible ahora. Usa tu correo.",
+        network: "Sin conexión. Revisa tu internet y vuelve a intentarlo.",
+        generic: "Algo salió mal. Vuelve a intentarlo.",
+      },
     },
     toast: {
       success: "¡Gracias! Estás en la lista de acceso anticipado.",
@@ -1351,6 +1501,49 @@ export const landingContent = {
       downloadOn: "Lade es im",
       appStoreLabel: "App Store",
       googlePlayLabel: "Google Play",
+    },
+    webAppAuth: {
+      signIn: {
+        title: "Willkommen zurück",
+        subtitle: "Deine Notizen sind genau da, wo du sie gelassen hast",
+        submit: "Anmelden",
+        apple: "Mit Apple anmelden",
+        google: "Mit Google anmelden",
+        switchPrompt: "Noch kein Konto?",
+        switchAction: "Registrieren",
+      },
+      signUp: {
+        title: "Konto erstellen",
+        subtitle: "Deine Notizen sind sicher und auf jedem Gerät dabei",
+        submit: "Konto erstellen",
+        apple: "Weiter mit Apple",
+        google: "Weiter mit Google",
+        switchPrompt: "Schon ein Konto?",
+        switchAction: "Anmelden",
+      },
+      saveSubtitle: "Behalte dieses Ergebnis in Fluxo – es erinnert dich morgen ans Wiederholen",
+      or: "oder",
+      email: "E-Mail",
+      password: "Passwort",
+      showPassword: "Passwort anzeigen",
+      hidePassword: "Passwort verbergen",
+      close: "Schließen",
+      legal: "Mit dem Fortfahren stimmst du unseren {terms} und unserer {privacy} zu.",
+      terms: "Nutzungsbedingungen",
+      privacy: "Datenschutzerklärung",
+      problems: {
+        emailInvalid: "Gib eine gültige E-Mail ein",
+        passwordShort: "Mindestens 8 Zeichen",
+      },
+      failures: {
+        invalidCredentials: "E-Mail oder Passwort ist falsch",
+        emailTaken: "Für diese E-Mail gibt es schon ein Konto. Melde dich an.",
+        otherSignIn: "Diese E-Mail meldet sich mit Apple oder Google an. Nutze den Button oben.",
+        rateLimited: "Zu viele Versuche. Warte eine Minute und versuche es erneut.",
+        unavailable: "Diese Anmeldung ist gerade nicht verfügbar. Nutze deine E-Mail.",
+        network: "Keine Verbindung. Prüfe dein Internet und versuche es erneut.",
+        generic: "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+      },
     },
     toast: {
       success: "Danke! Du bist auf der Early-Access-Liste.",

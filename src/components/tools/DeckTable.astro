@@ -1,0 +1,228 @@
+---
+// The whole deck as a plain table grouped by period: the part Google indexes and the part a
+// student prints. Cards and the test are built from the same rows.
+import type { DeckGroup } from "@site/lib/tools/deck-practice";
+
+interface Props {
+  groups: DeckGroup[];
+  columns: [string, string, string?];
+  keyStyle?: "number" | "word";
+  source: string;
+}
+
+const { groups, columns, keyStyle = "number", source } = Astro.props;
+---
+
+<div class="dt">
+  <nav class="dt-nav" aria-label={columns[0]}>
+    <div class="tl-rail">
+      {groups.map((group) => (
+        <a class="tl-chip" href={`#${group.id}`}>
+          {group.title} <small>{group.rows.length}</small>
+        </a>
+      ))}
+    </div>
+  </nav>
+
+  {groups.map((group) => (
+    <section class="dt-group" id={group.id} aria-labelledby={`${group.id}-title`}>
+      <div class="dt-group-head">
+        <h3 id={`${group.id}-title`} class="tl-h3">{group.title}</h3>
+        <span class="tl-num dt-range">{group.range}</span>
+      </div>
+      <table class:list={["dt-table", `dt-table--${keyStyle}`]}>
+        <thead>
+          <tr>
+            <th scope="col">{columns[0]}</th>
+            <th scope="col">{columns[1]}</th>
+            {columns[2] && <th scope="col" class="dt-extra">{columns[2]}</th>}
+          </tr>
+        </thead>
+        <tbody>
+          {group.rows.map((row) => (
+            <tr>
+              <th scope="row" set:html={row.key} />
+              <td set:html={row.value} />
+              {columns[2] && <td class="dt-extra">{row.extra}</td>}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  ))}
+
+  <p class="dt-source">{source}</p>
+</div>
+
+<style>
+  /* minmax(0, 1fr): the chip rail is wider than the page; without it the grid column grows to
+     the rail's full width and drags the tables past the right edge. */
+  .dt {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+  }
+
+  .dt-nav {
+    position: sticky;
+    top: 78px;
+    z-index: 5;
+    min-width: 0;
+    padding: 12px 0;
+    margin: -12px 0 0;
+    background: color-mix(in srgb, var(--tl-paper) 88%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .dt-nav .tl-chip {
+    background: var(--tl-sheet);
+    border-color: var(--tl-line);
+  }
+
+  .dt-group {
+    min-width: 0;
+    scroll-margin-top: 150px;
+  }
+
+  .dt-group-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--tl-ink);
+  }
+
+  .dt-group-head .tl-h3 {
+    min-width: 0;
+    text-wrap: pretty;
+  }
+
+  .dt-range {
+    flex-shrink: 0;
+    font-size: 17px;
+    color: var(--tl-ink-3);
+    white-space: nowrap;
+  }
+
+  .dt-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .dt-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .dt-table tr {
+    border-bottom: 1px solid var(--tl-line-strong);
+  }
+
+  .dt-table th,
+  .dt-table td {
+    padding: 14px 12px 14px 0;
+    text-align: left;
+    vertical-align: baseline;
+  }
+
+  .dt-table tbody th {
+    width: 200px;
+    color: var(--tl-ink);
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  .dt-table--number tbody th {
+    font: 600 20px/1.15 var(--tl-display);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .dt-table td {
+    overflow-wrap: break-word;
+    text-wrap: pretty;
+  }
+
+  .dt-table--word tbody th {
+    font-size: 19px;
+    letter-spacing: -0.01em;
+  }
+
+  .dt-table tbody th :global(small) {
+    display: block;
+    font: 500 13px/1.3 "Roboto Flex", system-ui, sans-serif;
+    color: var(--tl-ink-3);
+    margin-top: 2px;
+  }
+
+  .dt-table tbody th :global(mark) {
+    background: var(--tl-marker);
+    color: #0e0e0e;
+    border-radius: 4px;
+    padding: 0 1px;
+  }
+
+  .dt-table td {
+    color: var(--tl-ink-2);
+  }
+
+  .dt-table tr:hover td,
+  .dt-table tr:hover th {
+    background: var(--tl-sheet-glass);
+  }
+
+  .dt-extra {
+    width: 26%;
+    font-size: 14.5px;
+    color: var(--tl-ink-3) !important;
+  }
+
+  .dt-source {
+    font-size: var(--tl-text-xs);
+    color: var(--tl-ink-3);
+  }
+
+  /* On a phone a row is the key above its meaning: two narrow columns squeeze both. */
+  @media (max-width: 640px) {
+    .dt-group-head {
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .dt-table,
+    .dt-table tbody,
+    .dt-table tr,
+    .dt-table th,
+    .dt-table td {
+      display: block;
+      width: auto;
+    }
+
+    .dt-table tr {
+      padding: 12px 0;
+    }
+
+    .dt-table tbody th,
+    .dt-table td {
+      padding: 0;
+    }
+
+    .dt-table tbody th {
+      margin-bottom: 4px;
+    }
+
+    .dt-table--number tbody th {
+      font-size: 19px;
+    }
+
+    .dt-extra {
+      display: none !important;
+    }
+  }
+</style>

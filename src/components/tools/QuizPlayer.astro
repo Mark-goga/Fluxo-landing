@@ -1,0 +1,560 @@
+---
+// The test player's markup: lib/tools/quiz-player.ts drives it. The first question is in the
+// HTML, so the page shows a real question before any script runs.
+import type { QuizLabels } from "@site/lib/tools/quiz-player";
+import type { PracticeQuestion } from "@site/lib/tools/deck-practice";
+import { hasMedia, mediaHtml, type QuizMedia } from "@site/lib/tools/media";
+
+interface Props {
+  title: string;
+  labels: QuizLabels;
+  letters: string[];
+  first?: PracticeQuestion & { media?: QuizMedia[] };
+  total: number;
+}
+
+const { title, labels, letters, first, total } = Astro.props;
+const firstMedia = (first?.media ?? []).map((media) => mediaHtml(media)).join("");
+const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
+---
+
+<div class="qp tl-sheet" data-quiz-player>
+  <div class="qp-head">
+    <span class="qp-title">{title}</span>
+    <span class="qp-score">{labels.score} <span class="tl-num" data-qp="score-ok">0</span> {labels.of} <span class="tl-num" data-qp="score-all">0</span></span>
+  </div>
+
+  <ol class="qp-progress" aria-hidden="true" data-qp="progress">
+    {Array.from({ length: total }, (_, index) => <li class:list={[index === 0 && "is-current"]} />)}
+  </ol>
+
+  <div class="qp-body" data-qp="body">
+    <p class="qp-step">{labels.question} <span class="tl-num" data-qp="pos">1</span> {labels.of} <span class="tl-num" data-qp="total">{total}</span></p>
+    <p class="qp-question" data-qp="question" set:html={first?.prompt ?? ""} />
+    <div class="qp-media-list" data-qp="media" hidden={!firstMedia} set:html={firstMedia} />
+    <p class="qp-note" data-qp="note" hidden>{labels.multiple}</p>
+
+    <ul class:list={["qp-options", firstHasMediaOptions && "qp-options--media"]} role="list" data-qp="options">
+      {first?.options.map((option, index) => (
+        <li>
+          <button class="qp-option" type="button" data-index={index} aria-pressed="false">
+            <span class="qp-letter">{letters[index]}</span>
+            <span class="qp-text" set:html={option} />
+            <span class="qp-verdict" aria-hidden="true"></span>
+          </button>
+        </li>
+      ))}
+    </ul>
+
+    <div class="qp-explain" data-qp="explain" hidden>
+      <strong data-qp="verdict"></strong>
+      <p data-qp="explanation"></p>
+    </div>
+
+    <div class="qp-foot">
+      <button class="tl-btn tl-btn--primary tl-btn--sm" type="button" data-qp="check" hidden disabled>{labels.check}</button>
+      <button class="tl-btn tl-btn--quiet tl-btn--sm" type="button" data-qp="next" hidden>{labels.next}</button>
+    </div>
+  </div>
+
+  <div class="qp-result" data-qp="result" hidden>
+    <p class="qp-result-score" data-qp="result-score"></p>
+    <div class="qp-mistakes" data-qp="mistakes"></div>
+    <div class="qp-result-actions">
+      <button class="tl-btn tl-btn--primary tl-btn--sm" type="button" data-qp="mistakes-again" hidden>{labels.mistakesAgain}</button>
+      <button class="tl-btn tl-btn--quiet tl-btn--sm" type="button" data-qp="again" hidden>{labels.again}</button>
+    </div>
+  </div>
+
+  <dialog class="qp-zoom" data-qp-zoom aria-label={labels.zoomClose ?? "Close"}>
+    <img alt="" />
+    <button class="qp-zoom-close" type="button" aria-label={labels.zoomClose ?? "Close"}>✕</button>
+  </dialog>
+</div>
+
+<style is:global>
+  .qp {
+    padding: var(--tl-pad);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    min-width: 0;
+    background: var(--tl-sheet);
+  }
+
+  .qp-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    font-size: var(--tl-text-xs);
+    color: var(--tl-ink-3);
+  }
+
+  .qp-title {
+    min-width: 0;
+    font: var(--tl-kicker);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--tl-violet);
+  }
+
+  .qp-score {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .qp-score .tl-num,
+  .qp-step .tl-num {
+    font-size: var(--tl-text-sm);
+  }
+
+  .qp-progress {
+    list-style: none;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 4px;
+  }
+
+  .qp-progress li {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--tl-line-strong);
+  }
+
+  .qp-progress li.is-ok {
+    background: var(--tl-ok);
+  }
+
+  .qp-progress li.is-bad {
+    background: var(--tl-bad);
+  }
+
+  .qp-progress li.is-current {
+    background: var(--tl-violet);
+  }
+
+  .qp-step {
+    font-size: var(--tl-text-xs);
+    color: var(--tl-ink-3);
+    margin-top: 4px;
+  }
+
+  .qp-question {
+    color: var(--tl-ink);
+    font-size: clamp(19px, 1.9vw, 24px);
+    font-weight: 450;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+  }
+
+  .qp-options {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+  }
+
+  .qp-option {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) 24px;
+    align-items: center;
+    gap: 12px;
+    min-height: var(--tl-control);
+    padding: 9px 12px;
+    border-radius: var(--tl-radius-sm);
+    border: 1px solid var(--tl-line-strong);
+    background: transparent;
+    color: var(--tl-ink);
+    font: 400 16px/1.4 var(--tl-body);
+    text-align: left;
+    overflow-wrap: break-word;
+    cursor: pointer;
+  }
+
+  .qp-option:hover:not(:disabled) {
+    border-color: var(--tl-violet);
+    background: var(--tl-violet-soft);
+  }
+
+  .qp-option:disabled {
+    cursor: default;
+  }
+
+  .qp-letter {
+    width: 34px;
+    height: 34px;
+    border-radius: var(--tl-radius-xs);
+    display: grid;
+    place-items: center;
+    font: 600 16px/1 var(--tl-display);
+    background: var(--tl-paper);
+    color: var(--tl-ink-2);
+  }
+
+  .qp-option.is-right {
+    border-color: var(--tl-ok);
+    background: var(--tl-ok-soft);
+  }
+
+  .qp-option.is-right .qp-letter {
+    background: var(--tl-ok);
+    color: #fff;
+  }
+
+  .qp-option.is-right .qp-verdict::before {
+    content: "✓";
+    color: var(--tl-ok);
+    font-weight: 700;
+  }
+
+  .qp-option.is-wrong {
+    border-color: var(--tl-bad);
+    background: var(--tl-bad-soft);
+  }
+
+  .qp-option.is-wrong .qp-letter {
+    background: var(--tl-bad);
+    color: #fff;
+  }
+
+  .qp-option.is-wrong .qp-verdict::before {
+    content: "✕";
+    color: var(--tl-bad);
+    font-weight: 700;
+  }
+
+  .qp-option.is-dim {
+    opacity: 0.5;
+  }
+
+  .qp-explain {
+    padding: 14px 16px;
+    border-radius: var(--tl-radius-sm);
+    background: var(--tl-paper);
+    border-left: 3px solid var(--tl-ok);
+    font-size: var(--tl-text-sm);
+    line-height: 1.5;
+  }
+
+  .qp-explain[data-state="bad"] {
+    border-left-color: var(--tl-bad);
+  }
+
+  .qp-explain strong {
+    color: var(--tl-ink);
+    font-weight: 600;
+    margin-right: 4px;
+  }
+
+  .qp-explain p {
+    display: inline;
+  }
+
+  .qp-foot {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .qp-body {
+    display: grid;
+    gap: 16px;
+  }
+
+  .qp [hidden] {
+    display: none !important;
+  }
+
+  .qp-note {
+    font-size: var(--tl-text-sm);
+    color: var(--tl-violet);
+  }
+
+  .qp-option.is-picked {
+    border-color: var(--tl-violet);
+    background: var(--tl-violet-soft);
+  }
+
+  .qp-option.is-picked.is-right {
+    border-color: var(--tl-ok);
+    background: var(--tl-ok-soft);
+  }
+
+  .qp-option.is-picked.is-wrong {
+    border-color: var(--tl-bad);
+    background: var(--tl-bad-soft);
+  }
+
+  /* Where a task comes from (year, variant, number, topic): a caption line, not part of the
+     question's sentence. */
+  .qp-question small {
+    display: block;
+    margin-block: 2px 6px;
+    font: 500 var(--tl-text-xs)/1.4 var(--tl-body);
+    color: var(--tl-ink-3);
+    letter-spacing: 0;
+  }
+
+  .qp-foot {
+    gap: 10px;
+  }
+
+  .qp-result {
+    display: grid;
+    gap: 16px;
+  }
+
+  .qp-result-score {
+    font: 600 clamp(24px, 2.6vw, 32px) / 1.15 var(--tl-display);
+    color: var(--tl-ink);
+  }
+
+  .qp-mistakes-title {
+    font: var(--tl-kicker);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--tl-bad);
+    margin-bottom: 10px;
+  }
+
+  .qp-mistakes ul {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+  }
+
+  .qp-mistakes li {
+    display: grid;
+    gap: 2px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: var(--tl-paper);
+    font-size: var(--tl-text-sm);
+  }
+
+  .qp-mistakes li small {
+    display: block;
+    font-size: var(--tl-text-xs);
+    color: var(--tl-ink-3);
+  }
+
+  .qp-mistakes li b {
+    font-weight: 600;
+    color: var(--tl-ok);
+  }
+
+  .qp-perfect {
+    font-size: 16px;
+    color: var(--tl-ok);
+  }
+
+  .qp-result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .qp-media-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .qp-media {
+    margin: 0;
+    display: grid;
+    gap: 6px;
+  }
+
+  .qp-media img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    background: var(--tl-paper);
+  }
+
+  .qp-media--task img {
+    max-height: 420px;
+    width: auto;
+    cursor: zoom-in;
+  }
+
+  .qp-media--option img {
+    max-height: 160px;
+    width: auto;
+  }
+
+  .qp-media figcaption {
+    font-size: 13px;
+    color: var(--tl-ink-3);
+  }
+
+  .qp-options--media:not(.qp-options--match) {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  }
+
+  .qp-options--media .qp-option {
+    grid-template-columns: 34px 1fr 24px;
+    align-items: start;
+  }
+
+  .qp-options--media .qp-text {
+    display: grid;
+    gap: 6px;
+  }
+
+  .qp-zoom {
+    max-width: min(96vw, 1200px);
+    max-height: 94vh;
+    padding: 0;
+    border: 0;
+    border-radius: 16px;
+    background: var(--tl-sheet);
+  }
+
+  .qp-zoom::backdrop {
+    background: rgb(0 0 0 / 0.72);
+  }
+
+  .qp-zoom img {
+    display: block;
+    max-width: 100%;
+    max-height: 94vh;
+    width: auto;
+    height: auto;
+    cursor: zoom-out;
+  }
+
+  .qp-zoom-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 0;
+    background: rgb(0 0 0 / 0.6);
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+  }
+
+  .qp-verdict[data-place]:not([data-place=""])::before {
+    content: attr(data-place);
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--tl-violet);
+    color: #fff;
+    font: 600 13px/1 var(--tl-display);
+  }
+
+  .qp-static {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    padding: 6px 14px;
+    font-size: 16px;
+    line-height: 1.35;
+    color: var(--tl-ink);
+  }
+
+  .qp-match {
+    display: grid;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .qp-match-row {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: var(--tl-radius-sm);
+    border: 1px solid var(--tl-line-strong);
+  }
+
+  .qp-match-num {
+    font: 600 16px/1 var(--tl-display);
+    color: var(--tl-violet);
+  }
+
+  .qp-match-text {
+    font-size: 16px;
+    line-height: 1.35;
+    color: var(--tl-ink);
+  }
+
+  .qp-match-cells {
+    display: flex;
+    gap: 6px;
+  }
+
+  .qp-cell {
+    width: 38px;
+    height: 38px;
+    border-radius: var(--tl-radius-xs);
+    border: 1px solid var(--tl-line-strong);
+    background: transparent;
+    color: var(--tl-ink-2);
+    font: 600 15px/1 var(--tl-display);
+    cursor: pointer;
+  }
+
+  .qp-cell:hover:not(:disabled),
+  .qp-cell.is-picked {
+    border-color: var(--tl-violet);
+    background: var(--tl-violet-soft);
+    color: var(--tl-ink);
+  }
+
+  .qp-cell:disabled {
+    cursor: default;
+  }
+
+  .qp-cell.is-right {
+    border-color: var(--tl-ok);
+    background: var(--tl-ok);
+    color: #fff;
+  }
+
+  .qp-cell.is-wrong {
+    border-color: var(--tl-bad);
+    background: var(--tl-bad);
+    color: #fff;
+  }
+
+  @media (max-width: 640px) {
+    .qp-option {
+      grid-template-columns: 30px minmax(0, 1fr) 18px;
+      gap: 10px;
+      font-size: var(--tl-text-sm);
+    }
+
+    .qp-letter {
+      width: 30px;
+      height: 30px;
+    }
+
+    .qp-match-row {
+      grid-template-columns: 22px minmax(0, 1fr);
+    }
+
+    .qp-match-cells {
+      grid-column: 1 / -1;
+      justify-content: space-between;
+    }
+
+    .qp-cell {
+      flex: 1;
+    }
+  }
+</style>
