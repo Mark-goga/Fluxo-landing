@@ -1,0 +1,1007 @@
+{
+  "slug": "math-2023-1",
+  "subject": "math",
+  "year": 2023,
+  "variant": "1",
+  "title": "НМТ-2023, варіант 1",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2023/2023_mat-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2023/08/ZVIT-NMT_2023-Tom_2.pdf"
+  },
+  "passages": [],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-1/t01.webp",
+          "width": 1006,
+          "height": 428,
+          "alt": "Завдання 1, НМТ-2023, варіант 1, з математики"
+        }
+      ],
+      "scanReason": "choice А is empty",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          9.9,
+          1.8,
+          5.6,
+          53,
+          29.5
+        ],
+        "pValue": 53,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "2(5<i>x</i> + 6) =",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "5<i>x</i> + 8"
+        },
+        {
+          "label": "Б",
+          "text": "10<i>x</i> + 6"
+        },
+        {
+          "label": "В",
+          "text": "7<i>x</i> + 8"
+        },
+        {
+          "label": "Г",
+          "text": "7<i>x</i> + 12"
+        },
+        {
+          "label": "Д",
+          "text": "10<i>x</i> + 12"
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          6.6,
+          9.1,
+          2.7,
+          5.1,
+          76.2
+        ],
+        "pValue": 76.2,
+        "failed": 0.3
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Точки <i>A</i> і <i>B</i> лежать на колі радіуса 16. Укажіть <b>найбільше</b> можливе значення довжини відрізка <i>AB</i>.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "4"
+        },
+        {
+          "label": "Б",
+          "text": "8"
+        },
+        {
+          "label": "В",
+          "text": "16"
+        },
+        {
+          "label": "Г",
+          "text": "32"
+        },
+        {
+          "label": "Д",
+          "text": "64"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          3.2,
+          9.7,
+          14.8,
+          66.7,
+          5.5
+        ],
+        "pValue": 66.7,
+        "failed": 0.1
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-1/t04.webp",
+          "width": 424,
+          "height": 224,
+          "alt": "Завдання 4, НМТ-2023, варіант 1, з математики"
+        }
+      ],
+      "scanReason": "ink 45",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          13.8,
+          14.4,
+          47.4,
+          14,
+          10.2
+        ],
+        "pValue": 47.4,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-1/t05.webp",
+          "width": 990,
+          "height": 225,
+          "alt": "Завдання 5, НМТ-2023, варіант 1, з математики"
+        }
+      ],
+      "scanReason": "a formula set in several storeys",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          7.8,
+          51.8,
+          16.2,
+          8.7,
+          15.3
+        ],
+        "pValue": 51.8,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-1/t06.webp",
+          "width": 1003,
+          "height": 273,
+          "alt": "Завдання 6, НМТ-2023, варіант 1, з математики"
+        }
+      ],
+      "scanReason": "ink 738",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          10,
+          48,
+          12.1,
+          25.5,
+          4.2
+        ],
+        "pValue": 48,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "Плату за користування комп’ютерною програмою підвищили зі 140 грн у 2021 р. до 161 грн у 2022 р. На скільки відсотків збільшили плату у 2022 р. порівняно із 2021 р.?",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "10"
+        },
+        {
+          "label": "Б",
+          "text": "15"
+        },
+        {
+          "label": "В",
+          "text": "21"
+        },
+        {
+          "label": "Г",
+          "text": "85"
+        },
+        {
+          "label": "Д",
+          "text": "115"
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          10.4,
+          53.6,
+          30.1,
+          1.8,
+          3.9
+        ],
+        "pValue": 53.6,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Доберіть закінчення речення так, щоб утворилося правильне твердження: «Циліндр утворений обертанням…",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "квадрата навколо його сторони»."
+        },
+        {
+          "label": "Б",
+          "text": "прямокутника навколо його діагоналі»."
+        },
+        {
+          "label": "В",
+          "text": "прямокутного трикутника навколо його гіпотенузи»."
+        },
+        {
+          "label": "Г",
+          "text": "прямокутного трикутника навколо його катета»."
+        },
+        {
+          "label": "Д",
+          "text": "квадрата навколо його діагоналі»."
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          38.2,
+          27.3,
+          13.6,
+          13.4,
+          7.4
+        ],
+        "pValue": 38.2,
+        "failed": 0.1
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "Обчисліть (<tex>\\dfrac{1}{7}</tex> ∙ <sup>3</sup>7)<sup>3</sup>.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "27"
+        },
+        {
+          "label": "Б",
+          "text": "<tex>\\dfrac{1}{7}</tex>"
+        },
+        {
+          "label": "В",
+          "text": "1"
+        },
+        {
+          "label": "Г",
+          "text": "<tex>\\dfrac{1}{49}</tex>"
+        },
+        {
+          "label": "Д",
+          "text": "49"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          10.4,
+          9.3,
+          12.4,
+          52.8,
+          14.9
+        ],
+        "pValue": 52.8,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "Які з наведених тверджень є правильними? І Середня лінія трапеції проходить через точку перетину її діагоналей. ІІ Діагональ трапеції ділить її на два рівних трикутники. ІІІ Діагоналі рівнобічної трапеції рівні.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "лише ІII"
+        },
+        {
+          "label": "Б",
+          "text": "лише І та ІІІ"
+        },
+        {
+          "label": "В",
+          "text": "лише І та ІІ"
+        },
+        {
+          "label": "Г",
+          "text": "лише IІ та ІІІ"
+        },
+        {
+          "label": "Д",
+          "text": "І, ІІ та ІІІ"
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          22.9,
+          34.1,
+          13,
+          18.2,
+          11.6
+        ],
+        "pValue": 22.9,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-1/t11.webp",
+          "width": 923,
+          "height": 279,
+          "alt": "Завдання 11, НМТ-2023, варіант 1, з математики"
+        }
+      ],
+      "scanReason": "a brace or a bar drawn beside the text",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          6.3,
+          15.4,
+          22.1,
+          39,
+          16.8
+        ],
+        "pValue": 39,
+        "failed": 0.4
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "Матеріальна точка рухається прямолінійно за законом <i>x</i>(<i>t</i>) = 6<i>t</i><sup>2</sup>, де <i>х</i>(<i>t</i>) – координата точки, <i>t</i> – час. За якою формулою визначають швидкість <i>v</i>(<i>t</i>) цієї матеріальної точки в будь-який момент часу <i>t</i>?",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "<i>v</i>(<i>t</i>) = 6<i>t</i>"
+        },
+        {
+          "label": "Б",
+          "text": "<i>v</i>(<i>t</i>) = 12<i>t</i>"
+        },
+        {
+          "label": "В",
+          "text": "<i>v</i>(<i>t</i>) = 2<i>t</i><sup>3</sup>"
+        },
+        {
+          "label": "Г",
+          "text": "<i>v</i>(<i>t</i>) = 6<i>t</i><sup>3</sup>"
+        },
+        {
+          "label": "Д",
+          "text": "<i>v</i>(<i>t</i>) = 3<i>t</i>"
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          18.8,
+          42.8,
+          13,
+          13.9,
+          11.3
+        ],
+        "pValue": 42.8,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-1/t13.webp",
+          "width": 1006,
+          "height": 279,
+          "alt": "Завдання 13, НМТ-2023, варіант 1, з математики"
+        }
+      ],
+      "scanReason": "ink 441",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          13.7,
+          14.1,
+          44.5,
+          11.8,
+          15.7
+        ],
+        "pValue": 44.5,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "Спростіть вираз <tex>\\dfrac{a^{2}+ab}{(a+b)^{2}}</tex>– <tex>\\dfrac{2a+b}{a+b}</tex>.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "1"
+        },
+        {
+          "label": "Б",
+          "text": "<tex>\\dfrac{a-b}{a+b}</tex>"
+        },
+        {
+          "label": "В",
+          "text": "<tex>\\dfrac{b-a}{a+b}</tex>"
+        },
+        {
+          "label": "Г",
+          "text": "<tex>\\dfrac{3a+b}{a+b}</tex>"
+        },
+        {
+          "label": "Д",
+          "text": "–1"
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          11.7,
+          24.1,
+          16.5,
+          26.8,
+          20.6
+        ],
+        "pValue": 20.6,
+        "failed": 0.3
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "Укажіть корінь рівняння sin4<i>x</i> = –1.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "<tex>\\dfrac{3\\pi }{8}</tex>"
+        },
+        {
+          "label": "Б",
+          "text": "<tex>\\dfrac{\\pi }{8}</tex>"
+        },
+        {
+          "label": "В",
+          "text": "<tex>\\dfrac{\\pi }{4}</tex>"
+        },
+        {
+          "label": "Г",
+          "text": "–<tex>\\dfrac{\\pi }{4}</tex>"
+        },
+        {
+          "label": "Д",
+          "text": "–<tex>\\dfrac{\\pi }{2}</tex>"
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          35.3,
+          8.6,
+          15.9,
+          26,
+          14
+        ],
+        "pValue": 35.3,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 16,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-1/t16.webp",
+          "width": 1004,
+          "height": 365,
+          "alt": "Завдання 16, НМТ-2023, варіант 1, з математики"
+        }
+      ],
+      "scanReason": "unplaced text: + 4",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–В, 2–А, 3–Г",
+      "key": [
+        2,
+        0,
+        3
+      ],
+      "stats": {
+        "scores": [
+          42.9,
+          30.5,
+          13,
+          13.6
+        ],
+        "pValue": 32.4
+      }
+    },
+    {
+      "number": 17,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-1/t17.webp",
+          "width": 1005,
+          "height": 365,
+          "alt": "Завдання 17, НМТ-2023, варіант 1, з математики"
+        }
+      ],
+      "scanReason": "a formula set in several storeys",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Д, 2–А, 3–Б",
+      "key": [
+        4,
+        0,
+        1
+      ],
+      "stats": {
+        "scores": [
+          42.1,
+          27.8,
+          12.2,
+          17.9
+        ],
+        "pValue": 35.3
+      }
+    },
+    {
+      "number": 18,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-1/t18.webp",
+          "width": 1008,
+          "height": 420,
+          "alt": "Завдання 18, НМТ-2023, варіант 1, з математики"
+        }
+      ],
+      "scanReason": "ink 1003",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Г, 2–В, 3–А",
+      "key": [
+        3,
+        2,
+        0
+      ],
+      "stats": {
+        "scores": [
+          26.3,
+          43.7,
+          13,
+          17.1
+        ],
+        "pValue": 40.3
+      }
+    },
+    {
+      "number": 19,
+      "kind": "open",
+      "prompt": "Число 27 є членом арифметичної прогресії з різницею <i>d</i> = 5. Визначте числа з проміжку (60; 75), що є членами цієї прогресії. У відповіді запишіть <b>суму</b> цих чисел.",
+      "media": [],
+      "answer": [
+        "201"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "201",
+      "key": [],
+      "stats": {
+        "scores": [
+          73,
+          27
+        ],
+        "pValue": 27
+      }
+    },
+    {
+      "number": 20,
+      "kind": "open",
+      "prompt": "Переможцю олімпіади заплановано подарувати комплект із 5 книг, у якому 2 збірники олімпіадних задач та 3 науково-популярні книги. Скільки всього варіантів формування такого комплекту книг, якщо є 8 різних збірників та 10 різних науково-популярних книг?",
+      "media": [],
+      "answer": [
+        "3360"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "3360",
+      "key": [],
+      "stats": {
+        "scores": [
+          87.3,
+          12.7
+        ],
+        "pValue": 12.7
+      }
+    },
+    {
+      "number": 21,
+      "kind": "open",
+      "prompt": "Основою прямої призми є ромб зі стороною 20. Периметр одного з діагональних перерізів призми дорівнює 58. Визначте об’єм призми, якщо її висота дорівнює 5.",
+      "media": [],
+      "answer": [
+        "1920"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "1920",
+      "key": [],
+      "stats": {
+        "scores": [
+          86.5,
+          13.5
+        ],
+        "pValue": 13.5
+      }
+    },
+    {
+      "number": 22,
+      "kind": "open",
+      "prompt": "Визначте кількість цілих значень <i>а</i>, за яких корені <i>x</i><sub>1</sub> та <i>x</i><sub>2</sub> квадратного рівняння <i>x</i><sup>2</sup> – 4<i>ax</i> + 4<i>a</i><sup>2</sup> – 25 = 0 задовольняють умову <i>x</i><sub>1</sub>&lt; 1 &lt; <i>x</i><sub>2</sub>.",
+      "media": [],
+      "answer": [
+        "4"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "4",
+      "key": [],
+      "stats": {
+        "scores": [
+          77.6,
+          22.4
+        ],
+        "pValue": 22.4
+      }
+    }
+  ]
+}

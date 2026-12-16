@@ -1,0 +1,243 @@
+{
+  "slug": "nmt-chemistry-names",
+  "version": 1,
+  "subject": "chemistry",
+  "kind": "pair",
+  "title": "Тривіальні назви хімічних речовин",
+  "source": {
+    "label": "Українська Вікіпедія: статті речовин (формула і систематична назва)",
+    "url": "https://uk.wikipedia.org/wiki/%D0%A5%D1%96%D0%BC%D1%96%D1%87%D0%BD%D0%B0_%D0%BD%D0%BE%D0%BC%D0%B5%D0%BD%D0%BA%D0%BB%D0%B0%D1%82%D1%83%D1%80%D0%B0"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "salts",
+      "title": "Солі та їхні кристалогідрати",
+      "range": "15 речовин",
+      "items": [
+        {
+          "key": "salts-1",
+          "front": "Кухонна сіль",
+          "back": "NaCl",
+          "extra": "натрій хлорид"
+        },
+        {
+          "key": "salts-2",
+          "front": "Питна сода",
+          "back": "NaHCO₃",
+          "extra": "натрій гідрогенкарбонат"
+        },
+        {
+          "key": "salts-3",
+          "front": "Кальцинована сода",
+          "back": "Na₂CO₃",
+          "extra": "натрій карбонат"
+        },
+        {
+          "key": "salts-4",
+          "front": "Поташ",
+          "back": "K₂CO₃",
+          "extra": "калій карбонат"
+        },
+        {
+          "key": "salts-5",
+          "front": "Крейда",
+          "back": "CaCO₃",
+          "extra": "кальцій карбонат"
+        },
+        {
+          "key": "salts-6",
+          "front": "Чилійська селітра",
+          "back": "NaNO₃",
+          "extra": "натрій нітрат"
+        },
+        {
+          "key": "salts-7",
+          "front": "Калійна селітра",
+          "back": "KNO₃",
+          "extra": "калій нітрат"
+        },
+        {
+          "key": "salts-8",
+          "front": "Аміачна селітра",
+          "back": "NH₄NO₃",
+          "extra": "амоній нітрат"
+        },
+        {
+          "key": "salts-9",
+          "front": "Нашатир",
+          "back": "NH₄Cl",
+          "extra": "амоній хлорид"
+        },
+        {
+          "key": "salts-10",
+          "front": "Бертолетова сіль",
+          "back": "KClO₃",
+          "extra": "калій хлорат"
+        },
+        {
+          "key": "salts-11",
+          "front": "Марганцівка",
+          "back": "KMnO₄",
+          "extra": "калій перманганат"
+        },
+        {
+          "key": "salts-12",
+          "front": "Мідний купорос",
+          "back": "CuSO₄·5H₂O",
+          "extra": "купрум(II) сульфат пентагідрат"
+        },
+        {
+          "key": "salts-13",
+          "front": "Залізний купорос",
+          "back": "FeSO₄·7H₂O",
+          "extra": "ферум(II) сульфат гептагідрат"
+        },
+        {
+          "key": "salts-14",
+          "front": "Гіпс",
+          "back": "CaSO₄·2H₂O",
+          "extra": "кальцій сульфат дигідрат"
+        },
+        {
+          "key": "salts-15",
+          "front": "Глауберова сіль",
+          "back": "Na₂SO₄·10H₂O",
+          "extra": "натрій сульфат декагідрат"
+        }
+      ]
+    },
+    {
+      "key": "oxides-bases",
+      "title": "Оксиди, основи, гази",
+      "range": "10 речовин",
+      "items": [
+        {
+          "key": "oxides-bases-1",
+          "front": "Негашене вапно",
+          "back": "CaO",
+          "extra": "кальцій оксид"
+        },
+        {
+          "key": "oxides-bases-2",
+          "front": "Гашене вапно",
+          "back": "Ca(OH)₂",
+          "extra": "кальцій гідроксид"
+        },
+        {
+          "key": "oxides-bases-3",
+          "front": "Їдкий натр",
+          "back": "NaOH",
+          "extra": "натрій гідроксид"
+        },
+        {
+          "key": "oxides-bases-4",
+          "front": "Їдке калі",
+          "back": "KOH",
+          "extra": "калій гідроксид"
+        },
+        {
+          "key": "oxides-bases-5",
+          "front": "Вуглекислий газ",
+          "back": "CO₂",
+          "extra": "карбон(IV) оксид"
+        },
+        {
+          "key": "oxides-bases-6",
+          "front": "Чадний газ",
+          "back": "CO",
+          "extra": "карбон(II) оксид"
+        },
+        {
+          "key": "oxides-bases-7",
+          "front": "Звеселяючий газ",
+          "back": "N₂O",
+          "extra": "нітроген(I) оксид"
+        },
+        {
+          "key": "oxides-bases-8",
+          "front": "Кремнезем",
+          "back": "SiO₂",
+          "extra": "силіцій(IV) оксид"
+        },
+        {
+          "key": "oxides-bases-9",
+          "front": "Корунд",
+          "back": "Al₂O₃",
+          "extra": "алюміній оксид"
+        },
+        {
+          "key": "oxides-bases-10",
+          "front": "Сірководень",
+          "back": "H₂S",
+          "extra": "гідроген сульфід"
+        }
+      ]
+    },
+    {
+      "key": "organic",
+      "title": "Органічні речовини",
+      "range": "9 речовин",
+      "items": [
+        {
+          "key": "organic-1",
+          "front": "Болотний газ",
+          "back": "CH₄",
+          "extra": "метан"
+        },
+        {
+          "key": "organic-2",
+          "front": "Винний спирт",
+          "back": "C₂H₅OH",
+          "extra": "етанол"
+        },
+        {
+          "key": "organic-3",
+          "front": "Деревний спирт",
+          "back": "CH₃OH",
+          "extra": "метанол"
+        },
+        {
+          "key": "organic-4",
+          "front": "Оцтова кислота",
+          "back": "CH₃COOH",
+          "extra": "етанова кислота"
+        },
+        {
+          "key": "organic-5",
+          "front": "Мурашина кислота",
+          "back": "HCOOH",
+          "extra": "метанова кислота"
+        },
+        {
+          "key": "organic-6",
+          "front": "Гліцерин",
+          "back": "C₃H₅(OH)₃",
+          "extra": "пропан-1,2,3-тріол"
+        },
+        {
+          "key": "organic-7",
+          "front": "Карболова кислота",
+          "back": "C₆H₅OH",
+          "extra": "фенол"
+        },
+        {
+          "key": "organic-8",
+          "front": "Сечовина",
+          "back": "CO(NH₂)₂",
+          "extra": "карбамід"
+        },
+        {
+          "key": "organic-9",
+          "front": "Етиленгліколь",
+          "back": "C₂H₄(OH)₂",
+          "extra": "етан-1,2-діол"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "43d1340e-c4f9-5a97-b492-37f478918ae6",
+    "version": 1
+  }
+}

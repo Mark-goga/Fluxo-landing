@@ -1,0 +1,1656 @@
+{
+  "slug": "english-2026-1",
+  "subject": "english",
+  "year": 2026,
+  "variant": "1",
+  "title": "НМТ-2026, варіант 1",
+  "source": {
+    "page": "https://testportal.gov.ua/zvity-dani-2026/",
+    "file": "https://testportal.gov.ua/wp-content/uploads/2026/09/NMT_2026_Zvit-Tom_II-.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2026/09/NMT_2026_Zvit-Tom_II-.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>Bike-Sharing Schemes</b>\nVisit virtually any city these days, and no matter where in the world it is, you’ll surely find its own public bike rental scheme. China, for example, has about 60 of its own, while many of the European cycling countries, like Denmark, France, Germany, and the Netherlands have also successfully introduced bike sharing in their cities. Perhaps what has made these schemes so popular is their accessibility. You can hire bikes in all shapes and sizes.\nThe public bikes phenomenon goes back to Amsterdam in 1965, when Dutch inventor Luud Schimmelpennink came up with a plan to reduce car pollution. Schimmelpennink encouraged people to find any old bicycles they had and paint them white. Then they were asked to leave these bikes anywhere in Amsterdam and tell others to use them. It was known as the ‘White Bicycle’ movement. So, if anyone in Amsterdam urgently needed transport, an unlocked white bicycle became a new alternative.\nHowever, the bikes were taken away by the police as there was a law forbidding leaving unlocked bikes in the city. When the bikes were returned, they were fitted with combination locks. Still, the unlock codes were painted on the bikes so anybody could open and use them. The project probably had a greater impact long-term than it did at the time. There were only about 50 bikes available, most of which were hardly ever used, and the bicycle-sharing scheme stopped working the following year. It was not until\nthe 1990s that bike-sharing schemes made a significant return, and became common in England, the US, Denmark, and Norway.\nIn many cities these days, bike-sharing schemes are as important to infrastructure and public transport as any other means of getting from A to B. For instance, it is 14 years since the first bikes belonging to London’s cycle scheme were used on the streets of the capital. The scheme was launched by then-mayor Boris Johnson on 30 July 2010, when he announced that he wanted the city to be “filled with thousands of gleaming machines”, which would “become as common on the roads as black cabs and red buses”. Since launching, more than 94 million journeys have been made in London using hire bikes called ‘Boris Bikes’. In a busy city like London, these bikes made moving around the city much more pleasant than taking the tube.\nWhy are bike-sharing schemes such a success? One reason is that they attract all kinds of people – cycling regulars, beginners, tourists, and commuters. Another reason is that they are very easy to use. Nowadays, you can pick up and drop off your hired bike anywhere through your phone’s GPS and the company’s app. The statistics on bike sharing show that this is a rapidly expanding market which is predicted to continue increasing steadily for some time. And as the business gets bigger and better all the time, the bike sharing future looks bright for a while, at least.",
+      "media": []
+    },
+    {
+      "text": "<b>Tower Bridge</b>\nTower Bridge is one of London’s most famous landmarks – but how much do you know about this architectural oddity?\nIn 1876, the City of London Corporation held a competition for the design of a new bridge to help Londoners travel between the two sides of the Thames. Over 50 designs were submitted but none was approved until 1884. Then they finally picked the design by architect Sir Horace Jones, <b>(17)</b> _______.\nWhen Tower Bridge first opened, it used to be powered by coal burning steam engines, but these were replaced by a combination of electricity and oil in the 1970s.\nThe two high level walkways were designed <b>(18)</b> _______ when it was open. The walkways weren’t really used that much and were closed in 1910, <b>(19)</b> _______.\nTower Bridge once opened… with a bus on it. In 1952, bus 78 was making its regular trip across the bridge <b>(20)</b> _______. It turned out Tower Bridge was doing what it’s best-known for – starting to open, but with the bus on it. The driver had to put his foot to the floor, and make the bus leap over the opening gap. He made it to the other side without injuring anybody, <b>(21)</b> _______.\nIn 1951, Frank Miller flew a plane through Tower Bridge <b>(22)</b> _______. Interestingly, in 1912, another Frank flew his biplane through the bridge, but his reason wasn’t as amusing as it was a serious emergency.",
+      "media": []
+    },
+    {
+      "text": "<b>Seven-Day Training Routine</b>\nKelly Ripa has been a fresh face on our morning TV screens for the <b>(23)</b> _________ 13 years. This mother of three children answers a daily 6 a.m. <b>(24)</b> _________ call to get her family and career up and moving. After making breakfast for her kids and dropping them off at school, Ripa heads to the studio. After the show, she heads to the gym for one of her daily high intensity <b>(25)</b> _________. Ripa believes exercise is important to <b>(26)</b> _________ her head, while keeping her heart strong. Her training <b>(27)</b> _________ yoga, dance and running. Kelly credits much of her energy and success to her daily training routine.",
+      "media": []
+    },
+    {
+      "text": "<b>The History of Money</b>\nMetal objects were introduced as money around 5000 B.C. By 700 BC, the Lydians became the first in the Western world <b>(28)</b> _______ coins. Metal was used <b>(29)</b> _______ it was readily available, easy to work with and could <b>(30)</b> _______. As coins were given a certain value, it became <b>(31)</b> _______ to compare the cost of items people wanted.\nSome of the earliest known paper money <b>(32)</b> _______ back to China, where the use of paper money became common from about AD 960 onwards.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "This advertisement is for people who would like to _______________.",
+      "media": [
+        {
+          "src": "/nmt/english/2026-1/t01.webp",
+          "width": 488,
+          "height": 517,
+          "alt": "Зображення до завдання 1, НМТ-2026, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "visit a historical museum"
+        },
+        {
+          "label": "B",
+          "text": "receive medical assistance"
+        },
+        {
+          "label": "C",
+          "text": "learn new skills"
+        },
+        {
+          "label": "D",
+          "text": "enjoy baked goods"
+        },
+        {
+          "label": "E",
+          "text": "buy cosmetics"
+        },
+        {
+          "label": "F",
+          "text": "shop for organic food"
+        },
+        {
+          "label": "G",
+          "text": "get employed"
+        },
+        {
+          "label": "H",
+          "text": "go on a holiday trip"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          1.2,
+          3,
+          74.1,
+          1.3,
+          0.1,
+          0.1,
+          13,
+          7.2
+        ],
+        "pValue": 74.1
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "This advertisement is for people who would like to _______________.",
+      "media": [
+        {
+          "src": "/nmt/english/2026-1/t02.webp",
+          "width": 578,
+          "height": 753,
+          "small": {
+            "src": "/nmt/english/2026-1/t02-480.webp",
+            "width": 480
+          },
+          "alt": "Зображення до завдання 2, НМТ-2026, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "visit a historical museum"
+        },
+        {
+          "label": "B",
+          "text": "receive medical assistance"
+        },
+        {
+          "label": "C",
+          "text": "learn new skills"
+        },
+        {
+          "label": "D",
+          "text": "enjoy baked goods"
+        },
+        {
+          "label": "E",
+          "text": "buy cosmetics"
+        },
+        {
+          "label": "F",
+          "text": "shop for organic food"
+        },
+        {
+          "label": "G",
+          "text": "get employed"
+        },
+        {
+          "label": "H",
+          "text": "go on a holiday trip"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          0.5,
+          59.1,
+          0.6,
+          1.1,
+          9,
+          0.4,
+          2.2,
+          27.1
+        ],
+        "pValue": 59.1
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "This advertisement is for people who would like to _______________.",
+      "media": [
+        {
+          "src": "/nmt/english/2026-1/t03.webp",
+          "width": 597,
+          "height": 380,
+          "small": {
+            "src": "/nmt/english/2026-1/t03-480.webp",
+            "width": 480
+          },
+          "alt": "Зображення до завдання 3, НМТ-2026, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "visit a historical museum"
+        },
+        {
+          "label": "B",
+          "text": "receive medical assistance"
+        },
+        {
+          "label": "C",
+          "text": "learn new skills"
+        },
+        {
+          "label": "D",
+          "text": "enjoy baked goods"
+        },
+        {
+          "label": "E",
+          "text": "buy cosmetics"
+        },
+        {
+          "label": "F",
+          "text": "shop for organic food"
+        },
+        {
+          "label": "G",
+          "text": "get employed"
+        },
+        {
+          "label": "H",
+          "text": "go on a holiday trip"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          3.9,
+          0.2,
+          1,
+          80.1,
+          0.4,
+          8.4,
+          1.5,
+          4.5
+        ],
+        "pValue": 80.1
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "This advertisement is for people who would like to _______________.",
+      "media": [
+        {
+          "src": "/nmt/english/2026-1/t04.webp",
+          "width": 411,
+          "height": 525,
+          "alt": "Зображення до завдання 4, НМТ-2026, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "visit a historical museum"
+        },
+        {
+          "label": "B",
+          "text": "receive medical assistance"
+        },
+        {
+          "label": "C",
+          "text": "learn new skills"
+        },
+        {
+          "label": "D",
+          "text": "enjoy baked goods"
+        },
+        {
+          "label": "E",
+          "text": "buy cosmetics"
+        },
+        {
+          "label": "F",
+          "text": "shop for organic food"
+        },
+        {
+          "label": "G",
+          "text": "get employed"
+        },
+        {
+          "label": "H",
+          "text": "go on a holiday trip"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          0.1,
+          0.5,
+          0.5,
+          0.6,
+          63,
+          34.2,
+          0.5,
+          0.6
+        ],
+        "pValue": 63
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "This advertisement is for people who would like to _______________.",
+      "media": [
+        {
+          "src": "/nmt/english/2026-1/t05.webp",
+          "width": 593,
+          "height": 890,
+          "small": {
+            "src": "/nmt/english/2026-1/t05-480.webp",
+            "width": 480
+          },
+          "alt": "Зображення до завдання 5, НМТ-2026, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "visit a historical museum"
+        },
+        {
+          "label": "B",
+          "text": "receive medical assistance"
+        },
+        {
+          "label": "C",
+          "text": "learn new skills"
+        },
+        {
+          "label": "D",
+          "text": "enjoy baked goods"
+        },
+        {
+          "label": "E",
+          "text": "buy cosmetics"
+        },
+        {
+          "label": "F",
+          "text": "shop for organic food"
+        },
+        {
+          "label": "G",
+          "text": "get employed"
+        },
+        {
+          "label": "H",
+          "text": "go on a holiday trip"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          1.1,
+          17.6,
+          15.1,
+          0.7,
+          0.1,
+          0.2,
+          64.1,
+          1.1
+        ],
+        "pValue": 64.1
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "What is stated in <b>PARAGRAPH 1</b>?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "You can go on a virtual bike tour in any city."
+        },
+        {
+          "label": "B",
+          "text": "Bike-sharing programmes are taking over the world."
+        },
+        {
+          "label": "C",
+          "text": "European countries have identical rental schemes."
+        },
+        {
+          "label": "D",
+          "text": "Bike sharing has reached its peak accessibility."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          27.5,
+          46.2,
+          13.2,
+          13.1
+        ],
+        "pValue": 46.2
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "What did Luud Schimmelpennink <b>NOT</b> plan to do?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "to set up a profitable business"
+        },
+        {
+          "label": "B",
+          "text": "to reduce harmful effects of vehicles"
+        },
+        {
+          "label": "C",
+          "text": "to promote the use of old bicycles"
+        },
+        {
+          "label": "D",
+          "text": "to make the city journeys easy"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          63.6,
+          15.7,
+          14.2,
+          6.5
+        ],
+        "pValue": 63.6
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "What is <b>TRUE</b> of the ‘White Bicycle’ movement?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Bikes were forbidden on the main city streets."
+        },
+        {
+          "label": "B",
+          "text": "Bikes were shared for a brief period of time."
+        },
+        {
+          "label": "C",
+          "text": "Bikes with painted codes were returned to owners."
+        },
+        {
+          "label": "D",
+          "text": "Bikes with combination locks were widely used."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          19.6,
+          34.9,
+          20.8,
+          24.7
+        ],
+        "pValue": 34.9
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "What is mentioned in the text about London transport?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "There are 94 million bicycles for hire in London."
+        },
+        {
+          "label": "B",
+          "text": "London bikes are the cheapest means of transport."
+        },
+        {
+          "label": "C",
+          "text": "The number of London cabs has dropped for the past years."
+        },
+        {
+          "label": "D",
+          "text": "London’s bike-sharing system was started by a city official."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          26.5,
+          13.9,
+          9.1,
+          50.5
+        ],
+        "pValue": 50.5
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "What does the author say about bike sharing schemes?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "They have flexible prices depending on the bike type."
+        },
+        {
+          "label": "B",
+          "text": "They have reduced profits of the transport companies."
+        },
+        {
+          "label": "C",
+          "text": "They have become a promising commercial activity."
+        },
+        {
+          "label": "D",
+          "text": "They offer free cycling accessories to their regulars."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          9.1,
+          19.2,
+          57.2,
+          14.5
+        ],
+        "pValue": 57.2
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "<b>Independent Lake Camp</b> Along with the usual summer fun, like soccer, swimming, art, and performing, this camp has many unusual offerings, like a Dungeon where kids play all sorts of role-playing games. Despite its name, it’s not all about Dungeons &amp; Dragons: “We’ve got World of Darkness, Vampires, Star Wars, Shadow Run, Magic the Gathering, and Secret Identities. Some games use nothing more than a few pieces of paper and a pencil or two,” says camp director Nigel Watson. Campers are encouraged to make up their own games. In fact, Secret Identities was created by a former counsellor. <b>At this place campers can ________________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "participate in a rescue drill"
+        },
+        {
+          "label": "B",
+          "text": "look after rare animals"
+        },
+        {
+          "label": "C",
+          "text": "take part in overnight campouts"
+        },
+        {
+          "label": "D",
+          "text": "design fun activities by themselves"
+        },
+        {
+          "label": "E",
+          "text": "get acquainted with professional actors"
+        },
+        {
+          "label": "F",
+          "text": "learn an oriental language"
+        },
+        {
+          "label": "G",
+          "text": "involve their relatives into activities"
+        },
+        {
+          "label": "H",
+          "text": "make a vehicle with their own hands"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          4.3,
+          2,
+          6.5,
+          66.9,
+          6.1,
+          1.2,
+          9.8,
+          3.2
+        ],
+        "pValue": 66.9
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "<b>Spy Camp</b> In camp Lohikan there are close to 65 different disciplines offered each day. <i>Spy Camp</i> is the most intriguing. Over the course of three days, campers develop their secret-agent skills like code breaking, and take part in exciting activities (paintball, jet-skiing, and martial arts). On the final day of camp, young spies are grouped into teams and given a nation-saving mission. “Each week we run a new session and change the scenario,” says camp director Mark Buynak. <b>At this place campers can ________________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "participate in a rescue drill"
+        },
+        {
+          "label": "B",
+          "text": "look after rare animals"
+        },
+        {
+          "label": "C",
+          "text": "take part in overnight campouts"
+        },
+        {
+          "label": "D",
+          "text": "design fun activities by themselves"
+        },
+        {
+          "label": "E",
+          "text": "get acquainted with professional actors"
+        },
+        {
+          "label": "F",
+          "text": "learn an oriental language"
+        },
+        {
+          "label": "G",
+          "text": "involve their relatives into activities"
+        },
+        {
+          "label": "H",
+          "text": "make a vehicle with their own hands"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          44.6,
+          1.1,
+          12.6,
+          8.3,
+          6.4,
+          6.5,
+          18.4,
+          2.1
+        ],
+        "pValue": 44.6
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "<b>Camp Tall Timbers</b> At <i>Camp Tall Timbers</i>, they’ve been serving up fun and rewarding camp experiences every summer for over 45 years. <i>Camp Tall Timbers</i> is conveniently located in the beautiful foothills of the Blue Ridge Mountains. The camp offers a wide variety of engaging and inspiring activities for boys and girls from ages 7 to 16. The camp experience promotes independence, decision-making, socialisation, skill-building, confidence, creativity, and self-discovery in a safe environment. They invite the campers’ families to spend quality time together for a fun-filled weekend. <b>At this place campers can ________________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "participate in a rescue drill"
+        },
+        {
+          "label": "B",
+          "text": "look after rare animals"
+        },
+        {
+          "label": "C",
+          "text": "take part in overnight campouts"
+        },
+        {
+          "label": "D",
+          "text": "design fun activities by themselves"
+        },
+        {
+          "label": "E",
+          "text": "get acquainted with professional actors"
+        },
+        {
+          "label": "F",
+          "text": "learn an oriental language"
+        },
+        {
+          "label": "G",
+          "text": "involve their relatives into activities"
+        },
+        {
+          "label": "H",
+          "text": "make a vehicle with their own hands"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          9.2,
+          1.2,
+          9.6,
+          11,
+          3,
+          4.5,
+          57.4,
+          4.1
+        ],
+        "pValue": 57.4
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "<b>Wizards &amp; Warriors Camp</b> Prepare your potions and powers at this myth-inspired camp, run by Guard Up! No video games or dice here – campers act out the epic tale, using their magical skill set, their smarts, and a variety of foam weapons. In addition to battling evil on their quest for treasure, kids will get a chance to meet famous figures from history and fiction, like Greek philosopher Hippocrates and Captain Ahab from Moby Dick, all portrayed by experienced performers. <b>At this place campers can ________________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "participate in a rescue drill"
+        },
+        {
+          "label": "B",
+          "text": "look after rare animals"
+        },
+        {
+          "label": "C",
+          "text": "take part in overnight campouts"
+        },
+        {
+          "label": "D",
+          "text": "design fun activities by themselves"
+        },
+        {
+          "label": "E",
+          "text": "get acquainted with professional actors"
+        },
+        {
+          "label": "F",
+          "text": "learn an oriental language"
+        },
+        {
+          "label": "G",
+          "text": "involve their relatives into activities"
+        },
+        {
+          "label": "H",
+          "text": "make a vehicle with their own hands"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          9.4,
+          1.9,
+          6.4,
+          4,
+          67,
+          4.3,
+          4.2,
+          2.8
+        ],
+        "pValue": 67
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "<b>Cultural Immersion Camp</b> Who wouldn’t want to do this? The <i>Cultural Immersion Camp</i> offers its China: Ancient Empires to Modern Wonders. Kids get to visit the Forbidden City, Tiananmen Square, Tiger/Bear Mountain Village, and The Great Wall of China. Daily activities can include biking on a city fortress wall, learning kung fu, bamboo rafting, mud baths, rock climbing, rice farming, and a Chinese acrobatic show, but most importantly, a three-week special trip allows kids to interact and care for pandas. <b>At this place campers can ________________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "participate in a rescue drill"
+        },
+        {
+          "label": "B",
+          "text": "look after rare animals"
+        },
+        {
+          "label": "C",
+          "text": "take part in overnight campouts"
+        },
+        {
+          "label": "D",
+          "text": "design fun activities by themselves"
+        },
+        {
+          "label": "E",
+          "text": "get acquainted with professional actors"
+        },
+        {
+          "label": "F",
+          "text": "learn an oriental language"
+        },
+        {
+          "label": "G",
+          "text": "involve their relatives into activities"
+        },
+        {
+          "label": "H",
+          "text": "make a vehicle with their own hands"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          4.4,
+          77.7,
+          2.4,
+          1.9,
+          2.3,
+          5.4,
+          3.5,
+          2.4
+        ],
+        "pValue": 77.7
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "<b>KoKo NYC</b> It might be titled “Soap Box Summer Workshop,” but the whole goal of the camp is to get kids to think outside of the box. What seemed like an ordinary piece of metal, or an item that could be thrown away might actually be the part that’s required to build a car to compete in the Derby. Kids will work together to build their masterpiece, and compete in the big race at the end of the summer. <b>At this place campers can ________________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "participate in a rescue drill"
+        },
+        {
+          "label": "B",
+          "text": "look after rare animals"
+        },
+        {
+          "label": "C",
+          "text": "take part in overnight campouts"
+        },
+        {
+          "label": "D",
+          "text": "design fun activities by themselves"
+        },
+        {
+          "label": "E",
+          "text": "get acquainted with professional actors"
+        },
+        {
+          "label": "F",
+          "text": "learn an oriental language"
+        },
+        {
+          "label": "G",
+          "text": "involve their relatives into activities"
+        },
+        {
+          "label": "H",
+          "text": "make a vehicle with their own hands"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          7.5,
+          1.6,
+          4.8,
+          3.5,
+          1.6,
+          2.3,
+          3,
+          75.7
+        ],
+        "pValue": 75.7
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "because his 13-year-old son challenged him to"
+        },
+        {
+          "label": "B",
+          "text": "so that pedestrians would still be able to use the bridge"
+        },
+        {
+          "label": "C",
+          "text": "that it still functions as a vital crossing of the Thames"
+        },
+        {
+          "label": "D",
+          "text": "when the driver noticed something odd happening ahead"
+        },
+        {
+          "label": "E",
+          "text": "who shaped some of the most iconic buildings in Victorian London"
+        },
+        {
+          "label": "F",
+          "text": "but the glass walkways allow for some interesting views of London"
+        },
+        {
+          "label": "G",
+          "text": "but now you can visit them as part of an excursion"
+        },
+        {
+          "label": "H",
+          "text": "so he was given the next day off for his bravery and quick thinking"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          5.4,
+          8.3,
+          7.3,
+          2.3,
+          68.2,
+          3.2,
+          2,
+          3.3
+        ],
+        "pValue": 68.2
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "because his 13-year-old son challenged him to"
+        },
+        {
+          "label": "B",
+          "text": "so that pedestrians would still be able to use the bridge"
+        },
+        {
+          "label": "C",
+          "text": "that it still functions as a vital crossing of the Thames"
+        },
+        {
+          "label": "D",
+          "text": "when the driver noticed something odd happening ahead"
+        },
+        {
+          "label": "E",
+          "text": "who shaped some of the most iconic buildings in Victorian London"
+        },
+        {
+          "label": "F",
+          "text": "but the glass walkways allow for some interesting views of London"
+        },
+        {
+          "label": "G",
+          "text": "but now you can visit them as part of an excursion"
+        },
+        {
+          "label": "H",
+          "text": "so he was given the next day off for his bravery and quick thinking"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          4.4,
+          47.8,
+          13.8,
+          6,
+          4.2,
+          13.9,
+          5.3,
+          4.6
+        ],
+        "pValue": 47.8
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "because his 13-year-old son challenged him to"
+        },
+        {
+          "label": "B",
+          "text": "so that pedestrians would still be able to use the bridge"
+        },
+        {
+          "label": "C",
+          "text": "that it still functions as a vital crossing of the Thames"
+        },
+        {
+          "label": "D",
+          "text": "when the driver noticed something odd happening ahead"
+        },
+        {
+          "label": "E",
+          "text": "who shaped some of the most iconic buildings in Victorian London"
+        },
+        {
+          "label": "F",
+          "text": "but the glass walkways allow for some interesting views of London"
+        },
+        {
+          "label": "G",
+          "text": "but now you can visit them as part of an excursion"
+        },
+        {
+          "label": "H",
+          "text": "so he was given the next day off for his bravery and quick thinking"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          5.5,
+          6.9,
+          6.6,
+          8.7,
+          2.8,
+          14.5,
+          50.9,
+          4.1
+        ],
+        "pValue": 50.9
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "because his 13-year-old son challenged him to"
+        },
+        {
+          "label": "B",
+          "text": "so that pedestrians would still be able to use the bridge"
+        },
+        {
+          "label": "C",
+          "text": "that it still functions as a vital crossing of the Thames"
+        },
+        {
+          "label": "D",
+          "text": "when the driver noticed something odd happening ahead"
+        },
+        {
+          "label": "E",
+          "text": "who shaped some of the most iconic buildings in Victorian London"
+        },
+        {
+          "label": "F",
+          "text": "but the glass walkways allow for some interesting views of London"
+        },
+        {
+          "label": "G",
+          "text": "but now you can visit them as part of an excursion"
+        },
+        {
+          "label": "H",
+          "text": "so he was given the next day off for his bravery and quick thinking"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          3.4,
+          8.1,
+          11.3,
+          56.8,
+          4,
+          6.6,
+          5.7,
+          4.1
+        ],
+        "pValue": 56.8
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "because his 13-year-old son challenged him to"
+        },
+        {
+          "label": "B",
+          "text": "so that pedestrians would still be able to use the bridge"
+        },
+        {
+          "label": "C",
+          "text": "that it still functions as a vital crossing of the Thames"
+        },
+        {
+          "label": "D",
+          "text": "when the driver noticed something odd happening ahead"
+        },
+        {
+          "label": "E",
+          "text": "who shaped some of the most iconic buildings in Victorian London"
+        },
+        {
+          "label": "F",
+          "text": "but the glass walkways allow for some interesting views of London"
+        },
+        {
+          "label": "G",
+          "text": "but now you can visit them as part of an excursion"
+        },
+        {
+          "label": "H",
+          "text": "so he was given the next day off for his bravery and quick thinking"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          7.7,
+          7.8,
+          5.2,
+          6.2,
+          5.1,
+          6.3,
+          7.2,
+          54.5
+        ],
+        "pValue": 54.5
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "because his 13-year-old son challenged him to"
+        },
+        {
+          "label": "B",
+          "text": "so that pedestrians would still be able to use the bridge"
+        },
+        {
+          "label": "C",
+          "text": "that it still functions as a vital crossing of the Thames"
+        },
+        {
+          "label": "D",
+          "text": "when the driver noticed something odd happening ahead"
+        },
+        {
+          "label": "E",
+          "text": "who shaped some of the most iconic buildings in Victorian London"
+        },
+        {
+          "label": "F",
+          "text": "but the glass walkways allow for some interesting views of London"
+        },
+        {
+          "label": "G",
+          "text": "but now you can visit them as part of an excursion"
+        },
+        {
+          "label": "H",
+          "text": "so he was given the next day off for his bravery and quick thinking"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          46.5,
+          5.9,
+          11.2,
+          5.8,
+          5.8,
+          7.4,
+          5.7,
+          11.7
+        ],
+        "pValue": 46.5
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "early"
+        },
+        {
+          "label": "B",
+          "text": "former"
+        },
+        {
+          "label": "C",
+          "text": "past"
+        },
+        {
+          "label": "D",
+          "text": "preceded"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          19.4,
+          7.1,
+          67.3,
+          6.2
+        ],
+        "pValue": 67.3
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "wakeup"
+        },
+        {
+          "label": "B",
+          "text": "emergency"
+        },
+        {
+          "label": "C",
+          "text": "warning"
+        },
+        {
+          "label": "D",
+          "text": "urgent"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          62.6,
+          18.6,
+          10.9,
+          7.9
+        ],
+        "pValue": 62.6
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "workshops"
+        },
+        {
+          "label": "B",
+          "text": "workloads"
+        },
+        {
+          "label": "C",
+          "text": "workdays"
+        },
+        {
+          "label": "D",
+          "text": "workouts"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          6.2,
+          4.2,
+          18,
+          71.6
+        ],
+        "pValue": 71.6
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "clear"
+        },
+        {
+          "label": "B",
+          "text": "blow"
+        },
+        {
+          "label": "C",
+          "text": "clean"
+        },
+        {
+          "label": "D",
+          "text": "air"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          50,
+          8.6,
+          38.5,
+          2.9
+        ],
+        "pValue": 50
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "composes"
+        },
+        {
+          "label": "B",
+          "text": "includes"
+        },
+        {
+          "label": "C",
+          "text": "consists"
+        },
+        {
+          "label": "D",
+          "text": "meets"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          9.9,
+          73.4,
+          10.7,
+          6
+        ],
+        "pValue": 73.4
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "to make"
+        },
+        {
+          "label": "B",
+          "text": "make"
+        },
+        {
+          "label": "C",
+          "text": "were making"
+        },
+        {
+          "label": "D",
+          "text": "made"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          48.5,
+          7,
+          18.7,
+          25.8
+        ],
+        "pValue": 48.5
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "therefore"
+        },
+        {
+          "label": "B",
+          "text": "whereas"
+        },
+        {
+          "label": "C",
+          "text": "whether"
+        },
+        {
+          "label": "D",
+          "text": "since"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          13.8,
+          12.7,
+          21.3,
+          52.3
+        ],
+        "pValue": 52.3
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "recycle"
+        },
+        {
+          "label": "B",
+          "text": "be recycled"
+        },
+        {
+          "label": "C",
+          "text": "have recycled"
+        },
+        {
+          "label": "D",
+          "text": "be recycling"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          11.1,
+          66.9,
+          7.8,
+          14.2
+        ],
+        "pValue": 66.9
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "easily"
+        },
+        {
+          "label": "B",
+          "text": "easier"
+        },
+        {
+          "label": "C",
+          "text": "the easier"
+        },
+        {
+          "label": "D",
+          "text": "easiest"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          20.2,
+          65.4,
+          6.8,
+          7.6
+        ],
+        "pValue": 65.4
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "dates"
+        },
+        {
+          "label": "B",
+          "text": "date"
+        },
+        {
+          "label": "C",
+          "text": "dating"
+        },
+        {
+          "label": "D",
+          "text": "have dated"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          37.6,
+          21,
+          15.1,
+          26.3
+        ],
+        "pValue": 37.6
+      }
+    }
+  ]
+}

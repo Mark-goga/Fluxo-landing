@@ -11,6 +11,7 @@ import { z } from "zod";
 import { toolGenerateControllerGenerateResponse } from "@site/api/tools/fluxo-tools.zod";
 import { appPathOf, requestWebAppEntry } from "@kit/lib/web-app-auth";
 import { mountCards } from "./card-player";
+import { saveEntry } from "@site/lib/claim-link";
 import { checkInput, claimPath, claimUrl, requestFor } from "./generator-state";
 import { resultCards, resultQuestions, type GeneratorResult } from "./generator-result";
 import { mountQuiz, type QuizLabels } from "./quiz-player";
@@ -290,8 +291,7 @@ export const mountGenerator = (root: HTMLElement) => {
   parts.saveLink.addEventListener("click", (event) => {
     track("tool_save_click", { page, kind: tab });
     if (!draft) return;
-    const entry = { mode: "signUp", next: claimPath(draft.draftId, page), from: "tool-save", intent: "save" } as const;
-    if (requestWebAppEntry(entry)) event.preventDefault();
+    if (requestWebAppEntry(saveEntry(claimPath(draft.draftId, page), "tool-save"))) event.preventDefault();
   });
   parts.failureCta.addEventListener("click", (event) => {
     const entry = { mode: "signIn", next: appPathOf(parts.failureCta.href), from: "tool-limit" } as const;

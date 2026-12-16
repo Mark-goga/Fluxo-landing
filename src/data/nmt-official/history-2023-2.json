@@ -5,9 +5,11 @@
   "variant": "2",
   "title": "НМТ-2023, варіант 2",
   "source": {
-    "report": "https://testportal.gov.ua/wp-content/uploads/2023/08/ZVIT-NMT_2023-Tom_2.pdf",
-    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2023/2023_hist-2.pdf"
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2023/2023_hist-2.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2023/08/ZVIT-NMT_2023-Tom_2.pdf"
   },
+  "passages": [],
   "tasks": [
     {
       "number": 1,
@@ -1143,7 +1145,7 @@
         },
         {
           "label": "7",
-          "text": "насичення колгоспів різноманітною сільськогосподарською технікою Правильні відповіді до завдань сертифікаційної роботи"
+          "text": "насичення колгоспів різноманітною сільськогосподарською технікою"
         }
       ],
       "rows": [],

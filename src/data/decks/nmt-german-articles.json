@@ -1,0 +1,272 @@
+{
+  "slug": "nmt-german-articles",
+  "version": 1,
+  "subject": "german",
+  "kind": "pair",
+  "title": "Артиклі німецьких іменників: der, die, das",
+  "source": {
+    "label": "Wiktionary (de): рід іменника (Genus); переклад — через English Wiktionary",
+    "url": "https://de.wiktionary.org/wiki/Verzeichnis%3ADeutsch%2FSubstantive"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "home-people",
+      "title": "Люди, дім і школа",
+      "range": "20 іменників",
+      "items": [
+        {
+          "key": "de-maedchen",
+          "front": "Mädchen",
+          "back": "das",
+          "extra": "das Mädchen — дівчина"
+        },
+        {
+          "key": "de-kind",
+          "front": "Kind",
+          "back": "das",
+          "extra": "das Kind — дитина"
+        },
+        {
+          "key": "de-mann",
+          "front": "Mann",
+          "back": "der",
+          "extra": "der Mann — чоловік"
+        },
+        {
+          "key": "de-frau",
+          "front": "Frau",
+          "back": "die",
+          "extra": "die Frau — жінка"
+        },
+        {
+          "key": "de-freund",
+          "front": "Freund",
+          "back": "der",
+          "extra": "der Freund — друг"
+        },
+        {
+          "key": "de-lehrer",
+          "front": "Lehrer",
+          "back": "der",
+          "extra": "der Lehrer — вчитель"
+        },
+        {
+          "key": "de-schule",
+          "front": "Schule",
+          "back": "die",
+          "extra": "die Schule — школа"
+        },
+        {
+          "key": "de-buch",
+          "front": "Buch",
+          "back": "das",
+          "extra": "das Buch — книга"
+        },
+        {
+          "key": "de-zeitung",
+          "front": "Zeitung",
+          "back": "die",
+          "extra": "die Zeitung — газета"
+        },
+        {
+          "key": "de-haus",
+          "front": "Haus",
+          "back": "das",
+          "extra": "das Haus — будинок"
+        },
+        {
+          "key": "de-wohnung",
+          "front": "Wohnung",
+          "back": "die",
+          "extra": "die Wohnung — помешкання"
+        },
+        {
+          "key": "de-zimmer",
+          "front": "Zimmer",
+          "back": "das",
+          "extra": "das Zimmer — кімната"
+        },
+        {
+          "key": "de-tuer",
+          "front": "Tür",
+          "back": "die",
+          "extra": "die Tür — двері"
+        },
+        {
+          "key": "de-fenster",
+          "front": "Fenster",
+          "back": "das",
+          "extra": "das Fenster — вікно"
+        },
+        {
+          "key": "de-tisch",
+          "front": "Tisch",
+          "back": "der",
+          "extra": "der Tisch — стіл"
+        },
+        {
+          "key": "de-stuhl",
+          "front": "Stuhl",
+          "back": "der",
+          "extra": "der Stuhl — стілець"
+        },
+        {
+          "key": "de-bett",
+          "front": "Bett",
+          "back": "das",
+          "extra": "das Bett — ліжко"
+        },
+        {
+          "key": "de-uhr",
+          "front": "Uhr",
+          "back": "die",
+          "extra": "die Uhr — годинник"
+        },
+        {
+          "key": "de-auto",
+          "front": "Auto",
+          "back": "das",
+          "extra": "das Auto — автомобіль"
+        },
+        {
+          "key": "de-stadt",
+          "front": "Stadt",
+          "back": "die",
+          "extra": "die Stadt — місто"
+        }
+      ]
+    },
+    {
+      "key": "nature-food",
+      "title": "Природа, тварини і їжа",
+      "range": "20 іменників",
+      "items": [
+        {
+          "key": "de-sonne",
+          "front": "Sonne",
+          "back": "die",
+          "extra": "die Sonne — сонце"
+        },
+        {
+          "key": "de-mond",
+          "front": "Mond",
+          "back": "der",
+          "extra": "der Mond — місяць"
+        },
+        {
+          "key": "de-baum",
+          "front": "Baum",
+          "back": "der",
+          "extra": "der Baum — дерево"
+        },
+        {
+          "key": "de-blume",
+          "front": "Blume",
+          "back": "die",
+          "extra": "die Blume — квітка"
+        },
+        {
+          "key": "de-wasser",
+          "front": "Wasser",
+          "back": "das",
+          "extra": "das Wasser — вода"
+        },
+        {
+          "key": "de-meer",
+          "front": "Meer",
+          "back": "das",
+          "extra": "das Meer — море"
+        },
+        {
+          "key": "de-hund",
+          "front": "Hund",
+          "back": "der",
+          "extra": "der Hund — собака"
+        },
+        {
+          "key": "de-katze",
+          "front": "Katze",
+          "back": "die",
+          "extra": "die Katze — кіт"
+        },
+        {
+          "key": "de-pferd",
+          "front": "Pferd",
+          "back": "das",
+          "extra": "das Pferd — кінь"
+        },
+        {
+          "key": "de-vogel",
+          "front": "Vogel",
+          "back": "der",
+          "extra": "der Vogel — птах"
+        },
+        {
+          "key": "de-apfel",
+          "front": "Apfel",
+          "back": "der",
+          "extra": "der Apfel — яблуко"
+        },
+        {
+          "key": "de-brot",
+          "front": "Brot",
+          "back": "das",
+          "extra": "das Brot — хліб"
+        },
+        {
+          "key": "de-kaese",
+          "front": "Käse",
+          "back": "der",
+          "extra": "der Käse — сир"
+        },
+        {
+          "key": "de-milch",
+          "front": "Milch",
+          "back": "die",
+          "extra": "die Milch — молоко"
+        },
+        {
+          "key": "de-fleisch",
+          "front": "Fleisch",
+          "back": "das",
+          "extra": "das Fleisch — м'ясо"
+        },
+        {
+          "key": "de-ei",
+          "front": "Ei",
+          "back": "das",
+          "extra": "das Ei — яйце"
+        },
+        {
+          "key": "de-gabel",
+          "front": "Gabel",
+          "back": "die",
+          "extra": "die Gabel — виделка"
+        },
+        {
+          "key": "de-loeffel",
+          "front": "Löffel",
+          "back": "der",
+          "extra": "der Löffel — ложка"
+        },
+        {
+          "key": "de-kopf",
+          "front": "Kopf",
+          "back": "der",
+          "extra": "der Kopf — голова"
+        },
+        {
+          "key": "de-hand",
+          "front": "Hand",
+          "back": "die",
+          "extra": "die Hand — рука"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "54d0bd60-eb08-5d5f-8b75-b4452656de96",
+    "version": 1
+  }
+}

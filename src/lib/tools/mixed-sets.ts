@@ -3,26 +3,27 @@
 // built from the decks (nmt-tasks.ts) when a period has few of them.
 import type { Deck } from "@site/data/decks/deck-schema";
 import type { OfficialTask, OfficialTest } from "@site/data/nmt-official/schema";
+import { plainText } from "@site/data/nmt-official/rich-text";
 import type { DeckPracticeCopy } from "./deck-practice";
 import { FULL_SET, TOPIC_SET, nmtHistorySet, type NmtSetShape, type NmtTaskCopy } from "./nmt-tasks";
 import { officialQuestion, type OfficialCopy } from "./official-tasks";
 import type { PlayableQuestion } from "./quiz-player";
 import { shuffled, type Random } from "./random";
 
-export type PooledTask = { task: OfficialTask; test: Pick<OfficialTest, "slug" | "title"> };
+export type PooledTask = { task: OfficialTask; test: Pick<OfficialTest, "slug" | "title" | "passages" | "tasks"> };
 
 const OFFICIAL_PER_TOPIC = 6;
 const KINDS = ["single", "match", "order", "three"] as const;
 
 // Demo variants repeat tasks from year to year; a task appears in the pool once, under the newest
 // test that has it.
-const sameTask = (task: OfficialTask) => `${task.prompt} ${task.options.map((option) => option.text).join(" ")}`.toLowerCase().replace(/[^а-яіїєґa-z0-9]+/gu, "");
+const sameTask = (task: OfficialTask) => plainText(`${task.prompt} ${task.options.map((option) => option.text).join(" ")}`).toLowerCase().replace(/[^а-яіїєґa-z0-9]+/gu, "");
 
 export const officialPool = (tests: OfficialTest[]): PooledTask[] => {
   const seen = new Set<string>();
   return [...tests]
     .sort((a, b) => b.year - a.year)
-    .flatMap((test) => test.tasks.map((task) => ({ task, test: { slug: test.slug, title: test.title } })))
+    .flatMap((test) => test.tasks.map((task) => ({ task, test })))
     .filter((entry) => {
       const key = sameTask(entry.task);
       if (seen.has(key)) return false;

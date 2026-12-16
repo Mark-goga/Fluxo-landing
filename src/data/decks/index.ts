@@ -3,6 +3,32 @@ import historyDates from "./nmt-history-dates.json";
 import historyPersons from "./nmt-history-persons.json";
 import mathFormulas from "./nmt-math-formulas.json";
 import ukrainianStress from "./nmt-ukrainian-stress.json";
+import englishVerbs from "./nmt-english-verbs.json";
+import germanVerbs from "./nmt-german-verbs.json";
+import frenchVerbs from "./nmt-french-participles.json";
+import spanishVerbs from "./nmt-spanish-participles.json";
+import physicsUnits from "./nmt-physics-units.json";
+import chemistryNames from "./nmt-chemistry-names.json";
+import literatureWorks from "./nmt-literature-works.json";
+import geographyNomenclature from "./nmt-geography-nomenclature.json";
+import chemistryElements from "./nmt-chemistry-elements.json";
+import biologyCell from "./nmt-biology-cell.json";
+import biologyVitamins from "./nmt-biology-vitamins-hormones.json";
+import biologyScientists from "./nmt-biology-scientists.json";
+import biologyAnimals from "./nmt-biology-animal-classes.json";
+import geographyCapitals from "./nmt-geography-capitals.json";
+import geographyOblasts from "./nmt-geography-oblasts.json";
+import physicsConstants from "./nmt-physics-constants.json";
+import physicsInstruments from "./nmt-physics-instruments.json";
+import physicsScientists from "./nmt-physics-scientists.json";
+import mathTrigonometry from "./nmt-math-trigonometry.json";
+import englishForms from "./nmt-english-forms.json";
+import germanArticles from "./nmt-german-articles.json";
+import frenchGender from "./nmt-french-gender.json";
+import spanishGender from "./nmt-spanish-gender.json";
+import ukrainianGender from "./nmt-ukrainian-gender.json";
+import literatureCharacters from "./nmt-literature-characters.json";
+import historyMonuments from "./nmt-history-monuments.json";
 
 // Every deck is checked against the schema when the site builds, so a broken data file
 // fails the build instead of a page.
@@ -11,6 +37,32 @@ export const decks = {
   persons: deckSchema.parse(historyPersons),
   stress: deckSchema.parse(ukrainianStress),
   formulas: deckSchema.parse(mathFormulas),
+  englishVerbs: deckSchema.parse(englishVerbs),
+  germanVerbs: deckSchema.parse(germanVerbs),
+  frenchVerbs: deckSchema.parse(frenchVerbs),
+  spanishVerbs: deckSchema.parse(spanishVerbs),
+  physicsUnits: deckSchema.parse(physicsUnits),
+  chemistryNames: deckSchema.parse(chemistryNames),
+  literatureWorks: deckSchema.parse(literatureWorks),
+  geographyNomenclature: deckSchema.parse(geographyNomenclature),
+  chemistryElements: deckSchema.parse(chemistryElements),
+  biologyCell: deckSchema.parse(biologyCell),
+  biologyVitamins: deckSchema.parse(biologyVitamins),
+  biologyScientists: deckSchema.parse(biologyScientists),
+  biologyAnimals: deckSchema.parse(biologyAnimals),
+  geographyCapitals: deckSchema.parse(geographyCapitals),
+  geographyOblasts: deckSchema.parse(geographyOblasts),
+  physicsConstants: deckSchema.parse(physicsConstants),
+  physicsInstruments: deckSchema.parse(physicsInstruments),
+  physicsScientists: deckSchema.parse(physicsScientists),
+  mathTrigonometry: deckSchema.parse(mathTrigonometry),
+  englishForms: deckSchema.parse(englishForms),
+  germanArticles: deckSchema.parse(germanArticles),
+  frenchGender: deckSchema.parse(frenchGender),
+  spanishGender: deckSchema.parse(spanishGender),
+  ukrainianGender: deckSchema.parse(ukrainianGender),
+  literatureCharacters: deckSchema.parse(literatureCharacters),
+  historyMonuments: deckSchema.parse(historyMonuments),
 } as const;
 
 export type DeckId = keyof typeof decks;

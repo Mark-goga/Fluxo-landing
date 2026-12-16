@@ -8,6 +8,8 @@ export const deckCopyUk: DeckPracticeCopy = {
     person: "Хто це?",
     stress: "Де наголос?",
     formula: "Як записати?",
+    verb: "Які форми?",
+    pair: "Яка відповідь?",
   },
   dateWhat: "Яка подія відповідає даті {x}?",
   dateWhen: "Коли це було: {x}?",

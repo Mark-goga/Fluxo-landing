@@ -15,7 +15,7 @@ import { seededRandom } from "./random";
 
 const pool = officialPool([history2024a, history2025a, history2025b].map((raw) => officialTestSchema.parse(raw)));
 const decks = { dates: deckSchema.parse(historyDates), persons: deckSchema.parse(historyPersons) };
-const copy: OfficialCopy = { rightAnswer: "Правильна відповідь:", share: "{value}", commonMistake: "{letter} {value}", fullScore: "{value}", noStats: "" };
+const copy: OfficialCopy = { rightAnswer: "Правильна відповідь:", share: "{value}", commonMistake: "{letter} {value}", fullScore: "{value}", noStats: "", context: "Текст до завдань {range}" };
 
 describe("sets of real NMT tasks", () => {
   it("builds a 30-task mock test in the NMT order from several years, never twice the same task", () => {

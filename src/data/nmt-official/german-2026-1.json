@@ -1,0 +1,1730 @@
+{
+  "slug": "german-2026-1",
+  "subject": "german",
+  "year": 2026,
+  "variant": "1",
+  "title": "НМТ-2026, варіант 1",
+  "source": {
+    "page": "https://testportal.gov.ua/zvity-dani-2026/",
+    "file": "https://testportal.gov.ua/wp-content/uploads/2026/09/NMT_2026_Zvit-Tom_II-.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2026/09/NMT_2026_Zvit-Tom_II-.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>“ Wien ist eine tolle Stadt”</b>\nDer Indonesier Pace Seprice Sakan erzählt über sein neues Leben in Österreich: “Kennen Sie Komodowarane? Die Reptilien leben im Osten von Indonesien auf verschiedenen Inseln. Genau diese Region ist meine Heimat. Aber ich bin schon lange nicht mehr dort gewesen. Ich habe mich Ende 2015 bei der indonesischen Botschaft in Wien beworben. Im April 2016 durfte ich dort meinen neuen Job anfangen.\nDavor war ich noch nie in Österreich. Aber die Sprache war nicht neu: Ich habe nämlich Deutsch studiert. Außerdem war ich vor rund zehn Jahren zwei Semester an der Pädagogischen Hochschule in Heidelberg. Das war ein fantastisches Jahr! Heidelberg ist wirklich eine schöne Stadt, und es leben dort sehr viele Studenten. Trotzdem ist Deutsch für mich eine schwierige Sprache. Aber es wird immer besser! Ich arbeite neben meinem Job an der Botschaft nun auch als Dolmetscher und Übersetzer. In ganz Österreich leben nur rund 1000 Indonesier. Man kann fast sagen: In der Botschaft kennen wir jeden persönlich. Vielleicht gibt es auch deshalb in Wien kein indonesisches Restaurant. Das finde ich sehr schade. Das Essen aus meiner Heimat vermisse ich nämlich sehr.\nWien selbst finde ich aber sehr schön. Hier lebe ich wirklich sehr gut. Ich glaube, dass man Wien schon zehn Mal zur Stadt mit der höchsten Lebensqualität der Welt gewählt hat. Ich finde auch, dass die Leute hier sehr viel lockerer leben als in Deutschland. Die Österreicher genießen ihre Freizeit wirklich.\nMein Wiener Lieblingswort passt auch gut zu diesem lockeren Leben: Oida*. Man kann es in wirklich allen Situationen benutzen. Aber Vorsicht: Es kommt natürlich aus der Umgangssprache. Zu einem Polizisten auf der Straße kann man das nicht sagen. Und auch wenn die Österreicher sehr locker sind: Hier im Land ist alles geregelt. Das gefällt mir sehr gut. In Indonesien interessieren sich viele Leute nämlich nicht so sehr für Normen.\nIn meiner Freizeit singe ich. In Indonesien war ich in einer Schülerband. Wenn es in der Botschaft ein Event gibt, bin ich deshalb der Sänger. Ich hoffe, dass wir dort bald wieder viele schöne Veranstaltungen machen können.”\n<b>*<i>Oida</i> = Alter; (</b>verschiedene Bedeutungen, z.B. zur Ansprache oder um verschiedene Emotionen zu zeigen).",
+      "media": []
+    },
+    {
+      "text": "",
+      "media": [
+        {
+          "src": "/nmt/german/2026-1/p02.webp",
+          "width": 900,
+          "height": 1647,
+          "small": {
+            "src": "/nmt/german/2026-1/p02-480.webp",
+            "width": 480
+          },
+          "alt": "Зображення до завдань 11–16, НМТ-2026, варіант 1, з німецької мови"
+        }
+      ]
+    },
+    {
+      "text": "<b>Arktische Aktion</b>\nFür ein bisschen Alaska-Atmosphäre muss man nicht in die Arktis reisen. Es gibt sie auch in Deutschland. Zum Beispiel in der Pullman City Harz in Sachsen-Anhalt. Die gigantische Westernstadt ist <b>(17)</b> __________ in der Bergregion Harz.\nDas Schlittenhunderennen dort erinnert die Besucherinnen und Besucher <b>(18)</b> _________ in Alaska.\nEs ist aber nicht nur ein NostalgieEvent, sondern ein Sport. Mehrere Hunde <b>(19)</b> __________. Ihn lenkt der Musher. Diese Person gibt den Hunden Kommandos. <b>(20)</b> __________ sind der Siberian Husky, der Alaskan Malamute und der Samojede.\nDiese Tiere sind besonders athletisch und <b>(21)</b> __________ mehrere Kilometer. Event findet vom 5. bis zum 7. Januar statt. <b>(22)</b> __________.",
+      "media": []
+    },
+    {
+      "text": "<b>Avocado-Boom</b>\nAuf Toast, als Salat oder als Basis für Guacamole: Avocados sind <b>(23)</b> __________ und gesund. Zumindest finden das immer mehr Menschen in Deutschland, denn der Import der Früchte ist seit 2013 um mehr als 400 Prozent gestiegen. Auch global <b>(24)</b> __________ es einen Avocado-Boom. <b>(25)</b> __________ist das aber ein Problem, weil man Avocados viele Tausend Kilometer aus Ländern mit wärmerem Klima transportiert. <b>(26)</b> __________ braucht das Kultivieren der Früchte extrem viel Wasser – und das <b>(27)</b> __________ dann in den Anbauländern.",
+      "media": []
+    },
+    {
+      "text": "<b>Historische Dokumente</b>\n<b>(28)</b> __________ kann man historische Dokumente scannen und zu einem Text machen, <b>(29)</b> __________ der Computer dann lesen kann. “OCR4all” macht seinen Job sehr gut: <b>(30)</b> __________ als ein Prozent der Buchstaben sind am Ende falsch. <b>(31)</b> __________ das Programm zu benutzen, muss man kein Informatik-Experte sein. Mit der Software <b>(32)</b> __________ schon das Wörterbuch der deutschen Sprache (1859–1865) von Daniel Sanders digitalisiert. In diesem Buch hat fast jeder Satz eine andere Typologie.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "Picknicks in Parks, Nachmittage am See, Aperol Spritz im Garten. Es ist wahr: Jetzt ist Sommeranfang! Gleichzeitig ist aber auch wahr: Der Sommeranfang war dieses Jahr schon. Wie ist das möglich? Die Antwort: Es gibt zwei unterschiedliche Perspektiven. Der meteorologische Sommeranfang ist jedes Jahr am 1. Juni. Für Meteorologinnen und Meteorologen ist dieses immer gleiche Datum wichtig. So können sie ihre Statistiken besser vergleichen. Die Jahreszeiten beginnen deshalb immer pünktlich zu einem Monatsanfang. Der kalendarische Monatsanfang konzentriert sich auf einen anderen Aspekt: die Sonne. Dieser Sommeranfang ist der Tag der Sommersonnenwende: Dann ist die Sonne an ihrem nördlichsten Punkt. Dieses Datum variiert. In diesem Jahr ist es der 21. Juni.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Patrouille auf Reifen"
+        },
+        {
+          "label": "B",
+          "text": "Orchideen in der Universität"
+        },
+        {
+          "label": "C",
+          "text": "Secondhand ist im Trend"
+        },
+        {
+          "label": "D",
+          "text": "Donald Duck jetzt auch in Leichter Sprache"
+        },
+        {
+          "label": "E",
+          "text": "Welche Kleidung bevorzugen die Deutschen?"
+        },
+        {
+          "label": "F",
+          "text": "Wie hilft Donald Duck bei Problemen mit dem Lesen?"
+        },
+        {
+          "label": "G",
+          "text": "Was heißt Orchideenfach?"
+        },
+        {
+          "label": "H",
+          "text": "Warum der Sommer zweimal beginnt"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          0.6,
+          0.6,
+          0.4,
+          1,
+          1,
+          0.6,
+          0.2,
+          95.6
+        ],
+        "pValue": 95.6
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "Comics sind für alle da! Das ist das Motto von Medienhaus <b><i>Story House Egmont</i></b>. Für alle? In Deutschland haben circa zehn Millionen Menschen Probleme mit dem Lesen und Lernen. Für sie gibt es jetzt Donald Duck in Leichter Sprache. Die ist übrigens auch für Deutschlernende besser zu verstehen.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Patrouille auf Reifen"
+        },
+        {
+          "label": "B",
+          "text": "Orchideen in der Universität"
+        },
+        {
+          "label": "C",
+          "text": "Secondhand ist im Trend"
+        },
+        {
+          "label": "D",
+          "text": "Donald Duck jetzt auch in Leichter Sprache"
+        },
+        {
+          "label": "E",
+          "text": "Welche Kleidung bevorzugen die Deutschen?"
+        },
+        {
+          "label": "F",
+          "text": "Wie hilft Donald Duck bei Problemen mit dem Lesen?"
+        },
+        {
+          "label": "G",
+          "text": "Was heißt Orchideenfach?"
+        },
+        {
+          "label": "H",
+          "text": "Warum der Sommer zweimal beginnt"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          0.1,
+          0.6,
+          0,
+          74.7,
+          0.6,
+          23,
+          0.8,
+          0.2
+        ],
+        "pValue": 74.7
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "“Ich habe nur kurz Medikamente für meine kranke Tante geholt! ” Manchmal können sich Menschen mit kreativen Lügen vor Sanktionen retten, wenn sie falsch geparkt haben. Denn mit manchen Menschen kann man diskutieren. Mit Scan-Autos wird das schwerer. Genau die werden jetzt aber in Baden-Württemberg getestet. Mit einer Kamera auf dem Dach fahren sie durch die Straßen und kontrollieren die geparkten Autos. Der Prozess geht so: die Menschen müssen einen Parkschein kaufen und ihr Kennzeichen mitteilen. Dann können die Scan-Autos die Kennzeichen scannen und vergleichen: Hat jemand für dieses Kennzeichen schon gezahlt?",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Patrouille auf Reifen"
+        },
+        {
+          "label": "B",
+          "text": "Orchideen in der Universität"
+        },
+        {
+          "label": "C",
+          "text": "Secondhand ist im Trend"
+        },
+        {
+          "label": "D",
+          "text": "Donald Duck jetzt auch in Leichter Sprache"
+        },
+        {
+          "label": "E",
+          "text": "Welche Kleidung bevorzugen die Deutschen?"
+        },
+        {
+          "label": "F",
+          "text": "Wie hilft Donald Duck bei Problemen mit dem Lesen?"
+        },
+        {
+          "label": "G",
+          "text": "Was heißt Orchideenfach?"
+        },
+        {
+          "label": "H",
+          "text": "Warum der Sommer zweimal beginnt"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          94.5,
+          0.1,
+          1,
+          0.2,
+          2,
+          0.6,
+          1.2,
+          0.4
+        ],
+        "pValue": 94.5
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "Elegant, exotisch und farbintensiv – jetzt blühen wieder die Orchideen. Mit bis zu 30 000 Arten sind sie die größte Pflanzenfamilie der Welt. In Deutschland sind sie heute eine typische Zimmerpflanze. Früher aber waren sie selten und deshalb Luxus. Das ist auch die Analogie beim Wort <i>Orchideenfach</i>: Es ist ein ganz seltenes Fach an einer Universität, wie zum Beispiel Afrikanistik oder Tibetologie. Oft sitzen da ganz wenige Studierende in den Seminaren – ein Luxus-Studium.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Patrouille auf Reifen"
+        },
+        {
+          "label": "B",
+          "text": "Orchideen in der Universität"
+        },
+        {
+          "label": "C",
+          "text": "Secondhand ist im Trend"
+        },
+        {
+          "label": "D",
+          "text": "Donald Duck jetzt auch in Leichter Sprache"
+        },
+        {
+          "label": "E",
+          "text": "Welche Kleidung bevorzugen die Deutschen?"
+        },
+        {
+          "label": "F",
+          "text": "Wie hilft Donald Duck bei Problemen mit dem Lesen?"
+        },
+        {
+          "label": "G",
+          "text": "Was heißt Orchideenfach?"
+        },
+        {
+          "label": "H",
+          "text": "Warum der Sommer zweimal beginnt"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          0.4,
+          38,
+          0.8,
+          1,
+          0.4,
+          0.4,
+          58.6,
+          0.4
+        ],
+        "pValue": 58.6
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "Gebraucht? Günstig? Gekauft! Eine Marktanalyse des Handelsverbands Deutschland zeigt: Immer mehr Menschen entscheiden sich im Internet für Secondhandeinkäufe. Im letzten Jahr haben Verkäuferinnen und Verkäufer online mit gebrauchten Produkten circa 9,9 Milliarden Euro umgesetzt. Das sind 7,2 Prozent mehr als im Jahr 2023. Und es ist fast zweimal so viel wie vor sechs Jahren. Im Jahr 2019 waren es noch 5,7 Milliarden Euro.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Patrouille auf Reifen"
+        },
+        {
+          "label": "B",
+          "text": "Orchideen in der Universität"
+        },
+        {
+          "label": "C",
+          "text": "Secondhand ist im Trend"
+        },
+        {
+          "label": "D",
+          "text": "Donald Duck jetzt auch in Leichter Sprache"
+        },
+        {
+          "label": "E",
+          "text": "Welche Kleidung bevorzugen die Deutschen?"
+        },
+        {
+          "label": "F",
+          "text": "Wie hilft Donald Duck bei Problemen mit dem Lesen?"
+        },
+        {
+          "label": "G",
+          "text": "Was heißt Orchideenfach?"
+        },
+        {
+          "label": "H",
+          "text": "Warum der Sommer zweimal beginnt"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          0.8,
+          0.6,
+          87.3,
+          0.2,
+          9.1,
+          0.4,
+          0.2,
+          1.4
+        ],
+        "pValue": 87.3
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "Warum ist Pace Seprice Sakan nach Österreich gekommen?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Er wollte seltene Reptilien aus seiner Heimat im Wiener Zoo sehen."
+        },
+        {
+          "label": "B",
+          "text": "Er hat eine Stelle bei einer diplomatischen Vertretung in Wien bekommen."
+        },
+        {
+          "label": "C",
+          "text": "Er hat immer auf den indonesischen Inseln gelebt und wollte andere Länder sehen."
+        },
+        {
+          "label": "D",
+          "text": "Er wollte die Leute in Österreich auf die Natur seiner Heimatregion aufmerksam machen."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          8.5,
+          62,
+          22.4,
+          7.1
+        ],
+        "pValue": 62
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "Was trifft auf das Leben von Pace Seprice Sakan in Wien zu?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Das ist nicht das erste Mal, dass er sich in einem deutschsprachigen Land aufhält."
+        },
+        {
+          "label": "B",
+          "text": "Er hatte keine besonderen Schwierigkeiten beim Erlernen der deutschen Sprache."
+        },
+        {
+          "label": "C",
+          "text": "Er ist bei seiner Arbeit auf die Unterstützung eines Dolmetschers angewiesen."
+        },
+        {
+          "label": "D",
+          "text": "In Österreich musste er zuerst zwei Semester an der pädagogischen Hochschule studieren."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          47.3,
+          13.7,
+          13.5,
+          25.5
+        ],
+        "pValue": 47.3
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Was fehlt Pace Seprice Sakan in Wien?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Kontakt mit seinen Landsleuten"
+        },
+        {
+          "label": "B",
+          "text": "Gute Restaurants"
+        },
+        {
+          "label": "C",
+          "text": "Kommunikation mit den Österreichern"
+        },
+        {
+          "label": "D",
+          "text": "Indonesische Küche"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          12.5,
+          5.7,
+          12.7,
+          69.1
+        ],
+        "pValue": 69.1
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "Was gefällt Pace Seprice Sakan in Wien?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Er kann sein Leben in der österreichischen Hauptstadt in vollen Zügen genießen."
+        },
+        {
+          "label": "B",
+          "text": "Die Polizisten auf der Straße sind hier freundlich und hilfsbereit."
+        },
+        {
+          "label": "C",
+          "text": "Die Leute sind hier locker und achten nicht so sehr auf die Regeln."
+        },
+        {
+          "label": "D",
+          "text": "Es gibt hier viele Möglichkeiten, die Freizeit interessant zu gestalten."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          35.2,
+          8.1,
+          32.5,
+          24.2
+        ],
+        "pValue": 35.2
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "Wie ist die Beziehung von Pace Seprice Sakan zur Musik?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Er spielt in einer Schülerband mit indonesischen Kindern zusammen."
+        },
+        {
+          "label": "B",
+          "text": "Er hofft, dass er bald zum ersten Mal auf der Bühne auftreten kann."
+        },
+        {
+          "label": "C",
+          "text": "Er beteiligt sich regelmäßig an den Musikveranstaltungen in seiner Arbeit."
+        },
+        {
+          "label": "D",
+          "text": "Er organisiert gerne Musikevents für alle Musikfans in seinem Wohnviertel."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          22.6,
+          21,
+          45.9,
+          10.5
+        ],
+        "pValue": 45.9
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "Herr Oschmann ist auf der Suche nach einem modernen Schreibtisch für sein Arbeitszimmer.",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Verkäufer (m/w/d) Weihnachtsmarkt – Gendarmenmarkt"
+        },
+        {
+          "label": "B",
+          "text": "Guppys Verkauf oder Tausch"
+        },
+        {
+          "label": "C",
+          "text": "Verschiedene Aquariumpflanzen"
+        },
+        {
+          "label": "D",
+          "text": "SUCHE – Schreibtisch, Computertisch – Elektrisch verstellbar"
+        },
+        {
+          "label": "E",
+          "text": "Gerahmtes Aquarellbild “Blumen in einer Vase”"
+        },
+        {
+          "label": "F",
+          "text": "Tiger und Bär Weihnachtsbuch – Janosch Serie"
+        },
+        {
+          "label": "G",
+          "text": "Computertisch mit Rollen und Monitoraufsatz"
+        },
+        {
+          "label": "H",
+          "text": "Willkommen auf dem Weihnachtsmarkt Arnstadt!"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          3.2,
+          1.6,
+          0.1,
+          27.3,
+          1,
+          0.4,
+          66.3,
+          0.1
+        ],
+        "pValue": 66.3
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "Christina ist an dem Kauf der Kunstwerke der modernen Malerei interessiert.",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Verkäufer (m/w/d) Weihnachtsmarkt – Gendarmenmarkt"
+        },
+        {
+          "label": "B",
+          "text": "Guppys Verkauf oder Tausch"
+        },
+        {
+          "label": "C",
+          "text": "Verschiedene Aquariumpflanzen"
+        },
+        {
+          "label": "D",
+          "text": "SUCHE – Schreibtisch, Computertisch – Elektrisch verstellbar"
+        },
+        {
+          "label": "E",
+          "text": "Gerahmtes Aquarellbild “Blumen in einer Vase”"
+        },
+        {
+          "label": "F",
+          "text": "Tiger und Bär Weihnachtsbuch – Janosch Serie"
+        },
+        {
+          "label": "G",
+          "text": "Computertisch mit Rollen und Monitoraufsatz"
+        },
+        {
+          "label": "H",
+          "text": "Willkommen auf dem Weihnachtsmarkt Arnstadt!"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          2,
+          5.1,
+          3,
+          1.6,
+          83.2,
+          1.3,
+          1.2,
+          2.6
+        ],
+        "pValue": 83.2
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "Theo spart für einen neuen PC und sucht einen Saisonjob, um zusätzlich Geld zu verdienen.",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Verkäufer (m/w/d) Weihnachtsmarkt – Gendarmenmarkt"
+        },
+        {
+          "label": "B",
+          "text": "Guppys Verkauf oder Tausch"
+        },
+        {
+          "label": "C",
+          "text": "Verschiedene Aquariumpflanzen"
+        },
+        {
+          "label": "D",
+          "text": "SUCHE – Schreibtisch, Computertisch – Elektrisch verstellbar"
+        },
+        {
+          "label": "E",
+          "text": "Gerahmtes Aquarellbild “Blumen in einer Vase”"
+        },
+        {
+          "label": "F",
+          "text": "Tiger und Bär Weihnachtsbuch – Janosch Serie"
+        },
+        {
+          "label": "G",
+          "text": "Computertisch mit Rollen und Monitoraufsatz"
+        },
+        {
+          "label": "H",
+          "text": "Willkommen auf dem Weihnachtsmarkt Arnstadt!"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          81.2,
+          1.2,
+          1.4,
+          3.6,
+          1.6,
+          0.7,
+          9.5,
+          0.8
+        ],
+        "pValue": 81.2
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "Frau Völker sucht nach einem Geschenk für ihre kleine Enkelin, mit der sie viel Zeit verbringt.",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Verkäufer (m/w/d) Weihnachtsmarkt – Gendarmenmarkt"
+        },
+        {
+          "label": "B",
+          "text": "Guppys Verkauf oder Tausch"
+        },
+        {
+          "label": "C",
+          "text": "Verschiedene Aquariumpflanzen"
+        },
+        {
+          "label": "D",
+          "text": "SUCHE – Schreibtisch, Computertisch – Elektrisch verstellbar"
+        },
+        {
+          "label": "E",
+          "text": "Gerahmtes Aquarellbild “Blumen in einer Vase”"
+        },
+        {
+          "label": "F",
+          "text": "Tiger und Bär Weihnachtsbuch – Janosch Serie"
+        },
+        {
+          "label": "G",
+          "text": "Computertisch mit Rollen und Monitoraufsatz"
+        },
+        {
+          "label": "H",
+          "text": "Willkommen auf dem Weihnachtsmarkt Arnstadt!"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          1.4,
+          4,
+          1.3,
+          1.2,
+          1.8,
+          82,
+          1.4,
+          6.9
+        ],
+        "pValue": 82
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "Familie Pätzold bekommt Besuch aus Japan und möchte ihren Gästen ein kulturelles Erlebnis anbieten.",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Verkäufer (m/w/d) Weihnachtsmarkt – Gendarmenmarkt"
+        },
+        {
+          "label": "B",
+          "text": "Guppys Verkauf oder Tausch"
+        },
+        {
+          "label": "C",
+          "text": "Verschiedene Aquariumpflanzen"
+        },
+        {
+          "label": "D",
+          "text": "SUCHE – Schreibtisch, Computertisch – Elektrisch verstellbar"
+        },
+        {
+          "label": "E",
+          "text": "Gerahmtes Aquarellbild “Blumen in einer Vase”"
+        },
+        {
+          "label": "F",
+          "text": "Tiger und Bär Weihnachtsbuch – Janosch Serie"
+        },
+        {
+          "label": "G",
+          "text": "Computertisch mit Rollen und Monitoraufsatz"
+        },
+        {
+          "label": "H",
+          "text": "Willkommen auf dem Weihnachtsmarkt Arnstadt!"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          1.6,
+          3.6,
+          2.4,
+          1.1,
+          2.8,
+          7.9,
+          0.8,
+          79.8
+        ],
+        "pValue": 79.8
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "Herr und Frau Ellermann möchten ihr neues Aquarium begrünen und suchen nach einem passenden Angebot.",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Verkäufer (m/w/d) Weihnachtsmarkt – Gendarmenmarkt"
+        },
+        {
+          "label": "B",
+          "text": "Guppys Verkauf oder Tausch"
+        },
+        {
+          "label": "C",
+          "text": "Verschiedene Aquariumpflanzen"
+        },
+        {
+          "label": "D",
+          "text": "SUCHE – Schreibtisch, Computertisch – Elektrisch verstellbar"
+        },
+        {
+          "label": "E",
+          "text": "Gerahmtes Aquarellbild “Blumen in einer Vase”"
+        },
+        {
+          "label": "F",
+          "text": "Tiger und Bär Weihnachtsbuch – Janosch Serie"
+        },
+        {
+          "label": "G",
+          "text": "Computertisch mit Rollen und Monitoraufsatz"
+        },
+        {
+          "label": "H",
+          "text": "Willkommen auf dem Weihnachtsmarkt Arnstadt!"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          0.5,
+          19.4,
+          73.1,
+          0.8,
+          4,
+          0.4,
+          0.8,
+          1
+        ],
+        "pValue": 73.1
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "wenn es draußen heiß und trocken"
+        },
+        {
+          "label": "B",
+          "text": "an die Zeit des Goldrauschs"
+        },
+        {
+          "label": "C",
+          "text": "laufen bei dem Rennen"
+        },
+        {
+          "label": "D",
+          "text": "ziehen einen Schlitten"
+        },
+        {
+          "label": "E",
+          "text": "eine populäre Attraktion"
+        },
+        {
+          "label": "F",
+          "text": "wenn es keinen Schnee gibt"
+        },
+        {
+          "label": "G",
+          "text": "sorgen für die Alaska-Atmosphäre"
+        },
+        {
+          "label": "H",
+          "text": "typische Hunderassen"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          2.4,
+          5.5,
+          2.2,
+          3.6,
+          66.9,
+          1.8,
+          15,
+          2.6
+        ],
+        "pValue": 66.9
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "wenn es draußen heiß und trocken"
+        },
+        {
+          "label": "B",
+          "text": "an die Zeit des Goldrauschs"
+        },
+        {
+          "label": "C",
+          "text": "laufen bei dem Rennen"
+        },
+        {
+          "label": "D",
+          "text": "ziehen einen Schlitten"
+        },
+        {
+          "label": "E",
+          "text": "eine populäre Attraktion"
+        },
+        {
+          "label": "F",
+          "text": "wenn es keinen Schnee gibt"
+        },
+        {
+          "label": "G",
+          "text": "sorgen für die Alaska-Atmosphäre"
+        },
+        {
+          "label": "H",
+          "text": "typische Hunderassen"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          1.9,
+          49.1,
+          2.2,
+          10.7,
+          16,
+          8.7,
+          6.3,
+          5.1
+        ],
+        "pValue": 49.1
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "wenn es draußen heiß und trocken"
+        },
+        {
+          "label": "B",
+          "text": "an die Zeit des Goldrauschs"
+        },
+        {
+          "label": "C",
+          "text": "laufen bei dem Rennen"
+        },
+        {
+          "label": "D",
+          "text": "ziehen einen Schlitten"
+        },
+        {
+          "label": "E",
+          "text": "eine populäre Attraktion"
+        },
+        {
+          "label": "F",
+          "text": "wenn es keinen Schnee gibt"
+        },
+        {
+          "label": "G",
+          "text": "sorgen für die Alaska-Atmosphäre"
+        },
+        {
+          "label": "H",
+          "text": "typische Hunderassen"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          2.2,
+          6.7,
+          20,
+          49.3,
+          1.7,
+          2.8,
+          12.7,
+          4.6
+        ],
+        "pValue": 49.3
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "wenn es draußen heiß und trocken"
+        },
+        {
+          "label": "B",
+          "text": "an die Zeit des Goldrauschs"
+        },
+        {
+          "label": "C",
+          "text": "laufen bei dem Rennen"
+        },
+        {
+          "label": "D",
+          "text": "ziehen einen Schlitten"
+        },
+        {
+          "label": "E",
+          "text": "eine populäre Attraktion"
+        },
+        {
+          "label": "F",
+          "text": "wenn es keinen Schnee gibt"
+        },
+        {
+          "label": "G",
+          "text": "sorgen für die Alaska-Atmosphäre"
+        },
+        {
+          "label": "H",
+          "text": "typische Hunderassen"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          4,
+          5.7,
+          1.1,
+          1.8,
+          3.2,
+          3,
+          3,
+          78.2
+        ],
+        "pValue": 78.2
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "wenn es draußen heiß und trocken"
+        },
+        {
+          "label": "B",
+          "text": "an die Zeit des Goldrauschs"
+        },
+        {
+          "label": "C",
+          "text": "laufen bei dem Rennen"
+        },
+        {
+          "label": "D",
+          "text": "ziehen einen Schlitten"
+        },
+        {
+          "label": "E",
+          "text": "eine populäre Attraktion"
+        },
+        {
+          "label": "F",
+          "text": "wenn es keinen Schnee gibt"
+        },
+        {
+          "label": "G",
+          "text": "sorgen für die Alaska-Atmosphäre"
+        },
+        {
+          "label": "H",
+          "text": "typische Hunderassen"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          3,
+          2.1,
+          74.9,
+          11.7,
+          1.5,
+          2.2,
+          2.2,
+          2.4
+        ],
+        "pValue": 74.9
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "wenn es draußen heiß und trocken"
+        },
+        {
+          "label": "B",
+          "text": "an die Zeit des Goldrauschs"
+        },
+        {
+          "label": "C",
+          "text": "laufen bei dem Rennen"
+        },
+        {
+          "label": "D",
+          "text": "ziehen einen Schlitten"
+        },
+        {
+          "label": "E",
+          "text": "eine populäre Attraktion"
+        },
+        {
+          "label": "F",
+          "text": "wenn es keinen Schnee gibt"
+        },
+        {
+          "label": "G",
+          "text": "sorgen für die Alaska-Atmosphäre"
+        },
+        {
+          "label": "H",
+          "text": "typische Hunderassen"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          29.1,
+          7.9,
+          1,
+          5,
+          2.1,
+          48.5,
+          5,
+          1.4
+        ],
+        "pValue": 48.5
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "nützlich"
+        },
+        {
+          "label": "B",
+          "text": "obwohl"
+        },
+        {
+          "label": "C",
+          "text": "fehlt"
+        },
+        {
+          "label": "D",
+          "text": "ökologisch"
+        },
+        {
+          "label": "E",
+          "text": "gibt"
+        },
+        {
+          "label": "F",
+          "text": "kostet"
+        },
+        {
+          "label": "G",
+          "text": "lecker"
+        },
+        {
+          "label": "H",
+          "text": "außerdem"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          8.5,
+          0.1,
+          1.6,
+          5,
+          0,
+          0.6,
+          83.6,
+          0.6
+        ],
+        "pValue": 83.6
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "nützlich"
+        },
+        {
+          "label": "B",
+          "text": "obwohl"
+        },
+        {
+          "label": "C",
+          "text": "fehlt"
+        },
+        {
+          "label": "D",
+          "text": "ökologisch"
+        },
+        {
+          "label": "E",
+          "text": "gibt"
+        },
+        {
+          "label": "F",
+          "text": "kostet"
+        },
+        {
+          "label": "G",
+          "text": "lecker"
+        },
+        {
+          "label": "H",
+          "text": "außerdem"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          7.7,
+          1.8,
+          8.7,
+          6.7,
+          69.9,
+          2.6,
+          1.2,
+          1.4
+        ],
+        "pValue": 69.9
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "nützlich"
+        },
+        {
+          "label": "B",
+          "text": "obwohl"
+        },
+        {
+          "label": "C",
+          "text": "fehlt"
+        },
+        {
+          "label": "D",
+          "text": "ökologisch"
+        },
+        {
+          "label": "E",
+          "text": "gibt"
+        },
+        {
+          "label": "F",
+          "text": "kostet"
+        },
+        {
+          "label": "G",
+          "text": "lecker"
+        },
+        {
+          "label": "H",
+          "text": "außerdem"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          5.9,
+          22,
+          3.2,
+          34.3,
+          5.7,
+          2.4,
+          0.6,
+          25.9
+        ],
+        "pValue": 34.3
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "nützlich"
+        },
+        {
+          "label": "B",
+          "text": "obwohl"
+        },
+        {
+          "label": "C",
+          "text": "fehlt"
+        },
+        {
+          "label": "D",
+          "text": "ökologisch"
+        },
+        {
+          "label": "E",
+          "text": "gibt"
+        },
+        {
+          "label": "F",
+          "text": "kostet"
+        },
+        {
+          "label": "G",
+          "text": "lecker"
+        },
+        {
+          "label": "H",
+          "text": "außerdem"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          7.9,
+          18,
+          2.4,
+          10.7,
+          1,
+          1,
+          1.2,
+          57.8
+        ],
+        "pValue": 57.8
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "nützlich"
+        },
+        {
+          "label": "B",
+          "text": "obwohl"
+        },
+        {
+          "label": "C",
+          "text": "fehlt"
+        },
+        {
+          "label": "D",
+          "text": "ökologisch"
+        },
+        {
+          "label": "E",
+          "text": "gibt"
+        },
+        {
+          "label": "F",
+          "text": "kostet"
+        },
+        {
+          "label": "G",
+          "text": "lecker"
+        },
+        {
+          "label": "H",
+          "text": "außerdem"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          7.5,
+          4.8,
+          61.2,
+          5.3,
+          7.9,
+          9.3,
+          1.4,
+          2.6
+        ],
+        "pValue": 61.2
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "dabei"
+        },
+        {
+          "label": "B",
+          "text": "dazu"
+        },
+        {
+          "label": "C",
+          "text": "damit"
+        },
+        {
+          "label": "D",
+          "text": "davon"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          20.7,
+          22.8,
+          42.8,
+          13.7
+        ],
+        "pValue": 42.8
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "der"
+        },
+        {
+          "label": "B",
+          "text": "des"
+        },
+        {
+          "label": "C",
+          "text": "dem"
+        },
+        {
+          "label": "D",
+          "text": "den"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          20.2,
+          7.3,
+          19.8,
+          52.7
+        ],
+        "pValue": 52.7
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "wenig"
+        },
+        {
+          "label": "B",
+          "text": "wenige"
+        },
+        {
+          "label": "C",
+          "text": "weniger"
+        },
+        {
+          "label": "D",
+          "text": "wenigen"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          6.3,
+          11.1,
+          78.2,
+          4.4
+        ],
+        "pValue": 78.2
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "ohne"
+        },
+        {
+          "label": "B",
+          "text": "damit"
+        },
+        {
+          "label": "C",
+          "text": "statt"
+        },
+        {
+          "label": "D",
+          "text": "um"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          13.5,
+          18.2,
+          4.7,
+          63.6
+        ],
+        "pValue": 63.6
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "wurde"
+        },
+        {
+          "label": "B",
+          "text": "werde"
+        },
+        {
+          "label": "C",
+          "text": "wurdet"
+        },
+        {
+          "label": "D",
+          "text": "werdet"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          64,
+          12.1,
+          16.4,
+          7.5
+        ],
+        "pValue": 64
+      }
+    }
+  ]
+}

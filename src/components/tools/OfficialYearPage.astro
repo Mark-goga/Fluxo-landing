@@ -1,0 +1,562 @@
+---
+// One page a year of a subject's official NMT tests, from УЦОЯО's reports and test booklets
+// (scripts/nmt/import.ts): the tasks to play, the hardest ones by the participants' answers, and
+// every task with its key for readers and search engines. Tasks and shared texts are text, with
+// the marks that carry meaning (rich-text.ts); only what text cannot hold (a drawing, a stacked
+// formula) is shown as УЦОЯО printed it, a scan.
+import ToolPage from "@site/components/tools/ToolPage.astro";
+import QuizPlayer from "@site/components/tools/QuizPlayer.astro";
+import Breadcrumb from "@kit/components/Breadcrumb.astro";
+import FaqAccordion from "@kit/components/FaqAccordion.astro";
+import { officialTestsOf, officialYears } from "@site/data/nmt-official";
+import { SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-official/subjects";
+import type { OfficialTask, OfficialTest } from "@site/data/nmt-official/schema";
+import { UPDATED_ISO, UPDATED_UK, officialCopyUk, quizLabelsUk, relatedUk, toolPaths } from "@site/data/tools/shared-uk";
+import { kindTitleUk, officialPath, subjectContentUk, subjectPath } from "@site/data/tools/nmt-subjects-uk";
+import { answerText, fullShare, groupHtml, hardestTasks, officialQuestion, statsText } from "@site/lib/tools/official-tasks";
+import { pluralUk } from "@site/lib/tools/deck-practice";
+import { learningResourceLd } from "@site/lib/tools/structured-data";
+import { imageAttributes, scanShare } from "@site/lib/tools/media";
+import { officialTaskId } from "@site/data/official-exams";
+import { plainText, richLinesHtml } from "@site/data/nmt-official/rich-text";
+import { mathHtml } from "@site/data/nmt-official/math";
+import "katex/dist/katex.min.css";
+
+interface Props {
+  subject: NmtSubject;
+  year: number;
+}
+
+const { subject, year } = Astro.props;
+const names = SUBJECT_NAMES[subject];
+const content = subjectContentUk[subject];
+const tests = officialTestsOf(subject, year);
+const total = tests.reduce((sum, test) => sum + test.tasks.length, 0);
+const withStats = tests.find((test) => test.tasks.some((task) => task.stats));
+const hardest = withStats ? hardestTasks(withStats, 5) : [];
+const hardestOne = hardest[0];
+const otherYears = officialYears(subject).filter((other) => other !== year);
+const scanned = tests.some((test) => test.tasks.some((task) => task.scan !== undefined) || test.passages.some((passage) => passage.scan));
+const labels = {
+  ...quizLabelsUk,
+  ...(content.hints.multiple ? { multiple: content.hints.multiple } : {}),
+  ...(content.hints.order ? { order: content.hints.order } : {}),
+  ...(content.hints.match ? { match: content.hints.match } : {}),
+  ...(content.hints.open ? { open: content.hints.open } : {}),
+  openPart: "Частина",
+  result: "{ok} з {all} завдань правильно",
+  again: "Пройти ще раз",
+  perfect: "Жодної помилки. Спробуй інший варіант або інший рік.",
+};
+const copy = { ...officialCopyUk, groups: content.hints.groups ?? officialCopyUk.groups };
+
+const parts = tests.map((test) => ({ slug: test.slug, title: test.title, questions: test.tasks.map((task) => officialQuestion(task, test, copy, undefined, mathHtml)) }));
+const firstPart = parts[0];
+// History keeps its first key ("official-part:2025"), so a returning reader lands where they left.
+const scope = subject === "history" ? String(year) : `${subject}-${year}`;
+const pageData = JSON.stringify({ scope, parts, quizLabels: labels, letters: content.letters }).replace(/</g, "\\u003c");
+
+const shape = (tasks: OfficialTask[]) =>
+  (Object.keys(kindTitleUk) as OfficialTask["kind"][])
+    .map((kind) => ({ kind, count: tasks.filter((task) => task.kind === kind).length }))
+    .filter(({ count }) => count > 0);
+const shapeText = (tasks: OfficialTask[]) => shape(tasks).map(({ kind, count }) => `${count} ${kindTitleUk[kind]}`).join(", ");
+const short = (text: string, limit = 120) => (text.length > limit ? `${text.slice(0, limit).replace(/\s+\S*$/, "")}…` : text);
+// A scanned task of math, physics or chemistry has no readable text: it is named by its number.
+const taskName = (task: OfficialTask, limit = 120) => (plainText(task.prompt).trim() && names.textual ? short(plainText(task.prompt), limit) : `Завдання № ${task.number}`);
+const percent = (value: number) => `${String(value).replace(".", ",")} %`;
+// "НМТ-2025, варіант 1" -> "Варіант 1": the year is already in every heading around it.
+const partLabel = (title: string) => {
+  const label = title.replace(`НМТ-${year}, `, "");
+  return label.charAt(0).toUpperCase() + label.slice(1);
+};
+// A shared text goes above the first task it serves; its range comes from the tasks it serves.
+const passageHead = (test: OfficialTest, task: OfficialTask) => {
+  if (task.passage === undefined) return undefined;
+  const served = test.tasks.filter((other) => other.passage === task.passage).map((other) => other.number);
+  if (served[0] !== task.number) return undefined;
+  const passage = test.passages[task.passage];
+  if (!passage) return undefined;
+  const range = served.length > 1 ? `${Math.min(...served)}–${Math.max(...served)}` : String(served[0]);
+  return { title: officialCopyUk.context.replace("{range}", range), html: plainText(passage.text).trim() ? mathHtml(richLinesHtml(passage.text)) : "", media: passage.media, scan: passage.scan ?? [] };
+};
+
+const hasDemo = tests.some((test) => test.variant === "demo");
+const reportTest = tests.find((test) => test.variant !== "demo" && test.source.report);
+const sourceWords = reportTest && hasDemo ? "зі звіту й демоваріанта УЦОЯО" : hasDemo ? "з демоваріанта УЦОЯО" : reportTest ? "зі звіту УЦОЯО" : "з публікацій УЦОЯО";
+const variantsWord = `${tests.length} ${pluralUk(tests.length, { one: "варіант", few: "варіанти", many: "варіантів" })}`;
+const metaTitle = `НМТ-${year} ${names.of}: завдання онлайн з відповідями`;
+const metaDescription = `Офіційні завдання НМТ-${year} ${names.of} з відповідями: ${variantsWord}, ${total} завдань ${sourceWords}. Онлайн, безкоштовно, без реєстрації.`;
+// The page where УЦОЯО publishes the PDFs: УЦОЯО asks to credit it as the primary source.
+const primaryPages = [...new Set(tests.map((test) => test.source.page))];
+
+const faq = [
+  {
+    question: `Де знайти завдання НМТ-${year} ${names.of} з відповідями?`,
+    answer: `На цій сторінці: ${total} офіційних завдань НМТ-${year} (${variantsWord}) з ключами ${sourceWords}. Їх можна пройти онлайн або переглянути списком нижче. Оригінали в PDF — за посиланнями внизу сторінки.`,
+  },
+  ...(hardestOne && fullShare(hardestOne) !== undefined
+    ? [
+        {
+          question: `Яке завдання НМТ-${year} ${names.of} було найскладнішим?`,
+          answer: `Завдання № ${hardestOne.number}${plainText(hardestOne.prompt).trim() && names.textual ? ` («${short(plainText(hardestOne.prompt), 90)}»)` : ""}: повністю правильно його виконали лише ${percent(fullShare(hardestOne) ?? 0)} учасників.`.trim(),
+        },
+      ]
+    : []),
+  {
+    question: `Скільки завдань було в тесті НМТ-${year} ${names.of}?`,
+    answer: `${tests[0]?.tasks.length ?? 0} у кожному варіанті: ${shapeText(tests[0]?.tasks ?? [])}.`,
+  },
+  {
+    question: "Чи повторюються завдання НМТ?",
+    answer: "Ні, щороку завдання нові. Але формат і програма ті самі, тож завдання минулих років добре показують, як саме питають.",
+  },
+  {
+    question: "Це офіційний сайт УЦОЯО?",
+    answer: `Ні. Це неофіційний тренажер Fluxo. Завдання, ключі й відсотки відповідей взято з відкритих звітів і демоваріантів УЦОЯО з посиланням на джерело, як цього вимагає сайт УЦОЯО.${scanned ? " Те, що не передати текстом (малюнок, схему, формулу), показано так, як це надрукував УЦОЯО." : ""}`,
+  },
+];
+
+const jsonLd = learningResourceLd({
+  type: "Quiz",
+  name: metaTitle,
+  description: metaDescription,
+  path: officialPath(subject, year),
+  subject: names.name,
+  resourceTypes: ["Practice test", "Quiz"],
+  basedOn: reportTest?.source.report ?? tests[0]?.source.file ?? "",
+  dateModified: UPDATED_ISO,
+});
+const related = subject === "history" ? [relatedUk.tests, relatedUk.dates] : [relatedUk.hub, relatedUk.generator];
+---
+
+<ToolPage locale="uk" title={metaTitle} description={metaDescription} routePath={officialPath(subject, year)} jsonLd={jsonLd}>
+  <div data-official-page>
+    <script type="application/json" data-official-json set:html={pageData} />
+    <section class="tl-hero">
+      <div class="tl-wrap tl-hero-grid">
+        <div class="tl-hero-copy">
+          <Breadcrumb items={[{ label: "Fluxo", href: "/uk/" }, { label: "НМТ", href: toolPaths.hub }, { label: names.name, href: subjectPath(subject) }, { label: `НМТ-${year}` }]} />
+          <span class="tl-eyebrow">Офіційні завдання · НМТ-{year}</span>
+          <h1 class="tl-h1">НМТ-{year} {names.of}: <em>завдання з відповідями</em></h1>
+          <p class="tl-lead">
+            {total} офіційних завдань НМТ-{year} {names.of} {sourceWords}: {variantsWord}. Розв'язуй онлайн, перевіряй себе за ключем{withStats ? " і дивись, скільки учасників НМТ відповіли правильно" : ""}.
+          </p>
+          <p class="tl-meta">
+            Оновлено {UPDATED_UK} · Джерело: {reportTest ? <a href={reportTest.source.report} rel="noopener" target="_blank">звіт УЦОЯО про НМТ-{year}, том II</a> : <a href={tests[0]?.source.page} rel="noopener" target="_blank">УЦОЯО</a>} · Неофіційний тренажер
+          </p>
+          <div class="tl-actions">
+            <a class="tl-btn tl-btn--primary" href="#test">Пройти онлайн</a>
+            <a class="tl-btn tl-btn--ghost" href="#tasks">Усі завдання з відповідями</a>
+          </div>
+        </div>
+
+        <div class="tl-facts tl-sheet">
+          <p class="tl-kicker">НМТ-{year} · {variantsWord}</p>
+          <ul class="tl-facts-list" role="list">
+            {tests.map((test) => (
+              <li>
+                <span class="tl-num">{test.tasks.length}</span>
+                <span>{partLabel(test.title)}</span>
+              </li>
+            ))}
+          </ul>
+          <p class="tl-facts-note">У кожному варіанті: {shapeText(tests[0]?.tasks ?? [])}.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tl-section" id="test">
+      <div class="tl-wrap tl-play">
+        <div class="tl-play-aside">
+          <div class="tl-section-head">
+            <h2 class="tl-h2">Пройти НМТ-{year} {names.of} онлайн</h2>
+            <p>Завдання йдуть у тому порядку, що й на тестуванні. Після кожної відповіді — ключ УЦОЯО{withStats ? " і відповіді учасників" : ""}.</p>
+          </div>
+          {parts.length > 1 && (
+            <div class="tl-field">
+              <span class="tl-field-label" id="of-variant-label">Варіант</span>
+              <div class="tl-rail" role="group" aria-labelledby="of-variant-label">
+                {parts.map((part, index) => (
+                  <button class="tl-chip" type="button" data-official-part={part.slug} aria-pressed={index === 0 ? "true" : "false"}>
+                    {partLabel(part.title)} <small>{part.questions.length}</small>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+          <p class="tl-meta of-saved">Відповіді кожного варіанта зберігаються в цьому браузері: можна закрити сторінку й продовжити пізніше.</p>
+        </div>
+        {firstPart && (
+          <QuizPlayer title={firstPart.title} labels={labels} letters={firstPart.questions[0]?.letters ?? content.letters} first={firstPart.questions[0]} total={firstPart.questions.length} />
+        )}
+      </div>
+    </section>
+
+    {hardest.length > 0 && (
+      <section class="tl-section">
+        <div class="tl-wrap">
+          <div class="tl-section-head">
+            <h2 class="tl-h2">Найскладніші завдання НМТ-{year} {names.of}</h2>
+            <p>За звітом УЦОЯО: частка учасників, які виконали завдання повністю правильно.</p>
+          </div>
+          <ol class="tl-rows of-hard" role="list">
+            {hardest.map((task) => (
+              <li class="tl-row tl-sheet">
+                <span class="of-hard-value tl-num">{percent(fullShare(task) ?? 0)}</span>
+                <div>
+                  <p class="tl-row-title">{names.textual && plainText(task.prompt).trim() ? `№ ${task.number}. ${taskName(task)}` : taskName(task)}</p>
+                  <p class="tl-row-meta">{statsText(task, copy)}</p>
+                </div>
+                <a class="tl-btn tl-btn--quiet tl-btn--sm tl-row-go" href={withStats ? `#${officialTaskId(withStats, task.number)}` : undefined} aria-label={`Завдання № ${task.number} з відповіддю`}>
+                  <span class="tl-row-go-label">До завдання</span>
+                  <svg class="tl-row-go-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+    )}
+
+    <section class="tl-section" id="tasks">
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">Усі завдання НМТ-{year} {names.of} з відповідями</h2>
+          <p>Текст завдань і ключі — {sourceWords}{scanned ? "; малюнки й формули — так, як їх надрукував УЦОЯО" : ""}. Відповідь відкривається під кожним завданням.</p>
+        </div>
+        <div class="of-list">
+          <nav class="of-nav tl-sheet" aria-label="Завдання за номерами">
+            {tests.map((test) => (
+              <div class="of-nav-part">
+                <p class="tl-field-label">{partLabel(test.title)}</p>
+                <ol class="of-nav-grid" role="list">
+                  {test.tasks.map((task) => (
+                    <li><a href={`#${officialTaskId(test, task.number)}`}>{task.number}</a></li>
+                  ))}
+                </ol>
+              </div>
+            ))}
+          </nav>
+          <div class="of-parts">
+            {tests.map((test) => (
+              <div class="of-part">
+                <h3 class="tl-h3">{test.title}</h3>
+                <ol class="of-tasks" role="list">
+                  {test.tasks.map((task) => {
+                    const head = passageHead(test, task);
+                    return (
+                      <>
+                        {head && (
+                          <li class="of-passage tl-sheet">
+                            <p class="tl-field-label">{head.title}</p>
+                            {head.html && <div class="of-passage-text tl-rich" set:html={head.html} />}
+                            {head.media.map((media) => (
+                              <figure>
+                                <img {...imageAttributes(media, "task")} />
+                                {media.caption && <figcaption>{media.caption}</figcaption>}
+                              </figure>
+                            ))}
+                            {head.scan.map((media) => (
+                              <img class="of-scan" {...imageAttributes(media, "scan")} style={`width:${scanShare(media)}`} />
+                            ))}
+                          </li>
+                        )}
+                        <li class="of-task tl-sheet tl-task" id={officialTaskId(test, task.number)}>
+                          {task.scan !== undefined ? (
+                            <>
+                              <p class="tl-task-q"><span class="of-task-num tl-num">№ {task.number}</span>{task.scan.length === 0 && " Пропуск у тексті вище."}</p>
+                              {task.scan.map((media) => (
+                                <img class="of-scan" {...imageAttributes(media, "scan")} style={`width:${scanShare(media)}`} />
+                              ))}
+                            </>
+                          ) : (
+                            <>
+                              <div class="tl-task-q tl-rich"><span class="of-task-num tl-num">№ {task.number}</span> <Fragment set:html={plainText(task.prompt).trim() ? mathHtml(task.prompt) : "Пропуск у тексті вище."} /></div>
+                              {task.media.map((media) => (
+                                <figure>
+                                  <img {...imageAttributes(media, "task")} />
+                                  {media.caption && <figcaption>{media.caption}</figcaption>}
+                                </figure>
+                              ))}
+                              {task.rows.length > 0 && task.columns?.rows && <p class="of-columns">{task.columns.rows}</p>}
+                              {task.groups && (
+                                <ul class="tl-choices tl-rich of-groups" role="list">
+                                  {task.rows.map((row, index) => (
+                                    <li>
+                                      <b>{row.label}</b>
+                                      <span set:html={groupHtml(task, index, mathHtml)} />
+                                    </li>
+                                  ))}
+                                </ul>
+                              )}
+                              {task.rows.length > 0 && !task.groups && (
+                                <ul class="tl-choices tl-rich" role="list">
+                                  {task.rows.map((row) => (
+                                    <li>
+                                      <b>{row.label}</b>
+                                      <span>
+                                        {row.media && <img {...imageAttributes(row.media, "option")} />}
+                                        {row.onImage ? "на рисунку" : <Fragment set:html={mathHtml(row.text)} />}
+                                      </span>
+                                    </li>
+                                  ))}
+                                </ul>
+                              )}
+                              {task.columns?.options && <p class="of-columns">{task.columns.options}</p>}
+                              {!task.groups && <ul class:list={["tl-choices tl-rich", task.options.some((option) => option.media) && "tl-choices--media"]} role="list">
+                                {task.options.map((option) => (
+                                  <li>
+                                    <b>{option.label}</b>
+                                    <span>
+                                      {option.media && <img {...imageAttributes(option.media, "option")} />}
+                                      {option.onImage ? "позначка на картосхемі" : <Fragment set:html={mathHtml(option.text)} />}
+                                    </span>
+                                  </li>
+                                ))}
+                              </ul>}
+                            </>
+                          )}
+                          <details class="tl-answer">
+                            <summary>Відповідь</summary>
+                            <p><b>{answerText(task)}</b>{task.stats ? ` · ${statsText(task, copy)}` : ""}</p>
+                          </details>
+                        </li>
+                      </>
+                    );
+                  })}
+                </ol>
+              </div>
+            ))}
+          </div>
+        </div>
+        <p class="of-source">
+          Джерело: Український центр оцінювання якості освіти
+          {primaryPages.map((page, index) => (
+            <>
+              {", "}
+              <a href={page} rel="noopener" target="_blank">{index === 0 ? "сторінка з тестами НМТ на сайті УЦОЯО" : "ще одна сторінка УЦОЯО з тестами"}</a>
+            </>
+          ))}
+          {reportTest && (<>, <a href={reportTest.source.report} rel="noopener" target="_blank">звіт про проведення НМТ-{year}, том II</a></>)}
+          {tests.map((test) => (
+            <>
+              {" · "}
+              <a href={test.source.file} rel="noopener" target="_blank">{test.title} (PDF)</a>
+            </>
+          ))}. Матеріали УЦОЯО використано з некомерційною освітньою метою. Fluxo не пов'язаний з УЦОЯО.
+        </p>
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap tl-faq">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">Часті питання про НМТ-{year} {names.of}</h2>
+        </div>
+        <FaqAccordion items={faq} />
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">Ще до НМТ {names.of}</h2>
+        </div>
+        <div class="tl-related">
+          <a class="tl-sheet" href={subjectPath(subject)}>
+            <span class="tl-related-kind">Предмет</span>
+            <h3>Підготовка до НМТ {names.of}</h3>
+            <p>Як виглядає тест, план по місяцях і всі тести минулих років.</p>
+            <span class="tl-related-go">До предмета →</span>
+          </a>
+          {otherYears.map((other) => (
+            <a class="tl-sheet" href={officialPath(subject, other)}>
+              <span class="tl-related-kind">Офіційні завдання</span>
+              <h3>НМТ-{other} {names.of}</h3>
+              <p>Завдання з відповідями УЦОЯО.</p>
+              <span class="tl-related-go">Пройти →</span>
+            </a>
+          ))}
+          {related.map((link) => (
+            <a class="tl-sheet" href={link.href}>
+              <span class="tl-related-kind">{link.kind}</span>
+              <h3>{link.title}</h3>
+              <p>{link.text}</p>
+              <span class="tl-related-go">{link.go} →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  </div>
+</ToolPage>
+
+<script>
+  import { mountOfficialTestPage } from "@site/lib/tools/official-test-page";
+
+  document.querySelectorAll<HTMLElement>("[data-official-page]").forEach(mountOfficialTestPage);
+</script>
+
+<style>
+  .of-saved {
+    margin-top: 0;
+  }
+
+  .of-hard .tl-row {
+    grid-template-columns: 96px minmax(0, 1fr) auto;
+  }
+
+  .of-hard-value {
+    font-size: 24px;
+    color: var(--tl-bad);
+  }
+
+  /* All tasks: a sticky number grid beside one readable column of tasks. */
+  .of-list {
+    display: grid;
+    grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+    gap: clamp(24px, 4vw, 56px);
+    align-items: start;
+  }
+
+  .of-nav {
+    position: sticky;
+    top: 112px;
+    display: grid;
+    gap: 18px;
+    padding: 18px;
+    max-height: calc(100vh - 140px);
+    overflow-y: auto;
+  }
+
+  .of-nav-part {
+    display: grid;
+    gap: 10px;
+  }
+
+  .of-nav-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .of-nav-grid a {
+    display: grid;
+    place-items: center;
+    height: 32px;
+    border-radius: 8px;
+    font: 600 14px/1 var(--tl-display);
+    font-variant-numeric: tabular-nums;
+    color: var(--tl-ink-2);
+    text-decoration: none;
+  }
+
+  .of-nav-grid a:hover {
+    background: var(--tl-violet-soft);
+    color: var(--tl-violet-ink);
+  }
+
+  .of-parts {
+    display: grid;
+    gap: 40px;
+    min-width: 0;
+    max-width: 820px;
+  }
+
+  .of-part {
+    display: grid;
+    gap: 14px;
+  }
+
+  .of-tasks {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+  }
+
+  .of-task,
+  .of-passage {
+    padding: var(--tl-pad);
+    scroll-margin-top: 96px;
+  }
+
+  .of-passage {
+    display: grid;
+    gap: 12px;
+    background: var(--tl-paper-2, var(--tl-paper));
+  }
+
+  .of-task:target {
+    outline: 2px solid var(--tl-violet);
+    outline-offset: 2px;
+  }
+
+  .of-task-num {
+    margin-right: 6px;
+    font-size: 17px;
+    color: var(--tl-violet);
+  }
+
+  .of-passage-text {
+    max-width: var(--tl-measure);
+    font-size: var(--tl-text-sm);
+    line-height: 1.65;
+    color: var(--tl-ink);
+  }
+
+  .of-columns {
+    margin-top: 8px;
+    font-size: var(--tl-text-sm);
+    font-style: italic;
+    color: var(--tl-ink-2);
+  }
+
+  /* A scan keeps the scale it was printed at: its width is its share of a printed line. */
+  .of-scan {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+  }
+
+  .of-source {
+    margin-top: 32px;
+    font-size: var(--tl-text-xs);
+    color: var(--tl-ink-3);
+    max-width: var(--tl-measure);
+  }
+
+  @media (max-width: 960px) {
+    .of-list {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .of-nav {
+      display: none;
+    }
+  }
+
+  /* On a phone the share sits above the task, so the task text keeps the full width. */
+  @media (max-width: 640px) {
+    .of-hard .tl-row {
+      grid-template-columns: minmax(0, 1fr) 40px;
+      grid-template-areas: "value go" "text go";
+      row-gap: 4px;
+    }
+
+    .of-hard-value {
+      grid-area: value;
+      font-size: 19px;
+    }
+
+    .of-hard .tl-row > div {
+      grid-area: text;
+    }
+
+    .of-hard .tl-row-go {
+      grid-area: go;
+    }
+  }
+</style>

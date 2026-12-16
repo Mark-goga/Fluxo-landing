@@ -1,0 +1,15 @@
+---
+// Every NMT subject's page: /uk/nmt/<subject>/.
+import SubjectHub from "@site/components/tools/SubjectHub.astro";
+import { NMT_SUBJECTS, SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-official/subjects";
+
+export const getStaticPaths = () => NMT_SUBJECTS.map((subject) => ({ params: { subject: SUBJECT_NAMES[subject].slug }, props: { subject } }));
+
+interface Props {
+  subject: NmtSubject;
+}
+
+const { subject } = Astro.props;
+---
+
+<SubjectHub subject={subject} />

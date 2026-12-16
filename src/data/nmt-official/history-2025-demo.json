@@ -5,9 +5,10 @@
   "variant": "demo",
   "title": "НМТ-2025, демоваріант",
   "source": {
-    "report": "https://testportal.gov.ua/wp-content/uploads/2024/12/NMT_2025_Istoriya_demo_sajt.pdf",
+    "page": "https://testportal.gov.ua/demonstratsijni-varianty-nmt-2026/",
     "file": "https://testportal.gov.ua/wp-content/uploads/2024/12/NMT_2025_Istoriya_demo_sajt.pdf"
   },
+  "passages": [],
   "tasks": [
     {
       "number": 1,

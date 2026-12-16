@@ -1,0 +1,1686 @@
+{
+  "slug": "english-2025-1",
+  "subject": "english",
+  "year": 2025,
+  "variant": "1",
+  "title": "НМТ-2025, варіант 1",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2025/2025_eng-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2025/09/NMT_2025-Zvit-Tom_II__.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>The History of Email</b>\nWith billions of people all over the world sending emails every day, both at work and personally, we tend to take for granted this method of communication and consider email as an inherent part of our modern digital lives. In reality, however, email is a relatively recent luxury.\nWe have Ray Tomlinson to thank for initiating the incredible new era of communication that we now enjoy – he sent the first email in 1971. Tomlinson was born in New York, USA, in 1941. He started his impressive working career as a computer engineer. No one asked him to invent email – it was something that Tomlinson was working on as a personal side project.\nEmail began as an experiment to see if two computers could exchange a message. The concept of sending another person a message through a computer was not invented by Tomlinson because computer scientists had been exchanging messages on machines for years. Yet these previous forms of electronic communication only allowed people to send messages to other users of the same computer or to numbered mailboxes where the messages had to be printed out.\nTomlinson wanted to send messages to people, not mailboxes, so he decided to modify and combine the programmes that were already out there. Speaking to <i>The Verge</i> in 2012, Tomlinson said, “There was no really good way to leave messages for people. The telephone worked up to a point, but someone had to be there to receive the call. And if it wasn’t the person you wanted to get, it was an administrative assistant or an answering service. That was the sort of mechanism you had to go through to leave a message, so everyone obsessed with the idea that you could leave messages on the computer.” Email was initially seen as a speedy way for programmers and researchers to keep in touch – particularly targeted at those who can’t be relied on to answer their phones. Tomlinson was frequently asked what the first message was and to many people’s disappointment he said, “The test messages were entirely forgettable, and I have, therefore, forgotten them.”\nIn 1972, Ray Tomlinson sent the first email, using the @ symbol to indicate the location of the recipient. Tomlinson understood that he needed to use a symbol that would not appear in anyone’s name. The logical choice for Tomlinson was the only preposition on the keyboard – “<i>at</i>” sign, both because it was unlikely to appear in anyone’s name, and it turned an email address into a phrase: “<i>user</i> ‘at’ <i>host</i>”.\nQueen Elizabeth II was the first head of state to use email. She tried out the electronic mail programme on 26 March, 1976 during a visit to the Royal Signals and Radar Establishment in Malvern, England. They gave her the username HME2 for “Her Majesty Elizabeth II.”\nWhat Tomlinson didn’t invent was the term “email”. It wasn’t coined until several years later. By 1993 the word “electronic mail” had been replaced by “email” in the public lexicon and internet use became more widespread.",
+      "media": []
+    },
+    {
+      "text": "<b>Lessons from My Students in Peru</b>\nOne of the most life-changing trips I’ve ever been on was a volunteering experience of teaching languages in the stunning city of Cuzco in Peru. I spent a month there teaching English and Italian to a group of local adults. And even though my time there was short, the travel experience was so humbling <b>(17)</b> __________.\nMy lessons took the form of active conversations, <b>(18)</b> __________ between me and my students. Realising just how different their lives were from mine <b>(19)</b> _________ – made me look at my own life with a fresh new perspective.\nOne person spoke about the three years he spent living in a jungle with his dad, where they fed off of animals they hunted in order to survive. Another student told me about her ultimate dream of mastering English to become a tour guide, and have a more stable future. For me, these stories were a reminder of just <b>(20)</b> _________, and how much we can get consumed by the small bubbles we live in.\nIt was impossible not to feel inspired in Cuzco because my students always had the biggest smiles on their faces, and the locals showed me again and again <b>(21)</b> ________. I went to Peru to teach, but ended up learning more from my students and the locals there than they did from me.\nEver since I got back from that trip, I made it a goal to slow down and not take the simple things in life for granted. Every time I get upset about something, I think about the Peruvians in Cuzco parading their streets in song and pure joy, <b>(22)</b> _______.",
+      "media": []
+    },
+    {
+      "text": "<b>Facts about the English Language</b>\nAccording to experts, the British accent <b>(23)</b> __________ every 25 miles, and it’s thought a lot of the accents have developed as a <b>(24)</b> __________ of geographic location, early settlers and immigration. For example, it’s been said that until the mid-1800s Liverpudlians <b>(25)</b>__________ similar to those from Manchester, but once the port industries boomed, the Irish and Welsh labourers <b>(26)</b> __________ influenced the accent to give it a different tone. It’s also thought that Anglo-Saxons <b>(27)</b> __________ from various parts of Europe and settling in different areas, created their own regional accent.",
+      "media": []
+    },
+    {
+      "text": "<b>Pasta</b>\nWorldwide, pasta has become synonymous with Italian cuisine. Italian immigrants themselves brought pasta <b>(28)</b> __________ they went. While it is true that the most famous varieties and recipes of cooking pasta really do come from Italy, <b>(29)</b> __________, the actual origin of pasta lies elsewhere!\nSo how did pasta make its way to Italy? One of the most popular theories <b>(30)</b> __________ in the <i>Macaroni Journal</i> by the Association of Food Industries. It states that pasta was brought to Italy by Marco Polo via China. <b>(31)</b> __________ even some evidence of 4,000-year-old noodles <b>(32)</b> __________ from millet.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "This advertisement is about __________.",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t01.webp",
+          "width": 402,
+          "height": 392,
+          "alt": "Зображення до завдання 1, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "a recreation event"
+        },
+        {
+          "label": "B",
+          "text": "an industrial exhibition"
+        },
+        {
+          "label": "C",
+          "text": "social networking"
+        },
+        {
+          "label": "D",
+          "text": "an on-campus event"
+        },
+        {
+          "label": "E",
+          "text": "a charity campaign"
+        },
+        {
+          "label": "F",
+          "text": "employment opportunities"
+        },
+        {
+          "label": "G",
+          "text": "an environmental project"
+        },
+        {
+          "label": "H",
+          "text": "an online conference"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          1.2,
+          1,
+          3.1,
+          0.7,
+          0.6,
+          5.1,
+          1.5,
+          86.8
+        ],
+        "pValue": 86.8
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "This advertisement is about __________.",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t02.webp",
+          "width": 481,
+          "height": 271,
+          "alt": "Зображення до завдання 2, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "a recreation event"
+        },
+        {
+          "label": "B",
+          "text": "an industrial exhibition"
+        },
+        {
+          "label": "C",
+          "text": "social networking"
+        },
+        {
+          "label": "D",
+          "text": "an on-campus event"
+        },
+        {
+          "label": "E",
+          "text": "a charity campaign"
+        },
+        {
+          "label": "F",
+          "text": "employment opportunities"
+        },
+        {
+          "label": "G",
+          "text": "an environmental project"
+        },
+        {
+          "label": "H",
+          "text": "an online conference"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          4.2,
+          4.9,
+          13.7,
+          2.7,
+          6.5,
+          57.6,
+          9.7,
+          0.7
+        ],
+        "pValue": 57.6
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "This advertisement is about __________.",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t03.webp",
+          "width": 413,
+          "height": 413,
+          "alt": "Зображення до завдання 3, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "a recreation event"
+        },
+        {
+          "label": "B",
+          "text": "an industrial exhibition"
+        },
+        {
+          "label": "C",
+          "text": "social networking"
+        },
+        {
+          "label": "D",
+          "text": "an on-campus event"
+        },
+        {
+          "label": "E",
+          "text": "a charity campaign"
+        },
+        {
+          "label": "F",
+          "text": "employment opportunities"
+        },
+        {
+          "label": "G",
+          "text": "an environmental project"
+        },
+        {
+          "label": "H",
+          "text": "an online conference"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          17.5,
+          27.7,
+          4.6,
+          30.6,
+          4.5,
+          5.6,
+          9.2,
+          0.3
+        ],
+        "pValue": 30.6
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "This advertisement is about __________.",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t04.webp",
+          "width": 225,
+          "height": 225,
+          "alt": "Зображення до завдання 4, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "a recreation event"
+        },
+        {
+          "label": "B",
+          "text": "an industrial exhibition"
+        },
+        {
+          "label": "C",
+          "text": "social networking"
+        },
+        {
+          "label": "D",
+          "text": "an on-campus event"
+        },
+        {
+          "label": "E",
+          "text": "a charity campaign"
+        },
+        {
+          "label": "F",
+          "text": "employment opportunities"
+        },
+        {
+          "label": "G",
+          "text": "an environmental project"
+        },
+        {
+          "label": "H",
+          "text": "an online conference"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          28.7,
+          7,
+          8.5,
+          3.1,
+          36.5,
+          4.5,
+          11.4,
+          0.3
+        ],
+        "pValue": 28.7
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "This advertisement is about __________.",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t05.webp",
+          "width": 511,
+          "height": 287,
+          "alt": "Зображення до завдання 5, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "a recreation event"
+        },
+        {
+          "label": "B",
+          "text": "an industrial exhibition"
+        },
+        {
+          "label": "C",
+          "text": "social networking"
+        },
+        {
+          "label": "D",
+          "text": "an on-campus event"
+        },
+        {
+          "label": "E",
+          "text": "a charity campaign"
+        },
+        {
+          "label": "F",
+          "text": "employment opportunities"
+        },
+        {
+          "label": "G",
+          "text": "an environmental project"
+        },
+        {
+          "label": "H",
+          "text": "an online conference"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          2.4,
+          1.8,
+          37.9,
+          46.8,
+          4,
+          2.3,
+          2.2,
+          2.6
+        ],
+        "pValue": 37.9
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "What is mentioned in <b>PARAGRAPH 1</b>?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Email is the most widespread means of written communication."
+        },
+        {
+          "label": "B",
+          "text": "Email is a preferable means in business communication."
+        },
+        {
+          "label": "C",
+          "text": "Email has advantages over other types of messaging."
+        },
+        {
+          "label": "D",
+          "text": "Email is a comparatively new way of sharing information."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          45.6,
+          8,
+          15.8,
+          30.6
+        ],
+        "pValue": 30.6
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "What does the author say about Ray Tomlinson?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "He is credited with the invention of the computer."
+        },
+        {
+          "label": "B",
+          "text": "He started his engineering career in New York."
+        },
+        {
+          "label": "C",
+          "text": "He had engineering achievements apart from his job."
+        },
+        {
+          "label": "D",
+          "text": "He was inspired to invent email by his colleagues."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          14.3,
+          37.8,
+          42,
+          5.9
+        ],
+        "pValue": 42
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Before Ray Tomlinson’s invention it was impossible ______.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "to leave a message on a computer"
+        },
+        {
+          "label": "B",
+          "text": "to send information to a certain mailbox"
+        },
+        {
+          "label": "C",
+          "text": "to exchange information through several computers"
+        },
+        {
+          "label": "D",
+          "text": "to share messages on an electronic machine"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          20.3,
+          21.8,
+          41.7,
+          16.2
+        ],
+        "pValue": 41.7
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "What did Ray Tomlinson want to do?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "to create a wireless network"
+        },
+        {
+          "label": "B",
+          "text": "to develop digital interaction"
+        },
+        {
+          "label": "C",
+          "text": "to improve an answering service"
+        },
+        {
+          "label": "D",
+          "text": "to update mailbox regulations"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          14.9,
+          26.8,
+          36,
+          22.3
+        ],
+        "pValue": 26.8
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "What is stated in the passage?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "The term “<i>email</i>” has been in use since 1972."
+        },
+        {
+          "label": "B",
+          "text": "The @ symbol was adopted in 1972."
+        },
+        {
+          "label": "C",
+          "text": "Tomlinson added the @ sign to keyboard."
+        },
+        {
+          "label": "D",
+          "text": "Tomlinson created the term “<i>email</i>”."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          7.6,
+          71.7,
+          14.1,
+          6.6
+        ],
+        "pValue": 71.7
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "<b>Minaret of Jam, Afghanistan</b> <i>The Minaret of Jam</i> is a fascinating structure which continues to puzzle academics around the world. Is it a minaret? Or a monument symbolising the success of war? The minaret stands 65 metres tall in Afghanistan, in isolation apart from the ruins of a mosque constructed in the 12th century. The mosque got destroyed in a terrible flood. However, the minaret was not affected. Even more surprisingly, it wasn’t destroyed during the Mongol invasion and recent military conflicts, and today it stands still even after all the events that took place in the area. <b>This tower __________.</b>",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t11.webp",
+          "width": 344,
+          "height": 230,
+          "alt": "Зображення до завдання 11, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "was used as a starting point for sea voyages"
+        },
+        {
+          "label": "B",
+          "text": "was badly damaged by a bolt of lightning"
+        },
+        {
+          "label": "C",
+          "text": "has survived a natural disaster and wars"
+        },
+        {
+          "label": "D",
+          "text": "was lowered for safety reasons"
+        },
+        {
+          "label": "E",
+          "text": "held a world record for about three decades"
+        },
+        {
+          "label": "F",
+          "text": "changes its size due to weather conditions"
+        },
+        {
+          "label": "G",
+          "text": "was used for military purposes in WWII"
+        },
+        {
+          "label": "H",
+          "text": "doesn’t admit visitors in rough weather"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          2.1,
+          2.6,
+          77.9,
+          3.8,
+          2.5,
+          2.2,
+          7.1,
+          1.8
+        ],
+        "pValue": 77.9
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "<b>CN Tower, Canada</b> One of Canada’s most popular and most visited structures, <i>the CN Tower</i> in Toronto’s downtown stands amongst many skyscrapers, showcasing extraordinary beauty and brilliance. This concrete observation and communications tower was built on the former Railway Lands. Built in 1973, the 553-metre-high tower boasted of being the world’s tallest freestanding structure for 32 long years before the top spot was captured by Burj Khalifa. Interestingly, the tower survives an average of 75 lightning strikes per year! <b>This tower __________.</b>",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t12.webp",
+          "width": 302,
+          "height": 202,
+          "alt": "Зображення до завдання 12, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "was used as a starting point for sea voyages"
+        },
+        {
+          "label": "B",
+          "text": "was badly damaged by a bolt of lightning"
+        },
+        {
+          "label": "C",
+          "text": "has survived a natural disaster and wars"
+        },
+        {
+          "label": "D",
+          "text": "was lowered for safety reasons"
+        },
+        {
+          "label": "E",
+          "text": "held a world record for about three decades"
+        },
+        {
+          "label": "F",
+          "text": "changes its size due to weather conditions"
+        },
+        {
+          "label": "G",
+          "text": "was used for military purposes in WWII"
+        },
+        {
+          "label": "H",
+          "text": "doesn’t admit visitors in rough weather"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          8.5,
+          22.6,
+          1.7,
+          3.1,
+          57.5,
+          3.2,
+          1.3,
+          2.1
+        ],
+        "pValue": 57.5
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "<b>Galata Tower, Turkey</b> One of Istanbul’s fascinating structures is <i>the Galata Tower</i>, standing tall at about 220 metres. It features a conical-shaped top, making it look extremely attractive. There is an amazing restaurant as well as a café at the top, from where one can enjoy the Bosphorus Strait’s breathtaking views. The tower is closed if the wind speed reaches 40 km/h, or the temperature drops below -20 degrees Celsius, as well as whenever there is lightning. Built way back in 1348, the structure still stands strong and attracts lots of tourists every year. <b>This tower __________.</b>",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t13.webp",
+          "width": 342,
+          "height": 228,
+          "alt": "Зображення до завдання 13, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "was used as a starting point for sea voyages"
+        },
+        {
+          "label": "B",
+          "text": "was badly damaged by a bolt of lightning"
+        },
+        {
+          "label": "C",
+          "text": "has survived a natural disaster and wars"
+        },
+        {
+          "label": "D",
+          "text": "was lowered for safety reasons"
+        },
+        {
+          "label": "E",
+          "text": "held a world record for about three decades"
+        },
+        {
+          "label": "F",
+          "text": "changes its size due to weather conditions"
+        },
+        {
+          "label": "G",
+          "text": "was used for military purposes in WWII"
+        },
+        {
+          "label": "H",
+          "text": "doesn’t admit visitors in rough weather"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          2.6,
+          8.9,
+          2.6,
+          4.7,
+          2.8,
+          7.6,
+          1.7,
+          69.1
+        ],
+        "pValue": 69.1
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "<b>The Two Towers of Bologna, Italy</b> There was a time when Bologna’s skyline featured as much as 180 tall towers. But over time, the number has declined and there are only 20 towers still standing today. Out of these 20 towers, <i>the Asinelli</i> and <i>Garisenda towers</i>, both leaning, are the most famous. It’s easy to see them thanks to their height that is 97 metres for <i>the Asinelli</i>, and 47 metres for <i>the Garisenda</i>. However, originally the height of <i>the Garisenda</i> was about 60 metres, until it was reduced in the 14th century to avoid the danger of its collapse. <b>This tower __________.</b>",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t14.webp",
+          "width": 302,
+          "height": 202,
+          "alt": "Зображення до завдання 14, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "was used as a starting point for sea voyages"
+        },
+        {
+          "label": "B",
+          "text": "was badly damaged by a bolt of lightning"
+        },
+        {
+          "label": "C",
+          "text": "has survived a natural disaster and wars"
+        },
+        {
+          "label": "D",
+          "text": "was lowered for safety reasons"
+        },
+        {
+          "label": "E",
+          "text": "held a world record for about three decades"
+        },
+        {
+          "label": "F",
+          "text": "changes its size due to weather conditions"
+        },
+        {
+          "label": "G",
+          "text": "was used for military purposes in WWII"
+        },
+        {
+          "label": "H",
+          "text": "doesn’t admit visitors in rough weather"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          3.1,
+          4.5,
+          3.2,
+          60.2,
+          8,
+          14.3,
+          3.1,
+          3.6
+        ],
+        "pValue": 60.2
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "<b>Belem Tower, Portugal</b> Built on the northern bank of the Tagus river in Lisbon, in the early years of the 16th century, <i>the Belem Tower</i> acted as a defense structure to protect the Portuguese capital. Due to an earthquake that took place in 1755, the location of <i>the Belem Tower</i> shifted. Several Portuguese explorers would begin their journeys of discovering new routes and lands from this tower. Also called the ‘<i>Tower of St. Vincent</i>’, this fortified tower is also a UNESCO World Heritage site. <b>This tower __________.</b>",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t15.webp",
+          "width": 318,
+          "height": 212,
+          "alt": "Зображення до завдання 15, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "was used as a starting point for sea voyages"
+        },
+        {
+          "label": "B",
+          "text": "was badly damaged by a bolt of lightning"
+        },
+        {
+          "label": "C",
+          "text": "has survived a natural disaster and wars"
+        },
+        {
+          "label": "D",
+          "text": "was lowered for safety reasons"
+        },
+        {
+          "label": "E",
+          "text": "held a world record for about three decades"
+        },
+        {
+          "label": "F",
+          "text": "changes its size due to weather conditions"
+        },
+        {
+          "label": "G",
+          "text": "was used for military purposes in WWII"
+        },
+        {
+          "label": "H",
+          "text": "doesn’t admit visitors in rough weather"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          53.8,
+          3.2,
+          5.5,
+          9.2,
+          8.1,
+          6.4,
+          10.3,
+          3.5
+        ],
+        "pValue": 53.8
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "<b>Eiffel Tower, France</b> <i>The Eiffel Tower</i> is one of the world’s most visited landmarks. It was built to show France’s industrial strength during the 1889 World’s Fair, and the original plan was to pull it down after 20 years. That was until Eiffel cleverly incorporated a radio antenna and wireless telegraph transmitter into the tower’s design. Later on, the tower was almost destroyed during World War II. The heat of the sun causes the iron of the tower to expand, making it grow a few centimetres during the summer months. A total of around 200 million people have visited the tower since its construction. <b>This tower __________.</b>",
+      "media": [
+        {
+          "src": "/nmt/english/2025-1/t16.webp",
+          "width": 275,
+          "height": 183,
+          "alt": "Зображення до завдання 16, НМТ-2025, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "was used as a starting point for sea voyages"
+        },
+        {
+          "label": "B",
+          "text": "was badly damaged by a bolt of lightning"
+        },
+        {
+          "label": "C",
+          "text": "has survived a natural disaster and wars"
+        },
+        {
+          "label": "D",
+          "text": "was lowered for safety reasons"
+        },
+        {
+          "label": "E",
+          "text": "held a world record for about three decades"
+        },
+        {
+          "label": "F",
+          "text": "changes its size due to weather conditions"
+        },
+        {
+          "label": "G",
+          "text": "was used for military purposes in WWII"
+        },
+        {
+          "label": "H",
+          "text": "doesn’t admit visitors in rough weather"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          2.1,
+          8,
+          6.1,
+          4.4,
+          5.9,
+          44.1,
+          26.1,
+          3.3
+        ],
+        "pValue": 44.1
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "that simply being alive is a blessing"
+        },
+        {
+          "label": "B",
+          "text": "when hearing my students talk about their lives"
+        },
+        {
+          "label": "C",
+          "text": "and I tell myself to stop complaining"
+        },
+        {
+          "label": "D",
+          "text": "that it changed my outlook on life"
+        },
+        {
+          "label": "E",
+          "text": "which inspired me greatly"
+        },
+        {
+          "label": "F",
+          "text": "how small I am in this world"
+        },
+        {
+          "label": "G",
+          "text": "which essentially turned into a massive multilingual cultural exchange"
+        },
+        {
+          "label": "H",
+          "text": "that were always ready to give a hand"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          7.4,
+          9.5,
+          12.6,
+          47.1,
+          8.9,
+          4.3,
+          7.5,
+          2.7
+        ],
+        "pValue": 47.1
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "that simply being alive is a blessing"
+        },
+        {
+          "label": "B",
+          "text": "when hearing my students talk about their lives"
+        },
+        {
+          "label": "C",
+          "text": "and I tell myself to stop complaining"
+        },
+        {
+          "label": "D",
+          "text": "that it changed my outlook on life"
+        },
+        {
+          "label": "E",
+          "text": "which inspired me greatly"
+        },
+        {
+          "label": "F",
+          "text": "how small I am in this world"
+        },
+        {
+          "label": "G",
+          "text": "which essentially turned into a massive multilingual cultural exchange"
+        },
+        {
+          "label": "H",
+          "text": "that were always ready to give a hand"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          7.8,
+          13.6,
+          7.9,
+          5.7,
+          8.5,
+          2.3,
+          48,
+          6.2
+        ],
+        "pValue": 48
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "that simply being alive is a blessing"
+        },
+        {
+          "label": "B",
+          "text": "when hearing my students talk about their lives"
+        },
+        {
+          "label": "C",
+          "text": "and I tell myself to stop complaining"
+        },
+        {
+          "label": "D",
+          "text": "that it changed my outlook on life"
+        },
+        {
+          "label": "E",
+          "text": "which inspired me greatly"
+        },
+        {
+          "label": "F",
+          "text": "how small I am in this world"
+        },
+        {
+          "label": "G",
+          "text": "which essentially turned into a massive multilingual cultural exchange"
+        },
+        {
+          "label": "H",
+          "text": "that were always ready to give a hand"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          7.7,
+          46.9,
+          8.5,
+          14.7,
+          7.5,
+          5.6,
+          5.1,
+          4
+        ],
+        "pValue": 46.9
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "that simply being alive is a blessing"
+        },
+        {
+          "label": "B",
+          "text": "when hearing my students talk about their lives"
+        },
+        {
+          "label": "C",
+          "text": "and I tell myself to stop complaining"
+        },
+        {
+          "label": "D",
+          "text": "that it changed my outlook on life"
+        },
+        {
+          "label": "E",
+          "text": "which inspired me greatly"
+        },
+        {
+          "label": "F",
+          "text": "how small I am in this world"
+        },
+        {
+          "label": "G",
+          "text": "which essentially turned into a massive multilingual cultural exchange"
+        },
+        {
+          "label": "H",
+          "text": "that were always ready to give a hand"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          8.6,
+          3.8,
+          2.5,
+          4.5,
+          3.9,
+          67.6,
+          4.9,
+          4.2
+        ],
+        "pValue": 67.6
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "that simply being alive is a blessing"
+        },
+        {
+          "label": "B",
+          "text": "when hearing my students talk about their lives"
+        },
+        {
+          "label": "C",
+          "text": "and I tell myself to stop complaining"
+        },
+        {
+          "label": "D",
+          "text": "that it changed my outlook on life"
+        },
+        {
+          "label": "E",
+          "text": "which inspired me greatly"
+        },
+        {
+          "label": "F",
+          "text": "how small I am in this world"
+        },
+        {
+          "label": "G",
+          "text": "which essentially turned into a massive multilingual cultural exchange"
+        },
+        {
+          "label": "H",
+          "text": "that were always ready to give a hand"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          36.3,
+          4.8,
+          6.5,
+          5.7,
+          10.5,
+          7.5,
+          6.2,
+          22.5
+        ],
+        "pValue": 36.3
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "that simply being alive is a blessing"
+        },
+        {
+          "label": "B",
+          "text": "when hearing my students talk about their lives"
+        },
+        {
+          "label": "C",
+          "text": "and I tell myself to stop complaining"
+        },
+        {
+          "label": "D",
+          "text": "that it changed my outlook on life"
+        },
+        {
+          "label": "E",
+          "text": "which inspired me greatly"
+        },
+        {
+          "label": "F",
+          "text": "how small I am in this world"
+        },
+        {
+          "label": "G",
+          "text": "which essentially turned into a massive multilingual cultural exchange"
+        },
+        {
+          "label": "H",
+          "text": "that were always ready to give a hand"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          9.6,
+          2.8,
+          34.3,
+          8.4,
+          18.9,
+          4.2,
+          12.1,
+          9.7
+        ],
+        "pValue": 34.3
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "moves"
+        },
+        {
+          "label": "B",
+          "text": "changes"
+        },
+        {
+          "label": "C",
+          "text": "reaches"
+        },
+        {
+          "label": "D",
+          "text": "turns"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          14.8,
+          66.4,
+          8.3,
+          10.5
+        ],
+        "pValue": 66.4
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "result"
+        },
+        {
+          "label": "B",
+          "text": "reason"
+        },
+        {
+          "label": "C",
+          "text": "reaction"
+        },
+        {
+          "label": "D",
+          "text": "conclusion"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          65.4,
+          19,
+          5.8,
+          9.8
+        ],
+        "pValue": 65.4
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "voiced"
+        },
+        {
+          "label": "B",
+          "text": "said"
+        },
+        {
+          "label": "C",
+          "text": "sounded"
+        },
+        {
+          "label": "D",
+          "text": "pronounced"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          11.6,
+          11.4,
+          53.5,
+          23.5
+        ],
+        "pValue": 53.5
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "gradually"
+        },
+        {
+          "label": "B",
+          "text": "properly"
+        },
+        {
+          "label": "C",
+          "text": "perfectly"
+        },
+        {
+          "label": "D",
+          "text": "exactly"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          27.7,
+          24.2,
+          24.1,
+          24
+        ],
+        "pValue": 27.7
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "inhabiting"
+        },
+        {
+          "label": "B",
+          "text": "setting"
+        },
+        {
+          "label": "C",
+          "text": "going"
+        },
+        {
+          "label": "D",
+          "text": "arriving"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          10.3,
+          9.6,
+          25.2,
+          54.9
+        ],
+        "pValue": 54.9
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "elsewhere"
+        },
+        {
+          "label": "B",
+          "text": "otherwhere"
+        },
+        {
+          "label": "C",
+          "text": "everywhere"
+        },
+        {
+          "label": "D",
+          "text": "somewhere"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          3.1,
+          3.1,
+          83.8,
+          10
+        ],
+        "pValue": 83.8
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "surprise"
+        },
+        {
+          "label": "B",
+          "text": "surprised"
+        },
+        {
+          "label": "C",
+          "text": "surprising"
+        },
+        {
+          "label": "D",
+          "text": "surprisingly"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          15.4,
+          19,
+          13.2,
+          52.4
+        ],
+        "pValue": 52.4
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "published"
+        },
+        {
+          "label": "B",
+          "text": "was published"
+        },
+        {
+          "label": "C",
+          "text": "has published"
+        },
+        {
+          "label": "D",
+          "text": "were published"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          9.2,
+          59.6,
+          11.7,
+          19.5
+        ],
+        "pValue": 59.6
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "It is"
+        },
+        {
+          "label": "B",
+          "text": "Here are"
+        },
+        {
+          "label": "C",
+          "text": "There is"
+        },
+        {
+          "label": "D",
+          "text": "There are"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          10.9,
+          3.7,
+          39,
+          46.4
+        ],
+        "pValue": 39
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "made"
+        },
+        {
+          "label": "B",
+          "text": "making"
+        },
+        {
+          "label": "C",
+          "text": "make"
+        },
+        {
+          "label": "D",
+          "text": "were made"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          46.9,
+          16.5,
+          9.3,
+          27.3
+        ],
+        "pValue": 46.9
+      }
+    }
+  ]
+}

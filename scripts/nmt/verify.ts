@@ -13,11 +13,11 @@ const ROOT = join(dirname(new URL(import.meta.url).pathname), "..", "..");
 const words = (text: string) => text.toLowerCase().match(/[a-zа-яіїєґ’']{3,}/gu) ?? [];
 
 let problems = 0;
-for (const source of officialSources) {
+for (const source of officialSources.filter((item) => item.mode === "text")) {
   const slug = `${source.subject}-${source.year}-${source.variant}`;
   const test = officialTestSchema.parse(JSON.parse(readFileSync(join(ROOT, "src", "data", "nmt-official", `${slug}.json`), "utf8")));
   const pdf = join(ROOT, "scripts", "nmt", ".cache", `${createHash("sha1").update(source.file).digest("hex").slice(0, 12)}.pdf`);
-  const printed = printedWords(readLayout(pdf, join(ROOT, "scripts", "nmt", ".cache", `${slug}-verify`), source.pages), source.expected);
+  const printed = printedWords(readLayout(pdf, join(ROOT, "scripts", "nmt", ".cache", `${slug}-verify`), source.pages), source.expected ?? 30);
   // Tasks corrected by hand in fixes/<slug>.json carry words the PDF garbles; they were read
   // against the page when the fix was written.
   const fixesFile = join(ROOT, "scripts", "nmt", "fixes", `${slug}.json`);

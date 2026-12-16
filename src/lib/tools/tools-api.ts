@@ -1,6 +1,7 @@
 // The free tool's one request: pasted text in, a quiz or flashcards out, checked against the
 // schema generated from the MindAI contract (npm run contracts:tools).
 import { z } from "zod";
+import { tunnelHeaders } from "@kit/lib/tunnel-headers";
 import { toolGenerateControllerGenerateResponse } from "@site/api/tools/fluxo-tools.zod";
 
 export type GeneratedTool = z.infer<typeof toolGenerateControllerGenerateResponse>;
@@ -45,9 +46,10 @@ const failureOf = async (response: Response): Promise<ToolFailure> => {
 };
 
 export const generateTool = async (apiBase: string, request: GenerateRequest): Promise<GeneratedTool> => {
-  const response = await fetch(`${apiBase.replace(/\/+$/, "")}/public/fluxo/tools/generate`, {
+  const url = `${apiBase.replace(/\/+$/, "")}/public/fluxo/tools/generate`;
+  const response = await fetch(url, {
     method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    headers: { "Content-Type": "application/json", Accept: "application/json", ...tunnelHeaders(url) },
     body: JSON.stringify(request),
   }).catch(() => null);
   if (!response) throw new ToolRequestError("network");

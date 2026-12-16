@@ -1,0 +1,158 @@
+{
+  "slug": "nmt-spanish-participles",
+  "version": 1,
+  "subject": "spanish",
+  "kind": "verb",
+  "title": "Неправильні дієприкметники іспанських дієслів (participio)",
+  "source": {
+    "label": "Wiktionary (es): статті дієприкметників (participio)",
+    "url": "https://es.wiktionary.org/wiki/Categor%C3%ADa%3AES%3AParticipios"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "to",
+      "title": "Причастя на -to",
+      "range": "17 дієслів",
+      "items": [
+        {
+          "key": "abrir",
+          "front": "abrir",
+          "back": "abierto",
+          "extra": "відкривати, відчиняти"
+        },
+        {
+          "key": "cubrir",
+          "front": "cubrir",
+          "back": "cubierto",
+          "extra": "покривати, накривати"
+        },
+        {
+          "key": "descubrir",
+          "front": "descubrir",
+          "back": "descubierto",
+          "extra": "відкривати"
+        },
+        {
+          "key": "escribir",
+          "front": "escribir",
+          "back": "escrito",
+          "extra": "писати"
+        },
+        {
+          "key": "describir",
+          "front": "describir",
+          "back": "descrito",
+          "extra": "описувати"
+        },
+        {
+          "key": "morir",
+          "front": "morir",
+          "back": "muerto",
+          "extra": "помирати, вмирати"
+        },
+        {
+          "key": "poner",
+          "front": "poner",
+          "back": "puesto",
+          "extra": "класти, ставити"
+        },
+        {
+          "key": "componer",
+          "front": "componer",
+          "back": "compuesto",
+          "extra": "складати"
+        },
+        {
+          "key": "suponer",
+          "front": "suponer",
+          "back": "supuesto",
+          "extra": "припускати"
+        },
+        {
+          "key": "proponer",
+          "front": "proponer",
+          "back": "propuesto",
+          "extra": "пропонувати"
+        },
+        {
+          "key": "volver",
+          "front": "volver",
+          "back": "vuelto",
+          "extra": "повертатися"
+        },
+        {
+          "key": "devolver",
+          "front": "devolver",
+          "back": "devuelto",
+          "extra": "повертати"
+        },
+        {
+          "key": "envolver",
+          "front": "envolver",
+          "back": "envuelto",
+          "extra": "загортати, обгортати"
+        },
+        {
+          "key": "romper",
+          "front": "romper",
+          "back": "roto",
+          "extra": "ламати, розбивати"
+        },
+        {
+          "key": "ver",
+          "front": "ver",
+          "back": "visto",
+          "extra": "бачити"
+        },
+        {
+          "key": "freir",
+          "front": "freír",
+          "back": "frito",
+          "extra": "смажити"
+        },
+        {
+          "key": "proveer",
+          "front": "proveer",
+          "back": "provisto",
+          "extra": "забезпечувати"
+        }
+      ]
+    },
+    {
+      "key": "cho-so",
+      "title": "Причастя на -cho і -so",
+      "range": "4 дієслів",
+      "items": [
+        {
+          "key": "decir",
+          "front": "decir",
+          "back": "dicho",
+          "extra": "казати, сказати"
+        },
+        {
+          "key": "hacer",
+          "front": "hacer",
+          "back": "hecho",
+          "extra": "робити"
+        },
+        {
+          "key": "satisfacer",
+          "front": "satisfacer",
+          "back": "satisfecho",
+          "extra": "задовольняти"
+        },
+        {
+          "key": "imprimir",
+          "front": "imprimir",
+          "back": "impreso",
+          "extra": "друкувати"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "2d96db19-785a-5ac3-bd83-9426c85d0b5d",
+    "version": 1
+  }
+}

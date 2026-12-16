@@ -5,9 +5,11 @@
   "variant": "2",
   "title": "НМТ-2024, варіант 2",
   "source": {
-    "report": "https://testportal.gov.ua/wp-content/uploads/2024/09/Zvit-NMT_2024-Tom_2_red.pdf",
-    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2024/2024_hist-2.pdf"
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2024/2024_hist-2.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2024/09/Zvit-NMT_2024-Tom_2_red.pdf"
   },
+  "passages": [],
   "tasks": [
     {
       "number": 1,
@@ -1212,7 +1214,7 @@
         },
         {
           "label": "7",
-          "text": "Був обраний президентом Карпатської України. Правильні відповіді до завдань сертифікаційної роботи"
+          "text": "Був обраний президентом Карпатської України."
         }
       ],
       "rows": [],

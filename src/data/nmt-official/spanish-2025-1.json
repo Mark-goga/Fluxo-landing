@@ -1,0 +1,1600 @@
+{
+  "slug": "spanish-2025-1",
+  "subject": "spanish",
+  "year": 2025,
+  "variant": "1",
+  "title": "НМТ-2025, варіант 1",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2025/2025_isp-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2025/09/NMT_2025-Zvit-Tom_II__.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>La casa natal de Luis Cernuda</b>\nCada año en Sevilla se llevan a cabo los eventos en honor a Luis Cernuda, destacado poeta español. En ellos siempre participa Rogelio Reyes, profesor de literatura y experto en la obra del poeta, que lleva años proponiendo al Ayuntamiento de Sevilla la renovación de la casa natal de Cernuda. Este edificio se encuentra en un barrio de gran interés turístico en el centro de la ciudad. El profesor piensa que este ya puede ser motivo suficiente para que los políticos se decidan a renovarlo, aunque él tiene otra motivación. El futuro del edificio le importa por el papel fundamental que tiene en la obra de Cernuda. Gracias a sus poemas, por ejemplo, entendemos que, aunque los Cernuda tuvieron que mudarse, toda la familia deseaba seguir viviendo en esta casa situada en la calle Acetres.\nA cualquiera le gustaría vivir en esta calle céntrica. Hace poco han desaparecido las tiendas que vendían armarios y mesillas antiguas y en su lugar han aparecido restaurantes visitados por grupos de novelistas y poetas. Incluso está planeado abrir en la calle Acetres una galería de arte con obras de pintores contemporáneos. Y, además, en una calle cercana a la de Acetres se encuentra el teatro de la Escuela de Arte Dramático. Por su localización, la casa de Cernuda les interesa también a algunos políticos que proponen trasladar allí la biblioteca de la ciudad. Al profesor Reyes eso le parece poco lógico, porque la biblioteca ya dispone de otro edificio, mucho más adecuado. Otros proponen que en la casa haya una cafetería para los amantes de la literatura, idea que no le ha gustado al profesor. “Propongo que la casa sea un museo del poeta y parte del patrimonio cultural”, ha manifestado su opinión Reyes, que quiere evitar que la casa termine en manos privadas. Así nadie asegura su reconstrucción respetando su arquitectura original. Por eso tampoco está de acuerdo con abrir en este edificio una escuela privada.\n“Si el Ayuntamiento vende la casa donde nació Cernuda, el edificio acabará como la Venta de los Gatos, donde nació Gustavo Adolfo Bécquer y que ahora es un bar. Me sorprende la pasividad de las instituciones locales. Las ciudades en el extranjero protegen y cuidan las casas de sus artistas. Dublín, por ejemplo, quiere convertir la casa de James Joyce en un destino de peregrinación; o Londres y la casa de Charles Dickens. Esta última me sirve de ejemplo: muestra perfectamente cómo presentar la obra de un escritor a través del lugar donde vivió. Por otro lado, me alegra saber que mi esfuerzo inspira a otros. Siguiendo mi ejemplo, un grupo activista sevillano lucha por proteger la Casa Turina, donde nació el músico del mismo nombre”, ha dicho el profesor.",
+      "media": []
+    },
+    {
+      "text": "<b>Algunos consejos para dominar el estrés</b>\nDedica cada día unos minutos para la reflexión. ¿Vas por el camino correcto? Puede que en un momento dado <b>(17)</b>_____ es frenar y cambiar tu dirección vital.\nPlanifica bien tu agenda del día. En caso de falta de tiempo, <b>(18)</b>_____ de acuerdo a las prioridades.\nCualquier actividad física es buena porque alivia tu mente de las tensiones diarias. Incluso se dice que puede servir para subir tu autoestima porque <b>(19)</b>_____. A veces la mejor manera de combatir el estrés es dar un paseo. Una media hora de caminata puede ser suficiente para que <b>(20)</b>_____.\nSigue una dieta saludable, variada y equilibrada, que <b>(21)</b>_____. Mantén horarios regulares para comer con calma.\nCuando no puedes combatir el estrés por ti mismo, necesitas consejo o asesoría de un especialista que <b>(22)</b>_____ y la forma más adecuada de manejarlo.",
+      "media": []
+    },
+    {
+      "text": "Para algunas personas el estudio consiste en estar matriculado en un colegio y asistir a unas clases. Pero estudiar es algo más, es aprender una serie de conocimientos ejercitando la inteligencia, la memoria, la voluntad, la <b>(23)</b>_____ de análisis, etc. Para estudiar bien y <b>(24)</b>_____ el éxito escolar son necesarias dos cosas: poder y querer estudiar. El poder estudiar es tener inteligencia y el resto de facultades humanas. Es <b>(25)</b>_____ que la inteligencia se relaciona mucho con el éxito escolar. El querer estudiar es tener el deseo y la determinación de <b>(26)</b>_____ unos conocimientos. Muchos alumnos <b>(27)</b>_____ no por falta de inteligencia, sino por desinterés, por apatía, es decir, por falta de motivación.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "Los científicos llevan muchos años observando que los individuos que tienen una menor cantidad o calidad de relaciones sociales presentan más problemas de salud. Existen abundantes evidencias de que el aislamiento social prolongado tiene un impacto negativo sobre el sistema nervioso y nuestro comportamiento.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "El impacto negativo de las redes sociales"
+        },
+        {
+          "label": "B",
+          "text": "Cómo ganar dinero con la basura"
+        },
+        {
+          "label": "C",
+          "text": "Un alarmante crecimiento"
+        },
+        {
+          "label": "D",
+          "text": "Los españoles aumentan el consumo de pilas"
+        },
+        {
+          "label": "E",
+          "text": "Internet cambia el comportamiento del consumidor"
+        },
+        {
+          "label": "F",
+          "text": "El verdadero valor de reciclar vidrio"
+        },
+        {
+          "label": "G",
+          "text": "Para estar sano, hay que tener amigos"
+        },
+        {
+          "label": "H",
+          "text": "¿Cómo ser más feliz con menos?"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          35.1,
+          1.8,
+          1.8,
+          7,
+          3.4,
+          1.8,
+          43.9,
+          5.2
+        ],
+        "pValue": 43.9
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "El cliente cada día está más informado y tiene acceso a información oficial y no oficial de productos y servicios a través de páginas web, redes sociales, blogs, etc. Los nuevos consumidores tienen un perfil crítico y conocedor de las bondades y debilidades de los bienes y servicios disponibles en el mercado.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "El impacto negativo de las redes sociales"
+        },
+        {
+          "label": "B",
+          "text": "Cómo ganar dinero con la basura"
+        },
+        {
+          "label": "C",
+          "text": "Un alarmante crecimiento"
+        },
+        {
+          "label": "D",
+          "text": "Los españoles aumentan el consumo de pilas"
+        },
+        {
+          "label": "E",
+          "text": "Internet cambia el comportamiento del consumidor"
+        },
+        {
+          "label": "F",
+          "text": "El verdadero valor de reciclar vidrio"
+        },
+        {
+          "label": "G",
+          "text": "Para estar sano, hay que tener amigos"
+        },
+        {
+          "label": "H",
+          "text": "¿Cómo ser más feliz con menos?"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          21.1,
+          8.8,
+          7,
+          3.4,
+          57.9,
+          1.8,
+          0,
+          0
+        ],
+        "pValue": 57.9
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "El minimalismo es una filosofía que cada día gana más seguidores. Y no es de sorprender: llevar un estilo de vida minimalista conlleva a una serie de beneficios sobre el bienestar físico y emocional. Para ello, hay que partir de la relación que tenemos con los objetos y cambiar la mentalidad acumuladora.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "El impacto negativo de las redes sociales"
+        },
+        {
+          "label": "B",
+          "text": "Cómo ganar dinero con la basura"
+        },
+        {
+          "label": "C",
+          "text": "Un alarmante crecimiento"
+        },
+        {
+          "label": "D",
+          "text": "Los españoles aumentan el consumo de pilas"
+        },
+        {
+          "label": "E",
+          "text": "Internet cambia el comportamiento del consumidor"
+        },
+        {
+          "label": "F",
+          "text": "El verdadero valor de reciclar vidrio"
+        },
+        {
+          "label": "G",
+          "text": "Para estar sano, hay que tener amigos"
+        },
+        {
+          "label": "H",
+          "text": "¿Cómo ser más feliz con menos?"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          5.3,
+          3.5,
+          5.3,
+          3.5,
+          8.8,
+          5.3,
+          10.4,
+          57.9
+        ],
+        "pValue": 57.9
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "En Estados Unidos, un país que alberga solo el 4 % de la población mundial, se genera el 12 % de los residuos del mundo. Los expertos revelaron que antes en los hospitales de ese país se generaban unas 10.000 toneladas de desechos. En la actualidad, esta cifra ha alcanzado las 30.000 toneladas, lo que representa un aumento del 300 %.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "El impacto negativo de las redes sociales"
+        },
+        {
+          "label": "B",
+          "text": "Cómo ganar dinero con la basura"
+        },
+        {
+          "label": "C",
+          "text": "Un alarmante crecimiento"
+        },
+        {
+          "label": "D",
+          "text": "Los españoles aumentan el consumo de pilas"
+        },
+        {
+          "label": "E",
+          "text": "Internet cambia el comportamiento del consumidor"
+        },
+        {
+          "label": "F",
+          "text": "El verdadero valor de reciclar vidrio"
+        },
+        {
+          "label": "G",
+          "text": "Para estar sano, hay que tener amigos"
+        },
+        {
+          "label": "H",
+          "text": "¿Cómo ser más feliz con menos?"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          0,
+          10.4,
+          42.1,
+          8.8,
+          5.3,
+          24.6,
+          3.5,
+          5.3
+        ],
+        "pValue": 42.1
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "Las tiendas IKEA ofrecen puntos de recolección para que los clientes devuelvan los desechos, como equipos eléctricos y electrónicos, bombillas y pilas para el reciclaje. También IKEA intenta reparar productos en vez de desecharlos. Estos productos se venden a precios reducidos en áreas especialmente designadas de las tiendas.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "El impacto negativo de las redes sociales"
+        },
+        {
+          "label": "B",
+          "text": "Cómo ganar dinero con la basura"
+        },
+        {
+          "label": "C",
+          "text": "Un alarmante crecimiento"
+        },
+        {
+          "label": "D",
+          "text": "Los españoles aumentan el consumo de pilas"
+        },
+        {
+          "label": "E",
+          "text": "Internet cambia el comportamiento del consumidor"
+        },
+        {
+          "label": "F",
+          "text": "El verdadero valor de reciclar vidrio"
+        },
+        {
+          "label": "G",
+          "text": "Para estar sano, hay que tener amigos"
+        },
+        {
+          "label": "H",
+          "text": "¿Cómo ser más feliz con menos?"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          0,
+          43.9,
+          5.3,
+          22.8,
+          5.3,
+          15.7,
+          3.5,
+          3.5
+        ],
+        "pValue": 43.9
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "¿Por qué quiere Rogelio Reyes renovar la casa de Cernuda?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Porque la casa está en un barrio turístico."
+        },
+        {
+          "label": "B",
+          "text": "Porque la casa es muy importante en la obra del poeta."
+        },
+        {
+          "label": "C",
+          "text": "Para cumplir así el deseo de la familia del poeta."
+        },
+        {
+          "label": "D",
+          "text": "Para celebrar así el aniversario del nacimiento del poeta."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          40.4,
+          31.6,
+          17.5,
+          10.5
+        ],
+        "pValue": 31.6
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "Según el texto, ¿qué hay en la calle Acetres ahora?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Una galería de arte."
+        },
+        {
+          "label": "B",
+          "text": "Un teatro estudiantil."
+        },
+        {
+          "label": "C",
+          "text": "Tiendas de muebles antiguos."
+        },
+        {
+          "label": "D",
+          "text": "Lugares de reunión de escritores."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          33.3,
+          10.5,
+          19.4,
+          36.8
+        ],
+        "pValue": 36.8
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "¿En qué propone convertir la casa de Cernuda el profesor Reyes?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "En un museo literario."
+        },
+        {
+          "label": "B",
+          "text": "En una escuela privada."
+        },
+        {
+          "label": "C",
+          "text": "En una cafetería literaria."
+        },
+        {
+          "label": "D",
+          "text": "En una biblioteca de la ciudad."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          49.1,
+          7,
+          12.3,
+          31.6
+        ],
+        "pValue": 49.1
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "¿Cuál de estas casas le inspira a Rogelio Reyes?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "La casa de James Joyce."
+        },
+        {
+          "label": "B",
+          "text": "La Venta de los Gatos."
+        },
+        {
+          "label": "C",
+          "text": "La casa de Charles Dickens."
+        },
+        {
+          "label": "D",
+          "text": "La Casa Turina."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          7.8,
+          26.8,
+          45.6,
+          19.8
+        ],
+        "pValue": 45.6
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "¿Cuál de las frases sobre la casa natal de Luis Cernuda es falsa?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Actualmente la casa es propiedad municipal."
+        },
+        {
+          "label": "B",
+          "text": "La casa está ubicada en la zona central de Sevilla."
+        },
+        {
+          "label": "C",
+          "text": "La casa fue declarada Patrimonio cultural de la Humanidad."
+        },
+        {
+          "label": "D",
+          "text": "El edificio aún conserva su estilo inicial."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          15.8,
+          17.5,
+          54.4,
+          12.3
+        ],
+        "pValue": 54.4
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "<b>Nota informativa</b> Se recuerda que el próximo viernes la Asociación de Vecinos Barrio de San Juan Bautista organiza una visita al Parque Natural de Redes (declarado Reserva de la Biosfera por la UNESCO). Se ruega a todos los que quieren hacer esta excursión que pregunten al presidente de la Asociación. Tel.: 93 649 19 71",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Se va a hacer otro día."
+        },
+        {
+          "label": "B",
+          "text": "Van a llegar más tarde."
+        },
+        {
+          "label": "C",
+          "text": "Hay que pedir información."
+        },
+        {
+          "label": "D",
+          "text": "En verano no abre por la tarde."
+        },
+        {
+          "label": "E",
+          "text": "Hay que entrar por otro lado."
+        },
+        {
+          "label": "F",
+          "text": "Hay que hacerlo esta semana."
+        },
+        {
+          "label": "G",
+          "text": "Será más cara."
+        },
+        {
+          "label": "H",
+          "text": "No se va a poder usar."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          10.4,
+          8.8,
+          66.7,
+          1.8,
+          3.5,
+          8.8,
+          0,
+          0
+        ],
+        "pValue": 66.7
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "<b>CENTRO DE TERAPIAS ALTERNATIVAS “GOTAS DE ROCÍO” Informa:</b> Por obras en nuestras instalaciones, la puerta de entrada principal al centro estará cerrada hasta finales de mes. Durante este período, el acceso será por la calle Juan Sebastián Elcano, 23. Agradecemos su comprensión. La dirección del centro",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Se va a hacer otro día."
+        },
+        {
+          "label": "B",
+          "text": "Van a llegar más tarde."
+        },
+        {
+          "label": "C",
+          "text": "Hay que pedir información."
+        },
+        {
+          "label": "D",
+          "text": "En verano no abre por la tarde."
+        },
+        {
+          "label": "E",
+          "text": "Hay que entrar por otro lado."
+        },
+        {
+          "label": "F",
+          "text": "Hay que hacerlo esta semana."
+        },
+        {
+          "label": "G",
+          "text": "Será más cara."
+        },
+        {
+          "label": "H",
+          "text": "No se va a poder usar."
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          1.8,
+          5.3,
+          3.4,
+          3.4,
+          77.2,
+          5.3,
+          1.8,
+          1.8
+        ],
+        "pValue": 77.2
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "<b>AVISO A LOS USUARIOS DEL POLIDEPORTIVO SAN PASCUAL</b> Llamamos su atención para informarles que a partir del 10 de octubre comienzan las clases de natación para niños y jubilados y no se podrá hacer uso de la piscina pequeña. Se pide disculpas por molestias causadas a los usuarios. La administración",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Se va a hacer otro día."
+        },
+        {
+          "label": "B",
+          "text": "Van a llegar más tarde."
+        },
+        {
+          "label": "C",
+          "text": "Hay que pedir información."
+        },
+        {
+          "label": "D",
+          "text": "En verano no abre por la tarde."
+        },
+        {
+          "label": "E",
+          "text": "Hay que entrar por otro lado."
+        },
+        {
+          "label": "F",
+          "text": "Hay que hacerlo esta semana."
+        },
+        {
+          "label": "G",
+          "text": "Será más cara."
+        },
+        {
+          "label": "H",
+          "text": "No se va a poder usar."
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          1.8,
+          1.8,
+          10.4,
+          7,
+          1.8,
+          5.2,
+          1.8,
+          70.2
+        ],
+        "pValue": 70.2
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "<b><i>CLUB DEPORTIVO “PALESTRA ATENEA”</i> Aviso:</b> A partir del lunes <b>15</b> de junio, la hora de uso de la pista de tenis va a costar <b>6</b> € y no <b>5,5</b> € como ahora. La reserva de las pistas se efectuará a partir de las <b>16:00</b> del día anterior. El tiempo mínimo de reserva es de <b>una</b> hora y el máximo de <b>dos</b> horas. La administración",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Se va a hacer otro día."
+        },
+        {
+          "label": "B",
+          "text": "Van a llegar más tarde."
+        },
+        {
+          "label": "C",
+          "text": "Hay que pedir información."
+        },
+        {
+          "label": "D",
+          "text": "En verano no abre por la tarde."
+        },
+        {
+          "label": "E",
+          "text": "Hay que entrar por otro lado."
+        },
+        {
+          "label": "F",
+          "text": "Hay que hacerlo esta semana."
+        },
+        {
+          "label": "G",
+          "text": "Será más cara."
+        },
+        {
+          "label": "H",
+          "text": "No se va a poder usar."
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          1.8,
+          5.2,
+          3.5,
+          3.5,
+          5.2,
+          1.8,
+          77.2,
+          1.8
+        ],
+        "pValue": 77.2
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "<b>CLUB SENDERISTA \"EL BASTÓN\"</b> Estimados socios y socias, les informamos que, por enfermedad del monitor, la excursión programada para el sábado <b>18</b> al Pico de las Nieves se retrasa al domingo <b>26</b>. Rogamos disculpen las molestias. Manuel García Quejigo Presidente del Club",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Se va a hacer otro día."
+        },
+        {
+          "label": "B",
+          "text": "Van a llegar más tarde."
+        },
+        {
+          "label": "C",
+          "text": "Hay que pedir información."
+        },
+        {
+          "label": "D",
+          "text": "En verano no abre por la tarde."
+        },
+        {
+          "label": "E",
+          "text": "Hay que entrar por otro lado."
+        },
+        {
+          "label": "F",
+          "text": "Hay que hacerlo esta semana."
+        },
+        {
+          "label": "G",
+          "text": "Será más cara."
+        },
+        {
+          "label": "H",
+          "text": "No se va a poder usar."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          68.4,
+          7,
+          0,
+          1.8,
+          0,
+          10.5,
+          5.3,
+          7
+        ],
+        "pValue": 68.4
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "<b>Oficina Municipal de Orientación Laboral Horario:</b> - lunes, miércoles y viernes de 9:00 a 14:00 - martes y jueves de 14:00 a 19:00 <b>Nota:</b> entre el 1 de junio y el 15 de septiembre solo atendemos en horario de mañana. Plaza de Galicia, s/n, A Coruña +34 981 84 99 70 <i>orientacion.laboral@boiro.org</i>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Se va a hacer otro día."
+        },
+        {
+          "label": "B",
+          "text": "Van a llegar más tarde."
+        },
+        {
+          "label": "C",
+          "text": "Hay que pedir información."
+        },
+        {
+          "label": "D",
+          "text": "En verano no abre por la tarde."
+        },
+        {
+          "label": "E",
+          "text": "Hay que entrar por otro lado."
+        },
+        {
+          "label": "F",
+          "text": "Hay que hacerlo esta semana."
+        },
+        {
+          "label": "G",
+          "text": "Será más cara."
+        },
+        {
+          "label": "H",
+          "text": "No se va a poder usar."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          3.5,
+          12.3,
+          10.5,
+          59.6,
+          3.5,
+          5.3,
+          1.8,
+          3.5
+        ],
+        "pValue": 59.6
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "selecciona las tareas más importantes"
+        },
+        {
+          "label": "B",
+          "text": "incluya una gran cantidad de frutas y verduras"
+        },
+        {
+          "label": "C",
+          "text": "te sientas más relajado y puedas retomar el trabajo"
+        },
+        {
+          "label": "D",
+          "text": "dese un descanso y salga a caminar o a dar una vuelta en el auto"
+        },
+        {
+          "label": "E",
+          "text": "sientes que tu cuerpo va cambiando para bien"
+        },
+        {
+          "label": "F",
+          "text": "te ayude a identificar las causas de tu estrés"
+        },
+        {
+          "label": "G",
+          "text": "afecta negativamente a tu salud"
+        },
+        {
+          "label": "H",
+          "text": "te des cuenta de que lo mejor"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          8.8,
+          0,
+          7.6,
+          14,
+          5.3,
+          7.6,
+          7.6,
+          49.1
+        ],
+        "pValue": 49.1
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "selecciona las tareas más importantes"
+        },
+        {
+          "label": "B",
+          "text": "incluya una gran cantidad de frutas y verduras"
+        },
+        {
+          "label": "C",
+          "text": "te sientas más relajado y puedas retomar el trabajo"
+        },
+        {
+          "label": "D",
+          "text": "dese un descanso y salga a caminar o a dar una vuelta en el auto"
+        },
+        {
+          "label": "E",
+          "text": "sientes que tu cuerpo va cambiando para bien"
+        },
+        {
+          "label": "F",
+          "text": "te ayude a identificar las causas de tu estrés"
+        },
+        {
+          "label": "G",
+          "text": "afecta negativamente a tu salud"
+        },
+        {
+          "label": "H",
+          "text": "te des cuenta de que lo mejor"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          56.1,
+          0,
+          17.6,
+          3.5,
+          5.7,
+          5.7,
+          5.7,
+          5.7
+        ],
+        "pValue": 56.1
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "selecciona las tareas más importantes"
+        },
+        {
+          "label": "B",
+          "text": "incluya una gran cantidad de frutas y verduras"
+        },
+        {
+          "label": "C",
+          "text": "te sientas más relajado y puedas retomar el trabajo"
+        },
+        {
+          "label": "D",
+          "text": "dese un descanso y salga a caminar o a dar una vuelta en el auto"
+        },
+        {
+          "label": "E",
+          "text": "sientes que tu cuerpo va cambiando para bien"
+        },
+        {
+          "label": "F",
+          "text": "te ayude a identificar las causas de tu estrés"
+        },
+        {
+          "label": "G",
+          "text": "afecta negativamente a tu salud"
+        },
+        {
+          "label": "H",
+          "text": "te des cuenta de que lo mejor"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          3.7,
+          5.7,
+          14.5,
+          12.8,
+          43.9,
+          8.8,
+          1.8,
+          8.8
+        ],
+        "pValue": 43.9
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "selecciona las tareas más importantes"
+        },
+        {
+          "label": "B",
+          "text": "incluya una gran cantidad de frutas y verduras"
+        },
+        {
+          "label": "C",
+          "text": "te sientas más relajado y puedas retomar el trabajo"
+        },
+        {
+          "label": "D",
+          "text": "dese un descanso y salga a caminar o a dar una vuelta en el auto"
+        },
+        {
+          "label": "E",
+          "text": "sientes que tu cuerpo va cambiando para bien"
+        },
+        {
+          "label": "F",
+          "text": "te ayude a identificar las causas de tu estrés"
+        },
+        {
+          "label": "G",
+          "text": "afecta negativamente a tu salud"
+        },
+        {
+          "label": "H",
+          "text": "te des cuenta de que lo mejor"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          0,
+          0,
+          50.9,
+          9.2,
+          24.8,
+          1.8,
+          5.7,
+          7.6
+        ],
+        "pValue": 50.9
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "selecciona las tareas más importantes"
+        },
+        {
+          "label": "B",
+          "text": "incluya una gran cantidad de frutas y verduras"
+        },
+        {
+          "label": "C",
+          "text": "te sientas más relajado y puedas retomar el trabajo"
+        },
+        {
+          "label": "D",
+          "text": "dese un descanso y salga a caminar o a dar una vuelta en el auto"
+        },
+        {
+          "label": "E",
+          "text": "sientes que tu cuerpo va cambiando para bien"
+        },
+        {
+          "label": "F",
+          "text": "te ayude a identificar las causas de tu estrés"
+        },
+        {
+          "label": "G",
+          "text": "afecta negativamente a tu salud"
+        },
+        {
+          "label": "H",
+          "text": "te des cuenta de que lo mejor"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          1.8,
+          75.4,
+          3.8,
+          1.8,
+          3.8,
+          7.8,
+          3.8,
+          1.8
+        ],
+        "pValue": 75.4
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "selecciona las tareas más importantes"
+        },
+        {
+          "label": "B",
+          "text": "incluya una gran cantidad de frutas y verduras"
+        },
+        {
+          "label": "C",
+          "text": "te sientas más relajado y puedas retomar el trabajo"
+        },
+        {
+          "label": "D",
+          "text": "dese un descanso y salga a caminar o a dar una vuelta en el auto"
+        },
+        {
+          "label": "E",
+          "text": "sientes que tu cuerpo va cambiando para bien"
+        },
+        {
+          "label": "F",
+          "text": "te ayude a identificar las causas de tu estrés"
+        },
+        {
+          "label": "G",
+          "text": "afecta negativamente a tu salud"
+        },
+        {
+          "label": "H",
+          "text": "te des cuenta de que lo mejor"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          3.8,
+          0,
+          9.2,
+          1.8,
+          5.3,
+          64.9,
+          7.5,
+          7.5
+        ],
+        "pValue": 64.9
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "comodidad"
+        },
+        {
+          "label": "B",
+          "text": "capacidad"
+        },
+        {
+          "label": "C",
+          "text": "cantidad"
+        },
+        {
+          "label": "D",
+          "text": "casualidad"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          3.8,
+          56.1,
+          16.6,
+          23.5
+        ],
+        "pValue": 56.1
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "alcanzar"
+        },
+        {
+          "label": "B",
+          "text": "dedicar"
+        },
+        {
+          "label": "C",
+          "text": "otorgar"
+        },
+        {
+          "label": "D",
+          "text": "emitir"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          54.4,
+          17.5,
+          8.8,
+          19.3
+        ],
+        "pValue": 54.4
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "reflexivo"
+        },
+        {
+          "label": "B",
+          "text": "originario"
+        },
+        {
+          "label": "C",
+          "text": "evidente"
+        },
+        {
+          "label": "D",
+          "text": "inconveniente"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          29.9,
+          7.8,
+          40.4,
+          21.9
+        ],
+        "pValue": 40.4
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "permanecer"
+        },
+        {
+          "label": "B",
+          "text": "dañar"
+        },
+        {
+          "label": "C",
+          "text": "efectuar"
+        },
+        {
+          "label": "D",
+          "text": "adquirir"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          21.1,
+          15.8,
+          26.3,
+          36.8
+        ],
+        "pValue": 36.8
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "fracasan"
+        },
+        {
+          "label": "B",
+          "text": "consisten"
+        },
+        {
+          "label": "C",
+          "text": "mejoran"
+        },
+        {
+          "label": "D",
+          "text": "caducan"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          57.9,
+          16.3,
+          14.8,
+          11
+        ],
+        "pValue": 57.9
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "Si _____ lloviendo, tendremos una buena cosecha.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "continúe"
+        },
+        {
+          "label": "B",
+          "text": "continuará"
+        },
+        {
+          "label": "C",
+          "text": "continuaría"
+        },
+        {
+          "label": "D",
+          "text": "continúa"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          5.3,
+          29.8,
+          15.8,
+          49.1
+        ],
+        "pValue": 49.1
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "Me gusta muchísimo este país, estoy enamorado _____ su cultura.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "a"
+        },
+        {
+          "label": "B",
+          "text": "de"
+        },
+        {
+          "label": "C",
+          "text": "con"
+        },
+        {
+          "label": "D",
+          "text": "en"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          19.3,
+          54.4,
+          10.5,
+          15.8
+        ],
+        "pValue": 54.4
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "Niños, por favor, no _____; me duele mucho la cabeza.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "gritéis"
+        },
+        {
+          "label": "B",
+          "text": "gritad"
+        },
+        {
+          "label": "C",
+          "text": "grites"
+        },
+        {
+          "label": "D",
+          "text": "gritáis"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          61.4,
+          3.6,
+          17.5,
+          17.5
+        ],
+        "pValue": 61.4
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "Hoy Pedro tiene un examen muy importante. ¡Ojalá _____ suerte!",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "tiene"
+        },
+        {
+          "label": "B",
+          "text": "tendrá"
+        },
+        {
+          "label": "C",
+          "text": "tendría"
+        },
+        {
+          "label": "D",
+          "text": "tenga"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          14,
+          31.6,
+          7,
+          47.4
+        ],
+        "pValue": 47.4
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "Me he acostumbrado _____ vivir aquí.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "en"
+        },
+        {
+          "label": "B",
+          "text": "por"
+        },
+        {
+          "label": "C",
+          "text": "a"
+        },
+        {
+          "label": "D",
+          "text": "de"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          7,
+          19.4,
+          59.6,
+          14
+        ],
+        "pValue": 59.6
+      }
+    }
+  ]
+}

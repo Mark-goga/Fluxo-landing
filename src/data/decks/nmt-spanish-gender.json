@@ -1,0 +1,152 @@
+{
+  "slug": "nmt-spanish-gender",
+  "version": 1,
+  "subject": "spanish",
+  "kind": "pair",
+  "title": "Рід іспанських іменників: el чи la",
+  "source": {
+    "label": "Wiktionary (es): рід іменника; переклад — через English Wiktionary",
+    "url": "https://es.wiktionary.org/wiki/Wikcionario%3APortada"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "masculine",
+      "title": "Чоловічий рід на -a",
+      "range": "10 іменників",
+      "items": [
+        {
+          "key": "masculine-problema",
+          "front": "problema",
+          "back": "el",
+          "extra": "el problema — проблема"
+        },
+        {
+          "key": "masculine-dia",
+          "front": "día",
+          "back": "el",
+          "extra": "el día — день"
+        },
+        {
+          "key": "masculine-mapa",
+          "front": "mapa",
+          "back": "el",
+          "extra": "el mapa — карта"
+        },
+        {
+          "key": "masculine-poema",
+          "front": "poema",
+          "back": "el",
+          "extra": "el poema — вірш"
+        },
+        {
+          "key": "masculine-sistema",
+          "front": "sistema",
+          "back": "el",
+          "extra": "el sistema — система"
+        },
+        {
+          "key": "masculine-idioma",
+          "front": "idioma",
+          "back": "el",
+          "extra": "el idioma — мова"
+        },
+        {
+          "key": "masculine-tema",
+          "front": "tema",
+          "back": "el",
+          "extra": "el tema — тема"
+        },
+        {
+          "key": "masculine-clima",
+          "front": "clima",
+          "back": "el",
+          "extra": "el clima — клімат"
+        },
+        {
+          "key": "masculine-programa",
+          "front": "programa",
+          "back": "el",
+          "extra": "el programa — програма"
+        },
+        {
+          "key": "masculine-sofa",
+          "front": "sofá",
+          "back": "el",
+          "extra": "el sofá — диван"
+        }
+      ]
+    },
+    {
+      "key": "feminine",
+      "title": "Жіночий рід на -o, -e і приголосний",
+      "range": "10 іменників",
+      "items": [
+        {
+          "key": "feminine-foto",
+          "front": "foto",
+          "back": "la",
+          "extra": "la foto — фотографія"
+        },
+        {
+          "key": "feminine-miel",
+          "front": "miel",
+          "back": "la",
+          "extra": "la miel — мед"
+        },
+        {
+          "key": "feminine-sangre",
+          "front": "sangre",
+          "back": "la",
+          "extra": "la sangre — кров"
+        },
+        {
+          "key": "feminine-flor",
+          "front": "flor",
+          "back": "la",
+          "extra": "la flor — квітка"
+        },
+        {
+          "key": "feminine-sal",
+          "front": "sal",
+          "back": "la",
+          "extra": "la sal — сіль"
+        },
+        {
+          "key": "feminine-leche",
+          "front": "leche",
+          "back": "la",
+          "extra": "la leche — молоко"
+        },
+        {
+          "key": "feminine-nariz",
+          "front": "nariz",
+          "back": "la",
+          "extra": "la nariz — ніс"
+        },
+        {
+          "key": "feminine-piel",
+          "front": "piel",
+          "back": "la",
+          "extra": "la piel — шкіра"
+        },
+        {
+          "key": "feminine-calle",
+          "front": "calle",
+          "back": "la",
+          "extra": "la calle — вулиця"
+        },
+        {
+          "key": "feminine-noche",
+          "front": "noche",
+          "back": "la",
+          "extra": "la noche — ніч"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "f3c8ac12-1c07-54a3-9137-fe0c1b7db338",
+    "version": 1
+  }
+}

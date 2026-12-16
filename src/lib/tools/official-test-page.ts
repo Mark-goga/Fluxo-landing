@@ -6,7 +6,8 @@ import { mountQuiz, type PlayableQuestion, type QuizLabels } from "./quiz-player
 import { savedState } from "./saved";
 
 const pageDataSchema = z.object({
-  year: z.number(),
+  // The variant last played is remembered per subject and year.
+  scope: z.string(),
   parts: z.array(z.object({ slug: z.string(), title: z.string(), questions: z.array(z.custom<PlayableQuestion>()) })),
   quizLabels: z.custom<QuizLabels>(),
   letters: z.array(z.string()),
@@ -21,7 +22,7 @@ export const mountOfficialTestPage = (root: HTMLElement) => {
   const data = pageDataSchema.parse(JSON.parse(source.textContent ?? "{}"));
   const switches = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-official-part]"));
   const title = quizRoot.querySelector<HTMLElement>(".qp-title");
-  const lastPart = savedState(`official-part:${data.year}`, z.string());
+  const lastPart = savedState(`official-part:${data.scope}`, z.string());
   let current = data.parts[0];
 
   const quiz = mountQuiz(quizRoot, {

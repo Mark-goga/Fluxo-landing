@@ -1,0 +1,787 @@
+{
+  "slug": "math-2023-2",
+  "subject": "math",
+  "year": 2023,
+  "variant": "2",
+  "title": "НМТ-2023, варіант 2",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2023/2023_mat-2.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2023/08/ZVIT-NMT_2023-Tom_2.pdf"
+  },
+  "passages": [],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-2/t01.webp",
+          "width": 1005,
+          "height": 512,
+          "alt": "Завдання 1, НМТ-2023, варіант 2, з математики"
+        }
+      ],
+      "scanReason": "unplaced text: 100 | 75 | Кількість опитуваних | 50 | 25 | 0 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | Оцінка в балах",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-2/t02.webp",
+          "width": 1005,
+          "height": 280,
+          "alt": "Завдання 2, НМТ-2023, варіант 2, з математики"
+        }
+      ],
+      "scanReason": "ink 393",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "У магазині канцтоварів ручка коштує 6 грн, а набір із двох ручок – 10 грн. Яку <b>найбільшу</b> кількість таких ручок можна купити в цьому магазині на суму до 58 грн?",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "8"
+        },
+        {
+          "label": "Б",
+          "text": "9"
+        },
+        {
+          "label": "В",
+          "text": "10"
+        },
+        {
+          "label": "Г",
+          "text": "11"
+        },
+        {
+          "label": "Д",
+          "text": "12"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "Розв’яжіть рівняння 0,01<i>x</i> = –1.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "–1000"
+        },
+        {
+          "label": "Б",
+          "text": "–100"
+        },
+        {
+          "label": "В",
+          "text": "–10"
+        },
+        {
+          "label": "Г",
+          "text": "–1"
+        },
+        {
+          "label": "Д",
+          "text": "100"
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "→ → → → → Визначте координати вектора <i>c</i> = <i>b</i> – <i>a</i>, якщо <i>a</i>(2; 1; –5) і <i>b</i>(–7; 0; 3). →",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "<i>c</i> (–9; –1;8) →"
+        },
+        {
+          "label": "Б",
+          "text": "<i>c</i> (9; 1; –8) →"
+        },
+        {
+          "label": "В",
+          "text": "<i>c</i> (–5;1;–2) →"
+        },
+        {
+          "label": "Г",
+          "text": "<i>c</i> (–5; –1; 2) →"
+        },
+        {
+          "label": "Д",
+          "text": "<i>c</i> (–14; 0; –15)"
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-2/t06.webp",
+          "width": 1002,
+          "height": 280,
+          "alt": "Завдання 6, НМТ-2023, варіант 2, з математики"
+        }
+      ],
+      "scanReason": "ink 1384",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "Укажіть проміжок, якому належить корінь рівняння <tex>\\dfrac{x}{18-2x}</tex> = <tex>\\dfrac{1}{4}</tex>.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "(–∞; –3)"
+        },
+        {
+          "label": "Б",
+          "text": "[–3; 0)"
+        },
+        {
+          "label": "В",
+          "text": "[0; 4)"
+        },
+        {
+          "label": "Г",
+          "text": "[4; 8)"
+        },
+        {
+          "label": "Д",
+          "text": "[8; +∞)"
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Укажіть формулу для обчислення об’єму <i>V</i> правильної чотирикутної піраміди, сторона основи й висота якої дорівнюють <i>а</i>.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "<i>V</i> = <i>a</i><sup>3</sup>"
+        },
+        {
+          "label": "Б",
+          "text": "<i>V</i> = <tex>\\dfrac{4a^{2}}{3}</tex>"
+        },
+        {
+          "label": "В",
+          "text": "<i>V</i> = 4<i>a</i><sup>2</sup>"
+        },
+        {
+          "label": "Г",
+          "text": "<i>V</i> = <tex>\\dfrac{a^{3}}{3}</tex>"
+        },
+        {
+          "label": "Д",
+          "text": "<i>V</i> = <tex>\\dfrac{a^{3}}{4}</tex>"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "Укажіть проміжок, якому належить значення виразу (<tex>\\dfrac{1}{4}</tex>)<sup>–2</sup>.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "(–∞; –10]"
+        },
+        {
+          "label": "Б",
+          "text": "(–10; 0]"
+        },
+        {
+          "label": "В",
+          "text": "(0; 1]"
+        },
+        {
+          "label": "Г",
+          "text": "(1; 10]"
+        },
+        {
+          "label": "Д",
+          "text": "(10; +∞)"
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "Які з наведених тверджень є правильними? <b>І.</b> Пряма, що проходить через центр кола і лежить із цим колом в одній площині, має з ним дві спільні точки. <b>ІІ.</b> Діаметр кола, перпендикулярний до його хорди, проходить через середину цієї хорди. <b>ІІІ.</b> Можна провести два діаметри кола, що не мають жодної спільної точки.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "лише ІІ"
+        },
+        {
+          "label": "Б",
+          "text": "лише І та ІІІ"
+        },
+        {
+          "label": "В",
+          "text": "лише ІІ та ІІІ"
+        },
+        {
+          "label": "Г",
+          "text": "лише І та ІІ"
+        },
+        {
+          "label": "Д",
+          "text": "І, ІІ та ІІІ"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "Якщо функція <i>F</i>(<i>x</i>) = <i>x</i><sup>3</sup> + 4 є однією з первісних функції <i>f</i>(<i>x</i>), тоді <i>f</i>(<i>x</i>) =",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "3<i>x</i><sup>2</sup> + 4"
+        },
+        {
+          "label": "Б",
+          "text": "3<i>x</i><sup>2</sup>"
+        },
+        {
+          "label": "В",
+          "text": "3<i>x</i>"
+        },
+        {
+          "label": "Г",
+          "text": "2<i>x</i><sup>2</sup>"
+        },
+        {
+          "label": "Д",
+          "text": "<tex>\\dfrac{x^{4}}{4}</tex> + <i>C</i>"
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "(–2<i>x</i><sup>4</sup>)<sup>3</sup> =",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "–6<i>x</i><sup>7</sup>"
+        },
+        {
+          "label": "Б",
+          "text": "–8<i>x</i><sup>12</sup>"
+        },
+        {
+          "label": "В",
+          "text": "–8<i>x</i><sup>7</sup>"
+        },
+        {
+          "label": "Г",
+          "text": "8<i>x</i>12"
+        },
+        {
+          "label": "Д",
+          "text": "6<i>x</i>12"
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-2/t13.webp",
+          "width": 1006,
+          "height": 262,
+          "alt": "Завдання 13, НМТ-2023, варіант 2, з математики"
+        }
+      ],
+      "scanReason": "ink 2002",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "Укажіть вираз, тотожно рівний виразу (cos<i>x</i> – sin<i>x</i>)<sup>2</sup>.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "cos2<i>x</i>"
+        },
+        {
+          "label": "Б",
+          "text": "cos2<i>x</i> – sin2<i>x</i>"
+        },
+        {
+          "label": "В",
+          "text": "cos2<i>x</i> – 1"
+        },
+        {
+          "label": "Г",
+          "text": "1 – sin2<i>x</i>"
+        },
+        {
+          "label": "Д",
+          "text": "1"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "Розв’яжіть нерівність log<sub>0,3</sub>(<i>x</i> + 3) &gt; log<sub>0,3</sub>4.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "(1; +∞)"
+        },
+        {
+          "label": "Б",
+          "text": "(7; +∞)"
+        },
+        {
+          "label": "В",
+          "text": "(–∞; 1)"
+        },
+        {
+          "label": "Г",
+          "text": "(0; 1)"
+        },
+        {
+          "label": "Д",
+          "text": "(–3; 1)"
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 16,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-2/t16.webp",
+          "width": 1005,
+          "height": 416,
+          "alt": "Завдання 16, НМТ-2023, варіант 2, з математики"
+        }
+      ],
+      "scanReason": "text differs from the print: missing 2×1, extra none",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Г, 2–А, 3–Д",
+      "key": [
+        3,
+        0,
+        4
+      ]
+    },
+    {
+      "number": 17,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-2/t17.webp",
+          "width": 986,
+          "height": 328,
+          "alt": "Завдання 17, НМТ-2023, варіант 2, з математики"
+        }
+      ],
+      "scanReason": "choice Г is empty",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–В, 2–А, 3–Г",
+      "key": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "number": 18,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-2/t18.webp",
+          "width": 1002,
+          "height": 568,
+          "alt": "Завдання 18, НМТ-2023, варіант 2, з математики"
+        }
+      ],
+      "scanReason": "ink 713",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Г, 2–В, 3–А",
+      "key": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "number": 19,
+      "kind": "open",
+      "prompt": "Студент вивчав японську мову за такою методикою: у перший день він запам’ятав 6 ієрогліфів, а кожного наступного дня – на 2 ієрогліфи більше, ніж попереднього. Скільки всього ієрогліфів запам’ятав цей студент за 25 днів від першого дня вивчення японської мови? Відповідь:",
+      "media": [],
+      "answer": [
+        "750"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "750",
+      "key": []
+    },
+    {
+      "number": 20,
+      "kind": "open",
+      "prompt": "З трьох хлопців та трьох дівчат добирають чотирьох учасників до музичного квартету. Скільки всього є варіантів такого вибору? Відповідь:",
+      "media": [],
+      "answer": [
+        "15"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "15",
+      "key": []
+    },
+    {
+      "number": 21,
+      "kind": "open",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-2/t21.webp",
+          "width": 1003,
+          "height": 136,
+          "alt": "Завдання 21, НМТ-2023, варіант 2, з математики"
+        }
+      ],
+      "scanReason": "a formula set in several storeys",
+      "answer": [
+        "64"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "64",
+      "key": []
+    },
+    {
+      "number": 22,
+      "kind": "open",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-2/t22.webp",
+          "width": 845,
+          "height": 124,
+          "alt": "Завдання 22, НМТ-2023, варіант 2, з математики"
+        }
+      ],
+      "scanReason": "ink 72",
+      "answer": [
+        "7"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "7",
+      "key": []
+    }
+  ]
+}

@@ -95,6 +95,19 @@ const months = ["гру", "січ", "лют", "бер", "кві", "тра"];
           </>
         )}
 
+        {cover.visual === "official" && cover.quiz && (
+          <>
+            <div class="card card--answer card--back card--key"><p class="kicker kicker--y">Ключ УЦОЯО</p><p class="key">Відповідь: {cover.quiz.options[cover.quiz.right]}</p></div>
+            <div class="card card--quiz card--front">
+              <p class="kicker kicker--v">{cover.quiz.kicker}</p>
+              <p class="q">{cover.quiz.question}</p>
+              {cover.quiz.options.map((option, index) => (
+                <p class:list={["opt", index === cover.quiz?.right && "opt--ok"]}>{option}{index === cover.quiz?.right && <b> ✓</b>}</p>
+              ))}
+            </div>
+          </>
+        )}
+
         {cover.visual === "cards" && (
           <>
             <div class="card card--notes card--back">
@@ -274,6 +287,13 @@ const months = ["гру", "січ", "лют", "бер", "кві", "тра"];
   .card--answer {
     background: linear-gradient(150deg, #6a4bff, #3a1fb8);
     color: #fff;
+  }
+
+  .key {
+    margin-top: 14px;
+    font-size: 40px;
+    font-weight: 560;
+    letter-spacing: -0.02em;
   }
 
   .answer {

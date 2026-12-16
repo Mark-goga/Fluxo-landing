@@ -1,0 +1,1792 @@
+{
+  "slug": "german-2024-1",
+  "subject": "german",
+  "year": 2024,
+  "variant": "1",
+  "title": "НМТ-2024, варіант 1",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2024/2024_deut-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2024/09/Zvit-NMT_2024-Tom_2_red.pdf"
+  },
+  "passages": [
+    {
+      "text": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2024-1/p01.webp",
+          "width": 1055,
+          "height": 1484,
+          "alt": "Текст до завдань 6–10, НМТ-2024, варіант 1, з німецької мови"
+        }
+      ],
+      "scanReason": "no text"
+    },
+    {
+      "text": "<b>Alles Wurst</b>\nImmer wieder haben Kollegen und Freunde gefragt: Könnt ihr uns bitte Wurst aus eurer Heimat mitbringen? Anja und Nadine Rüweling <b>(17)</b> __________. In dem Ort hat die Familie nämlich eine Fleischerei. Und das in der vierten Generation. Die Rezepte für Wurst und andere Produkte hat also schon die Großmutter gekannt. Papa Paul hat nach den Anrufen immer wieder Pakete gepackt, <b>(18)</b> __________.\nDort haben die beiden gearbeitet. Bis im September letzten Jahres die Idee da war: <b>(19)</b> __________? Dann können Kollegen, Freunde und auch andere interessierte Personen selbst bestellen. “Zuerst wollten wir das neben unserem normalen Beruf machen”, erzählt Anja Rüweling. “Aber wir haben schnell bemerkt: Das funktioniert nicht. Man muss sehr viel Zeit investieren, <b>(20)</b> __________.\nNach dem Motto “Alles oder nichts” haben Anja und Nadine ihren Job dann gekündigt. “Da wusste auch mein zuerst skeptischer Vater, <b>(21)</b> __________”, sagt Anja Rüweling und lacht.\nSchon am 15. November war der Shop wurstgeschwister.de online. Die meisten Produkte verschicken die Wurstgeschwister in Weckgläsern. Dabei kooperieren sie mit kleinen Firmen aus der Region. So gibt es zum Beispiel auch Schwarzbrot und Nudeln im Weckglas. “Wir haben noch sehr viele Ideen”, sagt Rüweling. “Und wir sind sehr gespannt, <b>(22)</b> __________.”",
+      "media": [
+        {
+          "src": "/nmt/german/2024-1/p02.webp",
+          "width": 649,
+          "height": 1315,
+          "small": {
+            "src": "/nmt/german/2024-1/p02-480.webp",
+            "width": 480
+          },
+          "alt": "Зображення до завдань 17–22, НМТ-2024, варіант 1, з німецької мови"
+        }
+      ]
+    },
+    {
+      "text": "<b>Architektur für autonome Autos</b>\nIn Stuttgart dürfen bald Autos ohne Fahrer in einem Parkhaus ein- und ausparken. Und das komplett ohne Überwachung\ndurch einen Menschen. Für das <b>(23)</b> __________ haben Daimler und Bosch jetzt die offizielle Erlaubnis bekommen.\nDie beiden Firmen sagen: Das ist das <b>(24)</b> __________ vollau-tomatisierte Parksystem der Welt. Schon vorher hat in dem Parkhaus ein <b>(25)</b> __________ die Autos kontrolliert. Aber es war <b>(26)</b> __________ ein Mensch in der Nähe, um bei Proble-men zu <b>(27)</b> __________. Die neue Technik soll bald in Serie\ngehen.",
+      "media": []
+    },
+    {
+      "text": "<b>Ihm oder ihr</b>\nDie Polizei in Ludwigsburg (Baden-Württemberg) hat im Internet eine Grammatik- Frage <b>(28)</b> __________. Auf Facebook <b>(29)</b> __________ die Beamten nämlich diese Nachricht geschrieben: “Das Mädchen wurde gefunden. Es geht ihr gut.” <b>(30)</b> __________ Fan hat das nicht gefallen: Er findet, es muss <i>ihm</i> und nicht <i>ihr</i> heißen. Die Polizei hat <b>(31)</b> __________ eine Umfrage gestartet. Das Resultat: 44 Prozent waren für <i>ihr</i>, 56 Prozent waren für <i>ihm</i>. Tatsächlich ist aber beides <b>(32)</b> __________. Wenn man sich an der grammatischen Kongruenz orientiert, ist es <i>ihm</i>. Aber bei der sinngemäßen ist es <i>ihr</i>.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "Es ist bis heute ein absoluter Rekord. 111 Wochen lang war dieses Buch das populärste auf der deutschen Bestsellerliste: \"Die unendliche Geschichte\" von Michael Ende. Der 1979 publizierte fantastische Bildungsroman ist ein Klassiker der Kinder- und Jugendliteratur. In der Geschichte verliert sich der Junge Bastian in einem Buch – und so in der Parallelwelt Phantásien. Es gibt Übersetzungen in mehr als 40 Sprachen und mehrere Filme auf Basis des Romans. Über den ersten Kinofilm mit dem gleichen Namen war der Autor aber nicht glücklich. Er hat zu viele Unterschiede zu seinem Buch gesehen.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Die Bücher der besten deutschen Autoren"
+        },
+        {
+          "label": "B",
+          "text": "Der Tipp für ein langes Leben"
+        },
+        {
+          "label": "C",
+          "text": "In Deutschland fehlen bald Telefonbücher"
+        },
+        {
+          "label": "D",
+          "text": "Schreiben die Turmschreiber in einem Turm?"
+        },
+        {
+          "label": "E",
+          "text": "Verschwinden bald Bücher auf Papier?"
+        },
+        {
+          "label": "F",
+          "text": "Welches Buch ist Deutschlands Megabestseller?"
+        },
+        {
+          "label": "G",
+          "text": "Wer benutzt noch Telefonbücher?"
+        },
+        {
+          "label": "H",
+          "text": "Turmschreiber werden ist nicht schwer"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          21.1,
+          1.1,
+          1.4,
+          0.3,
+          2.4,
+          73.3,
+          0.2,
+          0.2
+        ],
+        "pValue": 73.3
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "Einmal im Jahr liegt in den Fluren von vielen Mietshäusern und in großen Läden ein Stapel mit dicken Büchern: Die neuen Telefonbücher sind da! Man muss definitiv keine Angst haben, dass es nicht genug sind. Die gedruckten Wälzer sind für viele heute ein kurioses Phänomen. Aber 2021 haben die Deutschen sie circa eine Milliarde Mal benutzt – sagt eine Studie. Besonders gern tun das Menschen ab 50 Jahren.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Die Bücher der besten deutschen Autoren"
+        },
+        {
+          "label": "B",
+          "text": "Der Tipp für ein langes Leben"
+        },
+        {
+          "label": "C",
+          "text": "In Deutschland fehlen bald Telefonbücher"
+        },
+        {
+          "label": "D",
+          "text": "Schreiben die Turmschreiber in einem Turm?"
+        },
+        {
+          "label": "E",
+          "text": "Verschwinden bald Bücher auf Papier?"
+        },
+        {
+          "label": "F",
+          "text": "Welches Buch ist Deutschlands Megabestseller?"
+        },
+        {
+          "label": "G",
+          "text": "Wer benutzt noch Telefonbücher?"
+        },
+        {
+          "label": "H",
+          "text": "Turmschreiber werden ist nicht schwer"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          1.2,
+          1.4,
+          29.6,
+          0.3,
+          4.3,
+          2.2,
+          60.2,
+          0.8
+        ],
+        "pValue": 60.2
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Die Assoziation ist ein bisschen romantisch: Sitzen in München Autorinnen und Autoren bei ihrer Arbeit konzentriert und kreativ in einem Turm? Konzentriert und kreativ sind sie sicher. Aber der Turm im Namen der Turmschreiberinnen hat nur bei ihrer Gründung eine Rolle gespielt: Acht Autoren haben die Gruppe 1959 im linken Turm des historischen Münchener Isartors gestartet. Mitglieder sind schreibende und oft bekannte Menschen aus Süddeutschland. Aktuell sind es rund 40 Personen. Zum Beispiel der Krimiautor Friedrich Ani und der Sänger und Autor Konstantin Wecker. Mitglied wird man nur mit Einladung – eine Ehre für Schreibende.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Die Bücher der besten deutschen Autoren"
+        },
+        {
+          "label": "B",
+          "text": "Der Tipp für ein langes Leben"
+        },
+        {
+          "label": "C",
+          "text": "In Deutschland fehlen bald Telefonbücher"
+        },
+        {
+          "label": "D",
+          "text": "Schreiben die Turmschreiber in einem Turm?"
+        },
+        {
+          "label": "E",
+          "text": "Verschwinden bald Bücher auf Papier?"
+        },
+        {
+          "label": "F",
+          "text": "Welches Buch ist Deutschlands Megabestseller?"
+        },
+        {
+          "label": "G",
+          "text": "Wer benutzt noch Telefonbücher?"
+        },
+        {
+          "label": "H",
+          "text": "Turmschreiber werden ist nicht schwer"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          10.6,
+          0.8,
+          0.3,
+          71.3,
+          0.5,
+          1.7,
+          0.1,
+          14.7
+        ],
+        "pValue": 71.3
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "Sport machen, gesund essen, wenig Alkohol trinken: Manche Menschen tun viel, um länger zu leben. Für die meisten Dinge braucht man Disziplin. Aber es gibt auch eine schöne und einfache Methode: lesen. Das ist das Resultat einer großen Untersuchung von Forscherinnen und Forschern der US-Universität Yale. Warum ist das so? Immer wieder zu lesen, stimuliert die Gehirnzellen. Es trainiert die kognitiven Fähigkeiten. Außerdem verbessert es das Vokabular, die Konzentrationsfähigkeit und die emotionale Intelligenz. Diese Faktoren steigern die Lebenserwartung. Den Effekt gibt es aber nur bei Büchern. Bei diesen kann sich der Leser viel intensiver auf den Inhalt einlassen als zum Beispiel bei einem Zeitungstext.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Die Bücher der besten deutschen Autoren"
+        },
+        {
+          "label": "B",
+          "text": "Der Tipp für ein langes Leben"
+        },
+        {
+          "label": "C",
+          "text": "In Deutschland fehlen bald Telefonbücher"
+        },
+        {
+          "label": "D",
+          "text": "Schreiben die Turmschreiber in einem Turm?"
+        },
+        {
+          "label": "E",
+          "text": "Verschwinden bald Bücher auf Papier?"
+        },
+        {
+          "label": "F",
+          "text": "Welches Buch ist Deutschlands Megabestseller?"
+        },
+        {
+          "label": "G",
+          "text": "Wer benutzt noch Telefonbücher?"
+        },
+        {
+          "label": "H",
+          "text": "Turmschreiber werden ist nicht schwer"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          1,
+          88,
+          2.4,
+          1.1,
+          2.9,
+          1.2,
+          0.3,
+          3.1
+        ],
+        "pValue": 88
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "Wir leben in einer Zeit der Digitalisierung. Und seit der Pandemie in einer Zeit der Papierkrise: Papier ist teuer geworden. Und es gibt nicht genug davon. Eine Konsequenz ist, dass es schlecht für das gedruckte Buch aussieht. Seit Jahren gibt es Prognosen von seinem Ende – und vom Triumph des E-Books. Aber: Deutschen Leserinnen und Lesern ist das egal. Sie kaufen und lieben das Printbuch immer noch. Das zeigen auch die Zahlen: Auf dem deutschen Buchmarkt hatten E-Books im letzten Jahr einen Umsatzanteil von 5,7 Prozent. Das ist viel weniger als in anderen Ländern. In China z.B. liest jeder Vierte E-Books, in Deutschland nur jeder Zehnte.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Die Bücher der besten deutschen Autoren"
+        },
+        {
+          "label": "B",
+          "text": "Der Tipp für ein langes Leben"
+        },
+        {
+          "label": "C",
+          "text": "In Deutschland fehlen bald Telefonbücher"
+        },
+        {
+          "label": "D",
+          "text": "Schreiben die Turmschreiber in einem Turm?"
+        },
+        {
+          "label": "E",
+          "text": "Verschwinden bald Bücher auf Papier?"
+        },
+        {
+          "label": "F",
+          "text": "Welches Buch ist Deutschlands Megabestseller?"
+        },
+        {
+          "label": "G",
+          "text": "Wer benutzt noch Telefonbücher?"
+        },
+        {
+          "label": "H",
+          "text": "Turmschreiber werden ist nicht schwer"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          0.8,
+          2.7,
+          8,
+          0.8,
+          77.1,
+          2.9,
+          7,
+          0.7
+        ],
+        "pValue": 77.1
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2024-1/t06.webp",
+          "width": 1290,
+          "height": 255,
+          "alt": "Завдання 6, НМТ-2024, варіант 1, з німецької мови"
+        }
+      ],
+      "scanReason": "empty task",
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          13.6,
+          22.4,
+          50.6,
+          13.4
+        ],
+        "pValue": 50.6
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "Welche Gedanken hat Susanne über Erdbeeren?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Sie überlegt, warum man diese Beere Königin der Beeren nennt."
+        },
+        {
+          "label": "B",
+          "text": "Sie träumt von einem Erdbeerbeet in ihrem Garten."
+        },
+        {
+          "label": "C",
+          "text": "Ihr gefällt, dass es Erdbeeren überall in der Stadt zu kaufen gibt."
+        },
+        {
+          "label": "D",
+          "text": "Ihr ist es egal, woher die Erdbeeren in ihre Stadt kommen."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          21.3,
+          24.2,
+          50.6,
+          3.9
+        ],
+        "pValue": 50.6
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Warum wartet Susannes Familie auf die ersten warmen Tage im Frühsommer?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Sie machen dann lange Radtouren außerhalb ihrer Stadt."
+        },
+        {
+          "label": "B",
+          "text": "Sie gehen dann Erdbeeren in der freien Natur pflücken."
+        },
+        {
+          "label": "C",
+          "text": "Sie ernten und genießen Erdbeeren auf einem Obsthof."
+        },
+        {
+          "label": "D",
+          "text": "Sie erfahren auf dem Obsthof jedes Mal etwas Interessantes."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          7.3,
+          21.2,
+          66.3,
+          5.2
+        ],
+        "pValue": 66.3
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "Was macht Susannes Familie nach dem Ausflug zum Obsthof?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Sie erholen sich den Rest des Tages nach der Erdbeerernte."
+        },
+        {
+          "label": "B",
+          "text": "Alle Familienmitglieder verarbeiten gemeinsam die Erdbeeren."
+        },
+        {
+          "label": "C",
+          "text": "Sie genießen frischgekochte Erdbeermarmelade vom Obsthof."
+        },
+        {
+          "label": "D",
+          "text": "Sie verwenden Erdbeeren als kosmetisches Mittel."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          5.4,
+          60.5,
+          31.2,
+          2.9
+        ],
+        "pValue": 60.5
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "Welche Information über Erdbeeren ist dem Text zufolge <b>NICHT</b> richtig?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Es ist gesund, Erdbeeren zu jeder Jahreszeit zu essen."
+        },
+        {
+          "label": "B",
+          "text": "Erdbeeren wirken positiv auf die Haut, wenn man sie darauf streicht."
+        },
+        {
+          "label": "C",
+          "text": "Lokal angebaute Erdbeeren schmecken gewöhnlich besser."
+        },
+        {
+          "label": "D",
+          "text": "Wenige Leute wissen, dass Erdbeeren keine Früchte, sondern Nüsse sind."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          41.4,
+          21.5,
+          17.5,
+          19.6
+        ],
+        "pValue": 41.4
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2024-1/t11.webp",
+          "width": 1004,
+          "height": 83,
+          "alt": "Завдання 11, НМТ-2024, варіант 1, з німецької мови: Herr Gerke hat die Idee, Gehwege in seinem Garten zu gestalten. Damit alles bestens gelingt, braucht er den Rat eines Spezialisten."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          4.2,
+          11.6,
+          3.6,
+          1.3,
+          1.9,
+          8.4,
+          2.5,
+          66.5
+        ],
+        "pValue": 66.5
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2024-1/t12.webp",
+          "width": 1004,
+          "height": 79,
+          "alt": "Завдання 12, НМТ-2024, варіант 1, з німецької мови: Familie Busch träumt von einem kleinen Teich in ihrem Garten. Wer hilft ihr, diesen Traum zu verwirklichen?"
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          1.1,
+          75.9,
+          3.1,
+          3.4,
+          3.1,
+          5.1,
+          0.6,
+          7.7
+        ],
+        "pValue": 75.9
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2024-1/t13.webp",
+          "width": 1005,
+          "height": 83,
+          "alt": "Завдання 13, НМТ-2024, варіант 1, з німецької мови: Martin (Schulabgänger) möchte Gärtner werden. Er sucht nach einem passenden Ausbildungsplatz."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          0.6,
+          1.1,
+          6.7,
+          0.6,
+          1.4,
+          2.7,
+          86.7,
+          0.2
+        ],
+        "pValue": 86.7
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2024-1/t14.webp",
+          "width": 1004,
+          "height": 79,
+          "alt": "Завдання 14, НМТ-2024, варіант 1, з німецької мови: Herr Schmidt, Rentner und leidenschaftlicher Gärtner, sucht einen Job, um etwas dazu zu verdienen."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          1,
+          1.2,
+          35.7,
+          1.4,
+          1.1,
+          56.4,
+          1.7,
+          1.5
+        ],
+        "pValue": 56.4
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2024-1/t15.webp",
+          "width": 1003,
+          "height": 83,
+          "alt": "Завдання 15, НМТ-2024, варіант 1, з німецької мови: Familie Stein möchte neue Gartenmöbel in einem Online-Shop besorgen. Sie sucht nach einem passenden Angebot."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          0.3,
+          2.7,
+          0.6,
+          7.7,
+          82.2,
+          1.2,
+          0.2,
+          5.1
+        ],
+        "pValue": 82.2
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2024-1/t16.webp",
+          "width": 1050,
+          "height": 83,
+          "alt": "Завдання 16, НМТ-2024, варіант 1, з німецької мови: Frau Stolz hat Tulpen gern und plant, ein Tulpenbeet in ihrem Garten anzulegen. Sie möchte mehr Informationen über die Blumen bekommen, um alles richtig zu machen."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          83.9,
+          1.1,
+          0.6,
+          8.2,
+          1.4,
+          1.4,
+          1,
+          2.4
+        ],
+        "pValue": 83.9
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "dass wir ihm jetzt dabei helfen können"
+        },
+        {
+          "label": "B",
+          "text": "wenn man einen guten Online-Shop machen will"
+        },
+        {
+          "label": "C",
+          "text": "und die Schwestern haben sie nach Hamburg und Berlin transportiert"
+        },
+        {
+          "label": "D",
+          "text": "ob unser junges Start-up auch dieses Jahr so viel positives Feedback bekommt"
+        },
+        {
+          "label": "E",
+          "text": "haben dann ihren Vater Paul in Südlohn in Nordrhein-Westfalen angerufen"
+        },
+        {
+          "label": "F",
+          "text": "dass wir es wirklich ernst meinen"
+        },
+        {
+          "label": "G",
+          "text": "warum nicht einen Online-Shop für die Fleischerei mit vielen leckeren Angeboten machen"
+        },
+        {
+          "label": "H",
+          "text": "wenn man wirklich leckere Speisen zubereiten möchte"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          9.3,
+          2.8,
+          9.6,
+          1.9,
+          58.6,
+          4.6,
+          5.1,
+          8.1
+        ],
+        "pValue": 58.6
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "dass wir ihm jetzt dabei helfen können"
+        },
+        {
+          "label": "B",
+          "text": "wenn man einen guten Online-Shop machen will"
+        },
+        {
+          "label": "C",
+          "text": "und die Schwestern haben sie nach Hamburg und Berlin transportiert"
+        },
+        {
+          "label": "D",
+          "text": "ob unser junges Start-up auch dieses Jahr so viel positives Feedback bekommt"
+        },
+        {
+          "label": "E",
+          "text": "haben dann ihren Vater Paul in Südlohn in Nordrhein-Westfalen angerufen"
+        },
+        {
+          "label": "F",
+          "text": "dass wir es wirklich ernst meinen"
+        },
+        {
+          "label": "G",
+          "text": "warum nicht einen Online-Shop für die Fleischerei mit vielen leckeren Angeboten machen"
+        },
+        {
+          "label": "H",
+          "text": "wenn man wirklich leckere Speisen zubereiten möchte"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          7.6,
+          3.9,
+          50.1,
+          3.4,
+          16.4,
+          2.5,
+          5.4,
+          10.7
+        ],
+        "pValue": 50.1
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "dass wir ihm jetzt dabei helfen können"
+        },
+        {
+          "label": "B",
+          "text": "wenn man einen guten Online-Shop machen will"
+        },
+        {
+          "label": "C",
+          "text": "und die Schwestern haben sie nach Hamburg und Berlin transportiert"
+        },
+        {
+          "label": "D",
+          "text": "ob unser junges Start-up auch dieses Jahr so viel positives Feedback bekommt"
+        },
+        {
+          "label": "E",
+          "text": "haben dann ihren Vater Paul in Südlohn in Nordrhein-Westfalen angerufen"
+        },
+        {
+          "label": "F",
+          "text": "dass wir es wirklich ernst meinen"
+        },
+        {
+          "label": "G",
+          "text": "warum nicht einen Online-Shop für die Fleischerei mit vielen leckeren Angeboten machen"
+        },
+        {
+          "label": "H",
+          "text": "wenn man wirklich leckere Speisen zubereiten möchte"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          4.9,
+          6.6,
+          3.9,
+          13.4,
+          1.9,
+          3.9,
+          61.7,
+          3.7
+        ],
+        "pValue": 61.7
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "dass wir ihm jetzt dabei helfen können"
+        },
+        {
+          "label": "B",
+          "text": "wenn man einen guten Online-Shop machen will"
+        },
+        {
+          "label": "C",
+          "text": "und die Schwestern haben sie nach Hamburg und Berlin transportiert"
+        },
+        {
+          "label": "D",
+          "text": "ob unser junges Start-up auch dieses Jahr so viel positives Feedback bekommt"
+        },
+        {
+          "label": "E",
+          "text": "haben dann ihren Vater Paul in Südlohn in Nordrhein-Westfalen angerufen"
+        },
+        {
+          "label": "F",
+          "text": "dass wir es wirklich ernst meinen"
+        },
+        {
+          "label": "G",
+          "text": "warum nicht einen Online-Shop für die Fleischerei mit vielen leckeren Angeboten machen"
+        },
+        {
+          "label": "H",
+          "text": "wenn man wirklich leckere Speisen zubereiten möchte"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          6.8,
+          57.8,
+          3.2,
+          9.7,
+          1.5,
+          6.6,
+          2.8,
+          11.6
+        ],
+        "pValue": 57.8
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "dass wir ihm jetzt dabei helfen können"
+        },
+        {
+          "label": "B",
+          "text": "wenn man einen guten Online-Shop machen will"
+        },
+        {
+          "label": "C",
+          "text": "und die Schwestern haben sie nach Hamburg und Berlin transportiert"
+        },
+        {
+          "label": "D",
+          "text": "ob unser junges Start-up auch dieses Jahr so viel positives Feedback bekommt"
+        },
+        {
+          "label": "E",
+          "text": "haben dann ihren Vater Paul in Südlohn in Nordrhein-Westfalen angerufen"
+        },
+        {
+          "label": "F",
+          "text": "dass wir es wirklich ernst meinen"
+        },
+        {
+          "label": "G",
+          "text": "warum nicht einen Online-Shop für die Fleischerei mit vielen leckeren Angeboten machen"
+        },
+        {
+          "label": "H",
+          "text": "wenn man wirklich leckere Speisen zubereiten möchte"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          22.3,
+          3.7,
+          4.7,
+          12.1,
+          8.9,
+          37.1,
+          5.9,
+          5.3
+        ],
+        "pValue": 37.1
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "dass wir ihm jetzt dabei helfen können"
+        },
+        {
+          "label": "B",
+          "text": "wenn man einen guten Online-Shop machen will"
+        },
+        {
+          "label": "C",
+          "text": "und die Schwestern haben sie nach Hamburg und Berlin transportiert"
+        },
+        {
+          "label": "D",
+          "text": "ob unser junges Start-up auch dieses Jahr so viel positives Feedback bekommt"
+        },
+        {
+          "label": "E",
+          "text": "haben dann ihren Vater Paul in Südlohn in Nordrhein-Westfalen angerufen"
+        },
+        {
+          "label": "F",
+          "text": "dass wir es wirklich ernst meinen"
+        },
+        {
+          "label": "G",
+          "text": "warum nicht einen Online-Shop für die Fleischerei mit vielen leckeren Angeboten machen"
+        },
+        {
+          "label": "H",
+          "text": "wenn man wirklich leckere Speisen zubereiten möchte"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          11.4,
+          9.9,
+          3.9,
+          37.6,
+          2.8,
+          15.2,
+          8.8,
+          10.4
+        ],
+        "pValue": 37.6
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "erste"
+        },
+        {
+          "label": "B",
+          "text": "immer"
+        },
+        {
+          "label": "C",
+          "text": "lösen"
+        },
+        {
+          "label": "D",
+          "text": "oft"
+        },
+        {
+          "label": "E",
+          "text": "Pilotprojekt"
+        },
+        {
+          "label": "F",
+          "text": "helfen"
+        },
+        {
+          "label": "G",
+          "text": "Computer"
+        },
+        {
+          "label": "H",
+          "text": "neue"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          8.2,
+          10.1,
+          2.9,
+          1.7,
+          68,
+          2.3,
+          4.3,
+          2.5
+        ],
+        "pValue": 68
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "erste"
+        },
+        {
+          "label": "B",
+          "text": "immer"
+        },
+        {
+          "label": "C",
+          "text": "lösen"
+        },
+        {
+          "label": "D",
+          "text": "oft"
+        },
+        {
+          "label": "E",
+          "text": "Pilotprojekt"
+        },
+        {
+          "label": "F",
+          "text": "helfen"
+        },
+        {
+          "label": "G",
+          "text": "Computer"
+        },
+        {
+          "label": "H",
+          "text": "neue"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          65.5,
+          2.7,
+          1.7,
+          1.3,
+          6.7,
+          2.8,
+          3.9,
+          15.4
+        ],
+        "pValue": 65.5
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "erste"
+        },
+        {
+          "label": "B",
+          "text": "immer"
+        },
+        {
+          "label": "C",
+          "text": "lösen"
+        },
+        {
+          "label": "D",
+          "text": "oft"
+        },
+        {
+          "label": "E",
+          "text": "Pilotprojekt"
+        },
+        {
+          "label": "F",
+          "text": "helfen"
+        },
+        {
+          "label": "G",
+          "text": "Computer"
+        },
+        {
+          "label": "H",
+          "text": "neue"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          1.9,
+          2.8,
+          2.3,
+          0.7,
+          8.7,
+          2.9,
+          76.1,
+          4.6
+        ],
+        "pValue": 76.1
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "erste"
+        },
+        {
+          "label": "B",
+          "text": "immer"
+        },
+        {
+          "label": "C",
+          "text": "lösen"
+        },
+        {
+          "label": "D",
+          "text": "oft"
+        },
+        {
+          "label": "E",
+          "text": "Pilotprojekt"
+        },
+        {
+          "label": "F",
+          "text": "helfen"
+        },
+        {
+          "label": "G",
+          "text": "Computer"
+        },
+        {
+          "label": "H",
+          "text": "neue"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          4.2,
+          47,
+          10.1,
+          15.2,
+          5.4,
+          3.6,
+          1.5,
+          13
+        ],
+        "pValue": 47
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "erste"
+        },
+        {
+          "label": "B",
+          "text": "immer"
+        },
+        {
+          "label": "C",
+          "text": "lösen"
+        },
+        {
+          "label": "D",
+          "text": "oft"
+        },
+        {
+          "label": "E",
+          "text": "Pilotprojekt"
+        },
+        {
+          "label": "F",
+          "text": "helfen"
+        },
+        {
+          "label": "G",
+          "text": "Computer"
+        },
+        {
+          "label": "H",
+          "text": "neue"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          3.4,
+          1.5,
+          44.1,
+          3.6,
+          2.7,
+          38.6,
+          5.5,
+          0.6
+        ],
+        "pValue": 38.6
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "stellen"
+        },
+        {
+          "label": "B",
+          "text": "gestellt"
+        },
+        {
+          "label": "C",
+          "text": "stellte"
+        },
+        {
+          "label": "D",
+          "text": "stellt"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          9.4,
+          83.1,
+          1.2,
+          6.3
+        ],
+        "pValue": 83.1
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "hatte"
+        },
+        {
+          "label": "B",
+          "text": "hattest"
+        },
+        {
+          "label": "C",
+          "text": "hatten"
+        },
+        {
+          "label": "D",
+          "text": "hattet"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          18.3,
+          3.7,
+          59.8,
+          18.2
+        ],
+        "pValue": 59.8
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "einen"
+        },
+        {
+          "label": "B",
+          "text": "einer"
+        },
+        {
+          "label": "C",
+          "text": "eines"
+        },
+        {
+          "label": "D",
+          "text": "einem"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          24.7,
+          26.8,
+          8.5,
+          40
+        ],
+        "pValue": 40
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "deshalb"
+        },
+        {
+          "label": "B",
+          "text": "weil"
+        },
+        {
+          "label": "C",
+          "text": "da"
+        },
+        {
+          "label": "D",
+          "text": "denn"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          31.8,
+          3.7,
+          38.6,
+          25.9
+        ],
+        "pValue": 31.8
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "richtig"
+        },
+        {
+          "label": "B",
+          "text": "richtige"
+        },
+        {
+          "label": "C",
+          "text": "richtiges"
+        },
+        {
+          "label": "D",
+          "text": "richtiger"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          54.5,
+          18.2,
+          22.4,
+          4.9
+        ],
+        "pValue": 54.5
+      }
+    }
+  ]
+}

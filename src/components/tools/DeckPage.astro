@@ -29,6 +29,10 @@ import { cardsPerDay, deckCards, deckGroups, deckQuiz, pluralUk } from "@site/li
 import { seededRandom } from "@site/lib/tools/random";
 import type { DeckContent } from "@site/data/tools/types";
 import { learningResourceLd } from "@site/lib/tools/structured-data";
+import { siteConfig } from "@kit/config/site";
+import { saveHref } from "@site/lib/tools/save-target";
+import { claimSetPath } from "@site/lib/sets/claim-set";
+import { deckSavesOn, savableSet } from "@site/lib/release/deck-saves";
 
 interface Props {
   deck: DeckContent;
@@ -41,9 +45,11 @@ const DAY = 86_400_000;
 const { deck } = Astro.props;
 const data = decks[deck.deck];
 const items = deckItems(data);
-const cards = deckCards(data, deckCopyUk);
-const firstQuiz = deckQuiz(data, TEST_SIZE, seededRandom(`${data.slug}@${data.version}`), deckCopyUk);
-const groups = deckGroups(data, deckCopyUk);
+const copy = deck.ask ? { ...deckCopyUk, ask: deck.ask } : deckCopyUk;
+const cards = deckCards(data, copy);
+const firstQuiz = deckQuiz(data, TEST_SIZE, seededRandom(`${data.slug}@${data.version}`), copy);
+const groups = deckGroups(data, copy);
+const published = savableSet(data.set, deckSavesOn(process.env));
 const routePath = toolPaths[deck.slug];
 const subject = subjectsUk[deck.subject];
 const today = new Date();
@@ -52,10 +58,10 @@ const perDay = cardsPerDay(items.length, daysLeft) ?? 0;
 const itemsLabel = `${items.length} ${pluralUk(items.length, deck.itemsWord)}`;
 const planHtml = `<b>${itemsLabel}</b> → <b><span data-per-day="${items.length}" data-exam-date="${examUk.examDate}">${perDay}</span> на день</b>, щоб до іспиту пройти кожну двічі.`;
 const verified = data.verifiedAt
-  ? `Звірено з програмою ${data.verifiedAt}.`
+  ? `Кожен пункт звірено з джерелом ${data.verifiedAt}.`
   : "Перед публікацією кожен пункт звіряє людина з програмою.";
 const tableSource = `Джерело: ${data.source.label}. ${verified}`;
-const pageData = JSON.stringify({ deck: data, cards, copy: deckCopyUk, quizLabels: quizLabelsUk, letters: LETTERS }).replace(/</g, "\\u003c");
+const pageData = JSON.stringify({ deck: data, cards, copy, quizLabels: quizLabelsUk, letters: LETTERS }).replace(/</g, "\\u003c");
 const jsonLd = learningResourceLd({
   type: "LearningResource",
   name: deck.metaTitle,
@@ -69,7 +75,7 @@ const jsonLd = learningResourceLd({
 const breadcrumbs = [
   { label: "Fluxo", href: "/uk/" },
   { label: "НМТ", href: toolPaths.hub },
-  ...("href" in subject ? [{ label: subject.label, href: subject.href }] : []),
+  { label: subject.label, href: subject.href },
   { label: deck.breadcrumb },
 ];
 ---
@@ -87,10 +93,26 @@ const breadcrumbs = [
           <p class="tl-meta">
             Оновлено {UPDATED_UK} · Джерело: <a href={data.source.url} rel="noopener" target="_blank">{SOURCE_LABEL_UK}</a>
           </p>
-          <div class="tl-actions">
-            <a class="tl-btn tl-btn--primary" href="#test">{deck.primaryCta}</a>
-            <a class="tl-btn tl-btn--ghost" href={toolPaths.generator}>{deck.secondaryCta}</a>
-          </div>
+          {published ? (
+            <div class="tl-actions">
+              <a
+                class="tl-btn tl-btn--primary"
+                href={saveHref({ kind: "set", ...published, page: routePath })}
+                data-web-app-link
+                data-deck-save={claimSetPath(published.setId, published.version, routePath)}
+                data-deck-check={`${siteConfig.leadsApiUrl}/public/fluxo/sets/${published.setId}`}
+                data-deck-fallback={toolPaths.generator}
+              >
+                Зберегти колоду у Fluxo
+              </a>
+              <a class="tl-btn tl-btn--ghost" href="#test">{deck.primaryCta}</a>
+            </div>
+          ) : (
+            <div class="tl-actions">
+              <a class="tl-btn tl-btn--primary" href="#test">{deck.primaryCta}</a>
+              <a class="tl-btn tl-btn--ghost" href={toolPaths.generator}>{deck.secondaryCta}</a>
+            </div>
+          )}
         </div>
         <div class="deck-stage" id="cards">
           <div class="tl-rail deck-topics" role="group" aria-label="Тема">
@@ -143,7 +165,7 @@ const breadcrumbs = [
           title={deck.save.title}
           text={deck.save.text}
           cta={deck.save.cta}
-          ctaHref={toolPaths.generator}
+          target={{ kind: "deck", deck: deck.deck }}
           fineprint="Безкоштовно і без реєстрації: встав конспект, отримай тест і картки. Зберегти їх у Fluxo можна одним входом через Google, Apple або пошту."
           curve={curveUk}
         />

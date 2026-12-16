@@ -9,12 +9,13 @@ interface Props {
   title: string;
   labels: QuizLabels;
   letters: string[];
-  first?: PracticeQuestion & { media?: QuizMedia[] };
+  first?: PracticeQuestion & { media?: QuizMedia[]; context?: { title: string; html: string; open: boolean }; scanned?: boolean; letters?: string[]; open?: string[]; rows?: string[] };
   total: number;
 }
 
 const { title, labels, letters, first, total } = Astro.props;
-const firstMedia = (first?.media ?? []).map((media) => mediaHtml(media)).join("");
+const firstMedia = (first?.media ?? []).map((media) => mediaHtml(media, first?.scanned ? "scan" : "task")).join("");
+const firstLetters = Boolean(first?.options.length) && (first?.options.every((option) => !option) ?? false);
 const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
 ---
 
@@ -30,15 +31,16 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
 
   <div class="qp-body" data-qp="body">
     <p class="qp-step">{labels.question} <span class="tl-num" data-qp="pos">1</span> {labels.of} <span class="tl-num" data-qp="total">{total}</span></p>
-    <p class="qp-question" data-qp="question" set:html={first?.prompt ?? ""} />
+    <div class="qp-context-wrap" data-qp="context" hidden={!first?.context} set:html={first?.context ? `<details class="qp-context"${first.context.open ? " open" : ""}><summary>${first.context.title}</summary>${first.context.html}</details>` : ""} />
+    <div class="qp-question" data-qp="question" set:html={first?.prompt ?? ""} />
     <div class="qp-media-list" data-qp="media" hidden={!firstMedia} set:html={firstMedia} />
     <p class="qp-note" data-qp="note" hidden>{labels.multiple}</p>
 
-    <ul class:list={["qp-options", firstHasMediaOptions && "qp-options--media"]} role="list" data-qp="options">
-      {first?.options.map((option, index) => (
+    <ul class:list={["qp-options", firstHasMediaOptions && "qp-options--media", firstLetters && "qp-options--letters"]} role="list" data-qp="options">
+      {!first?.open && !first?.rows && first?.options.map((option, index) => (
         <li>
           <button class="qp-option" type="button" data-index={index} aria-pressed="false">
-            <span class="qp-letter">{letters[index]}</span>
+            <span class="qp-letter">{(first?.letters ?? letters)[index]}</span>
             <span class="qp-text" set:html={option} />
             <span class="qp-verdict" aria-hidden="true"></span>
           </button>
@@ -386,6 +388,153 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
   .qp-media--option img {
     max-height: 160px;
     width: auto;
+  }
+
+  .qp-media--scan {
+    width: 100%;
+  }
+
+  .qp-media--scan img {
+    border-radius: 0;
+    background: #fff;
+    cursor: zoom-in;
+  }
+
+  /* An official task as printed: its options are letters on the picture, so the answers are a
+     row of letter buttons. */
+  .qp-options--letters {
+    grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  }
+
+  .qp-options--letters .qp-option {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    padding: 8px;
+  }
+
+  .qp-options--letters .qp-text:empty,
+  .qp-options--letters .qp-verdict {
+    display: none;
+  }
+
+  .qp-open {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .qp-open-field {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: var(--tl-radius-sm);
+    border: 1px solid var(--tl-line-strong);
+  }
+
+  .qp-open-part {
+    font: 600 var(--tl-text-sm)/1 var(--tl-display);
+    color: var(--tl-ink-3);
+  }
+
+  .qp-open-input {
+    width: 9ch;
+    min-height: 36px;
+    border: 0;
+    background: transparent;
+    color: var(--tl-ink);
+    font: 500 18px/1.2 var(--tl-body);
+    outline: none;
+  }
+
+  .qp-open-field:focus-within {
+    border-color: var(--tl-violet);
+  }
+
+  .qp-open-field.is-right {
+    border-color: var(--tl-ok);
+    background: var(--tl-ok-soft);
+  }
+
+  .qp-open-field.is-right .qp-verdict::before {
+    content: "✓";
+    color: var(--tl-ok);
+    font-weight: 700;
+  }
+
+  .qp-open-field.is-wrong {
+    border-color: var(--tl-bad);
+    background: var(--tl-bad-soft);
+  }
+
+  .qp-open-field.is-wrong .qp-verdict::before {
+    content: "✕";
+    color: var(--tl-bad);
+    font-weight: 700;
+  }
+
+  .qp-context {
+    border: 1px solid var(--tl-line);
+    border-radius: var(--tl-radius-sm);
+    background: var(--tl-paper);
+  }
+
+  .qp-context summary {
+    padding: 10px 14px;
+    font: 600 var(--tl-text-sm)/1.4 var(--tl-body);
+    color: var(--tl-ink-2);
+    cursor: pointer;
+  }
+
+  .qp-context .qp-media-list,
+  .qp-context > .qp-media {
+    padding: 0 12px 12px;
+  }
+
+  /* A table printed in an official task: its cells as printed, readable on a phone (it scrolls
+     sideways when it is wider than the column). */
+  .tl-rich table,
+  .qp-question table,
+  .qp-passage table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 12px 0;
+    border-collapse: collapse;
+    font-size: var(--tl-text-sm);
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: normal;
+  }
+
+  .tl-rich td,
+  .qp-question td,
+  .qp-passage td {
+    padding: 6px 10px;
+    border: 1px solid var(--tl-line-strong, var(--tl-line));
+    vertical-align: top;
+    text-align: left;
+  }
+
+  /* A shared text as printed: its lines and paragraphs, at reading size. */
+  .qp-passage {
+    padding: 0 14px 14px;
+    max-height: 60vh;
+    overflow-y: auto;
+    font: 400 var(--tl-text-sm)/1.6 var(--tl-body);
+    color: var(--tl-ink);
+  }
+
+  .tl-rich sup,
+  .tl-rich sub,
+  .qp-question sup,
+  .qp-question sub,
+  .qp-option sup,
+  .qp-option sub,
+  .qp-passage sup,
+  .qp-passage sub {
+    font-size: 0.72em;
+    line-height: 0;
   }
 
   .qp-media figcaption {

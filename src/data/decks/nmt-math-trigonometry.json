@@ -1,0 +1,379 @@
+{
+  "slug": "nmt-math-trigonometry",
+  "version": 1,
+  "subject": "math",
+  "kind": "pair",
+  "title": "Значення тригонометричних функцій",
+  "source": {
+    "label": "Обчислено скриптом; таблиця значень — у довідці НМТ з математики (УЦОЯО)",
+    "url": "https://testportal.gov.ua/matematyka-2026/"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "sin",
+      "title": "Синус",
+      "range": "9 кутів",
+      "items": [
+        {
+          "key": "sin-0",
+          "front": "sin 0°",
+          "back": "0"
+        },
+        {
+          "key": "sin-30",
+          "front": "sin 30°",
+          "back": "1/2",
+          "extra": "30° = π/6"
+        },
+        {
+          "key": "sin-45",
+          "front": "sin 45°",
+          "back": "√2/2",
+          "extra": "45° = π/4"
+        },
+        {
+          "key": "sin-60",
+          "front": "sin 60°",
+          "back": "√3/2",
+          "extra": "60° = π/3"
+        },
+        {
+          "key": "sin-90",
+          "front": "sin 90°",
+          "back": "1",
+          "extra": "90° = π/2"
+        },
+        {
+          "key": "sin-120",
+          "front": "sin 120°",
+          "back": "√3/2",
+          "extra": "120° = 2π/3"
+        },
+        {
+          "key": "sin-135",
+          "front": "sin 135°",
+          "back": "√2/2",
+          "extra": "135° = 3π/4"
+        },
+        {
+          "key": "sin-150",
+          "front": "sin 150°",
+          "back": "1/2",
+          "extra": "150° = 5π/6"
+        },
+        {
+          "key": "sin-180",
+          "front": "sin 180°",
+          "back": "0",
+          "extra": "180° = π"
+        }
+      ]
+    },
+    {
+      "key": "cos",
+      "title": "Косинус",
+      "range": "9 кутів",
+      "items": [
+        {
+          "key": "cos-0",
+          "front": "cos 0°",
+          "back": "1"
+        },
+        {
+          "key": "cos-30",
+          "front": "cos 30°",
+          "back": "√3/2",
+          "extra": "30° = π/6"
+        },
+        {
+          "key": "cos-45",
+          "front": "cos 45°",
+          "back": "√2/2",
+          "extra": "45° = π/4"
+        },
+        {
+          "key": "cos-60",
+          "front": "cos 60°",
+          "back": "1/2",
+          "extra": "60° = π/3"
+        },
+        {
+          "key": "cos-90",
+          "front": "cos 90°",
+          "back": "0",
+          "extra": "90° = π/2"
+        },
+        {
+          "key": "cos-120",
+          "front": "cos 120°",
+          "back": "−1/2",
+          "extra": "120° = 2π/3"
+        },
+        {
+          "key": "cos-135",
+          "front": "cos 135°",
+          "back": "−√2/2",
+          "extra": "135° = 3π/4"
+        },
+        {
+          "key": "cos-150",
+          "front": "cos 150°",
+          "back": "−√3/2",
+          "extra": "150° = 5π/6"
+        },
+        {
+          "key": "cos-180",
+          "front": "cos 180°",
+          "back": "−1",
+          "extra": "180° = π"
+        }
+      ]
+    },
+    {
+      "key": "tg",
+      "title": "Тангенс",
+      "range": "9 кутів",
+      "items": [
+        {
+          "key": "tg-0",
+          "front": "tg 0°",
+          "back": "0"
+        },
+        {
+          "key": "tg-30",
+          "front": "tg 30°",
+          "back": "√3/3",
+          "extra": "30° = π/6"
+        },
+        {
+          "key": "tg-45",
+          "front": "tg 45°",
+          "back": "1",
+          "extra": "45° = π/4"
+        },
+        {
+          "key": "tg-60",
+          "front": "tg 60°",
+          "back": "√3",
+          "extra": "60° = π/3"
+        },
+        {
+          "key": "tg-90",
+          "front": "tg 90°",
+          "back": "не існує",
+          "extra": "90° = π/2"
+        },
+        {
+          "key": "tg-120",
+          "front": "tg 120°",
+          "back": "−√3",
+          "extra": "120° = 2π/3"
+        },
+        {
+          "key": "tg-135",
+          "front": "tg 135°",
+          "back": "−1",
+          "extra": "135° = 3π/4"
+        },
+        {
+          "key": "tg-150",
+          "front": "tg 150°",
+          "back": "−√3/3",
+          "extra": "150° = 5π/6"
+        },
+        {
+          "key": "tg-180",
+          "front": "tg 180°",
+          "back": "0",
+          "extra": "180° = π"
+        }
+      ]
+    },
+    {
+      "key": "ctg",
+      "title": "Котангенс",
+      "range": "9 кутів",
+      "items": [
+        {
+          "key": "ctg-0",
+          "front": "ctg 0°",
+          "back": "не існує"
+        },
+        {
+          "key": "ctg-30",
+          "front": "ctg 30°",
+          "back": "√3",
+          "extra": "30° = π/6"
+        },
+        {
+          "key": "ctg-45",
+          "front": "ctg 45°",
+          "back": "1",
+          "extra": "45° = π/4"
+        },
+        {
+          "key": "ctg-60",
+          "front": "ctg 60°",
+          "back": "√3/3",
+          "extra": "60° = π/3"
+        },
+        {
+          "key": "ctg-90",
+          "front": "ctg 90°",
+          "back": "0",
+          "extra": "90° = π/2"
+        },
+        {
+          "key": "ctg-120",
+          "front": "ctg 120°",
+          "back": "−√3/3",
+          "extra": "120° = 2π/3"
+        },
+        {
+          "key": "ctg-135",
+          "front": "ctg 135°",
+          "back": "−1",
+          "extra": "135° = 3π/4"
+        },
+        {
+          "key": "ctg-150",
+          "front": "ctg 150°",
+          "back": "−√3",
+          "extra": "150° = 5π/6"
+        },
+        {
+          "key": "ctg-180",
+          "front": "ctg 180°",
+          "back": "не існує",
+          "extra": "180° = π"
+        }
+      ]
+    },
+    {
+      "key": "arcs",
+      "title": "Обернені функції",
+      "range": "19 значень",
+      "items": [
+        {
+          "key": "arcsin-00000",
+          "front": "arcsin (0)",
+          "back": "0",
+          "extra": "0°"
+        },
+        {
+          "key": "arcsin-05000",
+          "front": "arcsin (1/2)",
+          "back": "π/6",
+          "extra": "30°"
+        },
+        {
+          "key": "arcsin-07071",
+          "front": "arcsin (√2/2)",
+          "back": "π/4",
+          "extra": "45°"
+        },
+        {
+          "key": "arcsin-08660",
+          "front": "arcsin (√3/2)",
+          "back": "π/3",
+          "extra": "60°"
+        },
+        {
+          "key": "arcsin-10000",
+          "front": "arcsin (1)",
+          "back": "π/2",
+          "extra": "90°"
+        },
+        {
+          "key": "arcsin-05000n",
+          "front": "arcsin (−1/2)",
+          "back": "−π/6",
+          "extra": "−30°"
+        },
+        {
+          "key": "arcsin-10000n",
+          "front": "arcsin (−1)",
+          "back": "−π/2",
+          "extra": "−90°"
+        },
+        {
+          "key": "arccos-00000",
+          "front": "arccos (0)",
+          "back": "π/2",
+          "extra": "90°"
+        },
+        {
+          "key": "arccos-05000",
+          "front": "arccos (1/2)",
+          "back": "π/3",
+          "extra": "60°"
+        },
+        {
+          "key": "arccos-07071",
+          "front": "arccos (√2/2)",
+          "back": "π/4",
+          "extra": "45°"
+        },
+        {
+          "key": "arccos-08660",
+          "front": "arccos (√3/2)",
+          "back": "π/6",
+          "extra": "30°"
+        },
+        {
+          "key": "arccos-10000",
+          "front": "arccos (1)",
+          "back": "0",
+          "extra": "0°"
+        },
+        {
+          "key": "arccos-05000n",
+          "front": "arccos (−1/2)",
+          "back": "2π/3",
+          "extra": "120°"
+        },
+        {
+          "key": "arccos-10000n",
+          "front": "arccos (−1)",
+          "back": "π",
+          "extra": "180°"
+        },
+        {
+          "key": "arctg-00000",
+          "front": "arctg (0)",
+          "back": "0",
+          "extra": "0°"
+        },
+        {
+          "key": "arctg-05774",
+          "front": "arctg (√3/3)",
+          "back": "π/6",
+          "extra": "30°"
+        },
+        {
+          "key": "arctg-10000",
+          "front": "arctg (1)",
+          "back": "π/4",
+          "extra": "45°"
+        },
+        {
+          "key": "arctg-17321",
+          "front": "arctg (√3)",
+          "back": "π/3",
+          "extra": "60°"
+        },
+        {
+          "key": "arctg-10000n",
+          "front": "arctg (−1)",
+          "back": "−π/4",
+          "extra": "−45°"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "bcf453af-3870-52ab-b88d-4e374b7d5119",
+    "version": 1
+  }
+}

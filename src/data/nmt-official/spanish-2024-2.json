@@ -1,0 +1,1272 @@
+{
+  "slug": "spanish-2024-2",
+  "subject": "spanish",
+  "year": 2024,
+  "variant": "2",
+  "title": "НМТ-2024, варіант 2",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2024/2024_isp-2.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2024/09/Zvit-NMT_2024-Tom_2_red.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>TAREA 1</b>\n<b>Lea los siguientes textos (1–5) y emparéjelos con los títulos adecuados (A–H). Cada título se puede usar solo una vez. Hay más títulos que textos.</b>",
+      "media": []
+    },
+    {
+      "text": "<b>TAREA 2</b>\n<b>Después de leer el siguiente texto, elija para cada pregunta (6–10) la respuesta correcta entre las cuatro que se le ofrecen (A–D).</b>\n<b>El Festival de Teatro Clásico de Mérida</b>\nSiempre es buen momento para visitar Mérida, ciudad situada en Extremadura, al suroeste de España; pero si tu viaje lo haces coincidir con su Festival de Teatro de verano, esta experiencia puede convertirse en algo difícil de olvidar. Mérida tiene esa magia clásica que te transporta en el tiempo, sus calles cuentan con algunos de los mejores legados del Imperio romano que aún perduran en nuestro país y la capital extremeña sabe cómo mantener muy viva una historia que comenzó unos dos mil años atrás. Uno de los monumentos más emblemáticos de la ciudad es el teatro romano que fue construido en el siglo I a.C. por voluntad del cónsul Marco Vipsanio Agripa. Sus gradas podían llegar a albergar a seis mil personas, algo que no viene mal recordar cuando hoy en día ya nos impresionan sus tres mil localidades.\nMérida puede presumir de acoger el festival teatral más antiguo de los que se celebran en España y uno de los más destacados a nivel nacional e internacional. Todo comenzó en el año 1933, cuando las ruinas del teatro romano permanecían parcialmente excavadas y aún quedaban casi treinta años para que llegara la reconstrucción de 1962 que disfrutamos actualmente, la que puso en su lugar la fachada escénica que se encontraba destruida y enterrada. Tras la edición de 1934 y debido a la situación política que había en España, el festival quedó suspendido hasta que se reanudó en 1953. Desde entonces este festival se celebra todos los años durante los meses de julio y agosto y atrae a miles de personas de todo el mundo.\nEste año el Festival de Teatro Clásico de Mérida tendrá nueve espectáculos en su cartel y se realizará entre el 1 de julio y el 27 de agosto. Cada una de las obras se representará durante cinco días, todas salvo <i>Electra</i> (una producción del Ballet Nacional de España bajo la dirección de Antonio Ruz), la encargada de abrir esta 69ª edición, que se representará en tres ocasiones.\nJunto a la programación regular de teatro, el Festival completa su oferta con otras actividades (conferencias, talleres, exposiciones, etc.) dirigidas a adultos, jóvenes y niños aficionados al teatro. Entre estas actividades el desfile que recorre los sábados la ciudad de Mérida es especialmente vistoso; se llama <i>Las pasiones de Zeus</i>. Este año, como novedad, el desfile del Festival se podrá ver también en Plasencia, ciudad ubicada en el norte de Extremadura. Sin lugar a dudas, este Festival es un evento que no te puedes perder si eres amante del teatro y de la cultura clásica en general.",
+      "media": []
+    },
+    {
+      "text": "TAREA 3\nLea seis textos (11-16) y ocho enunciados (A—H). Seleccione el enunciado que corresponde a cada texto. Hay dos enunciados de más.",
+      "media": []
+    },
+    {
+      "text": "<b>TAREA 4</b>\n<b>Lea el texto del que se han extraído seis fragmentos. A continuación, lea los fragmentos propuestos (A–H) y decida en qué lugar del texto (17–22) hay que colocar cada uno de ellos. Hay dos fragmentos que no debe utilizar.</b>\n<b>¿Cómo puedo ayudar al medio ambiente?</b>\nEl agua es fundamental para vivir y no nos sobra. Debemos evitar los derroches e incorporar nuevos hábitos que <b>(17)</b>_____. Para ahorrar agua, repara el grifo que <b>(18)</b>_____.\nHay productos de belleza, limpieza o detergentes que contienen ingredientes que <b>(19)</b>_____. Lee las etiquetas y compra aquellos que tienen componentes menos dañinos. El ritmo de vida que llevamos ha impulsado la contaminación en el mundo. Usamos los coches sin pensar que <b>(20)</b>_____ y que además es bueno para nuestra salud. La bicicleta es otra alternativa que está de moda y cada día son más las ciudades que <b>(21)</b>_____. Piensa en planeta, usa la bici.\nEvita la comida precocinada, ya que <b>(22)</b>_____. Procura consumir alimentos frescos y de producción local.",
+      "media": []
+    },
+    {
+      "text": "<b>TAREA 5</b>\n<b>Lea el texto y rellene los huecos (23–27) con alguna de las opciones que se le proponen (A–D).</b>\nEl verano en España se caracteriza por tener un clima caluroso y soleado. Durante esta estación, el país se convierte en uno de los (<b>23</b>)_____ más populares para aquellos que buscan disfrutar del sol y el calor. En muchas regiones españolas, (<b>24</b>)_____ en el sur y en las islas, los termómetros fácilmente pueden llegar a los 30 grados, (<b>25</b>)_____ o incluso superando los 40 grados algunos días. Estas condiciones climáticas suelen llevar a los residentes y turistas a buscar (<b>26</b>)_____ en lugares con aire acondicionado, como los centros comerciales y los cines y, por (<b>27</b>)_____, muchos optan por pasar todo el tiempo posible en las piscinas.",
+      "media": []
+    },
+    {
+      "text": "<b>TAREA 6</b>\n<b>Complete las oraciones eligiendo para cada uno de los huecos (28–32) una de las cuatro opciones que se le ofrecen (A–D).</b>",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "Algo tienen los desiertos que fascinan a los seres humanos desde su más tierna infancia. Quizá porque son lugares misteriosos con los que muchos solo pueden soñar. Increíbles paisajes, oasis escondidos, dunas de arena que pueden alcanzar alturas de hasta 500 metros, las temperaturas extremas (demasiado calor por los días, noches frías y terroríficas), etc.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Del océano a la Luna"
+        },
+        {
+          "label": "B",
+          "text": "Un recurso escondido que tiene potencial"
+        },
+        {
+          "label": "C",
+          "text": "Las tecnologías van a transformar nuestras vidas"
+        },
+        {
+          "label": "D",
+          "text": "Un nuevo satélite para estudiar el cambio climático"
+        },
+        {
+          "label": "E",
+          "text": "La seguridad del transporte marítimo: retos del siglo XXI"
+        },
+        {
+          "label": "F",
+          "text": "Queda poco tiempo para evitar una catástrofe"
+        },
+        {
+          "label": "G",
+          "text": "Modo de vida en los desiertos"
+        },
+        {
+          "label": "H",
+          "text": "Los secretos de la atracción"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ]
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "Un estudio, publicado en la revista <i>The Cryosphere</i>, concluye que el hielo de las regiones costeras árticas se está reduciendo a un ritmo entre un 70% y un 100% más rápido que el consenso establecido hasta ahora. Los científicos advierten que la Tierra se acerca a un cambio climático irreversible y esperan que el mundo tome medidas antes de que sea demasiado tarde.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Del océano a la Luna"
+        },
+        {
+          "label": "B",
+          "text": "Un recurso escondido que tiene potencial"
+        },
+        {
+          "label": "C",
+          "text": "Las tecnologías van a transformar nuestras vidas"
+        },
+        {
+          "label": "D",
+          "text": "Un nuevo satélite para estudiar el cambio climático"
+        },
+        {
+          "label": "E",
+          "text": "La seguridad del transporte marítimo: retos del siglo XXI"
+        },
+        {
+          "label": "F",
+          "text": "Queda poco tiempo para evitar una catástrofe"
+        },
+        {
+          "label": "G",
+          "text": "Modo de vida en los desiertos"
+        },
+        {
+          "label": "H",
+          "text": "Los secretos de la atracción"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ]
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Si algo tienen en común el mar y el espacio cósmico, es que no son nuestro hábitat natural. Por eso, la NASA ha enviado tres astronautas norteamericanos a un laboratorio submarino cerca de Cayo Largo (frente a las costas de Florida). Allí ellos se preparan para condiciones como la falta de gravedad y oxígeno, las diferencias de presión y el entorno inhóspito.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Del océano a la Luna"
+        },
+        {
+          "label": "B",
+          "text": "Un recurso escondido que tiene potencial"
+        },
+        {
+          "label": "C",
+          "text": "Las tecnologías van a transformar nuestras vidas"
+        },
+        {
+          "label": "D",
+          "text": "Un nuevo satélite para estudiar el cambio climático"
+        },
+        {
+          "label": "E",
+          "text": "La seguridad del transporte marítimo: retos del siglo XXI"
+        },
+        {
+          "label": "F",
+          "text": "Queda poco tiempo para evitar una catástrofe"
+        },
+        {
+          "label": "G",
+          "text": "Modo de vida en los desiertos"
+        },
+        {
+          "label": "H",
+          "text": "Los secretos de la atracción"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "Las futuras ciudades inteligentes permitirán a sus ciudadanos ahorrar más de cien horas al año en tiempo de desplazamiento. No es el único beneficio que apreciarán los ciudadanos. La seguridad de los mismos y su bienestar también se verán mejorados. Una de las empresas que ya está aplicando medidas pensando en este futuro es <i>KONE</i>, pionera en dotar de sistemas inteligentes a sus productos.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Del océano a la Luna"
+        },
+        {
+          "label": "B",
+          "text": "Un recurso escondido que tiene potencial"
+        },
+        {
+          "label": "C",
+          "text": "Las tecnologías van a transformar nuestras vidas"
+        },
+        {
+          "label": "D",
+          "text": "Un nuevo satélite para estudiar el cambio climático"
+        },
+        {
+          "label": "E",
+          "text": "La seguridad del transporte marítimo: retos del siglo XXI"
+        },
+        {
+          "label": "F",
+          "text": "Queda poco tiempo para evitar una catástrofe"
+        },
+        {
+          "label": "G",
+          "text": "Modo de vida en los desiertos"
+        },
+        {
+          "label": "H",
+          "text": "Los secretos de la atracción"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "De cuando en cuando, en los periódicos y revistas aparecen artículos acerca de las enormes reservas de agua almacenada en el subsuelo de Sahara, cuya explotación racional permitiría el desarrollo agrícola del desierto. Aunque la ejecución de tales proyectos es bastante problemática en la realidad, lo cierto es que las aguas subterráneas son abundantes en la mayor parte de Sahara.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Del océano a la Luna"
+        },
+        {
+          "label": "B",
+          "text": "Un recurso escondido que tiene potencial"
+        },
+        {
+          "label": "C",
+          "text": "Las tecnologías van a transformar nuestras vidas"
+        },
+        {
+          "label": "D",
+          "text": "Un nuevo satélite para estudiar el cambio climático"
+        },
+        {
+          "label": "E",
+          "text": "La seguridad del transporte marítimo: retos del siglo XXI"
+        },
+        {
+          "label": "F",
+          "text": "Queda poco tiempo para evitar una catástrofe"
+        },
+        {
+          "label": "G",
+          "text": "Modo de vida en los desiertos"
+        },
+        {
+          "label": "H",
+          "text": "Los secretos de la atracción"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "En el texto se dice que la ciudad de Mérida",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "llegó a ser un importante nudo de transporte."
+        },
+        {
+          "label": "B",
+          "text": "tiene una situación geográfica privilegiada."
+        },
+        {
+          "label": "C",
+          "text": "fue fundada hacia el año 2000 a.C."
+        },
+        {
+          "label": "D",
+          "text": "merece una visita sobre todo en verano."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "El Festival de Teatro Clásico de Mérida",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "comenzó casi tres décadas antes de restaurarse el teatro romano."
+        },
+        {
+          "label": "B",
+          "text": "tuvo su primera edición con el teatro ya restaurado."
+        },
+        {
+          "label": "C",
+          "text": "se hizo famoso mundialmente en el año 1953."
+        },
+        {
+          "label": "D",
+          "text": "ha sido interrumpido durante treinta años."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Según el texto, el teatro romano de Mérida",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "es el edificio romano más antiguo de la Península Ibérica."
+        },
+        {
+          "label": "B",
+          "text": "tenía más capacidad en sus orígenes que actualmente."
+        },
+        {
+          "label": "C",
+          "text": "lleva el nombre del cónsul Marco Vipsanio Agripa."
+        },
+        {
+          "label": "D",
+          "text": "es uno de los edificios más altos de la ciudad."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "En el texto se afirma que este año todas las obras del Festival",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "van a ser representadas un total de nueve veces."
+        },
+        {
+          "label": "B",
+          "text": "han sido creadas y dirigidas por Antonio Ruz."
+        },
+        {
+          "label": "C",
+          "text": "van a ser representadas como mínimo tres veces."
+        },
+        {
+          "label": "D",
+          "text": "se representarán en dos ciudades de Extremadura."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "¿Cuál de las siguientes frases <b>no</b> corresponde al contenido del texto leído?",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "La historia de la ciudad de Mérida se remonta a la antigüedad."
+        },
+        {
+          "label": "B",
+          "text": "El Festival de Teatro es un conjunto de celebraciones en honor al dios Zeus."
+        },
+        {
+          "label": "C",
+          "text": "El Festival de Teatro incluye actividades paralelas para público de todas las edades."
+        },
+        {
+          "label": "D",
+          "text": "En el siglo XXI las representaciones de las obras del Festival se llevan a cabo anualmente."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "Horóscopo de Leo para hoy Tendrás un día en el que te sentirás a gusto en tu entorno y podrás dar rienda suelta a toda la energía vital que tienes en tu interior, y esto te ayudará en todos tus proyectos. La influencia de Urano te brinda la libertad para ser tú mismo y buscar la innovación.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Da oídos a la opinión de los demás."
+        },
+        {
+          "label": "B",
+          "text": "Te sentirás fuerte para realizar tus planes."
+        },
+        {
+          "label": "C",
+          "text": "No estás en el momento perfecto para comenzar a amar a alguien."
+        },
+        {
+          "label": "D",
+          "text": "No dejes que otros te manipulen, ni tampoco que tomen ventaja de ti."
+        },
+        {
+          "label": "E",
+          "text": "Estarás contento, pero cuidado con los cambios de ánimo."
+        },
+        {
+          "label": "F",
+          "text": "En el trabajo, resuelve conflictos con diplomacia."
+        },
+        {
+          "label": "G",
+          "text": "Échale una mano a alguien que lo necesita."
+        },
+        {
+          "label": "H",
+          "text": "Aprovecha el día para una caminata."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "Horóscopo de Virgo para hoy Es un día en el que el tipo de actividades que más disfrutarás son las actividades al aire libre. Hoy tendrás ganas de romper la rutina habitual, salir a pasear o cambiar de ambiente para poder renovar tu energía. La fuerza de Marte impulsará tu vitalidad.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Da oídos a la opinión de los demás."
+        },
+        {
+          "label": "B",
+          "text": "Te sentirás fuerte para realizar tus planes."
+        },
+        {
+          "label": "C",
+          "text": "No estás en el momento perfecto para comenzar a amar a alguien."
+        },
+        {
+          "label": "D",
+          "text": "No dejes que otros te manipulen, ni tampoco que tomen ventaja de ti."
+        },
+        {
+          "label": "E",
+          "text": "Estarás contento, pero cuidado con los cambios de ánimo."
+        },
+        {
+          "label": "F",
+          "text": "En el trabajo, resuelve conflictos con diplomacia."
+        },
+        {
+          "label": "G",
+          "text": "Échale una mano a alguien que lo necesita."
+        },
+        {
+          "label": "H",
+          "text": "Aprovecha el día para una caminata."
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ]
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "Horóscopo de Libra para hoy Es importante tener en cuenta que no eres la persona que siempre tiene toda la razón del mundo y el día de hoy alguien te lo hará notar. Debes comenzar a hacer esfuerzos para que otras personas también puedan exponer sus ideas y al mismo tiempo debes estar dispuesto a aceptar los pensamientos ajenos.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Da oídos a la opinión de los demás."
+        },
+        {
+          "label": "B",
+          "text": "Te sentirás fuerte para realizar tus planes."
+        },
+        {
+          "label": "C",
+          "text": "No estás en el momento perfecto para comenzar a amar a alguien."
+        },
+        {
+          "label": "D",
+          "text": "No dejes que otros te manipulen, ni tampoco que tomen ventaja de ti."
+        },
+        {
+          "label": "E",
+          "text": "Estarás contento, pero cuidado con los cambios de ánimo."
+        },
+        {
+          "label": "F",
+          "text": "En el trabajo, resuelve conflictos con diplomacia."
+        },
+        {
+          "label": "G",
+          "text": "Échale una mano a alguien que lo necesita."
+        },
+        {
+          "label": "H",
+          "text": "Aprovecha el día para una caminata."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "Horóscopo de Escorpio para hoy La Luna favorecerá que puedas disfrutar de un día feliz junto a tu familia y los seres más queridos, al menos durante la mayor parte del día, porque luego, ya al atardecer o hacia el final del día, te asaltarán emociones negativas y una tendencia al pesimismo sin una razón real.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Da oídos a la opinión de los demás."
+        },
+        {
+          "label": "B",
+          "text": "Te sentirás fuerte para realizar tus planes."
+        },
+        {
+          "label": "C",
+          "text": "No estás en el momento perfecto para comenzar a amar a alguien."
+        },
+        {
+          "label": "D",
+          "text": "No dejes que otros te manipulen, ni tampoco que tomen ventaja de ti."
+        },
+        {
+          "label": "E",
+          "text": "Estarás contento, pero cuidado con los cambios de ánimo."
+        },
+        {
+          "label": "F",
+          "text": "En el trabajo, resuelve conflictos con diplomacia."
+        },
+        {
+          "label": "G",
+          "text": "Échale una mano a alguien que lo necesita."
+        },
+        {
+          "label": "H",
+          "text": "Aprovecha el día para una caminata."
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "Horóscopo de Sagitario para hoy Una persona muy importante para ti está pasando por un mal momento económico; si te pide ayuda el día de hoy, haz todo lo posible por darle asistencia, no te arrepentirás. Hoy las influencias astrales se presentarán claramente favorables para t1, propiciándote un día de satisfacción en el terreno personal.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Da oídos a la opinión de los demás."
+        },
+        {
+          "label": "B",
+          "text": "Te sentirás fuerte para realizar tus planes."
+        },
+        {
+          "label": "C",
+          "text": "No estás en el momento perfecto para comenzar a amar a alguien."
+        },
+        {
+          "label": "D",
+          "text": "No dejes que otros te manipulen, ni tampoco que tomen ventaja de ti."
+        },
+        {
+          "label": "E",
+          "text": "Estarás contento, pero cuidado con los cambios de ánimo."
+        },
+        {
+          "label": "F",
+          "text": "En el trabajo, resuelve conflictos con diplomacia."
+        },
+        {
+          "label": "G",
+          "text": "Échale una mano a alguien que lo necesita."
+        },
+        {
+          "label": "H",
+          "text": "Aprovecha el día para una caminata."
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ]
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "Horóscopo de Capricornio para hoy No tienes la disposición necesaria para conocer a una nueva persona. Es probable que estés sintiendo que el amor no es para ti y esto nunca trae algo bueno para la vida. Tienes muchas cosas que solucionar con tu interior antes de dar el paso decisivo para querer encontrar el amor.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Da oídos a la opinión de los demás."
+        },
+        {
+          "label": "B",
+          "text": "Te sentirás fuerte para realizar tus planes."
+        },
+        {
+          "label": "C",
+          "text": "No estás en el momento perfecto para comenzar a amar a alguien."
+        },
+        {
+          "label": "D",
+          "text": "No dejes que otros te manipulen, ni tampoco que tomen ventaja de ti."
+        },
+        {
+          "label": "E",
+          "text": "Estarás contento, pero cuidado con los cambios de ánimo."
+        },
+        {
+          "label": "F",
+          "text": "En el trabajo, resuelve conflictos con diplomacia."
+        },
+        {
+          "label": "G",
+          "text": "Échale una mano a alguien que lo necesita."
+        },
+        {
+          "label": "H",
+          "text": "Aprovecha el día para una caminata."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "tus bombillas sean de bajo consumo"
+        },
+        {
+          "label": "B",
+          "text": "muchas veces podemos ir andando"
+        },
+        {
+          "label": "C",
+          "text": "suele contener muchos conservantes"
+        },
+        {
+          "label": "D",
+          "text": "eviten su gasto innecesario"
+        },
+        {
+          "label": "E",
+          "text": "ayudase tanto a la salud como al medio ambiente"
+        },
+        {
+          "label": "F",
+          "text": "perjudican al medio ambiente"
+        },
+        {
+          "label": "G",
+          "text": "gotea y optimiza tu tiempo en la ducha"
+        },
+        {
+          "label": "H",
+          "text": "fomentan este medio de transporte"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "tus bombillas sean de bajo consumo"
+        },
+        {
+          "label": "B",
+          "text": "muchas veces podemos ir andando"
+        },
+        {
+          "label": "C",
+          "text": "suele contener muchos conservantes"
+        },
+        {
+          "label": "D",
+          "text": "eviten su gasto innecesario"
+        },
+        {
+          "label": "E",
+          "text": "ayudase tanto a la salud como al medio ambiente"
+        },
+        {
+          "label": "F",
+          "text": "perjudican al medio ambiente"
+        },
+        {
+          "label": "G",
+          "text": "gotea y optimiza tu tiempo en la ducha"
+        },
+        {
+          "label": "H",
+          "text": "fomentan este medio de transporte"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ]
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "tus bombillas sean de bajo consumo"
+        },
+        {
+          "label": "B",
+          "text": "muchas veces podemos ir andando"
+        },
+        {
+          "label": "C",
+          "text": "suele contener muchos conservantes"
+        },
+        {
+          "label": "D",
+          "text": "eviten su gasto innecesario"
+        },
+        {
+          "label": "E",
+          "text": "ayudase tanto a la salud como al medio ambiente"
+        },
+        {
+          "label": "F",
+          "text": "perjudican al medio ambiente"
+        },
+        {
+          "label": "G",
+          "text": "gotea y optimiza tu tiempo en la ducha"
+        },
+        {
+          "label": "H",
+          "text": "fomentan este medio de transporte"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ]
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "tus bombillas sean de bajo consumo"
+        },
+        {
+          "label": "B",
+          "text": "muchas veces podemos ir andando"
+        },
+        {
+          "label": "C",
+          "text": "suele contener muchos conservantes"
+        },
+        {
+          "label": "D",
+          "text": "eviten su gasto innecesario"
+        },
+        {
+          "label": "E",
+          "text": "ayudase tanto a la salud como al medio ambiente"
+        },
+        {
+          "label": "F",
+          "text": "perjudican al medio ambiente"
+        },
+        {
+          "label": "G",
+          "text": "gotea y optimiza tu tiempo en la ducha"
+        },
+        {
+          "label": "H",
+          "text": "fomentan este medio de transporte"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "tus bombillas sean de bajo consumo"
+        },
+        {
+          "label": "B",
+          "text": "muchas veces podemos ir andando"
+        },
+        {
+          "label": "C",
+          "text": "suele contener muchos conservantes"
+        },
+        {
+          "label": "D",
+          "text": "eviten su gasto innecesario"
+        },
+        {
+          "label": "E",
+          "text": "ayudase tanto a la salud como al medio ambiente"
+        },
+        {
+          "label": "F",
+          "text": "perjudican al medio ambiente"
+        },
+        {
+          "label": "G",
+          "text": "gotea y optimiza tu tiempo en la ducha"
+        },
+        {
+          "label": "H",
+          "text": "fomentan este medio de transporte"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ]
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "tus bombillas sean de bajo consumo"
+        },
+        {
+          "label": "B",
+          "text": "muchas veces podemos ir andando"
+        },
+        {
+          "label": "C",
+          "text": "suele contener muchos conservantes"
+        },
+        {
+          "label": "D",
+          "text": "eviten su gasto innecesario"
+        },
+        {
+          "label": "E",
+          "text": "ayudase tanto a la salud como al medio ambiente"
+        },
+        {
+          "label": "F",
+          "text": "perjudican al medio ambiente"
+        },
+        {
+          "label": "G",
+          "text": "gotea y optimiza tu tiempo en la ducha"
+        },
+        {
+          "label": "H",
+          "text": "fomentan este medio de transporte"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "valores"
+        },
+        {
+          "label": "B",
+          "text": "oficios"
+        },
+        {
+          "label": "C",
+          "text": "hábitos"
+        },
+        {
+          "label": "D",
+          "text": "destinos"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "universalmente"
+        },
+        {
+          "label": "B",
+          "text": "instantemente"
+        },
+        {
+          "label": "C",
+          "text": "recientemente"
+        },
+        {
+          "label": "D",
+          "text": "especialmente"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "alcanzando"
+        },
+        {
+          "label": "B",
+          "text": "evitando"
+        },
+        {
+          "label": "C",
+          "text": "transfiriendo"
+        },
+        {
+          "label": "D",
+          "text": "retrocediendo"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "sede"
+        },
+        {
+          "label": "B",
+          "text": "intento"
+        },
+        {
+          "label": "C",
+          "text": "refugio"
+        },
+        {
+          "label": "D",
+          "text": "turno"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "causa"
+        },
+        {
+          "label": "B",
+          "text": "supuesto"
+        },
+        {
+          "label": "C",
+          "text": "encargo"
+        },
+        {
+          "label": "D",
+          "text": "culpa"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "Amigos, jamás imaginé que tendría que despedirme _____ vosotros.",
+      "media": [],
+      "passage": 5,
+      "options": [
+        {
+          "label": "A",
+          "text": "por"
+        },
+        {
+          "label": "B",
+          "text": "con"
+        },
+        {
+          "label": "C",
+          "text": "de"
+        },
+        {
+          "label": "D",
+          "text": "a"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "_____ no sabíamos qué decir, nos callamos.",
+      "media": [],
+      "passage": 5,
+      "options": [
+        {
+          "label": "A",
+          "text": "Como"
+        },
+        {
+          "label": "B",
+          "text": "Sino"
+        },
+        {
+          "label": "C",
+          "text": "A que"
+        },
+        {
+          "label": "D",
+          "text": "Como si"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "Se necesitan muchos recursos para que ellos _____ llevar a cabo su labor.",
+      "media": [],
+      "passage": 5,
+      "options": [
+        {
+          "label": "A",
+          "text": "pueden"
+        },
+        {
+          "label": "B",
+          "text": "puedan"
+        },
+        {
+          "label": "C",
+          "text": "podrían"
+        },
+        {
+          "label": "D",
+          "text": "podrán"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "He engordado ocho kilos y no _____ en estos pantalones.",
+      "media": [],
+      "passage": 5,
+      "options": [
+        {
+          "label": "A",
+          "text": "cupo"
+        },
+        {
+          "label": "B",
+          "text": "cupiera"
+        },
+        {
+          "label": "C",
+          "text": "quepo"
+        },
+        {
+          "label": "D",
+          "text": "quepa"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "Oye, nunca tendrás otra novia _____ guapa como ella.",
+      "media": [],
+      "passage": 5,
+      "options": [
+        {
+          "label": "A",
+          "text": "tan"
+        },
+        {
+          "label": "B",
+          "text": "tal"
+        },
+        {
+          "label": "C",
+          "text": "tanto"
+        },
+        {
+          "label": "D",
+          "text": "más"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    }
+  ]
+}

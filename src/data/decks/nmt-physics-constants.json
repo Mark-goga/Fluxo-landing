@@ -1,0 +1,135 @@
+{
+  "slug": "nmt-physics-constants",
+  "version": 1,
+  "subject": "physics",
+  "kind": "pair",
+  "title": "Фізичні сталі для задач НМТ",
+  "source": {
+    "label": "NIST: CODATA — значення фундаментальних фізичних сталих",
+    "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "mechanics",
+      "title": "Механіка і молекулярна фізика",
+      "range": "9 сталих",
+      "items": [
+        {
+          "key": "mechanics-1",
+          "front": "Швидкість світла у вакуумі, c",
+          "back": "3·10⁸ м/с",
+          "extra": "точно 299 792 458 м/с"
+        },
+        {
+          "key": "mechanics-2",
+          "front": "Гравітаційна стала, G",
+          "back": "6,67·10⁻¹¹ Н·м²/кг²"
+        },
+        {
+          "key": "mechanics-3",
+          "front": "Прискорення вільного падіння, g",
+          "back": "9,8 м/с²"
+        },
+        {
+          "key": "mechanics-4",
+          "front": "Нормальний атмосферний тиск",
+          "back": "101 325 Па",
+          "extra": "≈ 1·10⁵ Па"
+        },
+        {
+          "key": "mechanics-5",
+          "front": "Стала Авогадро, Nₐ",
+          "back": "6,02·10²³ моль⁻¹"
+        },
+        {
+          "key": "mechanics-6",
+          "front": "Стала Больцмана, k",
+          "back": "1,38·10⁻²³ Дж/К"
+        },
+        {
+          "key": "mechanics-7",
+          "front": "Універсальна газова стала, R",
+          "back": "8,31 Дж/(моль·К)"
+        },
+        {
+          "key": "mechanics-8",
+          "front": "Молярний об'єм газу за нормальних умов",
+          "back": "22,4 л/моль"
+        },
+        {
+          "key": "mechanics-9",
+          "front": "Атомна одиниця маси",
+          "back": "1,66·10⁻²⁷ кг"
+        }
+      ]
+    },
+    {
+      "key": "electricity-atoms",
+      "title": "Електрика, атом і світло",
+      "range": "11 сталих",
+      "items": [
+        {
+          "key": "electricity-atoms-1",
+          "front": "Елементарний заряд, e",
+          "back": "1,6·10⁻¹⁹ Кл"
+        },
+        {
+          "key": "electricity-atoms-2",
+          "front": "Маса електрона, mₑ",
+          "back": "9,1·10⁻³¹ кг"
+        },
+        {
+          "key": "electricity-atoms-3",
+          "front": "Маса протона, mₚ",
+          "back": "1,67·10⁻²⁷ кг"
+        },
+        {
+          "key": "electricity-atoms-4",
+          "front": "Маса нейтрона, mₙ",
+          "back": "1,675·10⁻²⁷ кг"
+        },
+        {
+          "key": "electricity-atoms-5",
+          "front": "Електрична стала, ε₀",
+          "back": "8,85·10⁻¹² Ф/м"
+        },
+        {
+          "key": "electricity-atoms-6",
+          "front": "Коефіцієнт у законі Кулона, k = 1/(4πε₀)",
+          "back": "9·10⁹ Н·м²/Кл²"
+        },
+        {
+          "key": "electricity-atoms-7",
+          "front": "Магнітна стала, μ₀",
+          "back": "4π·10⁻⁷ Гн/м",
+          "extra": "≈ 1,26·10⁻⁶ Гн/м"
+        },
+        {
+          "key": "electricity-atoms-8",
+          "front": "Стала Планка, h",
+          "back": "6,63·10⁻³⁴ Дж·с"
+        },
+        {
+          "key": "electricity-atoms-9",
+          "front": "Стала Фарадея, F",
+          "back": "9,65·10⁴ Кл/моль"
+        },
+        {
+          "key": "electricity-atoms-10",
+          "front": "1 електрон-вольт",
+          "back": "1,6·10⁻¹⁹ Дж"
+        },
+        {
+          "key": "electricity-atoms-11",
+          "front": "Стала Стефана — Больцмана, σ",
+          "back": "5,67·10⁻⁸ Вт/(м²·К⁴)"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "1ff71cac-ac40-569a-a560-daf9bdec60b5",
+    "version": 1
+  }
+}

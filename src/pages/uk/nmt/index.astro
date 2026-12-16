@@ -3,13 +3,15 @@ import ToolPage from "@site/components/tools/ToolPage.astro";
 import ReturnCurve from "@site/components/tools/ReturnCurve.astro";
 import Breadcrumb from "@kit/components/Breadcrumb.astro";
 import FaqAccordion from "@kit/components/FaqAccordion.astro";
-import { UPDATED_UK, appHrefUk, curveUk, examUk, nmtOverviewSource, officialPathUk, toolPaths } from "@site/data/tools/shared-uk";
-import { officialYears } from "@site/data/nmt-official";
+import { UPDATED_UK, appHrefUk, curveUk, examUk, nmtOverviewSource, toolPaths } from "@site/data/tools/shared-uk";
+import SubjectTiles from "@site/components/tools/SubjectTiles.astro";
+import { NMT_SUBJECTS, SUBJECT_NAMES } from "@site/data/nmt-official/subjects";
+import { subjectPath } from "@site/data/tools/nmt-subjects-uk";
+import { subjectTilesUk } from "@site/data/tools/nmt-tiles-uk";
 import { decks as deckData } from "@site/data/decks";
 import { deckItems } from "@site/data/decks/deck-schema";
 
 const sizeOf = (id: keyof typeof deckData) => deckItems(deckData[id]).length;
-const periodsOf = (id: keyof typeof deckData) => deckData[id].topics.length;
 
 const DAY = 86_400_000;
 const today = new Date("2026-12-02T00:00:00Z");
@@ -48,7 +50,7 @@ const faq = [
 <ToolPage
   locale="uk"
   title="Скільки днів до НМТ-2027: лічильник і план підготовки"
-  description="Скільки днів до НМТ-2027 і скільки карток на день вчити, щоб устигнути: лічильник, план підготовки і безкоштовні колоди з історії, української та математики."
+  description="Скільки днів до НМТ-2027 і скільки карток на день вчити, щоб устигнути: лічильник, план підготовки, офіційні тести НМТ минулих років з усіх предметів і безкоштовні колоди."
   routePath={toolPaths.hub}
 >
   <section class="tl-hero">
@@ -57,13 +59,13 @@ const faq = [
         <Breadcrumb items={[{ label: "Fluxo", href: "/uk/" }, { label: "НМТ" }]} />
         <span class="tl-eyebrow">НМТ-2027</span>
         <h1 class="tl-h1">Скільки днів до НМТ-2027 <em>і як усе встигнути</em></h1>
-        <p class="tl-lead">Лічильник днів до НМТ-2027, план підготовки на кожен день і готові колоди з історії України, української мови та математики. Без реєстрації.</p>
+        <p class="tl-lead">Лічильник днів до НМТ-2027, план підготовки на кожен день, офіційні тести НМТ минулих років з усіх 12 предметів і готові колоди. Без реєстрації.</p>
         <p class="tl-meta">
           Оновлено {UPDATED_UK} · Джерело: <a href={nmtOverviewSource} rel="noopener" target="_blank">«Основне про НМТ» на сайті УЦОЯО</a>
         </p>
         <div class="tl-actions">
           <a class="tl-btn tl-btn--primary" href="#plan">Порахувати мій план</a>
-          <a class="tl-btn tl-btn--ghost" href="#decks">Колоди НМТ</a>
+          <a class="tl-btn tl-btn--ghost" href="#decks">Тести за предметами</a>
         </div>
       </div>
 
@@ -142,91 +144,25 @@ const faq = [
   <section class="tl-section" id="decks">
     <div class="tl-wrap">
       <div class="tl-section-head">
-        <h2 class="tl-h2">Колоди НМТ за предметами</h2>
-        <p>Кожна колода — це таблиця, флеш-картки і тест на одній сторінці. Дані беремо тільки з чинної програми УЦОЯО.</p>
+        <h2 class="tl-h2">Тести і колоди НМТ за предметами</h2>
+        <p>Офіційні завдання НМТ минулих років з ключами УЦОЯО для кожного предмета і колоди: таблиця, флеш-картки і тест на одній сторінці. Дані беремо з програми УЦОЯО та відкритих джерел і звіряємо кожен пункт.</p>
       </div>
 
-      <div class="subject">
-        <div class="subject-head">
-          <h3 class="tl-h3">Історія України</h3>
-          <a href={toolPaths.history}>Усе з історії України →</a>
-        </div>
-        <div class="decks">
-          <a class="deck tl-sheet" href={toolPaths.dates}>
-            <span class="deck-kind">Колода</span>
-            <span class="deck-sample tl-num"><span class="tl-mark">1648</span></span>
-            <span class="deck-title">Дати</span>
-            <span class="deck-meta">{sizeOf("dates")} карток · {periodsOf("dates")} періодів</span>
-          </a>
-          <a class="deck tl-sheet" href={toolPaths.persons}>
-            <span class="deck-kind">Колода</span>
-            <span class="deck-faces" aria-hidden="true"><span>БХ</span><span>ІМ</span><span>МГ</span><span>ЯМ</span></span>
-            <span class="deck-title">Персоналії</span>
-            <span class="deck-meta">{sizeOf("persons")} постатей · хто є хто</span>
-          </a>
-          <a class="deck tl-sheet" href={toolPaths.tests}>
-            <span class="deck-kind">Тести</span>
-            <span class="deck-sample tl-num"><span class="tl-mark">30</span></span>
-            <span class="deck-title">Тести за темами</span>
-            <span class="deck-meta">пробний тест з реальних завдань · {periodsOf("dates")} тем</span>
-          </a>
-          <a class="deck tl-sheet" href={officialPathUk(officialYears("history")[0] ?? 2025)}>
-            <span class="deck-kind">Офіційні завдання</span>
-            <span class="deck-sample tl-num"><span class="tl-mark">{officialYears("history")[0]}</span></span>
-            <span class="deck-title">НМТ минулих років</span>
-            <span class="deck-meta">{officialYears("history").at(-1)}–{officialYears("history")[0]} · з відповідями</span>
-          </a>
-          <div class="deck deck--soon">
-            <span class="deck-kind">Скоро</span>
-            <span class="deck-title">Терміни і поняття</span>
-            <span class="deck-meta">гетьманщина, автономія, універсал…</span>
+      {NMT_SUBJECTS.map((subject) => (
+        <div class="subject">
+          <div class="subject-head">
+            <h3 class="tl-h3">{SUBJECT_NAMES[subject].name}</h3>
+            <a href={subjectPath(subject)}>Усе {SUBJECT_NAMES[subject].of} →</a>
           </div>
+          <SubjectTiles tiles={subjectTilesUk(subject, "hub")} />
         </div>
-      </div>
-
-      <div class="subject">
-        <div class="subject-head">
-          <h3 class="tl-h3">Українська мова</h3>
-        </div>
-        <div class="decks">
-          <a class="deck tl-sheet" href={toolPaths.stress}>
-            <span class="deck-kind">Колода</span>
-            <span class="deck-sample deck-sample--word">кропив<span class="deck-stress">а</span></span>
-            <span class="deck-title">Наголоси</span>
-            <span class="deck-meta">{sizeOf("stress")} слів з переліку · тренажер</span>
-          </a>
-          <div class="deck deck--soon">
-            <span class="deck-kind">Скоро</span>
-            <span class="deck-title">Правопис</span>
-            <span class="deck-meta">префікси, суфікси, складні слова</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="subject">
-        <div class="subject-head">
-          <h3 class="tl-h3">Математика</h3>
-        </div>
-        <div class="decks">
-          <a class="deck tl-sheet" href={toolPaths.formulas}>
-            <span class="deck-kind">Колода</span>
-            <span class="deck-sample deck-sample--word">a² + b² = c²</span>
-            <span class="deck-title">Формули</span>
-            <span class="deck-meta">{sizeOf("formulas")} формул · що є в довідці НМТ</span>
-          </a>
-        </div>
-      </div>
+      ))}
 
       <div class="subject">
         <div class="subject-head">
           <h3 class="tl-h3">Будь-який предмет</h3>
         </div>
         <div class="decks">
-          <div class="deck deck--soon">
-            <span class="deck-kind">Скоро · англійська</span>
-            <span class="deck-title">Неправильні дієслова</span>
-            <span class="deck-meta">три форми, тест і картки</span>
-          </div>
           <a class="deck deck--generator" href={toolPaths.generator}>
             <span class="deck-kind">Свій конспект</span>
             <span class="deck-title">Зроби колоду зі свого конспекту</span>

@@ -5,9 +5,10 @@
   "variant": "demo",
   "title": "НМТ-2023, демоваріант",
   "source": {
-    "report": "https://testportal.gov.ua/wp-content/uploads/2023/03/NMT_2023_Istoriya-Ukrayiny_demo_kor.pdf",
+    "page": "https://testportal.gov.ua/demonstratsijni-varianty-nmt-2026/",
     "file": "https://testportal.gov.ua/wp-content/uploads/2023/03/NMT_2023_Istoriya-Ukrayiny_demo_kor.pdf"
   },
+  "passages": [],
   "tasks": [
     {
       "number": 1,

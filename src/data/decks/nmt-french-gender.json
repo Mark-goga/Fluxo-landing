@@ -1,0 +1,152 @@
+{
+  "slug": "nmt-french-gender",
+  "version": 1,
+  "subject": "french",
+  "kind": "pair",
+  "title": "Рід французьких іменників: le чи la",
+  "source": {
+    "label": "Wiktionary (fr): рід іменника; переклад — через English Wiktionary",
+    "url": "https://fr.wiktionary.org/wiki/Wiktionnaire%3APage_d%E2%80%99accueil"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "masculine",
+      "title": "Чоловічий рід, хоч закінчуються на -e",
+      "range": "10 іменників",
+      "items": [
+        {
+          "key": "masculine-probleme",
+          "front": "problème",
+          "back": "le",
+          "extra": "le problème — проблема"
+        },
+        {
+          "key": "masculine-musee",
+          "front": "musée",
+          "back": "le",
+          "extra": "le musée — музей"
+        },
+        {
+          "key": "masculine-verre",
+          "front": "verre",
+          "back": "le",
+          "extra": "le verre — скло"
+        },
+        {
+          "key": "masculine-silence",
+          "front": "silence",
+          "back": "le",
+          "extra": "le silence — тиша"
+        },
+        {
+          "key": "masculine-groupe",
+          "front": "groupe",
+          "back": "le",
+          "extra": "le groupe — група"
+        },
+        {
+          "key": "masculine-legume",
+          "front": "légume",
+          "back": "le",
+          "extra": "le légume — овоч"
+        },
+        {
+          "key": "masculine-modele",
+          "front": "modèle",
+          "back": "le",
+          "extra": "le modèle — модель"
+        },
+        {
+          "key": "masculine-systeme",
+          "front": "système",
+          "back": "le",
+          "extra": "le système — система"
+        },
+        {
+          "key": "masculine-squelette",
+          "front": "squelette",
+          "back": "le",
+          "extra": "le squelette — скелет"
+        },
+        {
+          "key": "masculine-beurre",
+          "front": "beurre",
+          "back": "le",
+          "extra": "le beurre — масло"
+        }
+      ]
+    },
+    {
+      "key": "feminine",
+      "title": "Жіночий рід",
+      "range": "10 іменників",
+      "items": [
+        {
+          "key": "feminine-plage",
+          "front": "plage",
+          "back": "la",
+          "extra": "la plage — пляж"
+        },
+        {
+          "key": "feminine-fin",
+          "front": "fin",
+          "back": "la",
+          "extra": "la fin — кінець"
+        },
+        {
+          "key": "feminine-mer",
+          "front": "mer",
+          "back": "la",
+          "extra": "la mer — море"
+        },
+        {
+          "key": "feminine-peur",
+          "front": "peur",
+          "back": "la",
+          "extra": "la peur — страх"
+        },
+        {
+          "key": "feminine-dent",
+          "front": "dent",
+          "back": "la",
+          "extra": "la dent — зуб"
+        },
+        {
+          "key": "feminine-foret",
+          "front": "forêt",
+          "back": "la",
+          "extra": "la forêt — ліс"
+        },
+        {
+          "key": "feminine-maison",
+          "front": "maison",
+          "back": "la",
+          "extra": "la maison — будинок"
+        },
+        {
+          "key": "feminine-radio",
+          "front": "radio",
+          "back": "la",
+          "extra": "la radio — радіо"
+        },
+        {
+          "key": "feminine-voiture",
+          "front": "voiture",
+          "back": "la",
+          "extra": "la voiture — автомобіль"
+        },
+        {
+          "key": "feminine-chanson",
+          "front": "chanson",
+          "back": "la",
+          "extra": "la chanson — пісня"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "b993f047-6d2d-5846-afa7-c6d1dbd44c8f",
+    "version": 1
+  }
+}

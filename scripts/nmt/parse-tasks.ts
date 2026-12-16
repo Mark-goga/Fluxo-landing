@@ -3,8 +3,23 @@
 // and the booklet (keys in a table at the end). Pictures are tied to the option or row whose
 // label sits right above or below them; anything else in a task's area belongs to the task.
 import type { ImagePiece, Piece, TextPiece } from "./layout";
+import { texText } from "../../src/data/nmt-official/rich-text";
 
-export type TaskKind = "single" | "match" | "order" | "three";
+export type TaskKind = "single" | "match" | "order" | "three" | "open";
+
+// How a task's text is read. History guesses the task's kind and labels from its words and joins
+// pieces with spaces; the other subjects know the shape from the report's tables (scan-tasks.ts)
+// and keep bold letters, italics and indices (rich.ts).
+export type Shape = { kind: TaskKind; options: string[]; rows: string[] };
+export type TextMode = {
+  shape?: Shape;
+  join: (pieces: TextPiece[]) => string;
+  lines: (pieces: TextPiece[]) => Line[];
+  // Whether a piece that reads as a label stands where a label is printed.
+  labelAt?: (piece: TextPiece, line: Line) => boolean;
+  // Lines of one paragraph into one text (hyphens at line ends).
+  joinLines?: (texts: string[]) => string;
+};
 
 // `onImage`: the choice is a mark printed on the task's picture (a letter on a map) and has no
 // text of its own.
@@ -36,13 +51,13 @@ const IMAGE_LABEL_GAP = 60;
 
 // A line's pieces share a vertical middle: labels, numbers and text come in different sizes, so
 // their tops can differ by more than their middles do.
-type Line = { page: number; top: number; middle: number; pieces: TextPiece[] };
+export type Line = { page: number; top: number; middle: number; pieces: TextPiece[] };
 
-const clean = (text: string) => text.replace(/\s+/g, " ").trim();
-const at = (piece: { page: number; top: number }) => piece.page * 10_000 + piece.top;
-const bottom = (piece: { top: number; height: number }) => piece.top + piece.height;
+export const clean = (text: string) => text.replace(/\s+/g, " ").trim();
+export const at = (piece: { page: number; top: number }) => piece.page * 10_000 + piece.top;
+export const bottom = (piece: { top: number; height: number }) => piece.top + piece.height;
 
-const toLines = (pieces: TextPiece[]): Line[] => {
+export const toLines = (pieces: TextPiece[]): Line[] => {
   const lines: Line[] = [];
   const middleOf = (piece: TextPiece) => piece.top + piece.height / 2;
   for (const piece of [...pieces].sort((a, b) => middleOf(a) - middleOf(b) || a.left - b.left).sort((a, b) => a.page - b.page)) {
@@ -56,7 +71,8 @@ const toLines = (pieces: TextPiece[]): Line[] => {
   return lines.sort((a, b) => at(a) - at(b));
 };
 
-const lineText = (pieces: TextPiece[]) => clean(pieces.map((piece) => piece.text).join(" "));
+// A fraction (fractions.ts) reads as "1/14" in a plain caption.
+export const lineText = (pieces: TextPiece[]) => clean(pieces.map((piece) => (piece.tex ? texText(piece.tex) : piece.text)).join(" "));
 
 // Line breaks inside one paragraph become spaces. A hyphen at the end of a line is either a
 // word broken in two ("госпо-" + "дарська") or a compound ("польсько-" + "української"): the
@@ -64,9 +80,9 @@ const lineText = (pieces: TextPiece[]) => clean(pieces.map((piece) => piece.text
 // be the first half of a compound adjective (short, or not ending like "-ально", "-сько", "-ико").
 let documentWords = new Set<string>();
 
-const wordsOf = (text: string): string[] => text.toLowerCase().match(/[а-яіїєґ’']+/gu) ?? [];
+const wordsOf = (text: string): string[] => text.toLowerCase().match(/[a-zа-яіїєґ’']+/gu) ?? [];
 
-const joinBroken = (left: string, right: string): string => {
+export const joinBroken = (left: string, right: string): string => {
   const head = left.match(/([а-яіїєґ’']+)[-‐]$/iu)?.[1] ?? "";
   const tail = right.match(/^([а-яіїєґ’']+)/iu)?.[1] ?? "";
   const whole = `${head}${tail}`.toLowerCase();
@@ -76,18 +92,27 @@ const joinBroken = (left: string, right: string): string => {
   return compound ? `${left}${right}` : `${left.slice(0, -1)}${right}`;
 };
 
+export const knownWord = (word: string) => documentWords.has(word.toLowerCase());
+
+// Words of the document a transcription is read from (for the line-end hyphens above).
+export const rememberWords = (pieces: TextPiece[]) => {
+  documentWords = new Set(pieces.flatMap((piece) => wordsOf(piece.text)));
+};
+
 const joinLines = (texts: string[]): string =>
   texts.reduce((all, text) => (!all ? text : /[a-zа-яіїєґ’'][-‐]$/iu.test(all) && /^[а-яіїєґ’']/u.test(text) ? joinBroken(all, text) : `${all} ${text}`), "");
 
-const isNoise = (piece: TextPiece) => (/^\d{1,3}$/.test(piece.text.trim()) && piece.top > PAGE_FOOTER_TOP) || /^\s*©/.test(piece.text);
+const HISTORY_MODE: TextMode = { join: lineText, lines: toLines };
+
+export const isNoise = (piece: TextPiece) => (/^\d{1,3}$/.test(piece.text.trim()) && piece.top > PAGE_FOOTER_TOP) || /^\s*©/.test(piece.text);
 
 // Demo booklets are designed pages: a band across the top and small icons are decoration, not
 // pictures of a task.
-const isDecoration = (image: ImagePiece) => Math.min(image.width, image.height) < 45 || (image.width > 800 && image.height < 120);
+export const isDecoration = (image: ImagePiece) => Math.min(image.width, image.height) < 45 || (image.width > 800 && image.height < 120);
 
 // `from` is where the task's first line begins: the number may sit a few points lower than the
 // text beside it.
-type Start = { number: number; piece: TextPiece; from: number };
+export type Start = { number: number; piece: TextPiece; from: number };
 
 // A task starts at the left margin with its number and a dot; the dot is sometimes a piece of
 // its own ("12" + ".").
@@ -111,12 +136,19 @@ const findStarts = (lines: Line[], expected: number): Start[] => {
 // header ("№ Відповідь", "Номер завдання Відповідь", "№ завдання Правильна відповідь"); a demo's cover also says «правильні
 // відповіді», so the words alone do not mark it.
 const TABLE_HEADER = /^(№|Номер)(\s+завдання)?(\s+(Правильна\s+)?відповідь)?$/i;
-const tableStart = (lines: Line[]): number => {
+// The heading over the table of keys, which some PDFs set without spaces
+// ("Правильнівідповідідозавдань…"): it belongs to the table, not to the last task above it.
+const TABLE_HEADING = /Правильні\s*відповіді\s*до\s*завдань/iu;
+const HEADING_REACH = 3;
+export const tableStart = (lines: Line[]): number => {
   const header = lines.findIndex((line) => TABLE_HEADER.test(lineText(line.pieces)));
-  return header >= 0 ? header : lines.findIndex((line) => /Правильні відповіді до завдань/i.test(lineText(line.pieces)));
+  const heading = (from: number, to: number) => lines.slice(from, to).findIndex((line) => TABLE_HEADING.test(lineText(line.pieces)));
+  if (header < 0) return heading(0, lines.length);
+  const above = heading(Math.max(0, header - HEADING_REACH), header);
+  return above >= 0 ? Math.max(0, header - HEADING_REACH) + above : header;
 };
 
-const answerTable = (lines: Line[]): Map<number, string> => {
+export const answerTable = (lines: Line[]): Map<number, string> => {
   const table = new Map<number, string>();
   const startIndex = tableStart(lines);
   if (startIndex < 0) return table;
@@ -124,18 +156,27 @@ const answerTable = (lines: Line[]): Map<number, string> => {
   // in different sizes, so their tops can differ by more than a line's tolerance.
   const pieces = lines.slice(startIndex + 1).flatMap((line) => line.pieces);
   const middle = (piece: TextPiece) => piece.top + piece.height / 2;
+  const parts = new Map<number, string[]>();
   pieces
-    .filter((piece) => /^\d{1,2}$/.test(piece.text.trim()))
+    .filter((piece) => /^\d{1,2}(\.\d)?$/.test(piece.text.trim()))
     .forEach((number) => {
       const answer = pieces
         .filter((piece) => piece !== number && piece.page === number.page && piece.left > number.left + 30 && Math.abs(middle(piece) - middle(number)) <= 12)
         .sort((a, b) => a.left - b.left);
-      if (!answer.length || table.has(Number(number.text.trim()))) return;
+      const [task = "", part] = number.text.trim().split(".");
+      if (!answer.length) return;
+      // "21.1 72" and "21.2 2": the answers to the parts of task 21.
+      if (part) {
+        parts.set(Number(task), [...(parts.get(Number(task)) ?? []), `${part}–${lineText(answer)}`]);
+        return;
+      }
+      if (table.has(Number(task))) return;
       // "1, 2, 4" in one demo is the same three-of-seven key as "124".
       const key = lineText(answer).replace(/^(\d),\s*(\d),\s*(\d)$/, "$1$2$3");
-      table.set(Number(number.text.trim()), key);
+      table.set(Number(task), key);
     });
-  return table;
+  parts.forEach((answers, task) => table.set(task, answers.join("; ")));
+  return new Map([...table].sort(([a], [b]) => a - b));
 };
 
 const kindOf = (prompt: string, keyText: string): TaskKind => {
@@ -188,7 +229,7 @@ const keyIndexes = (kind: TaskKind, keyText: string, options: ParsedChoice[]): n
   return (steps.length ? steps : keyText.split("")).map(indexOf);
 };
 
-const labelText = (piece: TextPiece) => piece.text.trim().replace(/^(\d)\.$/, "$1");
+const labelText = (piece: TextPiece) => piece.text.trim().replace(/^(\d)[.)]$/, "$1");
 const isLabel = (piece: TextPiece, labels: string[]) => labels.includes(labelText(piece));
 
 // The label printed next to a picture: right above or right below it inside its width, or just
@@ -209,7 +250,7 @@ const labelOf = (image: ImagePiece, labels: TextPiece[]): TextPiece | undefined 
     .sort((a, b) => a.gap - b.gap)[0]?.label;
 };
 
-type Segment = { start: Start; texts: TextPiece[]; images: ImagePiece[] };
+export type Segment = { start: Start; texts: TextPiece[]; images: ImagePiece[] };
 
 // Words printed inside a picture (a poster's slogan, a map's names) are part of the picture.
 const insideImage = (piece: TextPiece, images: ImagePiece[]) =>
@@ -224,7 +265,7 @@ const insideImage = (piece: TextPiece, images: ImagePiece[]) =>
 
 // The booklet prints an empty answer grid under matching and order tasks: a row of letters set
 // close together and the digits 1–4 under it. It is not part of the task.
-const withoutAnswerGrids = (lines: Line[]): Line[] => {
+export const answerGridPieces = (lines: Line[]): Set<TextPiece> => {
   const drop = new Set<TextPiece>();
   const pieces = lines.flatMap((line) => line.pieces);
   // A header is either one piece "А Б В Г Д" or four or five letters in a row, close together and
@@ -248,8 +289,13 @@ const withoutAnswerGrids = (lines: Line[]): Line[] => {
       .filter((piece) => /^[1-4]$/.test(piece.text.trim()) && piece.left < first.left && piece.left > first.left - 80)
       .forEach((piece) => drop.add(piece));
   });
-  // Lines are grouped again without the grid: its letters could have anchored a line of their own.
-  return toLines(pieces.filter((piece) => !drop.has(piece)));
+  return drop;
+};
+
+// Lines are grouped again without the grid: its letters could have anchored a line of their own.
+export const withoutAnswerGrids = (lines: Line[], regroup: (pieces: TextPiece[]) => Line[] = toLines): Line[] => {
+  const drop = answerGridPieces(lines);
+  return regroup(lines.flatMap((line) => line.pieces).filter((piece) => !drop.has(piece)));
 };
 
 // Under a picture, its caption is quoted, starts with «Напис», or is a short line set off the
@@ -260,9 +306,10 @@ const looksLikeCaption = (piece: TextPiece, image: ImagePiece) =>
   (!/[?,:]\s*$|»\s*,?\s+[а-яіїєґ]/u.test(piece.text.trim()) &&
     (/^\s*[«"“]/u.test(piece.text) || (piece.left > image.left + 15 && piece.width < image.width * 0.8)));
 
-const parseTask = (segment: Segment, booklet: Map<number, string>): ParsedTask => {
+export const parseTask = (segment: Segment, booklet: Map<number, string>, mode: TextMode = HISTORY_MODE): ParsedTask => {
   const warnings: string[] = [];
-  const allLines = withoutAnswerGrids(toLines(segment.texts.filter((piece) => !insideImage(piece, segment.images))));
+  const join = mode.join;
+  const allLines = withoutAnswerGrids(mode.lines(segment.texts.filter((piece) => !insideImage(piece, segment.images))), mode.lines);
   const cut = allLines.findIndex((line) => /Відповіді учасників|Розподіл учасників|^Ключ$|^(У завданнях|Завдання) \d+\s*[–-]\s*\d+/.test(lineText(line.pieces)));
   const contentLines = cut < 0 ? allLines : allLines.slice(0, cut);
   const statLines = cut < 0 ? [] : allLines.slice(cut);
@@ -273,13 +320,13 @@ const parseTask = (segment: Segment, booklet: Map<number, string>): ParsedTask =
   const guessPrompt = [headText, ...contentLines.slice(1, 6).map((line) => lineText(line.pieces))].join(" ");
   const reportKey = parseStats(statLines, "single").keyText;
   const keyText = (booklet.get(segment.start.number) ?? reportKey ?? "").replace(/\s+/g, " ").trim();
-  const kind = kindOf(guessPrompt, keyText);
+  const kind = mode.shape?.kind ?? kindOf(guessPrompt, keyText);
   const stats = parseStats(statLines, kind).stats;
-  const labelSets = labelsFor(kind);
+  const labelSets = mode.shape ? { options: mode.shape.options, rows: mode.shape.rows } : labelsFor(kind);
   const allowed = [...labelSets.options, ...labelSets.rows];
 
   const labelPieces = contentLines.flatMap((line, index) =>
-    index === 0 ? [] : line.pieces.filter((piece) => isLabel(piece, allowed)),
+    index === 0 ? [] : line.pieces.filter((piece) => isLabel(piece, allowed) && (mode.labelAt?.(piece, line) ?? true)),
   );
   // A picture can only be a choice when its label stands alone, with no answer text beside it:
   // "А" right under a map with "Ярослава Осмомисла" next to it is a text option.
@@ -341,14 +388,20 @@ const parseTask = (segment: Segment, booklet: Map<number, string>): ParsedTask =
     const right = Math.min(nextOnLine ? nextOnLine.left - 4 : Number.POSITIVE_INFINITY, letterColumn - 4);
     const parts: string[] = [];
     const first = line.pieces.filter((piece) => piece.left > label.left && piece.left < right && !isLabel(piece, allowed));
-    first.forEach((piece) => {
-      parts.push(piece.text);
-      used.add(piece);
-    });
+    if (mode.shape) {
+      if (first.length) parts.push(join(first));
+      first.forEach((piece) => used.add(piece));
+    } else
+      first.forEach((piece) => {
+        parts.push(piece.text);
+        used.add(piece);
+      });
     const textLeft = first[0]?.left ?? label.left + label.width;
     const lineIndex = contentLines.indexOf(line);
     for (const below of contentLines.slice(lineIndex + 1)) {
-      const sameColumnLabel = below.pieces.some((piece) => isLabel(piece, allowed) && piece.left >= label.left - 12 && piece.left < right);
+      // A label's box can start well left of its glyph (" 2 " drawn from the margin, geography
+      // 2024-2 № 27), so a label below is in the column when its box reaches it.
+      const sameColumnLabel = below.pieces.some((piece) => isLabel(piece, allowed) && piece.left + piece.width > label.left - 12 && piece.left < right);
       if (sameColumnLabel) break;
       // A continuation line starts under the option's text; the rest of that line (a closing
       // quote set apart, say) goes with it.
@@ -368,7 +421,7 @@ const parseTask = (segment: Segment, booklet: Map<number, string>): ParsedTask =
         continue;
       }
       inColumn.forEach((piece) => used.add(piece));
-      parts.push(lineText(inColumn));
+      parts.push(join(inColumn));
     }
     choices.set(label, parts);
   }
@@ -376,7 +429,7 @@ const parseTask = (segment: Segment, booklet: Map<number, string>): ParsedTask =
 
   const toChoice = (label: TextPiece): ParsedChoice => {
     const image = [...imageLabels.entries()].find(([, owner]) => owner === label)?.[0];
-    const text = image ? lineText(captionOf.get(label) ?? []) : joinLines((choices.get(label) ?? []).map(clean));
+    const text = image ? lineText(captionOf.get(label) ?? []) : (mode.joinLines ?? joinLines)((choices.get(label) ?? []).map(clean));
     return { label: labelText(label), text, ...(image ? { image } : {}) };
   };
   const ordered = (labels: string[]) =>
@@ -409,11 +462,16 @@ const parseTask = (segment: Segment, booklet: Map<number, string>): ParsedTask =
   const taskImages: TaskImage[] = images
     .filter((image) => !labelledImages.has(image))
     .map((image) => {
+      // A caption's line is under the picture: a line that runs on past it is the task's text
+      // ("І. Частинка 1 – акцептор…" under the formulas, chemistry 2024-2 № 4).
+      const underOnly = (piece: TextPiece) =>
+        (contentLines.find((line) => line.pieces.includes(piece))?.pieces ?? [piece]).every((other) => other.left >= image.left - 15 && other.left + other.width <= image.left + image.width + 40);
       const caption = contentLines
         .flatMap((line) => line.pieces)
         .filter(
           (piece) =>
             !used.has(piece) &&
+            underOnly(piece) &&
             !isLabel(piece, allowed) &&
             piece.page === image.page &&
             piece.top >= bottom(image) - 4 &&
@@ -469,11 +527,11 @@ const parseTask = (segment: Segment, booklet: Map<number, string>): ParsedTask =
       const pieces = line.pieces
         .filter((piece) => !used.has(piece) && !isLabel(piece, allowed))
         .map((piece) => (piece === segment.start.piece ? { ...piece, text: piece.text.replace(/^\s*\d{1,2}\s*\.?/, "") } : piece));
-      const text = lineText(pieces);
+      const text = join(pieces);
       return index === 0 ? text.replace(/^[.\s]+/, "") : text;
     })
     .filter(Boolean);
-  const prompt = joinLines(promptLines);
+  const prompt = (mode.joinLines ?? joinLines)(promptLines);
   const leftovers = contentLines
     .filter((line) => at(line) >= firstLabelAt)
     .flatMap((line) => line.pieces)

@@ -1,0 +1,1650 @@
+{
+  "slug": "english-2024-1",
+  "subject": "english",
+  "year": 2024,
+  "variant": "1",
+  "title": "НМТ-2024, варіант 1",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2024/2024_eng-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2024/09/Zvit-NMT_2024-Tom_2_red.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>The History of Tea</b>\nTea is consumed more than any other beverage in the world; and behind this everyday drink, beyond the boxes on the tea-store shelves, lies a colourful and fascinating story that makes its way through <b>(17)</b> __________.\nLittle did Chinese Emperor Shen Nung realise in 2737 B.C., <b>(18)</b> __________, that the beverage he discovered would cause sensations around the world. The pleasant aroma and refreshing taste charmed him, and soon everyone in the kingdom was drinking tea. Until the third century A.D., <b>(19)</b> __________ with the fresh green leaves gathered from the wild tea trees. To match supply to an increasing demand and guarantee a regular crop, farmers began to grow tea <b>(20)</b> __________. The Dutch and Portuguese were responsible for bringing tea from China to Europe in the early 17th century.\nIn the 1870s, Ceylon became a major area producing tea as an alternative to coffee crops which failed in the 1860s. The first tea plantations were established in Loolecondra Estate near Kandy, and <b>(21)</b> __________.\nTea takes you on this long journey, with innovative blends and packaging yet, <b>(22)</b>__________.",
+      "media": []
+    },
+    {
+      "text": "<b>Blackie</b>\nBlackie, the appropriately named black cat <b>(23)</b> _______ by British recluse Ben Rea, became the Guinness Book of World Records “Wealthiest Cat” in 2011. After his death in 1988, Rea left his £7-million ($12.5-million) <b>(24)</b> _______ to Blackie, the last surviving of the 15 cats he <b>(25)</b> _______ his mansion with. The millionaire antiques dealer left nothing to his family members, but split the rest of his wealth between three cat charities, with the instruction to <b>(26)</b> _______ his beloved pet. No one seems to know where Blackie is today…probably relaxing on his own <b>(27)</b> _______ island somewhere!",
+      "media": []
+    },
+    {
+      "text": "<b>The World’s Most Untranslatable Word</b>\nThe world’s most difficult word <b>(28)</b> __________ has been identified as <i>Ilunga</i> from the language, spoken in Congo. The word <b>(29)</b> __________ a poll conducted among a thousand linguists. <i>Ilunga</i> means “a person <b>(30)</b> __________ is ready to forgive any abuse for the first time, to tolerate it a second time, but never a third time.” Another high scorer was <i>naa</i>, a Japanese word that is used to emphasise statements or agree with someone. According to Managing director of the translation and interpreting agency, any interpreter should translate from one culture to <b>(31)</b> _______ culture, and sometimes, the equivalent idea just does not exist in <b>(32)</b> ________ cultures.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "This advertisement is for people who would like to ______________.",
+      "media": [
+        {
+          "src": "/nmt/english/2024-1/t01.webp",
+          "width": 405,
+          "height": 369,
+          "alt": "Зображення до завдання 1, НМТ-2024, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "go to the zoo"
+        },
+        {
+          "label": "B",
+          "text": "get employed"
+        },
+        {
+          "label": "C",
+          "text": "improve their fitness"
+        },
+        {
+          "label": "D",
+          "text": "visit a trade show"
+        },
+        {
+          "label": "E",
+          "text": "take part in a celebration"
+        },
+        {
+          "label": "F",
+          "text": "adopt a pet"
+        },
+        {
+          "label": "G",
+          "text": "hire a vehicle"
+        },
+        {
+          "label": "H",
+          "text": "enjoy tasty cakes"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          5.8,
+          70.5,
+          1.3,
+          3.4,
+          5.4,
+          1.2,
+          11.5,
+          0.9
+        ],
+        "pValue": 70.5
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "This advertisement is for people who would like to ______________.",
+      "media": [
+        {
+          "src": "/nmt/english/2024-1/t02.webp",
+          "width": 354,
+          "height": 472,
+          "alt": "Зображення до завдання 2, НМТ-2024, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "go to the zoo"
+        },
+        {
+          "label": "B",
+          "text": "get employed"
+        },
+        {
+          "label": "C",
+          "text": "improve their fitness"
+        },
+        {
+          "label": "D",
+          "text": "visit a trade show"
+        },
+        {
+          "label": "E",
+          "text": "take part in a celebration"
+        },
+        {
+          "label": "F",
+          "text": "adopt a pet"
+        },
+        {
+          "label": "G",
+          "text": "hire a vehicle"
+        },
+        {
+          "label": "H",
+          "text": "enjoy tasty cakes"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          3.7,
+          1,
+          0.4,
+          18.6,
+          62.6,
+          0.8,
+          0.5,
+          12.4
+        ],
+        "pValue": 62.6
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "This advertisement is for people who would like to ______________.",
+      "media": [
+        {
+          "src": "/nmt/english/2024-1/t03.webp",
+          "width": 340,
+          "height": 498,
+          "alt": "Зображення до завдання 3, НМТ-2024, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "go to the zoo"
+        },
+        {
+          "label": "B",
+          "text": "get employed"
+        },
+        {
+          "label": "C",
+          "text": "improve their fitness"
+        },
+        {
+          "label": "D",
+          "text": "visit a trade show"
+        },
+        {
+          "label": "E",
+          "text": "take part in a celebration"
+        },
+        {
+          "label": "F",
+          "text": "adopt a pet"
+        },
+        {
+          "label": "G",
+          "text": "hire a vehicle"
+        },
+        {
+          "label": "H",
+          "text": "enjoy tasty cakes"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          0.1,
+          1.3,
+          94.4,
+          1.7,
+          1.2,
+          0.1,
+          0.5,
+          0.7
+        ],
+        "pValue": 94.4
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "This advertisement is for people who would like to ______________.",
+      "media": [
+        {
+          "src": "/nmt/english/2024-1/t04.webp",
+          "width": 274,
+          "height": 488,
+          "alt": "Зображення до завдання 4, НМТ-2024, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "go to the zoo"
+        },
+        {
+          "label": "B",
+          "text": "get employed"
+        },
+        {
+          "label": "C",
+          "text": "improve their fitness"
+        },
+        {
+          "label": "D",
+          "text": "visit a trade show"
+        },
+        {
+          "label": "E",
+          "text": "take part in a celebration"
+        },
+        {
+          "label": "F",
+          "text": "adopt a pet"
+        },
+        {
+          "label": "G",
+          "text": "hire a vehicle"
+        },
+        {
+          "label": "H",
+          "text": "enjoy tasty cakes"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          0.2,
+          11.8,
+          0.2,
+          6.3,
+          3.3,
+          0.7,
+          76.3,
+          1.2
+        ],
+        "pValue": 76.3
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "This advertisement is for people who would like to ______________.",
+      "media": [
+        {
+          "src": "/nmt/english/2024-1/t05.webp",
+          "width": 867,
+          "height": 450,
+          "small": {
+            "src": "/nmt/english/2024-1/t05-480.webp",
+            "width": 480
+          },
+          "alt": "Зображення до завдання 5, НМТ-2024, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "go to the zoo"
+        },
+        {
+          "label": "B",
+          "text": "get employed"
+        },
+        {
+          "label": "C",
+          "text": "improve their fitness"
+        },
+        {
+          "label": "D",
+          "text": "visit a trade show"
+        },
+        {
+          "label": "E",
+          "text": "take part in a celebration"
+        },
+        {
+          "label": "F",
+          "text": "adopt a pet"
+        },
+        {
+          "label": "G",
+          "text": "hire a vehicle"
+        },
+        {
+          "label": "H",
+          "text": "enjoy tasty cakes"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          20.9,
+          0.4,
+          0.1,
+          19.8,
+          2.2,
+          56.2,
+          0.1,
+          0.3
+        ],
+        "pValue": 19.8
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "What motivated Yossi Ghinsberg to make a journey?",
+      "media": [
+        {
+          "src": "/nmt/english/2024-1/t06.webp",
+          "width": 900,
+          "height": 1329,
+          "small": {
+            "src": "/nmt/english/2024-1/t06-480.webp",
+            "width": 480
+          },
+          "alt": "Зображення до завдання 6, НМТ-2024, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "the stories of the Holocaust survivors"
+        },
+        {
+          "label": "B",
+          "text": "the adventures of a French prisoner"
+        },
+        {
+          "label": "C",
+          "text": "the experience of his navy service"
+        },
+        {
+          "label": "D",
+          "text": "the life talks of his relatives"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          29.5,
+          51.4,
+          14.2,
+          4.9
+        ],
+        "pValue": 51.4
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "What is <b>TRUE</b> of Yossi Ghinsberg, according to <b>PARAGRAPH 2</b>?",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "He drove a fellow-traveller to Colombia."
+        },
+        {
+          "label": "B",
+          "text": "He borrowed some money from his boss."
+        },
+        {
+          "label": "C",
+          "text": "He worked hard to get money for his journey."
+        },
+        {
+          "label": "D",
+          "text": "He planned expedition with his friends."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          16.8,
+          5.2,
+          62.4,
+          15.6
+        ],
+        "pValue": 62.4
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "According to <b>PARAGRAPH 3</b>, the travel companions _______.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "were unaware of the threats"
+        },
+        {
+          "label": "B",
+          "text": "were accompanied by the locals"
+        },
+        {
+          "label": "C",
+          "text": "were hunting for fortune"
+        },
+        {
+          "label": "D",
+          "text": "suffered serious hardships"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          14.8,
+          16.6,
+          31.8,
+          36.8
+        ],
+        "pValue": 36.8
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "What helped Yossi Ghinsberg to survive in the jungle?",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "eatable insects"
+        },
+        {
+          "label": "B",
+          "text": "a flame-providing device"
+        },
+        {
+          "label": "C",
+          "text": "an adventure book"
+        },
+        {
+          "label": "D",
+          "text": "his uncle’s advice"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          15.9,
+          62.8,
+          14.4,
+          6.9
+        ],
+        "pValue": 62.8
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "What did Yossi Ghinsberg do on returning to Bolivia?",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "He published his books in 15 countries."
+        },
+        {
+          "label": "B",
+          "text": "He set up a business with locals."
+        },
+        {
+          "label": "C",
+          "text": "He became famous pursuing photography."
+        },
+        {
+          "label": "D",
+          "text": "He thanked Kevin for saving his life."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          26.3,
+          39.6,
+          9.3,
+          24.8
+        ],
+        "pValue": 39.6
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "<b>Award-winning news correspondent Frank Gardner</b> <i>Frank Gardner</i> is a journalist who has travelled extensively in the Middle East and is currently the BBC’s security correspondent. His first book, <i>Blood and Sand</i>, was a critically acclaimed bestseller describing his experiences of the Arab world and his recovery after being shot by Al-Qaeda gunmen. Since then he has written <i>Far Horizons</i>, documenting his travels to unusual places, as well as two spy thrillers. He is currently working on his third novel, which will soon be released. <b>This traveller __________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "discovered the source of the River Nile"
+        },
+        {
+          "label": "B",
+          "text": "travelled alone to the coldest points on the earth"
+        },
+        {
+          "label": "C",
+          "text": "published a book adapted into an Oscar-winning film"
+        },
+        {
+          "label": "D",
+          "text": "is a former military person"
+        },
+        {
+          "label": "E",
+          "text": "got enthusiasm for climbing from aboriginals"
+        },
+        {
+          "label": "F",
+          "text": "combined ascending and flying down the summit"
+        },
+        {
+          "label": "G",
+          "text": "shared environmental ideas with statespeople"
+        },
+        {
+          "label": "H",
+          "text": "managed to survive a traumatic incident"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          1.4,
+          5.6,
+          30.8,
+          8.8,
+          2.5,
+          3.4,
+          5.7,
+          41.8
+        ],
+        "pValue": 41.8
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "<b>Top British climber Leo Houlding</b> <i>Leo Houlding</i> began climbing at the age of 10 and by 18 had become the first Briton to free-climb the infamous El Capitan in California’s Yosemite Valley. Since then he has gone on to specialise in tackling the most technical peaks and the biggest rock walls in the world. He’s also an experienced base jumper and at the forefront of para-alpinism, scaling up mountains then parachuting down. On one of Houlding’s most recent group expeditions, he kite-skied for 61 days across Antarctica to climb Mount Spectre, the world’s most remote mountain, enduring violent storms and -40˚C temperatures. <b>This traveller __________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "discovered the source of the River Nile"
+        },
+        {
+          "label": "B",
+          "text": "travelled alone to the coldest points on the earth"
+        },
+        {
+          "label": "C",
+          "text": "published a book adapted into an Oscar-winning film"
+        },
+        {
+          "label": "D",
+          "text": "is a former military person"
+        },
+        {
+          "label": "E",
+          "text": "got enthusiasm for climbing from aboriginals"
+        },
+        {
+          "label": "F",
+          "text": "combined ascending and flying down the summit"
+        },
+        {
+          "label": "G",
+          "text": "shared environmental ideas with statespeople"
+        },
+        {
+          "label": "H",
+          "text": "managed to survive a traumatic incident"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          1.1,
+          15.1,
+          1.1,
+          2.2,
+          33.4,
+          41.7,
+          1.4,
+          4
+        ],
+        "pValue": 41.7
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "<b>Dr. Tara Shine</b> <i>Dr. Tara Shine</i> is an expert in the field of climate change. Her passion for what the future could look like is strong, and her knowledge has drawn the attention of world leaders and governments, who regularly turn to her for advice. To create a positive shift in society she founded her award-winning social enterprise <i>Change by Degrees</i>, while her travels have taken her from Antarctica to the deserts of Mauritania and the rainforests of Borneo. She explains why connecting to nature is so important for us and what we can do to help safeguard it for the future. <b>This traveller __________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "discovered the source of the River Nile"
+        },
+        {
+          "label": "B",
+          "text": "travelled alone to the coldest points on the earth"
+        },
+        {
+          "label": "C",
+          "text": "published a book adapted into an Oscar-winning film"
+        },
+        {
+          "label": "D",
+          "text": "is a former military person"
+        },
+        {
+          "label": "E",
+          "text": "got enthusiasm for climbing from aboriginals"
+        },
+        {
+          "label": "F",
+          "text": "combined ascending and flying down the summit"
+        },
+        {
+          "label": "G",
+          "text": "shared environmental ideas with statespeople"
+        },
+        {
+          "label": "H",
+          "text": "managed to survive a traumatic incident"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          1.9,
+          7.3,
+          5.5,
+          6.9,
+          4.2,
+          6.7,
+          62.4,
+          5.1
+        ],
+        "pValue": 62.4
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "<b>Explorer Levison Wood</b> <i>Levison Wood</i> is an explorer, photographer and writer whose travels have taken him around the world and onto our TV screens. His passion for adventure has led him to walk the length of the River Nile, travel through the Himalayas and, more recently, journey 650 miles on foot to follow the world’s largest annual migration of elephants across Botswana. Last year he returned from his most ambitious expedition to date; a 5000-mile circumnavigation of the Arabian Peninsula from Iraq to Lebanon. <i>Levison Wood</i> spent a number of years as an Officer in the British Parachute Regiment. <b>This traveller __________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "discovered the source of the River Nile"
+        },
+        {
+          "label": "B",
+          "text": "travelled alone to the coldest points on the earth"
+        },
+        {
+          "label": "C",
+          "text": "published a book adapted into an Oscar-winning film"
+        },
+        {
+          "label": "D",
+          "text": "is a former military person"
+        },
+        {
+          "label": "E",
+          "text": "got enthusiasm for climbing from aboriginals"
+        },
+        {
+          "label": "F",
+          "text": "combined ascending and flying down the summit"
+        },
+        {
+          "label": "G",
+          "text": "shared environmental ideas with statespeople"
+        },
+        {
+          "label": "H",
+          "text": "managed to survive a traumatic incident"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          52.1,
+          2.1,
+          3.3,
+          33,
+          2.6,
+          3,
+          2.3,
+          1.6
+        ],
+        "pValue": 33
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "<b>Survival expert Megan Hine</b> <i>Megan Hine</i> is a survival consultant, celebrity-expedition leader, adventurer and author. Her fascination with mountaineering comes from time spent working and living with native communities all around the world, from the San Bushmen in Africa to the Sámi reindeer herders in the Arctic. <i>Hine’s</i> understanding of the wilderness and advanced survival skills have led her to work on television shows such as Bear Grylls’s <i>Mission Survive</i> and <i>Running Wild</i>. In addition to her love for the outdoors, <i>Hine</i> is also keen to understand the psychology of survival and the way the human mind deals with hostile environments. Her book <i>Mind of a Survivor</i> draws from her vast experience of persevering in dangerous situations. <b>This traveller __________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "discovered the source of the River Nile"
+        },
+        {
+          "label": "B",
+          "text": "travelled alone to the coldest points on the earth"
+        },
+        {
+          "label": "C",
+          "text": "published a book adapted into an Oscar-winning film"
+        },
+        {
+          "label": "D",
+          "text": "is a former military person"
+        },
+        {
+          "label": "E",
+          "text": "got enthusiasm for climbing from aboriginals"
+        },
+        {
+          "label": "F",
+          "text": "combined ascending and flying down the summit"
+        },
+        {
+          "label": "G",
+          "text": "shared environmental ideas with statespeople"
+        },
+        {
+          "label": "H",
+          "text": "managed to survive a traumatic incident"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          1.5,
+          2.5,
+          14.4,
+          5.7,
+          28.1,
+          5.3,
+          11.1,
+          31.4
+        ],
+        "pValue": 28.1
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "<b>Polar Explorer Ben Saunders</b> <i>Ben Saunders</i> is one of the world’s leading polar explorers and a record-breaking long-distance skier who has covered more than 4,000 miles on foot in the polar regions since 2001. He has led challenging polar expeditions and completed the 105-day round trip from Ross Island off the coast of Antarctica to the South Pole and back again that defeated Captain Scott and Sir Ernest Shackleton. He also holds the record for the longest solo Arctic journey by a Briton. <b>This traveller __________.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "discovered the source of the River Nile"
+        },
+        {
+          "label": "B",
+          "text": "travelled alone to the coldest points on the earth"
+        },
+        {
+          "label": "C",
+          "text": "published a book adapted into an Oscar-winning film"
+        },
+        {
+          "label": "D",
+          "text": "is a former military person"
+        },
+        {
+          "label": "E",
+          "text": "got enthusiasm for climbing from aboriginals"
+        },
+        {
+          "label": "F",
+          "text": "combined ascending and flying down the summit"
+        },
+        {
+          "label": "G",
+          "text": "shared environmental ideas with statespeople"
+        },
+        {
+          "label": "H",
+          "text": "managed to survive a traumatic incident"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          2,
+          66.5,
+          2.1,
+          7.7,
+          4.1,
+          9.5,
+          4.8,
+          3.3
+        ],
+        "pValue": 66.5
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "when dried leaves blew into his cup of hot water"
+        },
+        {
+          "label": "B",
+          "text": "keeping the 5000-year-old traditions unbroken"
+        },
+        {
+          "label": "C",
+          "text": "the social and cultural history of many nations"
+        },
+        {
+          "label": "D",
+          "text": "began the tea ceremony that is practised even now"
+        },
+        {
+          "label": "E",
+          "text": "the beverage was prepared as a medicine or tonic"
+        },
+        {
+          "label": "F",
+          "text": "the system of drying and processing tea leaves"
+        },
+        {
+          "label": "G",
+          "text": "planting tea bushes wherever the land was suitable"
+        },
+        {
+          "label": "H",
+          "text": "this marked the birth of tea industry in Ceylon (Sri Lanka)"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          8.4,
+          12,
+          54.9,
+          6.5,
+          3.1,
+          8.6,
+          3.8,
+          2.7
+        ],
+        "pValue": 54.9
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "when dried leaves blew into his cup of hot water"
+        },
+        {
+          "label": "B",
+          "text": "keeping the 5000-year-old traditions unbroken"
+        },
+        {
+          "label": "C",
+          "text": "the social and cultural history of many nations"
+        },
+        {
+          "label": "D",
+          "text": "began the tea ceremony that is practised even now"
+        },
+        {
+          "label": "E",
+          "text": "the beverage was prepared as a medicine or tonic"
+        },
+        {
+          "label": "F",
+          "text": "the system of drying and processing tea leaves"
+        },
+        {
+          "label": "G",
+          "text": "planting tea bushes wherever the land was suitable"
+        },
+        {
+          "label": "H",
+          "text": "this marked the birth of tea industry in Ceylon (Sri Lanka)"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          49.7,
+          9.7,
+          6.3,
+          9.3,
+          6.3,
+          8.2,
+          4.7,
+          5.8
+        ],
+        "pValue": 49.7
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "when dried leaves blew into his cup of hot water"
+        },
+        {
+          "label": "B",
+          "text": "keeping the 5000-year-old traditions unbroken"
+        },
+        {
+          "label": "C",
+          "text": "the social and cultural history of many nations"
+        },
+        {
+          "label": "D",
+          "text": "began the tea ceremony that is practised even now"
+        },
+        {
+          "label": "E",
+          "text": "the beverage was prepared as a medicine or tonic"
+        },
+        {
+          "label": "F",
+          "text": "the system of drying and processing tea leaves"
+        },
+        {
+          "label": "G",
+          "text": "planting tea bushes wherever the land was suitable"
+        },
+        {
+          "label": "H",
+          "text": "this marked the birth of tea industry in Ceylon (Sri Lanka)"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          11.6,
+          5.5,
+          4.2,
+          9.9,
+          40.5,
+          13.1,
+          11.1,
+          4.1
+        ],
+        "pValue": 40.5
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "when dried leaves blew into his cup of hot water"
+        },
+        {
+          "label": "B",
+          "text": "keeping the 5000-year-old traditions unbroken"
+        },
+        {
+          "label": "C",
+          "text": "the social and cultural history of many nations"
+        },
+        {
+          "label": "D",
+          "text": "began the tea ceremony that is practised even now"
+        },
+        {
+          "label": "E",
+          "text": "the beverage was prepared as a medicine or tonic"
+        },
+        {
+          "label": "F",
+          "text": "the system of drying and processing tea leaves"
+        },
+        {
+          "label": "G",
+          "text": "planting tea bushes wherever the land was suitable"
+        },
+        {
+          "label": "H",
+          "text": "this marked the birth of tea industry in Ceylon (Sri Lanka)"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          7.6,
+          6.6,
+          4.6,
+          5.2,
+          7.7,
+          10.4,
+          51.5,
+          6.4
+        ],
+        "pValue": 51.5
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "when dried leaves blew into his cup of hot water"
+        },
+        {
+          "label": "B",
+          "text": "keeping the 5000-year-old traditions unbroken"
+        },
+        {
+          "label": "C",
+          "text": "the social and cultural history of many nations"
+        },
+        {
+          "label": "D",
+          "text": "began the tea ceremony that is practised even now"
+        },
+        {
+          "label": "E",
+          "text": "the beverage was prepared as a medicine or tonic"
+        },
+        {
+          "label": "F",
+          "text": "the system of drying and processing tea leaves"
+        },
+        {
+          "label": "G",
+          "text": "planting tea bushes wherever the land was suitable"
+        },
+        {
+          "label": "H",
+          "text": "this marked the birth of tea industry in Ceylon (Sri Lanka)"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          2,
+          6.7,
+          2.8,
+          8.2,
+          6.3,
+          4.6,
+          8.5,
+          60.9
+        ],
+        "pValue": 60.9
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "when dried leaves blew into his cup of hot water"
+        },
+        {
+          "label": "B",
+          "text": "keeping the 5000-year-old traditions unbroken"
+        },
+        {
+          "label": "C",
+          "text": "the social and cultural history of many nations"
+        },
+        {
+          "label": "D",
+          "text": "began the tea ceremony that is practised even now"
+        },
+        {
+          "label": "E",
+          "text": "the beverage was prepared as a medicine or tonic"
+        },
+        {
+          "label": "F",
+          "text": "the system of drying and processing tea leaves"
+        },
+        {
+          "label": "G",
+          "text": "planting tea bushes wherever the land was suitable"
+        },
+        {
+          "label": "H",
+          "text": "this marked the birth of tea industry in Ceylon (Sri Lanka)"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          6.8,
+          49.3,
+          8.2,
+          12.8,
+          4.8,
+          7,
+          5.2,
+          5.9
+        ],
+        "pValue": 49.3
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "belonged"
+        },
+        {
+          "label": "B",
+          "text": "gained"
+        },
+        {
+          "label": "C",
+          "text": "resided"
+        },
+        {
+          "label": "D",
+          "text": "owned"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          12.1,
+          9.6,
+          12.5,
+          65.8
+        ],
+        "pValue": 65.8
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "money"
+        },
+        {
+          "label": "B",
+          "text": "cost"
+        },
+        {
+          "label": "C",
+          "text": "fortune"
+        },
+        {
+          "label": "D",
+          "text": "worth"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          22.7,
+          21.2,
+          28.7,
+          27.4
+        ],
+        "pValue": 28.7
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "shared"
+        },
+        {
+          "label": "B",
+          "text": "stayed"
+        },
+        {
+          "label": "C",
+          "text": "divided"
+        },
+        {
+          "label": "D",
+          "text": "lived"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          52.5,
+          16.9,
+          8.4,
+          22.2
+        ],
+        "pValue": 52.5
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "take after"
+        },
+        {
+          "label": "B",
+          "text": "name after"
+        },
+        {
+          "label": "C",
+          "text": "look after"
+        },
+        {
+          "label": "D",
+          "text": "go after"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          18,
+          10.9,
+          64.6,
+          6.5
+        ],
+        "pValue": 64.6
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "official"
+        },
+        {
+          "label": "B",
+          "text": "local"
+        },
+        {
+          "label": "C",
+          "text": "private"
+        },
+        {
+          "label": "D",
+          "text": "formal"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          5.6,
+          11.8,
+          78.3,
+          4.3
+        ],
+        "pValue": 78.3
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "translate"
+        },
+        {
+          "label": "B",
+          "text": "to translate"
+        },
+        {
+          "label": "C",
+          "text": "translating"
+        },
+        {
+          "label": "D",
+          "text": "translates"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          20.8,
+          50.1,
+          19.6,
+          9.5
+        ],
+        "pValue": 50.1
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "will win"
+        },
+        {
+          "label": "B",
+          "text": "wins"
+        },
+        {
+          "label": "C",
+          "text": "is winning"
+        },
+        {
+          "label": "D",
+          "text": "won"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          6.8,
+          16.8,
+          11.5,
+          64.9
+        ],
+        "pValue": 64.9
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "who"
+        },
+        {
+          "label": "B",
+          "text": "which"
+        },
+        {
+          "label": "C",
+          "text": "whom"
+        },
+        {
+          "label": "D",
+          "text": "whose"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          77.8,
+          13.3,
+          2.2,
+          6.7
+        ],
+        "pValue": 77.8
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "the others"
+        },
+        {
+          "label": "B",
+          "text": "other"
+        },
+        {
+          "label": "C",
+          "text": "another"
+        },
+        {
+          "label": "D",
+          "text": "others"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          7.3,
+          23.3,
+          56.6,
+          12.8
+        ],
+        "pValue": 56.6
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "every"
+        },
+        {
+          "label": "B",
+          "text": "both"
+        },
+        {
+          "label": "C",
+          "text": "neither"
+        },
+        {
+          "label": "D",
+          "text": "either"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          30.2,
+          35.3,
+          15.7,
+          18.8
+        ],
+        "pValue": 35.3
+      }
+    }
+  ]
+}

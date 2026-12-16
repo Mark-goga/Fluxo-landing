@@ -1,0 +1,1808 @@
+{
+  "slug": "german-2023-1",
+  "subject": "german",
+  "year": 2023,
+  "variant": "1",
+  "title": "НМТ-2023, варіант 1",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2023/2023_deut-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2023/08/ZVIT-NMT_2023-Tom_2.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>Viel Geld fürs Umziehen</b>\nAlbinen hat ein Problem: Immer mehr Menschen gehen aus dem 240-Einwohner- Dorf in den Schweizer Alpen weg. 2009 musste die Schule schließen, <b>(17)</b> __________. Ende 2017 haben die Albiner beschlossen: <b>(18)</b> __________, bekommt 25 000 Schweizer Franken (21 500 Euro). Für ein Paar gibt es 50 000 Franken, für jedes Kind 10 000 Franken. Als internationale Medien darüber geschrieben haben, <b>(19)</b> __________ nach Albinen umziehen. Aber so einfach ist das nicht: Sie müssen dafür 200 000 Franken <b>(20)</b> __________, zehn Jahre dort bleiben und unter 45 Jahre alt sein. Und Ausländer müssen davor schon fünf Jahre <b>(21)</b> __________. Die Albiner hoffen jetzt, dass junge Menschen in ihr Dorf kommen – und in ein paar Jahren <b>(22)</b> __________.",
+      "media": [
+        {
+          "src": "/nmt/german/2023-1/p01.webp",
+          "width": 655,
+          "height": 1308,
+          "small": {
+            "src": "/nmt/german/2023-1/p01-480.webp",
+            "width": 480
+          },
+          "alt": "Зображення до завдань 17–22, НМТ-2023, варіант 1, з німецької мови"
+        }
+      ]
+    },
+    {
+      "text": "<b>Hygienefehler beim Kochen</b>\nKochsendungen sind beim deutschen Publikum sehr <b>(23)</b>\n__________. Aber die TV-Köche sind kein gutes <b>(24)</b> __________: Sie machen alle 50 Sekunden einen Hygienefehler. Das zeigt eine Untersuchung des Bundesinstituts für Risikobewertung. Besonders oft wischen sie ihre schmutzigen Hände am <b>(25)</b>\n__________ ab. Außerdem nehmen sie z.B. <b>(26)</b> __________ mit den Fingern. Das Problem: Das Publikum kopiert die Fehler. Und durch schlechte Hygiene in der Küche werden pro Jahr mehr als 100 000 Menschen im Land <b>(27)</b> __________.",
+      "media": []
+    },
+    {
+      "text": "<b>Die NBA spricht Deutsch</b>\n1999 hat Dirk Nowitzki zum ersten Mal in der nordamerikanischen Basketball-Liga NBA gespielt. Aktuell spielt er seine <b>(28)</b> __________ Saison. Auch vor dem Würzburger haben schon Deutsche in den USA gespielt. Aber Nowitzki <b>(29)</b> __________ dort als erster deutscher Basketballspieler ein Superstar. Inzwischen ist er 40 Jahre alt und spielt immer noch in der NBA – und zwar <b>(30)</b> __________ 21 Jahren bei den Dallas Mavericks. So viele Jahre bei einem Verein: Das ist NBA-Rekord. Nowitzki hat in dieser Zeit viele junge deutsche Basketballer inspiriert. Neben <b>(31)</b> __________ Würzburger sind jetzt sechs deutsche Spieler in der NBA aktiv – so viele <b>(32)</b> __________ noch nie.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "Die Elbe ist eine der wichtigsten Wasserstraßen in Deutschland. Speziell der Weg von der Nordsee nach Hamburg ist für Transportschiffe aus der ganzen Welt elementar. Der Hafen dort ist der größte in Deutschland. In den letzten Jahrzehnten sind die Schiffe aber länger, breiter und tiefer geworden. Deshalb hatten manche von ihnen auf der Wasserstraße nicht mehr genug Platz. Das ist jetzt anders: Seit Mai fahren auch sehr große Schiffe für bis zu 24 000 Container in den Hamburger Hafen. Denn die Elbe ist tiefer gemacht worden. Jetzt soll das Projekt fertig werden. So können Schiffe mit 14,50 Meter Tiefgang nach Hamburg kommen. Der Hamburger Hafen freut sich auf Rekorde bei den Umschlagszahlen. Umweltschützer sehen das Projekt aber kritisch.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Was hat das Gericht beschlossen?"
+        },
+        {
+          "label": "B",
+          "text": "Die Wiedereröffnung des Auswanderermuseums in Hamburg"
+        },
+        {
+          "label": "C",
+          "text": "Wie wird man Pilot?"
+        },
+        {
+          "label": "D",
+          "text": "Im Hafen treffen sich jetzt die Giganten"
+        },
+        {
+          "label": "E",
+          "text": "Die Burg, die einst einen Geldschein schmückte"
+        },
+        {
+          "label": "F",
+          "text": "Einmal Pilot sein"
+        },
+        {
+          "label": "G",
+          "text": "Große Emigration: Die Rolle des Hamburger Hafens"
+        },
+        {
+          "label": "H",
+          "text": "Eine deutsche Burg mit besonders festen Mauern"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          1.9,
+          10.3,
+          1.9,
+          59.8,
+          1.9,
+          1.9,
+          21.5,
+          0
+        ],
+        "pValue": 59.8,
+        "failed": 0.8
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "Das Ausfischen ist in Memmingen (Bayern) eine wichtige Tradition: Einmal im Jahr steigen die Memminger in den Bach in der Stadt und holen alle Fische aus dem Wasser. Nach diesem Fischertag reinigt eine Gruppe den Bach. Das ist immer ein großes Fest. Jetzt kennen es sehr viele Menschen in Deutschland. Denn bis jetzt durften am Ausfischen wirklich nur Memminger teilnehmen, also nur Männer. Aber die Justiz hat nach langem Streit entschieden: Auch Frauen dürfen mitmachen. Wichtig ist heute nicht mehr nur die Tradition. Wichtig ist auch der Spaß, erklärt das Gericht. Den dürfen beim nächsten Mal Männer und Frauen haben.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Was hat das Gericht beschlossen?"
+        },
+        {
+          "label": "B",
+          "text": "Die Wiedereröffnung des Auswanderermuseums in Hamburg"
+        },
+        {
+          "label": "C",
+          "text": "Wie wird man Pilot?"
+        },
+        {
+          "label": "D",
+          "text": "Im Hafen treffen sich jetzt die Giganten"
+        },
+        {
+          "label": "E",
+          "text": "Die Burg, die einst einen Geldschein schmückte"
+        },
+        {
+          "label": "F",
+          "text": "Einmal Pilot sein"
+        },
+        {
+          "label": "G",
+          "text": "Große Emigration: Die Rolle des Hamburger Hafens"
+        },
+        {
+          "label": "H",
+          "text": "Eine deutsche Burg mit besonders festen Mauern"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          55.1,
+          0.9,
+          0,
+          4.7,
+          5.6,
+          0.9,
+          0.9,
+          30.8
+        ],
+        "pValue": 55.1,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Das Tor zur Welt – so nennen die Hamburger heute gerne ihre Stadt. Nach den Häfen in Antwerpen und Rotterdam ist der Hamburger Hafen der drittgrößte Europas. Aber Hamburg war schon vor über 100 Jahren als “Auswandererstadt” bekannt. Zwischen 1815 und 1939 kamen über fünf Millionen Menschen in die Hansestadt. Sie wollten da ein Schiff nach Amerika nehmen. Für sie war Hamburg das Tor zu einer besseren Zukunft. Sie hofften, auf der anderen Seite des Ozeans eine Arbeit und ein neues Leben zu finden. Ein Museum in Hamburg erzählt die Geschichte von Millionen Auswanderern. Darin kann man eine interaktive Ausstellung mit Video-und Tonaufnahmen über die Auswanderer aus Hamburg besuchen.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Was hat das Gericht beschlossen?"
+        },
+        {
+          "label": "B",
+          "text": "Die Wiedereröffnung des Auswanderermuseums in Hamburg"
+        },
+        {
+          "label": "C",
+          "text": "Wie wird man Pilot?"
+        },
+        {
+          "label": "D",
+          "text": "Im Hafen treffen sich jetzt die Giganten"
+        },
+        {
+          "label": "E",
+          "text": "Die Burg, die einst einen Geldschein schmückte"
+        },
+        {
+          "label": "F",
+          "text": "Einmal Pilot sein"
+        },
+        {
+          "label": "G",
+          "text": "Große Emigration: Die Rolle des Hamburger Hafens"
+        },
+        {
+          "label": "H",
+          "text": "Eine deutsche Burg mit besonders festen Mauern"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          2.8,
+          29,
+          0,
+          1.9,
+          0.9,
+          0,
+          61.7,
+          2.8
+        ],
+        "pValue": 61.7,
+        "failed": 0.9
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "Mal kurz von Frankfurt am Main nach Hongkong, in die Karibik oder nach San Francisco fliegen? Und das auch noch als Pilot? Möglich ist das in einem Flugsimulator, zum Beispiel in Frankfurt am Main auf dem größten deutschen Flughafen. Ein richtiger Pilot erklärt die Instrumente, gibt Tipps, und dann geht es los. Durch die Flugbilder auf einer Leinwand verliert man die Orientierung und fühlt sich wirklich wie im Cockpit über den Wolken. Manche Flugsimulatoren bewegen sich auch, andere nicht. Klar ist eins: Man landet immer wieder sicher in Frankfurt.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Was hat das Gericht beschlossen?"
+        },
+        {
+          "label": "B",
+          "text": "Die Wiedereröffnung des Auswanderermuseums in Hamburg"
+        },
+        {
+          "label": "C",
+          "text": "Wie wird man Pilot?"
+        },
+        {
+          "label": "D",
+          "text": "Im Hafen treffen sich jetzt die Giganten"
+        },
+        {
+          "label": "E",
+          "text": "Die Burg, die einst einen Geldschein schmückte"
+        },
+        {
+          "label": "F",
+          "text": "Einmal Pilot sein"
+        },
+        {
+          "label": "G",
+          "text": "Große Emigration: Die Rolle des Hamburger Hafens"
+        },
+        {
+          "label": "H",
+          "text": "Eine deutsche Burg mit besonders festen Mauern"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          0.9,
+          0,
+          31.8,
+          0.9,
+          0.9,
+          62.6,
+          0.9,
+          0.9
+        ],
+        "pValue": 62.6,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "Über eine Zeit von mehr als 800 Jahren hat sie alle Kriege überstanden. Logisch, dass sich bei der Burg Eltz in Rheinland-Pfalz verschiedene Baustile mischen. Sie sieht wie ein Märchenschloss aus. Zwischen 1961 und 1995 war sie auch auf dem 500-Mark-Schein. Die historische Wohnkultur können sich Besucher drinnen von April bis November ansehen. Umgeben ist Burg Eltz von viel Natur. Wer Zeit mitbringt, sollte deshalb den Wanderweg “Eltzer Burgpanorama” zur Burg nehmen. Er wurde 2013 zum schönsten Wanderweg Deutschlands gewählt.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Was hat das Gericht beschlossen?"
+        },
+        {
+          "label": "B",
+          "text": "Die Wiedereröffnung des Auswanderermuseums in Hamburg"
+        },
+        {
+          "label": "C",
+          "text": "Wie wird man Pilot?"
+        },
+        {
+          "label": "D",
+          "text": "Im Hafen treffen sich jetzt die Giganten"
+        },
+        {
+          "label": "E",
+          "text": "Die Burg, die einst einen Geldschein schmückte"
+        },
+        {
+          "label": "F",
+          "text": "Einmal Pilot sein"
+        },
+        {
+          "label": "G",
+          "text": "Große Emigration: Die Rolle des Hamburger Hafens"
+        },
+        {
+          "label": "H",
+          "text": "Eine deutsche Burg mit besonders festen Mauern"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          8.4,
+          2.8,
+          1.9,
+          2.8,
+          48.6,
+          0,
+          1.9,
+          32.7
+        ],
+        "pValue": 48.6,
+        "failed": 0.9
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "Was erlaubt Jörg Schmidt, seinen Schülern einen Arbeitsplatz zu garantieren?",
+      "media": [
+        {
+          "src": "/nmt/german/2023-1/t06.webp",
+          "width": 900,
+          "height": 1332,
+          "small": {
+            "src": "/nmt/german/2023-1/t06-480.webp",
+            "width": 480
+          },
+          "alt": "Зображення до завдання 6, НМТ-2023, варіант 1, з німецької мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "Die Tatsache, dass die Millionäre Deutschlands immer mehr Diener brauchen."
+        },
+        {
+          "label": "B",
+          "text": "Feste Überzeugung, dass seine Butlerschule keine Konkurrenz hat."
+        },
+        {
+          "label": "C",
+          "text": "Die Situation auf dem deutschen Arbeitsmarkt, wo es an Butlern fehlt."
+        },
+        {
+          "label": "D",
+          "text": "Die Tatsache, dass die Zahl der Millionäre weltweit ständig steigt."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          31.8,
+          17.8,
+          38.3,
+          11.2
+        ],
+        "pValue": 38.3,
+        "failed": 0.9
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "Welche Aussage betrifft Jörg Schmidt NICHT?",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Früher hat er auch eine Butlerschule besucht."
+        },
+        {
+          "label": "B",
+          "text": "In seinem Leben hat er mehrere Berufe gewechselt."
+        },
+        {
+          "label": "C",
+          "text": "In seinem Beruf hat er mit reichen Menschen kontaktiert."
+        },
+        {
+          "label": "D",
+          "text": "Er hat sich selbständig gemacht und ist Butler geworden."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          53.3,
+          18.7,
+          15,
+          12.1
+        ],
+        "pValue": 53.3,
+        "failed": 0.9
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Welche Information über den Butler ist dem Text zufolge richtig?",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Die Pflichten eines Butlers haben sich mit der Zeit wenig geändert."
+        },
+        {
+          "label": "B",
+          "text": "Auch heute brauchen reiche Leute wie früher viele verschiedene Diener."
+        },
+        {
+          "label": "C",
+          "text": "Von einem Butler erwartet man, dass er viel weiß und kann."
+        },
+        {
+          "label": "D",
+          "text": "Die Butlerschule kann nicht auf alle möglichen Fälle im Job vorbereiten."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          11.2,
+          22.4,
+          55.1,
+          10.3
+        ],
+        "pValue": 55.1,
+        "failed": 1
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "Was trifft auf die Schule von Jörg Schmidt zu?",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Seine Butlerschule ist sehr populär und Herr Schmidt hat viele Schüler."
+        },
+        {
+          "label": "B",
+          "text": "Der Kurs an der Butlerschule ist günstig und dauert nicht lange."
+        },
+        {
+          "label": "C",
+          "text": "Das Programm der Butlerschule bietet eine vielseitige Vorbereitung an."
+        },
+        {
+          "label": "D",
+          "text": "Die Schüler von Jörg Schmidt müssen oft in seinem Restaurant arbeiten."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          3.7,
+          22.4,
+          58.9,
+          14
+        ],
+        "pValue": 58.9,
+        "failed": 1
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "Was erzählt Jörg Schmidt über seine Arbeit?",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Es gefällt ihm, wenn andere Leute mit seiner Arbeit zufrieden sind."
+        },
+        {
+          "label": "B",
+          "text": "Er ärgert sich manchmal über seltsame Wünsche seiner Arbeitgeber."
+        },
+        {
+          "label": "C",
+          "text": "Er begegnet verschiedenen Menschen an seinem Arbeitsplatz."
+        },
+        {
+          "label": "D",
+          "text": "Er findet Lösungen auch für komplizierte Aufgaben, aber nicht schnell."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          58.9,
+          10.3,
+          20.6,
+          9.3
+        ],
+        "pValue": 58.9,
+        "failed": 0.9
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2023-1/t11.webp",
+          "width": 1004,
+          "height": 109,
+          "alt": "Завдання 11, НМТ-2023, варіант 1, з німецької мови: Franz (35) aus Magdeburg hat eine Stelle als Techniker in Italien bekommen. Er möchte jetzt Italienisch für seinen neuen Job lernen, kann das aber nur abends oder am Wochenende machen."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          1.9,
+          0,
+          1.9,
+          0.9,
+          21.5,
+          0,
+          0,
+          72.9
+        ],
+        "pValue": 72.9,
+        "failed": 0.9
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2023-1/t12.webp",
+          "width": 1004,
+          "height": 114,
+          "alt": "Завдання 12, НМТ-2023, варіант 1, з німецької мови: Leticia (20) aus Sevilla will in Deutschland studieren. Vorher möchte sie einige Zeit in einer deutschsprachigen Familie verbringen, um ihr Deutsch zu verbessern, das Land und seine Kultur kennen zu lernen. Sie sucht nach einem passenden Angebot."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          3.7,
+          56.1,
+          6.5,
+          18.7,
+          0,
+          11.2,
+          1.9,
+          0.9
+        ],
+        "pValue": 56.1,
+        "failed": 1
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2023-1/t13.webp",
+          "width": 1004,
+          "height": 83,
+          "alt": "Завдання 13, НМТ-2023, варіант 1, з німецької мови: Herr Borrmann möchte während seines Sommerurlaubs ein neues Hobby – Kunstfotograﬁe – ausprobieren und auch dabei an einem Sprachkurs teilnehmen."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          0.9,
+          5.6,
+          25.2,
+          3.7,
+          0.9,
+          59.8,
+          2.8,
+          0
+        ],
+        "pValue": 59.8,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2023-1/t14.webp",
+          "width": 1004,
+          "height": 109,
+          "alt": "Завдання 14, НМТ-2023, варіант 1, з німецької мови: Frau Chodakowska aus Warschau möchte, dass ihr 14-jähriger Sohn in den Sommerferien Deutsch in einem Sprachcamp oder in einer deutschsprachigen Gastfamilie lernt."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          85,
+          5.6,
+          1.9,
+          2.8,
+          0.9,
+          0.9,
+          1.9,
+          0
+        ],
+        "pValue": 85,
+        "failed": 1
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2023-1/t15.webp",
+          "width": 1004,
+          "height": 79,
+          "alt": "Завдання 15, НМТ-2023, варіант 1, з німецької мови: Chris (28) möchte eine Sprachreise nach Italien machen, dabei auch den Alltag und die Lebensweise in diesem Land näher kennen lernen."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          0,
+          2.8,
+          2.8,
+          1.9,
+          66.4,
+          2.8,
+          2.8,
+          19.6
+        ],
+        "pValue": 66.4,
+        "failed": 0.9
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/german/2023-1/t16.webp",
+          "width": 1052,
+          "height": 109,
+          "alt": "Завдання 16, НМТ-2023, варіант 1, з німецької мови: Herr Bondar aus der Ukraine will in Deutschland als Arzt arbeiten, er muss dafür eine Deutschprüfung ablegen und sucht nach einer passenden Möglichkeit, Deutsch neben dem Beruf zu lernen."
+        }
+      ],
+      "scanReason": "labels / where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          0,
+          9.3,
+          1.9,
+          1.9,
+          0.9,
+          4.7,
+          78.5,
+          1.9
+        ],
+        "pValue": 78.5,
+        "failed": 0.9
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "in ein Haus investieren"
+        },
+        {
+          "label": "B",
+          "text": "die Schule wieder öffnet"
+        },
+        {
+          "label": "C",
+          "text": "wer in ihr Dorf umzieht"
+        },
+        {
+          "label": "D",
+          "text": "weil das Gebäude zu alt war"
+        },
+        {
+          "label": "E",
+          "text": "in der Schweiz gewohnt haben"
+        },
+        {
+          "label": "F",
+          "text": "konnten die Leute nicht wagen"
+        },
+        {
+          "label": "G",
+          "text": "weil es zu wenige Schüler gab"
+        },
+        {
+          "label": "H",
+          "text": "wollten viele Menschen sofort"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          2.8,
+          6.5,
+          3.7,
+          11.2,
+          3.7,
+          2.8,
+          64.5,
+          3.7
+        ],
+        "pValue": 64.5,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "in ein Haus investieren"
+        },
+        {
+          "label": "B",
+          "text": "die Schule wieder öffnet"
+        },
+        {
+          "label": "C",
+          "text": "wer in ihr Dorf umzieht"
+        },
+        {
+          "label": "D",
+          "text": "weil das Gebäude zu alt war"
+        },
+        {
+          "label": "E",
+          "text": "in der Schweiz gewohnt haben"
+        },
+        {
+          "label": "F",
+          "text": "konnten die Leute nicht wagen"
+        },
+        {
+          "label": "G",
+          "text": "weil es zu wenige Schüler gab"
+        },
+        {
+          "label": "H",
+          "text": "wollten viele Menschen sofort"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          6.5,
+          8.4,
+          54.2,
+          7.5,
+          4.7,
+          2.8,
+          6.5,
+          8.4
+        ],
+        "pValue": 54.2,
+        "failed": 1
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "in ein Haus investieren"
+        },
+        {
+          "label": "B",
+          "text": "die Schule wieder öffnet"
+        },
+        {
+          "label": "C",
+          "text": "wer in ihr Dorf umzieht"
+        },
+        {
+          "label": "D",
+          "text": "weil das Gebäude zu alt war"
+        },
+        {
+          "label": "E",
+          "text": "in der Schweiz gewohnt haben"
+        },
+        {
+          "label": "F",
+          "text": "konnten die Leute nicht wagen"
+        },
+        {
+          "label": "G",
+          "text": "weil es zu wenige Schüler gab"
+        },
+        {
+          "label": "H",
+          "text": "wollten viele Menschen sofort"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          1.9,
+          3.7,
+          6.5,
+          7.5,
+          5.6,
+          10.3,
+          5.6,
+          57.9
+        ],
+        "pValue": 57.9,
+        "failed": 1
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "in ein Haus investieren"
+        },
+        {
+          "label": "B",
+          "text": "die Schule wieder öffnet"
+        },
+        {
+          "label": "C",
+          "text": "wer in ihr Dorf umzieht"
+        },
+        {
+          "label": "D",
+          "text": "weil das Gebäude zu alt war"
+        },
+        {
+          "label": "E",
+          "text": "in der Schweiz gewohnt haben"
+        },
+        {
+          "label": "F",
+          "text": "konnten die Leute nicht wagen"
+        },
+        {
+          "label": "G",
+          "text": "weil es zu wenige Schüler gab"
+        },
+        {
+          "label": "H",
+          "text": "wollten viele Menschen sofort"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          72.9,
+          0.9,
+          2.8,
+          4.7,
+          5.6,
+          5.6,
+          2.8,
+          3.7
+        ],
+        "pValue": 72.9,
+        "failed": 1
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "in ein Haus investieren"
+        },
+        {
+          "label": "B",
+          "text": "die Schule wieder öffnet"
+        },
+        {
+          "label": "C",
+          "text": "wer in ihr Dorf umzieht"
+        },
+        {
+          "label": "D",
+          "text": "weil das Gebäude zu alt war"
+        },
+        {
+          "label": "E",
+          "text": "in der Schweiz gewohnt haben"
+        },
+        {
+          "label": "F",
+          "text": "konnten die Leute nicht wagen"
+        },
+        {
+          "label": "G",
+          "text": "weil es zu wenige Schüler gab"
+        },
+        {
+          "label": "H",
+          "text": "wollten viele Menschen sofort"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          3.7,
+          6.5,
+          3.7,
+          7.5,
+          65.4,
+          5.6,
+          1.9,
+          4.7
+        ],
+        "pValue": 65.4,
+        "failed": 1
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "in ein Haus investieren"
+        },
+        {
+          "label": "B",
+          "text": "die Schule wieder öffnet"
+        },
+        {
+          "label": "C",
+          "text": "wer in ihr Dorf umzieht"
+        },
+        {
+          "label": "D",
+          "text": "weil das Gebäude zu alt war"
+        },
+        {
+          "label": "E",
+          "text": "in der Schweiz gewohnt haben"
+        },
+        {
+          "label": "F",
+          "text": "konnten die Leute nicht wagen"
+        },
+        {
+          "label": "G",
+          "text": "weil es zu wenige Schüler gab"
+        },
+        {
+          "label": "H",
+          "text": "wollten viele Menschen sofort"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          0.9,
+          48.6,
+          8.4,
+          0.9,
+          6.5,
+          19.6,
+          3.7,
+          10.3
+        ],
+        "pValue": 48.6,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Wasser"
+        },
+        {
+          "label": "B",
+          "text": "krank"
+        },
+        {
+          "label": "C",
+          "text": "interessant"
+        },
+        {
+          "label": "D",
+          "text": "Vorbild"
+        },
+        {
+          "label": "E",
+          "text": "Geschirrtuch"
+        },
+        {
+          "label": "F",
+          "text": "satt"
+        },
+        {
+          "label": "G",
+          "text": "populär"
+        },
+        {
+          "label": "H",
+          "text": "Salz"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          0,
+          1.9,
+          21.5,
+          3.7,
+          0,
+          0,
+          71,
+          0.9
+        ],
+        "pValue": 71,
+        "failed": 1
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Wasser"
+        },
+        {
+          "label": "B",
+          "text": "krank"
+        },
+        {
+          "label": "C",
+          "text": "interessant"
+        },
+        {
+          "label": "D",
+          "text": "Vorbild"
+        },
+        {
+          "label": "E",
+          "text": "Geschirrtuch"
+        },
+        {
+          "label": "F",
+          "text": "satt"
+        },
+        {
+          "label": "G",
+          "text": "populär"
+        },
+        {
+          "label": "H",
+          "text": "Salz"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          1.9,
+          0.9,
+          3.7,
+          65.4,
+          10.3,
+          2.8,
+          10.3,
+          3.7
+        ],
+        "pValue": 65.4,
+        "failed": 1
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Wasser"
+        },
+        {
+          "label": "B",
+          "text": "krank"
+        },
+        {
+          "label": "C",
+          "text": "interessant"
+        },
+        {
+          "label": "D",
+          "text": "Vorbild"
+        },
+        {
+          "label": "E",
+          "text": "Geschirrtuch"
+        },
+        {
+          "label": "F",
+          "text": "satt"
+        },
+        {
+          "label": "G",
+          "text": "populär"
+        },
+        {
+          "label": "H",
+          "text": "Salz"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          22.4,
+          1.9,
+          3.7,
+          9.3,
+          49.5,
+          6.5,
+          0.9,
+          4.7
+        ],
+        "pValue": 49.5,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Wasser"
+        },
+        {
+          "label": "B",
+          "text": "krank"
+        },
+        {
+          "label": "C",
+          "text": "interessant"
+        },
+        {
+          "label": "D",
+          "text": "Vorbild"
+        },
+        {
+          "label": "E",
+          "text": "Geschirrtuch"
+        },
+        {
+          "label": "F",
+          "text": "satt"
+        },
+        {
+          "label": "G",
+          "text": "populär"
+        },
+        {
+          "label": "H",
+          "text": "Salz"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          6.5,
+          3.7,
+          0.9,
+          3.7,
+          10.3,
+          5.6,
+          1.9,
+          66.4
+        ],
+        "pValue": 66.4,
+        "failed": 1
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Wasser"
+        },
+        {
+          "label": "B",
+          "text": "krank"
+        },
+        {
+          "label": "C",
+          "text": "interessant"
+        },
+        {
+          "label": "D",
+          "text": "Vorbild"
+        },
+        {
+          "label": "E",
+          "text": "Geschirrtuch"
+        },
+        {
+          "label": "F",
+          "text": "satt"
+        },
+        {
+          "label": "G",
+          "text": "populär"
+        },
+        {
+          "label": "H",
+          "text": "Salz"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          0.9,
+          72,
+          4.7,
+          2.8,
+          5.6,
+          5.6,
+          5.6,
+          1.9
+        ],
+        "pValue": 72,
+        "failed": 0.9
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "letzter"
+        },
+        {
+          "label": "B",
+          "text": "letztes"
+        },
+        {
+          "label": "C",
+          "text": "letzten"
+        },
+        {
+          "label": "D",
+          "text": "letzte"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          9.3,
+          6.5,
+          18.7,
+          63.6
+        ],
+        "pValue": 63.6,
+        "failed": 1.9
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "wurden"
+        },
+        {
+          "label": "B",
+          "text": "wurde"
+        },
+        {
+          "label": "C",
+          "text": "wurdet"
+        },
+        {
+          "label": "D",
+          "text": "wurdest"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          8.4,
+          49.5,
+          30.8,
+          9.3
+        ],
+        "pValue": 49.5,
+        "failed": 2
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "ab"
+        },
+        {
+          "label": "B",
+          "text": "von"
+        },
+        {
+          "label": "C",
+          "text": "seit"
+        },
+        {
+          "label": "D",
+          "text": "nach"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          18.7,
+          18.7,
+          53.3,
+          7.5
+        ],
+        "pValue": 53.3,
+        "failed": 1.8
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "der"
+        },
+        {
+          "label": "B",
+          "text": "dem"
+        },
+        {
+          "label": "C",
+          "text": "den"
+        },
+        {
+          "label": "D",
+          "text": "des"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          15,
+          55.1,
+          23.4,
+          4.7
+        ],
+        "pValue": 55.1,
+        "failed": 1.8
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "wie"
+        },
+        {
+          "label": "B",
+          "text": "und"
+        },
+        {
+          "label": "C",
+          "text": "als"
+        },
+        {
+          "label": "D",
+          "text": "wann"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          46.7,
+          11.2,
+          29,
+          11.2
+        ],
+        "pValue": 46.7,
+        "failed": 1.9
+      }
+    }
+  ]
+}

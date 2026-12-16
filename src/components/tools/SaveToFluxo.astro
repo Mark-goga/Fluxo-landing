@@ -1,12 +1,17 @@
 ---
 import ReturnCurve from "./ReturnCurve.astro";
+import { saveHref, type SaveTarget } from "@site/lib/tools/save-target";
 
+// The one "save to Fluxo" block of the tool and NMT pages. Where it leads comes from
+// save-target.ts (`target`); only the generator page, which is the tool itself, passes its own
+// `ctaHref`.
 interface Props {
   eyebrow: string;
   title: string;
   text: string;
   cta: string;
-  ctaHref: string;
+  target?: SaveTarget;
+  ctaHref?: string;
   secondary?: string;
   fineprint: string;
   curve: {
@@ -17,7 +22,8 @@ interface Props {
   };
 }
 
-const { eyebrow, title, text, cta, ctaHref, secondary, fineprint, curve } = Astro.props;
+const { eyebrow, title, text, cta, target = { kind: "generator" }, secondary, fineprint, curve } = Astro.props;
+const ctaHref = Astro.props.ctaHref ?? saveHref(target);
 ---
 
 <section class="stf" aria-labelledby="stf-title">

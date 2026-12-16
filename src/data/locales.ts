@@ -3,14 +3,18 @@ import type { WebAppAuthCopy } from "@kit/lib/web-app-auth";
 import { brandProfiles } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import { NOTES_TO_FLASHCARDS_PATH } from "@site/data/tools/pages";
-import { officialPathUk, toolPaths } from "@site/data/tools/shared-uk";
+import { toolPaths } from "@site/data/tools/shared-uk";
+import { officialPath, subjectPath } from "@site/data/tools/nmt-subjects-uk";
 import { officialYears } from "@site/data/nmt-official";
 
 const nmtFooterLinks = [
   { label: "Скільки днів до НМТ-2027", href: toolPaths.hub },
   { label: "Підготовка до НМТ з історії України", href: toolPaths.history },
   { label: "Тести НМТ з історії України", href: toolPaths.tests },
-  ...officialYears("history").slice(0, 1).map((year) => ({ label: `НМТ-${year} з історії: завдання з відповідями`, href: officialPathUk(year) })),
+  ...officialYears("history").slice(0, 1).map((year) => ({ label: `НМТ-${year} з історії: завдання з відповідями`, href: officialPath("history", year) })),
+  { label: "Підготовка до НМТ з української мови", href: subjectPath("ukrainian") },
+  { label: "Підготовка до НМТ з математики", href: subjectPath("math") },
+  { label: "Підготовка до НМТ з англійської мови", href: subjectPath("english") },
   { label: "Дати з історії України", href: toolPaths.dates },
   { label: "Персоналії з історії України", href: toolPaths.persons },
   { label: "Наголоси НМТ", href: toolPaths.stress },

@@ -5,9 +5,11 @@
   "variant": "1",
   "title": "НМТ-2025, варіант 1",
   "source": {
-    "report": "https://testportal.gov.ua/wp-content/uploads/2025/09/NMT_2025-Zvit-Tom_II__.pdf",
-    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2025/2025_his-1.pdf"
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2025/2025_his-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2025/09/NMT_2025-Zvit-Tom_II__.pdf"
   },
+  "passages": [],
   "tasks": [
     {
       "number": 1,

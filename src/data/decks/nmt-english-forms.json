@@ -1,0 +1,226 @@
+{
+  "slug": "nmt-english-forms",
+  "version": 1,
+  "subject": "english",
+  "kind": "verb",
+  "title": "Неправильна множина і ступені порівняння",
+  "source": {
+    "label": "English Wiktionary: статті форм («plural of», «comparative of») і переклади українською",
+    "url": "https://en.wiktionary.org/wiki/Appendix%3AEnglish_irregular_nouns"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "vowel-change",
+      "title": "Множина зі зміною кореня і -en",
+      "range": "9 іменників",
+      "items": [
+        {
+          "key": "pl-man",
+          "front": "man",
+          "back": "men",
+          "extra": "чоловік"
+        },
+        {
+          "key": "pl-woman",
+          "front": "woman",
+          "back": "women",
+          "extra": "жінка"
+        },
+        {
+          "key": "pl-child",
+          "front": "child",
+          "back": "children",
+          "extra": "дитина"
+        },
+        {
+          "key": "pl-foot",
+          "front": "foot",
+          "back": "feet",
+          "extra": "нога"
+        },
+        {
+          "key": "pl-tooth",
+          "front": "tooth",
+          "back": "teeth",
+          "extra": "зуб"
+        },
+        {
+          "key": "pl-goose",
+          "front": "goose",
+          "back": "geese",
+          "extra": "гуска"
+        },
+        {
+          "key": "pl-mouse",
+          "front": "mouse",
+          "back": "mice",
+          "extra": "миша"
+        },
+        {
+          "key": "pl-ox",
+          "front": "ox",
+          "back": "oxen",
+          "extra": "віл"
+        },
+        {
+          "key": "pl-person",
+          "front": "person",
+          "back": "people",
+          "extra": "людина"
+        }
+      ]
+    },
+    {
+      "key": "f-to-v",
+      "title": "Множина -f/-fe → -ves",
+      "range": "8 іменників",
+      "items": [
+        {
+          "key": "pl-knife",
+          "front": "knife",
+          "back": "knives",
+          "extra": "ніж"
+        },
+        {
+          "key": "pl-wife",
+          "front": "wife",
+          "back": "wives",
+          "extra": "дружина"
+        },
+        {
+          "key": "pl-leaf",
+          "front": "leaf",
+          "back": "leaves",
+          "extra": "лист"
+        },
+        {
+          "key": "pl-half",
+          "front": "half",
+          "back": "halves",
+          "extra": "половина"
+        },
+        {
+          "key": "pl-wolf",
+          "front": "wolf",
+          "back": "wolves",
+          "extra": "вовк"
+        },
+        {
+          "key": "pl-life",
+          "front": "life",
+          "back": "lives",
+          "extra": "життя"
+        },
+        {
+          "key": "pl-shelf",
+          "front": "shelf",
+          "back": "shelves",
+          "extra": "полиця"
+        },
+        {
+          "key": "pl-thief",
+          "front": "thief",
+          "back": "thieves",
+          "extra": "злодій"
+        }
+      ]
+    },
+    {
+      "key": "foreign",
+      "title": "Множина -o → -oes і слова з латини та грецької",
+      "range": "8 іменників",
+      "items": [
+        {
+          "key": "pl-potato",
+          "front": "potato",
+          "back": "potatoes",
+          "extra": "картопля"
+        },
+        {
+          "key": "pl-tomato",
+          "front": "tomato",
+          "back": "tomatoes",
+          "extra": "помідор"
+        },
+        {
+          "key": "pl-hero",
+          "front": "hero",
+          "back": "heroes",
+          "extra": "герой"
+        },
+        {
+          "key": "pl-crisis",
+          "front": "crisis",
+          "back": "crises",
+          "extra": "криза"
+        },
+        {
+          "key": "pl-analysis",
+          "front": "analysis",
+          "back": "analyses",
+          "extra": "аналіз"
+        },
+        {
+          "key": "pl-phenomenon",
+          "front": "phenomenon",
+          "back": "phenomena",
+          "extra": "феномен"
+        },
+        {
+          "key": "pl-criterion",
+          "front": "criterion",
+          "back": "criteria",
+          "extra": "критерій"
+        },
+        {
+          "key": "pl-cactus",
+          "front": "cactus",
+          "back": "cacti",
+          "extra": "кактус"
+        }
+      ]
+    },
+    {
+      "key": "comparison",
+      "title": "Неправильні ступені порівняння",
+      "range": "5 прикметників",
+      "items": [
+        {
+          "key": "cmp-good",
+          "front": "good",
+          "back": "better — best",
+          "extra": "добрий"
+        },
+        {
+          "key": "cmp-bad",
+          "front": "bad",
+          "back": "worse — worst",
+          "extra": "поганий"
+        },
+        {
+          "key": "cmp-old",
+          "front": "old",
+          "back": "elder — eldest",
+          "extra": "старий"
+        },
+        {
+          "key": "cmp-little",
+          "front": "little",
+          "back": "less — least",
+          "extra": "маленький"
+        },
+        {
+          "key": "cmp-many",
+          "front": "many",
+          "back": "more — most",
+          "extra": "багато"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "e4dcb017-149a-57a7-828e-d845f873d3eb",
+    "version": 1
+  }
+}

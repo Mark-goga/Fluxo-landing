@@ -1,0 +1,1728 @@
+{
+  "slug": "french-2024-1",
+  "subject": "french",
+  "year": 2024,
+  "variant": "1",
+  "title": "НМТ-2024, варіант 1",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2024/2024_fran-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2024/09/Zvit-NMT_2024-Tom_2_red.pdf"
+  },
+  "passages": [
+    {
+      "text": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/french/2024-1/p01.webp",
+          "width": 1053,
+          "height": 1608,
+          "alt": "Текст до завдань 6–10, НМТ-2024, варіант 1, з французької мови"
+        }
+      ],
+      "scanReason": "no text"
+    },
+    {
+      "text": "<b>Six suggestions de livres québécois pour le 12 août !</b>\nÇa sera bientôt l’heure de vous ruer dans votre librairie favorite pour y dégoter un (ou plusieurs !) bouquin(s) signé(s) de la plume d’auteur·trice·s d’ici, dans la foulée de la neuvième journée <i>Le 12 août, j’achète un livre québécois.</i>\nL’équipe de Métro vous offre quelques suggestions…",
+      "media": []
+    },
+    {
+      "text": "<b>Santé ou argent</b>\nComment réagit une ville face à une manne financière gigantesque <b>(17)</b> ____________ de santé et écologiques ? Tous les habitants y voient-ils une opportunité à ne pas manquer <b>(18)</b> ____________ ? Dans son roman, François Roux nous plonge dans une Amérique divisée : divisée entre les républicains et les démocrates, divisée au sein même des partis, entre les habitants d’une même ville, les membres d’une même famille… Dans «Fracking», il est bien question de fractures. Pas seulement de fractures créées par la fracturation hydraulique. Mais aussi de fractures entre la Terre et l’Homme, <b>(19)</b> ____________ de l’industrie et entre les Hommes eux-mêmes. L’histoire est située juste avant l’élection de Donald Trump dans les prairies du Dakota du Nord. Des prairies désormais envahies par des puits <b>(20)</b> ____________ du gaz et du pétrole. Face à ces exploitations, une famille résiste. Celle des Wilson. Elle se bat <b>(21)</b> ____________ et les habitants qui ont accepté de se faire acheter. Poignant, ce récit dépeint notre société actuelle, ambiguë, qui est sans cesse à la recherche du profit quelles en soient les conséquences. Un roman à découvrir absolument et qui n’est pas sans rappeler la déplorable décision du président américain actuel de construire un oléoduc dans les États d’Illinois et du Dakota du Nord <b>(22)</b> ____________ des Indiens pour protéger leur terre.",
+      "media": []
+    },
+    {
+      "text": "<b>Métier : sauveur d’orchidées</b>\nÀ l’aide de son échelle, Musimin, un Indonésien qui vit sur l’île de Java, replante des orchidées dans les arbres de la forêt au <b>(23)</b> ____________ du volcan Merapi, le plus actif du pays. Depuis l’éruption de 1994, il s’est donné <b>(24)</b> ____________ mission de sauvegarder ces fleurs endémiques qui poussent souvent sur l’écorce des arbres. Il a, <b>(25)</b> ____________, aidé à préserver au moins 90 espèces différentes. Selon Musimin, « beaucoup de <b>(26)</b> ____________ veulent cueillir et vendre les orchidées de la forêt. Je pense que les orchidées doivent rester dans leur <b>(27)</b> ____________, et devenir les reines de la forêt. »",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "Titan, une des lunes de Saturne, est le deuxième plus grand satellite naturel du système solaire, après Ganymède. Il s'agit de la seule lune connue à posséder une atmosphère dense et des paysages pouvant rappeler ceux de la Terre avec des collines, des lacs et des rivières… d'hydrocarbures (du méthane et de l'éthane) et non d'eau. De telles caractéristiques font que certains astronomes n'hésitent pas à considérer cet astre comme une planète.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Nutrition"
+        },
+        {
+          "label": "B",
+          "text": "High-Tech"
+        },
+        {
+          "label": "C",
+          "text": "Santé"
+        },
+        {
+          "label": "D",
+          "text": "Archéologie"
+        },
+        {
+          "label": "E",
+          "text": "Économie"
+        },
+        {
+          "label": "F",
+          "text": "Nature"
+        },
+        {
+          "label": "G",
+          "text": "Espace"
+        },
+        {
+          "label": "H",
+          "text": "Animaux"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          9.1,
+          0.1,
+          3,
+          6.1,
+          3,
+          21.2,
+          54.5,
+          3
+        ],
+        "pValue": 54.5
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "Pratiquer une activité physique régulière est largement recommandé pour assurer le bon fonctionnement de l’organisme d’un individu. Toutefois, terminer la séance de sport correctement est tout aussi important. Mieux vaut-il pratiquer le yoga ou effectuer quelques étirements ? Une étude, parue dans le Canadian journal of Cardiology, est la première à comparer les effets du yoga et des étirements associés à une activité physique régulière<b>.</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Nutrition"
+        },
+        {
+          "label": "B",
+          "text": "High-Tech"
+        },
+        {
+          "label": "C",
+          "text": "Santé"
+        },
+        {
+          "label": "D",
+          "text": "Archéologie"
+        },
+        {
+          "label": "E",
+          "text": "Économie"
+        },
+        {
+          "label": "F",
+          "text": "Nature"
+        },
+        {
+          "label": "G",
+          "text": "Espace"
+        },
+        {
+          "label": "H",
+          "text": "Animaux"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          0,
+          15.2,
+          75.8,
+          3,
+          3,
+          3,
+          0,
+          0
+        ],
+        "pValue": 75.8
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Dans l’ensemble, la consommation de graines et noix oléagineuses est favorable à la santé cardiovasculaire. Les graines et noix oléagineuses sont riches en lipides, en graisses mono et polysaturées. Mais parfois, elles apportent trop d’oméga-6 par rapport aux acides gras oméga-3. Les graines et noix oléagineuses apportent entre 10 et 25g pour 100g, ce qui en fait une source de protéines intéressante dans le cadre d’une alimentation végétale. Mais par rapport à la viande, les oléagineux ne contiennent pas tous les acides aminés, et manquent par exemple de lysine.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Nutrition"
+        },
+        {
+          "label": "B",
+          "text": "High-Tech"
+        },
+        {
+          "label": "C",
+          "text": "Santé"
+        },
+        {
+          "label": "D",
+          "text": "Archéologie"
+        },
+        {
+          "label": "E",
+          "text": "Économie"
+        },
+        {
+          "label": "F",
+          "text": "Nature"
+        },
+        {
+          "label": "G",
+          "text": "Espace"
+        },
+        {
+          "label": "H",
+          "text": "Animaux"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          81.8,
+          3,
+          12.2,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pValue": 81.8
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "Les scientifiques ne s’attendaient pas à trouver des pollutions aux PFAS si loin au nord. En 2001, une étude constatait pour la première fois des traces d’acide perfluorooctanesulfonique (PFAS) dans des prélèvements biologiques effectués sur plusieurs animaux sauvages vivant dans des régions à proximité du pôle Nord. En Antarctique aussi, les scientifiques constatent la présence de ces polluants éternels dans les résultats d'analyse de leurs carottes de glace de 1958 à 2017 et chez la faune.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Nutrition"
+        },
+        {
+          "label": "B",
+          "text": "High-Tech"
+        },
+        {
+          "label": "C",
+          "text": "Santé"
+        },
+        {
+          "label": "D",
+          "text": "Archéologie"
+        },
+        {
+          "label": "E",
+          "text": "Économie"
+        },
+        {
+          "label": "F",
+          "text": "Nature"
+        },
+        {
+          "label": "G",
+          "text": "Espace"
+        },
+        {
+          "label": "H",
+          "text": "Animaux"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          0,
+          9.1,
+          0,
+          27.2,
+          9.1,
+          48.5,
+          0,
+          6.1
+        ],
+        "pValue": 48.5
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "Le berger allemand est vigilant, docile, courageux et a un caractère bien trempé. Le golden retriever est très sociable et fait un piètre gardien. Ces caractéristiques sont mentionnées par la Société centrale canine qui définit les standards des races de chiens en France. Mais une étude publiée dans Science en avril 2022 avait remis en cause ces prédispositions naturelles, estimant que la race d'un chien ne permet de prédire que partiellement la plupart de ses comportements.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Nutrition"
+        },
+        {
+          "label": "B",
+          "text": "High-Tech"
+        },
+        {
+          "label": "C",
+          "text": "Santé"
+        },
+        {
+          "label": "D",
+          "text": "Archéologie"
+        },
+        {
+          "label": "E",
+          "text": "Économie"
+        },
+        {
+          "label": "F",
+          "text": "Nature"
+        },
+        {
+          "label": "G",
+          "text": "Espace"
+        },
+        {
+          "label": "H",
+          "text": "Animaux"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          6,
+          3,
+          3,
+          6.1,
+          0,
+          6.1,
+          0,
+          75.8
+        ],
+        "pValue": 75.8
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/french/2024-1/t06.webp",
+          "width": 1290,
+          "height": 225,
+          "alt": "Завдання 6, НМТ-2024, варіант 1, з французької мови"
+        }
+      ],
+      "scanReason": "empty task",
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          12.1,
+          3.1,
+          0,
+          84.8
+        ],
+        "pValue": 84.8
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "Quelle substance alimentaire produit un effet négatif sur le corps humain le matin ?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "le sucre"
+        },
+        {
+          "label": "B",
+          "text": "le sel"
+        },
+        {
+          "label": "C",
+          "text": "la protéine"
+        },
+        {
+          "label": "D",
+          "text": "la graisse"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          78.8,
+          3,
+          3,
+          15.2
+        ],
+        "pValue": 78.8
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Quel système du corps enfantin, le sucre consommé le matin, touche-t-il le plus ?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "respiratoire"
+        },
+        {
+          "label": "B",
+          "text": "nerveux"
+        },
+        {
+          "label": "C",
+          "text": "digestif"
+        },
+        {
+          "label": "D",
+          "text": "immunitaire"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          3,
+          69.7,
+          12.1,
+          15.2
+        ],
+        "pValue": 69.7
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "Qu’est-ce qui assure l’effet positif du petit-déjeuner sur le corps humain ?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "la diversité des aliments utilisés"
+        },
+        {
+          "label": "B",
+          "text": "l’ambiance solennelle et calme"
+        },
+        {
+          "label": "C",
+          "text": "la décoration de salle à manger"
+        },
+        {
+          "label": "D",
+          "text": "la vaisselle pour les plats servis"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          60.6,
+          33.3,
+          6.1,
+          0
+        ],
+        "pValue": 60.6
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "Dans quel but Pierre Jacobs a-t-il publié son article ?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "de partager les dernières recherches américaines"
+        },
+        {
+          "label": "B",
+          "text": "de faire un exposé sur l’alimentation des adultes"
+        },
+        {
+          "label": "C",
+          "text": "de décrire le fonctionnement du système digestif"
+        },
+        {
+          "label": "D",
+          "text": "de propager les saines habitudes alimentaires"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          9.2,
+          24.2,
+          24.2,
+          42.4
+        ],
+        "pValue": 42.4
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "<b>HISTOIRES ANALOGUES, DE MICHEL-OLIVIER GASSE (2022)</b> Dans Histoires analogues, le mélomane bassiste Michel-Olivier Gasse raconte, de son ton désinvolte et poétique à la fois, teinté d’autodérision et franchement sympathique, des souvenirs liés à des disques qui ont croisé sa route et l’ont marqué éternellement. Aux Éditions Station T <b>Dans lequel de ces livres l'auteur·trice parle-t-il/elle ___________?</b>",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "de la vie de romancière dont le mari est décédé"
+        },
+        {
+          "label": "B",
+          "text": "d'une histoire passionnante d’un excellent joueur"
+        },
+        {
+          "label": "C",
+          "text": "des évènements qui ont marqué la vie d'un fan de musique"
+        },
+        {
+          "label": "D",
+          "text": "d'une jeune fille qui veut faire sa carrière dans le sport"
+        },
+        {
+          "label": "E",
+          "text": "de sa vie dans la plus grande ville québécoise"
+        },
+        {
+          "label": "F",
+          "text": "des gens qui sont obsédés par la théorie de complots"
+        },
+        {
+          "label": "G",
+          "text": "du récit autobiographique d'un entraîneur célèbre"
+        },
+        {
+          "label": "H",
+          "text": "de la vie sentimentale dangereuse d'une femme"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          6.1,
+          15.2,
+          63.6,
+          3,
+          3,
+          0,
+          3,
+          6.1
+        ],
+        "pValue": 63.6
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "<b>FAIRE SES RECHERCHES, DE TRISTAN PÉLOQUIN (2022)</b> Le journaliste Tristan Péloquin a couvert le mouvement conspirationniste pendant la pandémie. Il était donc bien outillé pour revenir sur les grandes vagues causées par cette petite mer d’agitateur·rice·s de (la théorie moderne de la conspiration) QAnon à la mort de Bernard Lachance, l’auteur fait un survol complet des événements survenus dans la « complosphère ». Aux Éditions Québec Amérique <b>Dans lequel de ces livres l'auteur·trice parle-t-il/elle ___________?</b>",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "de la vie de romancière dont le mari est décédé"
+        },
+        {
+          "label": "B",
+          "text": "d'une histoire passionnante d’un excellent joueur"
+        },
+        {
+          "label": "C",
+          "text": "des évènements qui ont marqué la vie d'un fan de musique"
+        },
+        {
+          "label": "D",
+          "text": "d'une jeune fille qui veut faire sa carrière dans le sport"
+        },
+        {
+          "label": "E",
+          "text": "de sa vie dans la plus grande ville québécoise"
+        },
+        {
+          "label": "F",
+          "text": "des gens qui sont obsédés par la théorie de complots"
+        },
+        {
+          "label": "G",
+          "text": "du récit autobiographique d'un entraîneur célèbre"
+        },
+        {
+          "label": "H",
+          "text": "de la vie sentimentale dangereuse d'une femme"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          6.1,
+          3,
+          3,
+          3,
+          0,
+          72.7,
+          6.1,
+          6.1
+        ],
+        "pValue": 72.7
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "<b>MATCH, DE LILI BOISVERT (2022)</b> Comme la couleur de sa couverture, le livre Match, de l’autrice Lili Boisvert – aussi directrice adjointe de l’information au Journal Métro –, nous fait rire jaune. Car, bien que léger dans son écriture et même marrant par passages, il raconte la chute troublante d’une féministe confinée dans une relation amoureuse toxique. Chez VLB Éditeur <b>Dans lequel de ces livres l'auteur·trice parle-t-il/elle ___________?</b>",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "de la vie de romancière dont le mari est décédé"
+        },
+        {
+          "label": "B",
+          "text": "d'une histoire passionnante d’un excellent joueur"
+        },
+        {
+          "label": "C",
+          "text": "des évènements qui ont marqué la vie d'un fan de musique"
+        },
+        {
+          "label": "D",
+          "text": "d'une jeune fille qui veut faire sa carrière dans le sport"
+        },
+        {
+          "label": "E",
+          "text": "de sa vie dans la plus grande ville québécoise"
+        },
+        {
+          "label": "F",
+          "text": "des gens qui sont obsédés par la théorie de complots"
+        },
+        {
+          "label": "G",
+          "text": "du récit autobiographique d'un entraîneur célèbre"
+        },
+        {
+          "label": "H",
+          "text": "de la vie sentimentale dangereuse d'une femme"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          3,
+          6.1,
+          0,
+          6.1,
+          9.1,
+          0,
+          3,
+          72.7
+        ],
+        "pValue": 72.7
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "<b>LETTRE À BENJAMIN, DE LAURENCE LEDUC-PRIMEAU (2021)</b> Ce déchirant roman est écrit sous forme de lettre, comme le titre l’indique, destiné à Benjamin, le conjoint de l’autrice, qui s’est enlevé la vie en 2020. On suit les états d’âme de Laurence, qui tente de se rappeler leur histoire. De se remémorer le beau, le laid, de comprendre l’incompréhensible ! Aux Éditions La Peuplade <b>Dans lequel de ces livres l'auteur·trice parle-t-il/elle ___________?</b>",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "de la vie de romancière dont le mari est décédé"
+        },
+        {
+          "label": "B",
+          "text": "d'une histoire passionnante d’un excellent joueur"
+        },
+        {
+          "label": "C",
+          "text": "des évènements qui ont marqué la vie d'un fan de musique"
+        },
+        {
+          "label": "D",
+          "text": "d'une jeune fille qui veut faire sa carrière dans le sport"
+        },
+        {
+          "label": "E",
+          "text": "de sa vie dans la plus grande ville québécoise"
+        },
+        {
+          "label": "F",
+          "text": "des gens qui sont obsédés par la théorie de complots"
+        },
+        {
+          "label": "G",
+          "text": "du récit autobiographique d'un entraîneur célèbre"
+        },
+        {
+          "label": "H",
+          "text": "de la vie sentimentale dangereuse d'une femme"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          54.5,
+          18.2,
+          0,
+          3,
+          15.2,
+          3,
+          6.1,
+          0
+        ],
+        "pValue": 54.5
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "<b>MÉLASSE DE FANTAISIE, DE FRANCIS OUELLETTE (2022)</b> L’écrivain et distributeur de films Francis Ouellette publie un premier roman à teneur autobiographique aussi décapant que poignant, qui relate son enfance dans le quartier montréalais Centre-Sud – l’ancien Faubourg à m’lasse – marqué par la pauvreté et la violence au cours des années 1980 et 1990. Aux Éditions La Mèche <b>Dans lequel de ces livres l'auteur·trice parle-t-il/elle ___________?</b>",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "de la vie de romancière dont le mari est décédé"
+        },
+        {
+          "label": "B",
+          "text": "d'une histoire passionnante d’un excellent joueur"
+        },
+        {
+          "label": "C",
+          "text": "des évènements qui ont marqué la vie d'un fan de musique"
+        },
+        {
+          "label": "D",
+          "text": "d'une jeune fille qui veut faire sa carrière dans le sport"
+        },
+        {
+          "label": "E",
+          "text": "de sa vie dans la plus grande ville québécoise"
+        },
+        {
+          "label": "F",
+          "text": "des gens qui sont obsédés par la théorie de complots"
+        },
+        {
+          "label": "G",
+          "text": "du récit autobiographique d'un entraîneur célèbre"
+        },
+        {
+          "label": "H",
+          "text": "de la vie sentimentale dangereuse d'une femme"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          0.1,
+          3,
+          3,
+          3,
+          27.3,
+          0,
+          63.6,
+          0
+        ],
+        "pValue": 27.3
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "<b>UNE FILLE ET UNE BALLE PAPILLON, DE RICHARD LABBÉ (2022)</b> Serveuse dans un café du Vermont, Molly, 22 ans, se cherche. Frappée d’une illumination, elle décide un bon matin que c’est sur un terrain de baseball que se tracera sa destinée… sans trop se formaliser du fait qu’elle n’a sensiblement jamais joué au baseball. Un premier roman fort sympathique du journaliste sportif Richard Labbé. Aux Éditions HUGO &amp; CIE <b>Dans lequel de ces livres l'auteur·trice parle-t-il/elle ___________?</b>",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "de la vie de romancière dont le mari est décédé"
+        },
+        {
+          "label": "B",
+          "text": "d'une histoire passionnante d’un excellent joueur"
+        },
+        {
+          "label": "C",
+          "text": "des évènements qui ont marqué la vie d'un fan de musique"
+        },
+        {
+          "label": "D",
+          "text": "d'une jeune fille qui veut faire sa carrière dans le sport"
+        },
+        {
+          "label": "E",
+          "text": "de sa vie dans la plus grande ville québécoise"
+        },
+        {
+          "label": "F",
+          "text": "des gens qui sont obsédés par la théorie de complots"
+        },
+        {
+          "label": "G",
+          "text": "du récit autobiographique d'un entraîneur célèbre"
+        },
+        {
+          "label": "H",
+          "text": "de la vie sentimentale dangereuse d'une femme"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          9.1,
+          3,
+          3,
+          78.8,
+          0,
+          0,
+          0,
+          6.1
+        ],
+        "pValue": 78.8
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "dont le seul but est de conserver"
+        },
+        {
+          "label": "B",
+          "text": "entre le monde de la nature et celui"
+        },
+        {
+          "label": "C",
+          "text": "contre l’intoxication de leurs champs"
+        },
+        {
+          "label": "D",
+          "text": "dont le seul but est de prélever"
+        },
+        {
+          "label": "E",
+          "text": "qui n’apporte pourtant que des problèmes"
+        },
+        {
+          "label": "F",
+          "text": "malgré les nombreuses manifestations"
+        },
+        {
+          "label": "G",
+          "text": "malgré les conséquences dévastatrices"
+        },
+        {
+          "label": "H",
+          "text": "contre les rats détruisant leur récolte"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          18.1,
+          6.1,
+          15.2,
+          0,
+          39.4,
+          12.1,
+          0,
+          9.1
+        ],
+        "pValue": 39.4
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "dont le seul but est de conserver"
+        },
+        {
+          "label": "B",
+          "text": "entre le monde de la nature et celui"
+        },
+        {
+          "label": "C",
+          "text": "contre l’intoxication de leurs champs"
+        },
+        {
+          "label": "D",
+          "text": "dont le seul but est de prélever"
+        },
+        {
+          "label": "E",
+          "text": "qui n’apporte pourtant que des problèmes"
+        },
+        {
+          "label": "F",
+          "text": "malgré les nombreuses manifestations"
+        },
+        {
+          "label": "G",
+          "text": "malgré les conséquences dévastatrices"
+        },
+        {
+          "label": "H",
+          "text": "contre les rats détruisant leur récolte"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          6.1,
+          12.1,
+          30.3,
+          12.1,
+          9.1,
+          12.1,
+          12.1,
+          6.1
+        ],
+        "pValue": 12.1
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "dont le seul but est de conserver"
+        },
+        {
+          "label": "B",
+          "text": "entre le monde de la nature et celui"
+        },
+        {
+          "label": "C",
+          "text": "contre l’intoxication de leurs champs"
+        },
+        {
+          "label": "D",
+          "text": "dont le seul but est de prélever"
+        },
+        {
+          "label": "E",
+          "text": "qui n’apporte pourtant que des problèmes"
+        },
+        {
+          "label": "F",
+          "text": "malgré les nombreuses manifestations"
+        },
+        {
+          "label": "G",
+          "text": "malgré les conséquences dévastatrices"
+        },
+        {
+          "label": "H",
+          "text": "contre les rats détruisant leur récolte"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          0,
+          48.5,
+          3,
+          18.2,
+          15.2,
+          9.1,
+          3,
+          3
+        ],
+        "pValue": 48.5
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "dont le seul but est de conserver"
+        },
+        {
+          "label": "B",
+          "text": "entre le monde de la nature et celui"
+        },
+        {
+          "label": "C",
+          "text": "contre l’intoxication de leurs champs"
+        },
+        {
+          "label": "D",
+          "text": "dont le seul but est de prélever"
+        },
+        {
+          "label": "E",
+          "text": "qui n’apporte pourtant que des problèmes"
+        },
+        {
+          "label": "F",
+          "text": "malgré les nombreuses manifestations"
+        },
+        {
+          "label": "G",
+          "text": "malgré les conséquences dévastatrices"
+        },
+        {
+          "label": "H",
+          "text": "contre les rats détruisant leur récolte"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          18.1,
+          12.1,
+          12.1,
+          6.1,
+          18.2,
+          9.1,
+          15.2,
+          9.1
+        ],
+        "pValue": 6.1
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "dont le seul but est de conserver"
+        },
+        {
+          "label": "B",
+          "text": "entre le monde de la nature et celui"
+        },
+        {
+          "label": "C",
+          "text": "contre l’intoxication de leurs champs"
+        },
+        {
+          "label": "D",
+          "text": "dont le seul but est de prélever"
+        },
+        {
+          "label": "E",
+          "text": "qui n’apporte pourtant que des problèmes"
+        },
+        {
+          "label": "F",
+          "text": "malgré les nombreuses manifestations"
+        },
+        {
+          "label": "G",
+          "text": "malgré les conséquences dévastatrices"
+        },
+        {
+          "label": "H",
+          "text": "contre les rats détruisant leur récolte"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          12.1,
+          3.1,
+          24.2,
+          6.1,
+          6.1,
+          12.1,
+          12.1,
+          24.2
+        ],
+        "pValue": 24.2
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "dont le seul but est de conserver"
+        },
+        {
+          "label": "B",
+          "text": "entre le monde de la nature et celui"
+        },
+        {
+          "label": "C",
+          "text": "contre l’intoxication de leurs champs"
+        },
+        {
+          "label": "D",
+          "text": "dont le seul but est de prélever"
+        },
+        {
+          "label": "E",
+          "text": "qui n’apporte pourtant que des problèmes"
+        },
+        {
+          "label": "F",
+          "text": "malgré les nombreuses manifestations"
+        },
+        {
+          "label": "G",
+          "text": "malgré les conséquences dévastatrices"
+        },
+        {
+          "label": "H",
+          "text": "contre les rats détruisant leur récolte"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          3,
+          18.1,
+          6.1,
+          18.2,
+          18.2,
+          21.2,
+          6.1,
+          9.1
+        ],
+        "pValue": 21.2
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "moment"
+        },
+        {
+          "label": "B",
+          "text": "pour"
+        },
+        {
+          "label": "C",
+          "text": "habitat"
+        },
+        {
+          "label": "D",
+          "text": "dans"
+        },
+        {
+          "label": "E",
+          "text": "pied"
+        },
+        {
+          "label": "F",
+          "text": "gens"
+        },
+        {
+          "label": "G",
+          "text": "bénévoles"
+        },
+        {
+          "label": "H",
+          "text": "depuis"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          24.2,
+          3,
+          12.1,
+          0,
+          45.5,
+          0,
+          9.1,
+          6.1
+        ],
+        "pValue": 45.5
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "moment"
+        },
+        {
+          "label": "B",
+          "text": "pour"
+        },
+        {
+          "label": "C",
+          "text": "habitat"
+        },
+        {
+          "label": "D",
+          "text": "dans"
+        },
+        {
+          "label": "E",
+          "text": "pied"
+        },
+        {
+          "label": "F",
+          "text": "gens"
+        },
+        {
+          "label": "G",
+          "text": "bénévoles"
+        },
+        {
+          "label": "H",
+          "text": "depuis"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          3,
+          45.5,
+          3,
+          21.2,
+          0,
+          3,
+          18.2,
+          6.1
+        ],
+        "pValue": 45.5
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "moment"
+        },
+        {
+          "label": "B",
+          "text": "pour"
+        },
+        {
+          "label": "C",
+          "text": "habitat"
+        },
+        {
+          "label": "D",
+          "text": "dans"
+        },
+        {
+          "label": "E",
+          "text": "pied"
+        },
+        {
+          "label": "F",
+          "text": "gens"
+        },
+        {
+          "label": "G",
+          "text": "bénévoles"
+        },
+        {
+          "label": "H",
+          "text": "depuis"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          15.1,
+          9.1,
+          15.2,
+          0,
+          3,
+          15.2,
+          24.2,
+          18.2
+        ],
+        "pValue": 18.2
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "moment"
+        },
+        {
+          "label": "B",
+          "text": "pour"
+        },
+        {
+          "label": "C",
+          "text": "habitat"
+        },
+        {
+          "label": "D",
+          "text": "dans"
+        },
+        {
+          "label": "E",
+          "text": "pied"
+        },
+        {
+          "label": "F",
+          "text": "gens"
+        },
+        {
+          "label": "G",
+          "text": "bénévoles"
+        },
+        {
+          "label": "H",
+          "text": "depuis"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          12.1,
+          3,
+          6.1,
+          0,
+          9.1,
+          66.7,
+          3,
+          0
+        ],
+        "pValue": 66.7
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "moment"
+        },
+        {
+          "label": "B",
+          "text": "pour"
+        },
+        {
+          "label": "C",
+          "text": "habitat"
+        },
+        {
+          "label": "D",
+          "text": "dans"
+        },
+        {
+          "label": "E",
+          "text": "pied"
+        },
+        {
+          "label": "F",
+          "text": "gens"
+        },
+        {
+          "label": "G",
+          "text": "bénévoles"
+        },
+        {
+          "label": "H",
+          "text": "depuis"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          3.1,
+          3,
+          63.6,
+          0,
+          9.1,
+          3,
+          15.2,
+          3
+        ],
+        "pValue": 63.6
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "– Adèle, je ne te dérange pas ? – Pas du tout. Qu’est-ce qui se passe ? – Oh, c’est toute une histoire, tu as cinq minutes ____________ je te raconte ?",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "bien que"
+        },
+        {
+          "label": "B",
+          "text": "pour que"
+        },
+        {
+          "label": "C",
+          "text": "afin que"
+        },
+        {
+          "label": "D",
+          "text": "quoi que"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          6,
+          75.8,
+          12.1,
+          6.1
+        ],
+        "pValue": 75.8
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "– Oh, regarde ! Il pleut dehors et moi, j’ai oublié mon parapluie ! Pourrais-tu me prêter le ____________? Je te le rendrai avant ton départ à Londres ! Ne t’inquiète pas !",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "mien"
+        },
+        {
+          "label": "B",
+          "text": "tien"
+        },
+        {
+          "label": "C",
+          "text": "leur"
+        },
+        {
+          "label": "D",
+          "text": "sien"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          9.1,
+          69.7,
+          6.1,
+          15.1
+        ],
+        "pValue": 69.7
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "Les récifs coralliens représentent un tiers des espèces marines de notre planète ! Alors si les coraux ____________, ce sera une catastrophe pour la biodiversité des océans.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "disparaissent"
+        },
+        {
+          "label": "B",
+          "text": "disparaissaient"
+        },
+        {
+          "label": "C",
+          "text": "disparaîtraient"
+        },
+        {
+          "label": "D",
+          "text": "disparaîtront"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          39.4,
+          27.3,
+          24.2,
+          9.1
+        ],
+        "pValue": 39.4
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "– Je rêve d’être journaliste. – Moi aussi, je voudrais faire ___________ journalisme.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "de"
+        },
+        {
+          "label": "B",
+          "text": "la"
+        },
+        {
+          "label": "C",
+          "text": "du"
+        },
+        {
+          "label": "D",
+          "text": "un"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          39.4,
+          18.2,
+          33.3,
+          9.1
+        ],
+        "pValue": 33.3
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "– Où vas-tu aujourd’hui ? – Je vais ____________ mes amis ! Ils organisent une petite fête ce soir.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "pour"
+        },
+        {
+          "label": "B",
+          "text": "à"
+        },
+        {
+          "label": "C",
+          "text": "chez"
+        },
+        {
+          "label": "D",
+          "text": "sans"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          9.1,
+          3,
+          87.9,
+          0
+        ],
+        "pValue": 87.9
+      }
+    }
+  ]
+}

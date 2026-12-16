@@ -1,16 +1,19 @@
 import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import { describe, it } from "node:test";
 import { deckSchema, deckItems, type Deck } from "../../data/decks/deck-schema";
-import historyDates from "../../data/decks/nmt-history-dates.json" with { type: "json" };
-import historyPersons from "../../data/decks/nmt-history-persons.json" with { type: "json" };
-import mathFormulas from "../../data/decks/nmt-math-formulas.json" with { type: "json" };
-import ukrainianStress from "../../data/decks/nmt-ukrainian-stress.json" with { type: "json" };
 import { deckCopyUk } from "../../data/tools/deck-copy-uk";
 import { cardsPerDay, deckCards, deckQuiz } from "./deck-practice";
 import { seededRandom } from "./random";
 import { parseStress, stressHtml, vowelPositions } from "./stress";
 
-const decks: Deck[] = [historyDates, historyPersons, mathFormulas, ukrainianStress].map((raw) => deckSchema.parse(raw));
+// Every deck file the site ships, so a new deck is tested the day it lands.
+const folder = join(import.meta.dirname, "../../data/decks");
+const decks: Deck[] = readdirSync(folder)
+  .filter((name) => name.endsWith(".json"))
+  .sort()
+  .map((name) => deckSchema.parse(JSON.parse(readFileSync(join(folder, name), "utf8"))));
 
 const textOf = (html: string) =>
   html
@@ -22,9 +25,9 @@ const textOf = (html: string) =>
     .replace(/&amp;/g, "&");
 
 describe("deck data", () => {
-  it("passes the schema: unique keys and fronts, at most 20 items a topic", () => {
-    assert.equal(decks.length, 4);
-    decks.forEach((deck) => assert.ok(deckItems(deck).length > 50, deck.slug));
+  it("passes the schema and holds enough items for a 20-question test", () => {
+    assert.ok(decks.length >= 4);
+    decks.forEach((deck) => assert.ok(deckItems(deck).length >= 20, deck.slug));
   });
 
   // The dates table and the cards read top to bottom as a timeline: within a period an event
@@ -84,6 +87,49 @@ describe("deckQuiz", () => {
     const keys = deckItems(deck).slice(0, 3).map((item) => item.key);
     const quiz = deckQuiz(deck, 20, seededRandom("m"), deckCopyUk, new Set(keys));
     assert.deepEqual(quiz.map((question) => question.key).sort(), [...keys].sort());
+  });
+
+  decks.forEach((deck) => {
+    it(`never offers a second right answer in ${deck.slug}`, () => {
+      const items = deckItems(deck);
+      const byKey = new Map(items.map((item) => [item.key, item]));
+      deckQuiz(deck, 200, seededRandom("fair"), deckCopyUk).forEach((question) => {
+        const item = byKey.get(question.key)!;
+        const right = textOf(question.options[question.correct[0]!]!);
+        question.options
+          .map(textOf)
+          .filter((option) => option !== right)
+          .forEach((option) => {
+            const twin = items.find((other) => (other.front === option && other.back === item.back) || (other.back === option && other.front === item.front));
+            assert.equal(twin, undefined, `${question.key}: ${option} is right too`);
+          });
+      });
+    });
+  });
+
+  it("does not offer another work of the same author", () => {
+    const pair = (key: string, front: string, back: string) => ({ key, front, back });
+    const deck = deckSchema.parse({
+      slug: "test-pairs",
+      subject: "literature",
+      kind: "pair",
+      title: "t",
+      version: 1,
+      verifiedAt: "2026-12-14",
+      source: { label: "t", url: "https://example.com/" },
+      topics: [
+        {
+          key: "a",
+          title: "a",
+          range: "a",
+          items: [pair("1", "«Енеїда»", "Котляревський"), pair("2", "«Наталка Полтавка»", "Котляревський"), pair("3", "«Кавказ»", "Шевченко"), pair("4", "«Мойсей»", "Франко"), pair("5", "«Місто»", "Підмогильний")],
+        },
+      ],
+    });
+    Array.from({ length: 30 }, (_, seed) => deckQuiz(deck, 5, seededRandom(`p${seed}`), deckCopyUk))
+      .flat()
+      .filter((question) => question.key === "1")
+      .forEach((question) => assert.ok(!question.options.map(textOf).includes("«Наталка Полтавка»"), question.prompt));
   });
 
   it("puts the right date or event among the options of a date question", () => {

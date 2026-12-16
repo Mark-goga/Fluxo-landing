@@ -1,0 +1,234 @@
+{
+  "slug": "nmt-ukrainian-gender",
+  "version": 1,
+  "subject": "ukrainian",
+  "kind": "pair",
+  "title": "Рід іменників: слова, у яких легко помилитися",
+  "source": {
+    "label": "Словник української мови (СУМ) на slovnyk.ua, звірено з Вікісловником",
+    "url": "https://slovnyk.ua/"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "soft-ending",
+      "title": "Іменники з м'яким приголосним і шиплячим у кінці",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "soft-ending-1",
+          "front": "біль",
+          "back": "чоловічий рід",
+          "extra": "відчуття фізичного страждання"
+        },
+        {
+          "key": "soft-ending-2",
+          "front": "нежить",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "soft-ending-3",
+          "front": "тюль",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "soft-ending-4",
+          "front": "шампунь",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "soft-ending-5",
+          "front": "ячмінь",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "soft-ending-6",
+          "front": "полин",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "soft-ending-7",
+          "front": "лебідь",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "soft-ending-8",
+          "front": "ступінь",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "soft-ending-9",
+          "front": "степ",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "soft-ending-10",
+          "front": "розпач",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "soft-ending-11",
+          "front": "шинель",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "soft-ending-12",
+          "front": "розкіш",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "soft-ending-13",
+          "front": "путь",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "soft-ending-14",
+          "front": "сіль",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "soft-ending-15",
+          "front": "тінь",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "soft-ending-16",
+          "front": "подорож",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "soft-ending-17",
+          "front": "бандероль",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "soft-ending-18",
+          "front": "вуаль",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "soft-ending-19",
+          "front": "медаль",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "soft-ending-20",
+          "front": "гусінь",
+          "back": "жіночий рід"
+        }
+      ]
+    },
+    {
+      "key": "indeclinable",
+      "title": "Невідмінювані іменники іншомовного походження",
+      "range": "20 слів",
+      "items": [
+        {
+          "key": "indeclinable-1",
+          "front": "кенгуру",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "indeclinable-2",
+          "front": "шимпанзе",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "indeclinable-3",
+          "front": "поні",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "indeclinable-4",
+          "front": "какаду",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "indeclinable-5",
+          "front": "портьє",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "indeclinable-6",
+          "front": "рефері",
+          "back": "чоловічий рід"
+        },
+        {
+          "key": "indeclinable-7",
+          "front": "леді",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "indeclinable-8",
+          "front": "міс",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "indeclinable-9",
+          "front": "кольрабі",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "indeclinable-10",
+          "front": "салямі",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "indeclinable-11",
+          "front": "цеце",
+          "back": "жіночий рід"
+        },
+        {
+          "key": "indeclinable-12",
+          "front": "кашне",
+          "back": "середній рід"
+        },
+        {
+          "key": "indeclinable-13",
+          "front": "кафе",
+          "back": "середній рід"
+        },
+        {
+          "key": "indeclinable-14",
+          "front": "таксі",
+          "back": "середній рід"
+        },
+        {
+          "key": "indeclinable-15",
+          "front": "меню",
+          "back": "середній рід"
+        },
+        {
+          "key": "indeclinable-16",
+          "front": "бра",
+          "back": "середній рід",
+          "extra": "настінний світильник"
+        },
+        {
+          "key": "indeclinable-17",
+          "front": "есе",
+          "back": "середній рід"
+        },
+        {
+          "key": "indeclinable-18",
+          "front": "кіно",
+          "back": "середній рід"
+        },
+        {
+          "key": "indeclinable-19",
+          "front": "ательє",
+          "back": "середній рід"
+        },
+        {
+          "key": "indeclinable-20",
+          "front": "хобі",
+          "back": "середній рід"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "f2fbe835-31c4-5dd5-a98e-c390f5c5b506",
+    "version": 1
+  }
+}

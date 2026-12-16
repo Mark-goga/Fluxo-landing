@@ -1,0 +1,1696 @@
+{
+  "slug": "english-2023-1",
+  "subject": "english",
+  "year": 2023,
+  "variant": "1",
+  "title": "НМТ-2023, варіант 1",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2023/2023_eng-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2023/08/ZVIT-NMT_2023-Tom_2.pdf"
+  },
+  "passages": [
+    {
+      "text": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/english/2023-1/p01.webp",
+          "width": 1053,
+          "height": 1361,
+          "alt": "Текст до завдань 6–10, НМТ-2023, варіант 1, з англійської мови"
+        }
+      ],
+      "scanReason": "no text"
+    },
+    {
+      "text": "<b>Nine-Year-Old Child Genius to Graduate University</b>\nA child prodigy from Belgium is on course to gain a bachelor’s degree at the tender age of 9. Laurent Simons is studying electrical engineering at the Eindhoven University of <i>Technology</i> (TUE) – <b>(17) _______.</b>\nHis parents, Lydia and Alexander Simons, said they thought Laurent’s grandparents were exaggerating when they said he had a gift, <b>(18) _______.</b> “They noticed something very special about Laurent,” said Lydia. Laurent was given test after test <b>(19) _______.</b> “They told us he is like a sponge,” said Alexander. While Laurent comes from a family of doctors, his parents have so far not received any explanation as to <b>(20) _______.</b>\n<i>The TUE</i> has allowed Laurent to complete his course faster than other students. “That is not unusual,” said Sjoerd Hulshof, education director of <i>the TUE</i> bachelor’s degree in electrical engineering, in a statement. “Special students that have good reasons for doing so can arrange an adjusted schedule. In much the same way we help students <b>(21) _______.</b>” “We don’t want him to get too serious. He does whatever he likes,” said Alexander. “We need to find a balance between being a child and his talents.”\nLaurent said he enjoys playing with his dog Sammy and playing on his phone, like many young people. However, unlike most 9-year-olds, he has already worked out <b>(22) _______:</b> develop artificial organs. In the meantime, Laurent has to finish his bachelor’s degree and choose which academic institution will play host to the next stage in his remarkable journey. Before that, he plans on taking a vacation to Japan for an undoubtedly well-deserved break.",
+      "media": []
+    },
+    {
+      "text": "<b>Flying to work, anyone?</b>\nA drone big enough to <b>(23) __________</b> human passengers was demonstrated in Guangzhou, China, and company behind it, <i>eHang</i>, hopes it will <b>(24) ________</b> work like the flying taxis <b>(25) ________</b> by science fiction.\nAccording to the company’s site, <i>the eHang</i> 216 has a top speed of 80 miles per hour and is autonomous, receiving signals via a 4G or 5G phone network from a command and control centre.\nThe craft is fully powered by electricity and can be charged in one hour, <i>eHang</i> says. It does not need a runway <b>(26) __________.</b>\nThe company claims the autonomous flight technology eliminates any chance of failure caused by human error. “Without any <b>(27) __________</b> about controlling or operating the aircraft, the passengers can just sit and enjoy the journey,” <i>eHang</i> explains.",
+      "media": []
+    },
+    {
+      "text": "<b>An Eager Refugee</b>\nShe may be four years older than the other girls in her class, but Parisa looks forward to <b>(28)_____</b> to school every day. “I love school so much,” says Parisa. “My favourite subject is maths, because maths is <b>(29) ______</b> in the world.”\nParisa, now aged 16, and her family fled Afghanistan ten years ago to escape fighters who were terrorising their neighbourhood. Arriving in Iran, they found <b>(30) ______,</b> but barely had enough money to live on, let alone cover the fees for school.\nBut in 2015, Iran said it <b>(31) __________</b> all Afghan children to attend the country’s state schools. Thanks to the government and the <i>United Nations,</i> Parisa got her first taste of a proper education when she was able to go to a brand-new primary school.\n“I am so happy that I can study side by side with Iranian students,” says Parisa, who <b>(32) _______</b> to use her education to help children in her native country.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "Which advertisement is about ___________?",
+      "media": [
+        {
+          "src": "/nmt/english/2023-1/t01.webp",
+          "width": 430,
+          "height": 364,
+          "alt": "Зображення до завдання 1, НМТ-2023, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "truck services"
+        },
+        {
+          "label": "B",
+          "text": "a job offer"
+        },
+        {
+          "label": "C",
+          "text": "housing options"
+        },
+        {
+          "label": "D",
+          "text": "eating out"
+        },
+        {
+          "label": "E",
+          "text": "shopping"
+        },
+        {
+          "label": "F",
+          "text": "education"
+        },
+        {
+          "label": "G",
+          "text": "a travelling opportunity"
+        },
+        {
+          "label": "H",
+          "text": "entertainment"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          26,
+          71.2,
+          0.1,
+          0.1,
+          0,
+          0.2,
+          2.4,
+          0
+        ],
+        "pValue": 71.2,
+        "failed": 0
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "Which advertisement is about ___________?",
+      "media": [
+        {
+          "src": "/nmt/english/2023-1/t02.webp",
+          "width": 440,
+          "height": 412,
+          "alt": "Зображення до завдання 2, НМТ-2023, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "truck services"
+        },
+        {
+          "label": "B",
+          "text": "a job offer"
+        },
+        {
+          "label": "C",
+          "text": "housing options"
+        },
+        {
+          "label": "D",
+          "text": "eating out"
+        },
+        {
+          "label": "E",
+          "text": "shopping"
+        },
+        {
+          "label": "F",
+          "text": "education"
+        },
+        {
+          "label": "G",
+          "text": "a travelling opportunity"
+        },
+        {
+          "label": "H",
+          "text": "entertainment"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          0.3,
+          0.4,
+          0.3,
+          95.2,
+          2.1,
+          0.6,
+          0.3,
+          0.8
+        ],
+        "pValue": 95.2,
+        "failed": 0
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Which advertisement is about ___________?",
+      "media": [
+        {
+          "src": "/nmt/english/2023-1/t03.webp",
+          "width": 423,
+          "height": 430,
+          "alt": "Зображення до завдання 3, НМТ-2023, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "truck services"
+        },
+        {
+          "label": "B",
+          "text": "a job offer"
+        },
+        {
+          "label": "C",
+          "text": "housing options"
+        },
+        {
+          "label": "D",
+          "text": "eating out"
+        },
+        {
+          "label": "E",
+          "text": "shopping"
+        },
+        {
+          "label": "F",
+          "text": "education"
+        },
+        {
+          "label": "G",
+          "text": "a travelling opportunity"
+        },
+        {
+          "label": "H",
+          "text": "entertainment"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          0.9,
+          0.6,
+          0.6,
+          0.2,
+          1,
+          14.1,
+          4.3,
+          78.3
+        ],
+        "pValue": 78.3,
+        "failed": 0
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "Which advertisement is about ___________?",
+      "media": [
+        {
+          "src": "/nmt/english/2023-1/t04.webp",
+          "width": 389,
+          "height": 448,
+          "alt": "Зображення до завдання 4, НМТ-2023, варіант 1, з англійської мови"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "truck services"
+        },
+        {
+          "label": "B",
+          "text": "a job offer"
+        },
+        {
+          "label": "C",
+          "text": "housing options"
+        },
+        {
+          "label": "D",
+          "text": "eating out"
+        },
+        {
+          "label": "E",
+          "text": "shopping"
+        },
+        {
+          "label": "F",
+          "text": "education"
+        },
+        {
+          "label": "G",
+          "text": "a travelling opportunity"
+        },
+        {
+          "label": "H",
+          "text": "entertainment"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          0.8,
+          3,
+          5.2,
+          0,
+          76.2,
+          7.1,
+          1.1,
+          6.5
+        ],
+        "pValue": 76.2,
+        "failed": 0.1
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/english/2023-1/t05.webp",
+          "width": 819,
+          "height": 822,
+          "alt": "Завдання 5, НМТ-2023, варіант 1, з англійської мови: Which advertisement is about ___________? A truck services B a job offer C housing options D eating out E shopping F education G a travelling opportunity H entertainment"
+        }
+      ],
+      "scanReason": "no question text",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          1.3,
+          0.8,
+          84.8,
+          0.2,
+          0.4,
+          0.4,
+          9.7,
+          2.4
+        ],
+        "pValue": 84.8,
+        "failed": 0
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/english/2023-1/t06.webp",
+          "width": 1290,
+          "height": 225,
+          "alt": "Завдання 6, НМТ-2023, варіант 1, з англійської мови"
+        }
+      ],
+      "scanReason": "empty task",
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          58,
+          29.9,
+          4.5,
+          7.6
+        ],
+        "pValue": 58,
+        "failed": 0
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "Which is <b>NOT</b> mentioned in the text about training the cat?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Craig went on rides together with his pet cat."
+        },
+        {
+          "label": "B",
+          "text": "Craig took his pet cat to unfamiliar places."
+        },
+        {
+          "label": "C",
+          "text": "Craig let his pet cat go up and down the rocks."
+        },
+        {
+          "label": "D",
+          "text": "Craig taught his pet cat to sit still on his shoulder."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          8.9,
+          20.3,
+          14.7,
+          56.1
+        ],
+        "pValue": 56.1,
+        "failed": 0
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "According to <b>PARAGRAPH 5</b>, the author describes Millie as __________.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "playful"
+        },
+        {
+          "label": "B",
+          "text": "naughty"
+        },
+        {
+          "label": "C",
+          "text": "brave"
+        },
+        {
+          "label": "D",
+          "text": "cautious"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          20.9,
+          10.8,
+          55,
+          13.3
+        ],
+        "pValue": 55,
+        "failed": 0
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "What does the word <b><i>“catting”</i></b> in <b>PARAGRAPH 5</b> mean?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "sheltering the cat"
+        },
+        {
+          "label": "B",
+          "text": "walking the cat"
+        },
+        {
+          "label": "C",
+          "text": "feeding the cat"
+        },
+        {
+          "label": "D",
+          "text": "training the cat"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          13.1,
+          62.8,
+          10.4,
+          13.6
+        ],
+        "pValue": 62.8,
+        "failed": 0.1
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "Craig’s rock climbing with the cat involves _________.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "watching out for strangers"
+        },
+        {
+          "label": "B",
+          "text": "observing sunlight from high places"
+        },
+        {
+          "label": "C",
+          "text": "admiring scenery without hurrying"
+        },
+        {
+          "label": "D",
+          "text": "choosing shorter hiking routes"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          21.9,
+          20.3,
+          47.3,
+          10.5
+        ],
+        "pValue": 47.3,
+        "failed": 0
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "<b>Coober Pedy, Australia</b> <i>Coober Pedy</i> is known as the Opal Capital as it is the biggest opal mine in the world. This tiny town has approximately 3,500 inhabitants — half of whom live underground. The desert cave hotel, ancient golf club, lake Eyre, and 3488 miles long Dingo fence are the places that are worth visiting. Visitors can see popular film sets like <i>Moon Plain</i>, <i>Pitch Black, Mad Max, Red Planet</i>, and <i>Queen of Desserts.</i> Tourists can also try digging the landscapes or hire expensive tunnel machinery. But before you think of mining your fortune in Coober Pedy, know that it is hot — hellishly hot. Temperatures can rise to over 45º Celsius in the shade. <b>Which town ________________________?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "was connected with an illegal group"
+        },
+        {
+          "label": "B",
+          "text": "is placed in one construction"
+        },
+        {
+          "label": "C",
+          "text": "doesn’t allow in foreign tourists"
+        },
+        {
+          "label": "D",
+          "text": "has set age limitations"
+        },
+        {
+          "label": "E",
+          "text": "has dwellings below the land surface"
+        },
+        {
+          "label": "F",
+          "text": "is associated with a certain colour"
+        },
+        {
+          "label": "G",
+          "text": "lies closest to the Pole"
+        },
+        {
+          "label": "H",
+          "text": "has no permanent residents"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          3.7,
+          9.9,
+          10.4,
+          2.7,
+          60.9,
+          3.5,
+          3.8,
+          5.1
+        ],
+        "pValue": 60.9,
+        "failed": 0
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "<b>Whittier, Alaska</b> <i>Whittier</i> is a sleepy town on the west side of Prince William Sound, tucked between picturesque mountains. The entire town is located in the 14-level building of a former military barrack. It also hosts all the shops, a police station, a hospital, and a church. The town’s population numbers only 220 people. Each summer, <i>Whittier</i> gets 22 hours of sunlight, and in winter it may get covered with 20 feet of snow. The Inn at Whittier is a hotel and restaurant that faces the sea and is an attraction for the locals as well as many tourists from across the globe who come to Alaska for adventure. <b>Which town ________________________?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "was connected with an illegal group"
+        },
+        {
+          "label": "B",
+          "text": "is placed in one construction"
+        },
+        {
+          "label": "C",
+          "text": "doesn’t allow in foreign tourists"
+        },
+        {
+          "label": "D",
+          "text": "has set age limitations"
+        },
+        {
+          "label": "E",
+          "text": "has dwellings below the land surface"
+        },
+        {
+          "label": "F",
+          "text": "is associated with a certain colour"
+        },
+        {
+          "label": "G",
+          "text": "lies closest to the Pole"
+        },
+        {
+          "label": "H",
+          "text": "has no permanent residents"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          3.1,
+          61.2,
+          9.7,
+          2.4,
+          9.5,
+          3,
+          5.1,
+          5.9
+        ],
+        "pValue": 61.2,
+        "failed": 0.1
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "<b>Chefchaouen, Morrocco</b> This incredible tourist attraction is located in the northeastern part of Morocco, with almost all of the houses and streets painted blue. The town is as rich in history as it is beautiful, it was established in 1471. In this old and enchanting town, there’s much to see and do. It is packed with hidden finds; tour guides can be a blessing for even the most independent traveller. Learn about the majestic walls and gates of the town; admire the small signs of early life here through the flour mill; and enjoy the beautiful natural water spring in the Medina. <b>Which town ________________________?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "was connected with an illegal group"
+        },
+        {
+          "label": "B",
+          "text": "is placed in one construction"
+        },
+        {
+          "label": "C",
+          "text": "doesn’t allow in foreign tourists"
+        },
+        {
+          "label": "D",
+          "text": "has set age limitations"
+        },
+        {
+          "label": "E",
+          "text": "has dwellings below the land surface"
+        },
+        {
+          "label": "F",
+          "text": "is associated with a certain colour"
+        },
+        {
+          "label": "G",
+          "text": "lies closest to the Pole"
+        },
+        {
+          "label": "H",
+          "text": "has no permanent residents"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          2.4,
+          4,
+          4.5,
+          3.5,
+          4.8,
+          75.2,
+          2.9,
+          2.6
+        ],
+        "pValue": 75.2,
+        "failed": 0.1
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "<b>The Villages, Florida, U.S.A</b> <i>The Villages,</i> Florida, called “America’s Friendliest Hometown”, has the population of 132,000 residents today and it grows by approximately 4,500 annually. This retirement town doesn’t allow in anyone under 19, with the majority of the population being over 55 years old. Located in the heart of Florida, nestled between two beautiful coastlines and theme parks, the town boasts 34 golf courses, 9 country clubs, 2 downtown squares and plenty of restaurants. <b>Which town ________________________?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "was connected with an illegal group"
+        },
+        {
+          "label": "B",
+          "text": "is placed in one construction"
+        },
+        {
+          "label": "C",
+          "text": "doesn’t allow in foreign tourists"
+        },
+        {
+          "label": "D",
+          "text": "has set age limitations"
+        },
+        {
+          "label": "E",
+          "text": "has dwellings below the land surface"
+        },
+        {
+          "label": "F",
+          "text": "is associated with a certain colour"
+        },
+        {
+          "label": "G",
+          "text": "lies closest to the Pole"
+        },
+        {
+          "label": "H",
+          "text": "has no permanent residents"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          3.1,
+          4.1,
+          4.5,
+          71.5,
+          3.5,
+          2.5,
+          2.8,
+          7.8
+        ],
+        "pValue": 71.5,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "<b>Kowloon, Hong Kong</b> Before its demolition in 1994, <i>Kowloon</i> was the most densely-populated city on earth, with almost 50,000 people living in a city 0.026 square km in size. The town was founded by the Chinese military sometime in the 17th century as a local fort and “abandoned” by local authorities in 1950. The city became a haven for the infamous crime syndicate – the “Triads.” Since the city had no real authorities, residents built their houses on-top of others without following safety codes. <b>Which town ________________________?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "was connected with an illegal group"
+        },
+        {
+          "label": "B",
+          "text": "is placed in one construction"
+        },
+        {
+          "label": "C",
+          "text": "doesn’t allow in foreign tourists"
+        },
+        {
+          "label": "D",
+          "text": "has set age limitations"
+        },
+        {
+          "label": "E",
+          "text": "has dwellings below the land surface"
+        },
+        {
+          "label": "F",
+          "text": "is associated with a certain colour"
+        },
+        {
+          "label": "G",
+          "text": "lies closest to the Pole"
+        },
+        {
+          "label": "H",
+          "text": "has no permanent residents"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          64.4,
+          6.7,
+          3.8,
+          2.7,
+          4,
+          1.8,
+          2.8,
+          13.8
+        ],
+        "pValue": 64.4,
+        "failed": 0
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "<b>Longyearbyen, Norway</b> The town of <i>Longyearbyen</i> is the world’s northernmost city. The name of the town is literal, actually meaning “long year.” The sun sets each year on October 25th and does not rise again for four months. The citizens are used to living alongside polar bears and reindeer. It’s home to the world’s northernmost gourmet restaurant, the historic Huset, which boasts one of Europe’s largest wine cellars. But perhaps the most interesting thing about <i>Longyearbyen</i> is that its citizens aren’t allowed to die. There is a cemetery in the town, but it hasn’t been used for 70 years. <b>Which town ________________________?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "was connected with an illegal group"
+        },
+        {
+          "label": "B",
+          "text": "is placed in one construction"
+        },
+        {
+          "label": "C",
+          "text": "doesn’t allow in foreign tourists"
+        },
+        {
+          "label": "D",
+          "text": "has set age limitations"
+        },
+        {
+          "label": "E",
+          "text": "has dwellings below the land surface"
+        },
+        {
+          "label": "F",
+          "text": "is associated with a certain colour"
+        },
+        {
+          "label": "G",
+          "text": "lies closest to the Pole"
+        },
+        {
+          "label": "H",
+          "text": "has no permanent residents"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          3.4,
+          3.7,
+          6.9,
+          8.3,
+          7.9,
+          3.6,
+          55.9,
+          10.1
+        ],
+        "pValue": 55.9,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "why their child prodigy is capable of learning so quickly"
+        },
+        {
+          "label": "B",
+          "text": "Laurent is the fastest student we have ever had"
+        },
+        {
+          "label": "C",
+          "text": "who participate in top sport"
+        },
+        {
+          "label": "D",
+          "text": "a tough course even for students of an average graduate age"
+        },
+        {
+          "label": "E",
+          "text": "what he wants to do with his life"
+        },
+        {
+          "label": "F",
+          "text": "as teachers tried to work out the extent of his talents"
+        },
+        {
+          "label": "G",
+          "text": "his parents pushed him into starting university early"
+        },
+        {
+          "label": "H",
+          "text": "but his teachers soon confirmed it"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          8.5,
+          17.4,
+          4.4,
+          41.6,
+          4.5,
+          2.8,
+          16.9,
+          3.3
+        ],
+        "pValue": 41.6,
+        "failed": 0.6
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "why their child prodigy is capable of learning so quickly"
+        },
+        {
+          "label": "B",
+          "text": "Laurent is the fastest student we have ever had"
+        },
+        {
+          "label": "C",
+          "text": "who participate in top sport"
+        },
+        {
+          "label": "D",
+          "text": "a tough course even for students of an average graduate age"
+        },
+        {
+          "label": "E",
+          "text": "what he wants to do with his life"
+        },
+        {
+          "label": "F",
+          "text": "as teachers tried to work out the extent of his talents"
+        },
+        {
+          "label": "G",
+          "text": "his parents pushed him into starting university early"
+        },
+        {
+          "label": "H",
+          "text": "but his teachers soon confirmed it"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          8.6,
+          9.8,
+          3.4,
+          9.8,
+          9.1,
+          6.2,
+          18.4,
+          34.1
+        ],
+        "pValue": 34.1,
+        "failed": 0.6
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "why their child prodigy is capable of learning so quickly"
+        },
+        {
+          "label": "B",
+          "text": "Laurent is the fastest student we have ever had"
+        },
+        {
+          "label": "C",
+          "text": "who participate in top sport"
+        },
+        {
+          "label": "D",
+          "text": "a tough course even for students of an average graduate age"
+        },
+        {
+          "label": "E",
+          "text": "what he wants to do with his life"
+        },
+        {
+          "label": "F",
+          "text": "as teachers tried to work out the extent of his talents"
+        },
+        {
+          "label": "G",
+          "text": "his parents pushed him into starting university early"
+        },
+        {
+          "label": "H",
+          "text": "but his teachers soon confirmed it"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          6.7,
+          9.2,
+          2.8,
+          8,
+          5.3,
+          42.5,
+          9.6,
+          15.2
+        ],
+        "pValue": 42.5,
+        "failed": 0.7
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "why their child prodigy is capable of learning so quickly"
+        },
+        {
+          "label": "B",
+          "text": "Laurent is the fastest student we have ever had"
+        },
+        {
+          "label": "C",
+          "text": "who participate in top sport"
+        },
+        {
+          "label": "D",
+          "text": "a tough course even for students of an average graduate age"
+        },
+        {
+          "label": "E",
+          "text": "what he wants to do with his life"
+        },
+        {
+          "label": "F",
+          "text": "as teachers tried to work out the extent of his talents"
+        },
+        {
+          "label": "G",
+          "text": "his parents pushed him into starting university early"
+        },
+        {
+          "label": "H",
+          "text": "but his teachers soon confirmed it"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          52.9,
+          6.6,
+          3.1,
+          5.8,
+          9.2,
+          12,
+          6.7,
+          3.1
+        ],
+        "pValue": 52.9,
+        "failed": 0.6
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "why their child prodigy is capable of learning so quickly"
+        },
+        {
+          "label": "B",
+          "text": "Laurent is the fastest student we have ever had"
+        },
+        {
+          "label": "C",
+          "text": "who participate in top sport"
+        },
+        {
+          "label": "D",
+          "text": "a tough course even for students of an average graduate age"
+        },
+        {
+          "label": "E",
+          "text": "what he wants to do with his life"
+        },
+        {
+          "label": "F",
+          "text": "as teachers tried to work out the extent of his talents"
+        },
+        {
+          "label": "G",
+          "text": "his parents pushed him into starting university early"
+        },
+        {
+          "label": "H",
+          "text": "but his teachers soon confirmed it"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          2.8,
+          8.1,
+          58.1,
+          8.1,
+          5,
+          11.5,
+          1.9,
+          4
+        ],
+        "pValue": 58.1,
+        "failed": 0.5
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "why their child prodigy is capable of learning so quickly"
+        },
+        {
+          "label": "B",
+          "text": "Laurent is the fastest student we have ever had"
+        },
+        {
+          "label": "C",
+          "text": "who participate in top sport"
+        },
+        {
+          "label": "D",
+          "text": "a tough course even for students of an average graduate age"
+        },
+        {
+          "label": "E",
+          "text": "what he wants to do with his life"
+        },
+        {
+          "label": "F",
+          "text": "as teachers tried to work out the extent of his talents"
+        },
+        {
+          "label": "G",
+          "text": "his parents pushed him into starting university early"
+        },
+        {
+          "label": "H",
+          "text": "but his teachers soon confirmed it"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          2.8,
+          5.5,
+          5.7,
+          15.2,
+          47.4,
+          9.9,
+          4.6,
+          8.3
+        ],
+        "pValue": 47.4,
+        "failed": 0.6
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "carry"
+        },
+        {
+          "label": "B",
+          "text": "include"
+        },
+        {
+          "label": "C",
+          "text": "keep"
+        },
+        {
+          "label": "D",
+          "text": "move"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          48,
+          8.4,
+          20.2,
+          23.2
+        ],
+        "pValue": 48,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "lastly"
+        },
+        {
+          "label": "B",
+          "text": "eventually"
+        },
+        {
+          "label": "C",
+          "text": "exactly"
+        },
+        {
+          "label": "D",
+          "text": "absolutely"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          5.4,
+          29.9,
+          42.8,
+          21.7
+        ],
+        "pValue": 29.9,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "considered"
+        },
+        {
+          "label": "B",
+          "text": "written"
+        },
+        {
+          "label": "C",
+          "text": "hoped"
+        },
+        {
+          "label": "D",
+          "text": "promised"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          28.2,
+          36.3,
+          7.7,
+          27.6
+        ],
+        "pValue": 27.6,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "take-up"
+        },
+        {
+          "label": "B",
+          "text": "takeout"
+        },
+        {
+          "label": "C",
+          "text": "take-off"
+        },
+        {
+          "label": "D",
+          "text": "takeaway"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          17.2,
+          21.8,
+          49.7,
+          11.1
+        ],
+        "pValue": 49.7,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "trouble"
+        },
+        {
+          "label": "B",
+          "text": "concern"
+        },
+        {
+          "label": "C",
+          "text": "danger"
+        },
+        {
+          "label": "D",
+          "text": "risk"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          25.3,
+          26.5,
+          15.3,
+          32.8
+        ],
+        "pValue": 26.5,
+        "failed": 0.1
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "be going"
+        },
+        {
+          "label": "B",
+          "text": "go"
+        },
+        {
+          "label": "C",
+          "text": "going"
+        },
+        {
+          "label": "D",
+          "text": "be gone"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          15.8,
+          46.8,
+          34,
+          3.2
+        ],
+        "pValue": 34,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "everywhere"
+        },
+        {
+          "label": "B",
+          "text": "nowhere"
+        },
+        {
+          "label": "C",
+          "text": "wherever"
+        },
+        {
+          "label": "D",
+          "text": "somewhere"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          89.7,
+          1.1,
+          5.6,
+          3.4
+        ],
+        "pValue": 89.7,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "safely"
+        },
+        {
+          "label": "B",
+          "text": "safe"
+        },
+        {
+          "label": "C",
+          "text": "safety"
+        },
+        {
+          "label": "D",
+          "text": "saving"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          11.7,
+          17.9,
+          55.4,
+          14.7
+        ],
+        "pValue": 55.4,
+        "failed": 0.3
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "will allow"
+        },
+        {
+          "label": "B",
+          "text": "would al-low"
+        },
+        {
+          "label": "C",
+          "text": "allows"
+        },
+        {
+          "label": "D",
+          "text": "has allowed"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          19.5,
+          34.9,
+          15.9,
+          29.5
+        ],
+        "pValue": 34.9,
+        "failed": 0.2
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "had wanted"
+        },
+        {
+          "label": "B",
+          "text": "wanted"
+        },
+        {
+          "label": "C",
+          "text": "want"
+        },
+        {
+          "label": "D",
+          "text": "wants"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          3.5,
+          15.2,
+          15.1,
+          65.9
+        ],
+        "pValue": 65.9,
+        "failed": 0.3
+      }
+    }
+  ]
+}

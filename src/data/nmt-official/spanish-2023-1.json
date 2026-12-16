@@ -1,0 +1,1704 @@
+{
+  "slug": "spanish-2023-1",
+  "subject": "spanish",
+  "year": 2023,
+  "variant": "1",
+  "title": "НМТ-2023, варіант 1",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2023/2023_isp-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2023/08/ZVIT-NMT_2023-Tom_2.pdf"
+  },
+  "passages": [
+    {
+      "text": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/spanish/2023-1/p01.webp",
+          "width": 1053,
+          "height": 1545,
+          "alt": "Текст до завдань 6–10, НМТ-2023, варіант 1, з іспанської мови"
+        }
+      ],
+      "scanReason": "no text"
+    },
+    {
+      "text": "<b>Algunos consejos para hacer la maleta de viaje</b>\nCuando se acercan las fechas de escapadas y viajes, hay algo que puede convertirse en una pesadilla: hacer la maleta. Saber qué llevar y cómo guardarlo es todo un arte, pero una vez que se aprende, <b>(17)</b>_____.\nAntes de ponerte manos a la obra, haz una lista de todo lo que <b>(18)</b>_____, teniendo en cuenta qué temperatura hace y qué piensas hacer allí.\nLos zapatos ocupan muchísimo espacio y <b>(19)</b>_____, por lo que es recomendable colocarlos primero y debajo del todo. Los zapatos deben ir en bolsas de plástico para que <b>(20)</b>_____. Si <b>(21)</b>_____, colócalas lo más arriba de la maleta para evitar que se arruguen.\nA veces es complicado, pero es importante que <b>(22)</b>_____ para poder traer regalos o recuerdos de viaje.",
+      "media": []
+    },
+    {
+      "text": "La música nos acompaña en todas las etapas de nuestra vida y, afortunadamente, hoy en día la <b>(23)</b>_____ educativa tiene claro el papel clave que <b>(24)</b>_____ la música en la formación global de los alumnos. Los estudios científicos <b>(25)</b>_____ que la música tiene efectos positivos en el desarrollo cognitivo, creativo, intelectual y psicológico de los niños. Incluso se ha demostrado que la música estimula el <b>(26)</b>_____ izquierdo del cerebro, el encargado del aprendizaje del lenguaje, los números y el <b>(27)</b>_____ de la lógica.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "Un estudio realizado por investigadores de España y Francia demuestra que tener una mente optimista aporta muchos beneficios para la salud tanto física como mental. De hecho, se está viendo que las personas optimistas tienen una vida más saludable y viven con menos estrés, es decir, tienen un mayor bienestar general en sus vidas.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Tu salud, lo primero en tu maleta"
+        },
+        {
+          "label": "B",
+          "text": "Bien en lo personal, mal en lo colectivo"
+        },
+        {
+          "label": "C",
+          "text": "La curación a través del sonido"
+        },
+        {
+          "label": "D",
+          "text": "Alimento que puede curar"
+        },
+        {
+          "label": "E",
+          "text": "¿Afecta la música al crecimiento de las plantas?"
+        },
+        {
+          "label": "F",
+          "text": "Un buen menú de verano"
+        },
+        {
+          "label": "G",
+          "text": "España se instala en el pesimismo"
+        },
+        {
+          "label": "H",
+          "text": "El pensamiento positivo mejora tu salud"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          7.3,
+          3.8,
+          3.8,
+          2.5,
+          1.3,
+          0,
+          11.3,
+          70
+        ],
+        "pValue": 70,
+        "failed": 0
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "Nos gusta lucir una buena figura en la playa. Sin embargo, aunque ya estemos de vacaciones veraniegas, no hay que descuidar la alimentación. No se trata de ponerse a régimen: la clave está en apostar por platos ligeros y saludables, aprovechando los productos frescos de temporada.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Tu salud, lo primero en tu maleta"
+        },
+        {
+          "label": "B",
+          "text": "Bien en lo personal, mal en lo colectivo"
+        },
+        {
+          "label": "C",
+          "text": "La curación a través del sonido"
+        },
+        {
+          "label": "D",
+          "text": "Alimento que puede curar"
+        },
+        {
+          "label": "E",
+          "text": "¿Afecta la música al crecimiento de las plantas?"
+        },
+        {
+          "label": "F",
+          "text": "Un buen menú de verano"
+        },
+        {
+          "label": "G",
+          "text": "España se instala en el pesimismo"
+        },
+        {
+          "label": "H",
+          "text": "El pensamiento positivo mejora tu salud"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          5,
+          3.6,
+          3.8,
+          10,
+          1.3,
+          75,
+          0,
+          1.3
+        ],
+        "pValue": 75,
+        "failed": 0
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "A la hora de preparar el equipaje, no debemos olvidar meter un botiquín con las medicinas que necesitamos para continuar nuestro tratamiento habitual o para poder frenar síntomas y enfermedades frecuentes del viajero tales como catarro, fiebre o dolor de estómago.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Tu salud, lo primero en tu maleta"
+        },
+        {
+          "label": "B",
+          "text": "Bien en lo personal, mal en lo colectivo"
+        },
+        {
+          "label": "C",
+          "text": "La curación a través del sonido"
+        },
+        {
+          "label": "D",
+          "text": "Alimento que puede curar"
+        },
+        {
+          "label": "E",
+          "text": "¿Afecta la música al crecimiento de las plantas?"
+        },
+        {
+          "label": "F",
+          "text": "Un buen menú de verano"
+        },
+        {
+          "label": "G",
+          "text": "España se instala en el pesimismo"
+        },
+        {
+          "label": "H",
+          "text": "El pensamiento positivo mejora tu salud"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          71.3,
+          6.3,
+          6.3,
+          3.5,
+          5,
+          1.3,
+          1.3,
+          5
+        ],
+        "pValue": 71.3,
+        "failed": 0
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "La cebolla es una verdadera medicina natural. Su efecto beneficioso es similar al del ajo, aunque cuenta con una ventaja: no pierde las propiedades al cocinarse. El caldo de cebolla ayuda a fortalecer el sistema inmunitario y a aliviar la inflamación de garganta. Comer cebollas también puede ayudar a controlar el azúcar en la sangre.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Tu salud, lo primero en tu maleta"
+        },
+        {
+          "label": "B",
+          "text": "Bien en lo personal, mal en lo colectivo"
+        },
+        {
+          "label": "C",
+          "text": "La curación a través del sonido"
+        },
+        {
+          "label": "D",
+          "text": "Alimento que puede curar"
+        },
+        {
+          "label": "E",
+          "text": "¿Afecta la música al crecimiento de las plantas?"
+        },
+        {
+          "label": "F",
+          "text": "Un buen menú de verano"
+        },
+        {
+          "label": "G",
+          "text": "España se instala en el pesimismo"
+        },
+        {
+          "label": "H",
+          "text": "El pensamiento positivo mejora tu salud"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          2.5,
+          6.3,
+          3.6,
+          68.8,
+          0,
+          7.5,
+          2.5,
+          8.8
+        ],
+        "pValue": 68.8,
+        "failed": 0
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "Mientras que la música siempre ha sido reconocida como una forma eficaz de terapia para dar salida a las emociones, el hecho de usar canciones para tratar dolencias físicas es relativamente nuevo. Los investigadores del Instituto de Salud Carlos III (Madrid) afirman que la música fortalece nuestro sistema inmunológico y reduce el estrés.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Tu salud, lo primero en tu maleta"
+        },
+        {
+          "label": "B",
+          "text": "Bien en lo personal, mal en lo colectivo"
+        },
+        {
+          "label": "C",
+          "text": "La curación a través del sonido"
+        },
+        {
+          "label": "D",
+          "text": "Alimento que puede curar"
+        },
+        {
+          "label": "E",
+          "text": "¿Afecta la música al crecimiento de las plantas?"
+        },
+        {
+          "label": "F",
+          "text": "Un buen menú de verano"
+        },
+        {
+          "label": "G",
+          "text": "España se instala en el pesimismo"
+        },
+        {
+          "label": "H",
+          "text": "El pensamiento positivo mejora tu salud"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          1.2,
+          3.8,
+          57.5,
+          2.5,
+          25,
+          0,
+          5,
+          5
+        ],
+        "pValue": 57.5,
+        "failed": 0
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/spanish/2023-1/t06.webp",
+          "width": 1290,
+          "height": 225,
+          "alt": "Завдання 6, НМТ-2023, варіант 1, з іспанської мови"
+        }
+      ],
+      "scanReason": "empty task",
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          31.3,
+          10,
+          2.4,
+          56.3
+        ],
+        "pValue": 56.3,
+        "failed": 0
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "Según el texto, la mayor parte de las flores se cultivan cerca de Bogotá porque",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "en las montañas la radiación solar es fuerte."
+        },
+        {
+          "label": "B",
+          "text": "la capital es un importante nudo de transporte."
+        },
+        {
+          "label": "C",
+          "text": "en esa zona hay muchas fábricas de invernaderos."
+        },
+        {
+          "label": "D",
+          "text": "suelen venderse en la capital colombiana."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          17.5,
+          57.5,
+          16.3,
+          8.7
+        ],
+        "pValue": 57.5,
+        "failed": 0
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "En la compañía donde trabaja José Gómez,",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "instruyen a los trabajadores en cultivar las plantas."
+        },
+        {
+          "label": "B",
+          "text": "estudian los procesos químicos."
+        },
+        {
+          "label": "C",
+          "text": "proyectan las viviendas para los funcionarios."
+        },
+        {
+          "label": "D",
+          "text": "trabajan los representantes de la APMA."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          56.3,
+          11.3,
+          8.6,
+          23.8
+        ],
+        "pValue": 56.3,
+        "failed": 0
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "En el texto se dice que la compañía Flores Prisma",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "intenta conquistar nuevos mercados internacionales."
+        },
+        {
+          "label": "B",
+          "text": "acelera la reconstrucción de los edificios que están en desuso."
+        },
+        {
+          "label": "C",
+          "text": "mejora las condiciones de vida de sus trabajadores."
+        },
+        {
+          "label": "D",
+          "text": "perfecciona la protección del medio ambiente."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          6.3,
+          25,
+          60,
+          8.7
+        ],
+        "pValue": 60,
+        "failed": 0
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "La Asociación Colombiana de Exportadores de Flores da certificados a las empresas que",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "reducen sus gastos corrientes."
+        },
+        {
+          "label": "B",
+          "text": "crean puestos de trabajo para las mujeres."
+        },
+        {
+          "label": "C",
+          "text": "respetan las leyes del mercado de venta."
+        },
+        {
+          "label": "D",
+          "text": "fomentan una cultura de ahorro del agua."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          10,
+          7.4,
+          13.8,
+          68.8
+        ],
+        "pValue": 68.8,
+        "failed": 0
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/spanish/2023-1/t11.webp",
+          "width": 1052,
+          "height": 553,
+          "alt": "Завдання 11, НМТ-2023, варіант 1, з іспанської мови: A El precio crecerá. B Tienen dos oﬁcinas. C No se va a poder usar. D En verano no abre por la tarde. E Actualmente trabaja en otro lugar. F Hay que entrar por otro lado. G Hay que pedir información. H Se va a hacer otro día."
+        }
+      ],
+      "scanReason": "labels BCDEFGH/ where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          2.5,
+          5,
+          1.1,
+          75,
+          5,
+          1.3,
+          6.3,
+          3.8
+        ],
+        "pValue": 75,
+        "failed": 0
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/spanish/2023-1/t12.webp",
+          "width": 1051,
+          "height": 540,
+          "alt": "Завдання 12, НМТ-2023, варіант 1, з іспанської мови: A El precio crecerá. B Tienen dos oﬁcinas. C No se va a poder usar. D En verano no abre por la tarde. E Actualmente trabaja en otro lugar. F Hay que entrar por otro lado. G Hay que pedir información. H Se va a hacer otro día."
+        }
+      ],
+      "scanReason": "labels BCDEFGH/ where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          1.3,
+          3.8,
+          80,
+          1.1,
+          2.5,
+          2.5,
+          7.5,
+          1.3
+        ],
+        "pValue": 80,
+        "failed": 0
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/spanish/2023-1/t13.webp",
+          "width": 1050,
+          "height": 503,
+          "alt": "Завдання 13, НМТ-2023, варіант 1, з іспанської мови: A El precio crecerá. B Tienen dos oﬁcinas. C No se va a poder usar. D En verano no abre por la tarde. E Actualmente trabaja en otro lugar. F Hay que entrar por otro lado. G Hay que pedir información. H Se va a hacer otro día."
+        }
+      ],
+      "scanReason": "labels BCDEFGH/ where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          5,
+          6.3,
+          5,
+          3.8,
+          1.1,
+          3.8,
+          75,
+          0
+        ],
+        "pValue": 75,
+        "failed": 0
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/spanish/2023-1/t14.webp",
+          "width": 888,
+          "height": 523,
+          "alt": "Завдання 14, НМТ-2023, варіант 1, з іспанської мови: A El precio crecerá. B Tienen dos oﬁcinas. C No se va a poder usar. D En verano no abre por la tarde. E Actualmente trabaja en otro lugar. F Hay que entrar por otro lado. G Hay que pedir información. H Se va a hacer otro día."
+        }
+      ],
+      "scanReason": "labels BCDEFGH/ where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          3.8,
+          5,
+          0,
+          2.5,
+          16.3,
+          66.3,
+          1.1,
+          5
+        ],
+        "pValue": 66.3,
+        "failed": 0
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/spanish/2023-1/t15.webp",
+          "width": 945,
+          "height": 522,
+          "alt": "Завдання 15, НМТ-2023, варіант 1, з іспанської мови: A El precio crecerá. B Tienen dos oﬁcinas. C No se va a poder usar. D En verano no abre por la tarde. E Actualmente trabaja en otro lugar. F Hay que entrar por otro lado. G Hay que pedir información. H Se va a hacer otro día."
+        }
+      ],
+      "scanReason": "labels BCDEFGH/ where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          5,
+          5,
+          6.3,
+          2.5,
+          7.5,
+          1.1,
+          3.8,
+          68.8
+        ],
+        "pValue": 68.8,
+        "failed": 0
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/spanish/2023-1/t16.webp",
+          "width": 895,
+          "height": 523,
+          "alt": "Завдання 16, НМТ-2023, варіант 1, з іспанської мови: A El precio crecerá. B Tienen dos oﬁcinas. C No se va a poder usar. D En verano no abre por la tarde. E Actualmente trabaja en otro lugar. F Hay que entrar por otro lado. G Hay que pedir información. H Se va a hacer otro día."
+        }
+      ],
+      "scanReason": "labels BCDEFGH/ where the key needs ABCDEFGH/",
+      "options": [
+        {
+          "label": "A",
+          "text": ""
+        },
+        {
+          "label": "B",
+          "text": ""
+        },
+        {
+          "label": "C",
+          "text": ""
+        },
+        {
+          "label": "D",
+          "text": ""
+        },
+        {
+          "label": "E",
+          "text": ""
+        },
+        {
+          "label": "F",
+          "text": ""
+        },
+        {
+          "label": "G",
+          "text": ""
+        },
+        {
+          "label": "H",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          86.3,
+          2.2,
+          1.3,
+          3.8,
+          0,
+          1.3,
+          3.8,
+          1.3
+        ],
+        "pValue": 86.3,
+        "failed": 0
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "llevas prendas de seda o alguna tela similar"
+        },
+        {
+          "label": "B",
+          "text": "dificultan la tarea de hacer la maleta"
+        },
+        {
+          "label": "C",
+          "text": "serán más productivos"
+        },
+        {
+          "label": "D",
+          "text": "no ensucien tu ropa"
+        },
+        {
+          "label": "E",
+          "text": "se convierte en una rutina sencilla y rápida"
+        },
+        {
+          "label": "F",
+          "text": "dejes espacio libre en la maleta"
+        },
+        {
+          "label": "G",
+          "text": "vas a llevar a tu destino"
+        },
+        {
+          "label": "H",
+          "text": "haya ropa mojada"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          7.5,
+          16.3,
+          6.3,
+          3.8,
+          60,
+          2.5,
+          2.5,
+          0
+        ],
+        "pValue": 60,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "llevas prendas de seda o alguna tela similar"
+        },
+        {
+          "label": "B",
+          "text": "dificultan la tarea de hacer la maleta"
+        },
+        {
+          "label": "C",
+          "text": "serán más productivos"
+        },
+        {
+          "label": "D",
+          "text": "no ensucien tu ropa"
+        },
+        {
+          "label": "E",
+          "text": "se convierte en una rutina sencilla y rápida"
+        },
+        {
+          "label": "F",
+          "text": "dejes espacio libre en la maleta"
+        },
+        {
+          "label": "G",
+          "text": "vas a llevar a tu destino"
+        },
+        {
+          "label": "H",
+          "text": "haya ropa mojada"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          13.8,
+          1.3,
+          8.8,
+          5,
+          6.3,
+          0,
+          58.8,
+          5
+        ],
+        "pValue": 58.8,
+        "failed": 1
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "llevas prendas de seda o alguna tela similar"
+        },
+        {
+          "label": "B",
+          "text": "dificultan la tarea de hacer la maleta"
+        },
+        {
+          "label": "C",
+          "text": "serán más productivos"
+        },
+        {
+          "label": "D",
+          "text": "no ensucien tu ropa"
+        },
+        {
+          "label": "E",
+          "text": "se convierte en una rutina sencilla y rápida"
+        },
+        {
+          "label": "F",
+          "text": "dejes espacio libre en la maleta"
+        },
+        {
+          "label": "G",
+          "text": "vas a llevar a tu destino"
+        },
+        {
+          "label": "H",
+          "text": "haya ropa mojada"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          2.5,
+          60,
+          7.5,
+          5,
+          3.8,
+          10,
+          3.8,
+          6.3
+        ],
+        "pValue": 60,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "llevas prendas de seda o alguna tela similar"
+        },
+        {
+          "label": "B",
+          "text": "dificultan la tarea de hacer la maleta"
+        },
+        {
+          "label": "C",
+          "text": "serán más productivos"
+        },
+        {
+          "label": "D",
+          "text": "no ensucien tu ropa"
+        },
+        {
+          "label": "E",
+          "text": "se convierte en una rutina sencilla y rápida"
+        },
+        {
+          "label": "F",
+          "text": "dejes espacio libre en la maleta"
+        },
+        {
+          "label": "G",
+          "text": "vas a llevar a tu destino"
+        },
+        {
+          "label": "H",
+          "text": "haya ropa mojada"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          5,
+          3.8,
+          6.3,
+          70,
+          1.3,
+          7.5,
+          2.5,
+          2.5
+        ],
+        "pValue": 70,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "llevas prendas de seda o alguna tela similar"
+        },
+        {
+          "label": "B",
+          "text": "dificultan la tarea de hacer la maleta"
+        },
+        {
+          "label": "C",
+          "text": "serán más productivos"
+        },
+        {
+          "label": "D",
+          "text": "no ensucien tu ropa"
+        },
+        {
+          "label": "E",
+          "text": "se convierte en una rutina sencilla y rápida"
+        },
+        {
+          "label": "F",
+          "text": "dejes espacio libre en la maleta"
+        },
+        {
+          "label": "G",
+          "text": "vas a llevar a tu destino"
+        },
+        {
+          "label": "H",
+          "text": "haya ropa mojada"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          46.3,
+          3.8,
+          6.3,
+          3.8,
+          1.3,
+          8.8,
+          10,
+          18.8
+        ],
+        "pValue": 46.3,
+        "failed": 0.9
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "llevas prendas de seda o alguna tela similar"
+        },
+        {
+          "label": "B",
+          "text": "dificultan la tarea de hacer la maleta"
+        },
+        {
+          "label": "C",
+          "text": "serán más productivos"
+        },
+        {
+          "label": "D",
+          "text": "no ensucien tu ropa"
+        },
+        {
+          "label": "E",
+          "text": "se convierte en una rutina sencilla y rápida"
+        },
+        {
+          "label": "F",
+          "text": "dejes espacio libre en la maleta"
+        },
+        {
+          "label": "G",
+          "text": "vas a llevar a tu destino"
+        },
+        {
+          "label": "H",
+          "text": "haya ropa mojada"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          12.5,
+          3.8,
+          3.8,
+          5,
+          2.5,
+          62.5,
+          2.5,
+          6.3
+        ],
+        "pValue": 62.5,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "diversidad"
+        },
+        {
+          "label": "B",
+          "text": "agencia"
+        },
+        {
+          "label": "C",
+          "text": "medida"
+        },
+        {
+          "label": "D",
+          "text": "comunidad"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          10,
+          18.8,
+          13.8,
+          56.3
+        ],
+        "pValue": 56.3,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "recrea"
+        },
+        {
+          "label": "B",
+          "text": "juega"
+        },
+        {
+          "label": "C",
+          "text": "suma"
+        },
+        {
+          "label": "D",
+          "text": "valora"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          27.5,
+          25,
+          10,
+          36.3
+        ],
+        "pValue": 25,
+        "failed": 1.2
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "parecen"
+        },
+        {
+          "label": "B",
+          "text": "estimulan"
+        },
+        {
+          "label": "C",
+          "text": "señalan"
+        },
+        {
+          "label": "D",
+          "text": "cesan"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          28.8,
+          15,
+          47.5,
+          7.5
+        ],
+        "pValue": 47.5,
+        "failed": 1.2
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "hemisferio"
+        },
+        {
+          "label": "B",
+          "text": "espacio"
+        },
+        {
+          "label": "C",
+          "text": "puesto"
+        },
+        {
+          "label": "D",
+          "text": "vacío"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          48.8,
+          28.8,
+          15,
+          6.3
+        ],
+        "pValue": 48.8,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "suceso"
+        },
+        {
+          "label": "B",
+          "text": "compromiso"
+        },
+        {
+          "label": "C",
+          "text": "rasgo"
+        },
+        {
+          "label": "D",
+          "text": "uso"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          13.8,
+          5,
+          10,
+          70
+        ],
+        "pValue": 70,
+        "failed": 1.2
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "Parece que no me escuchas, ¿_____ qué estás pensando?",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "en"
+        },
+        {
+          "label": "B",
+          "text": "al"
+        },
+        {
+          "label": "C",
+          "text": "sin"
+        },
+        {
+          "label": "D",
+          "text": "a"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          67.5,
+          6.3,
+          6.3,
+          18.8
+        ],
+        "pValue": 67.5,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "Por favor, prepara el café, pero no lo _____ muy cargado.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "haga"
+        },
+        {
+          "label": "B",
+          "text": "haz"
+        },
+        {
+          "label": "C",
+          "text": "hagas"
+        },
+        {
+          "label": "D",
+          "text": "hace"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          12.5,
+          6.3,
+          71.3,
+          8.8
+        ],
+        "pValue": 71.3,
+        "failed": 1.1
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "Estos documentos_____ ha enviado el señor López.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "los nos"
+        },
+        {
+          "label": "B",
+          "text": "nos los"
+        },
+        {
+          "label": "C",
+          "text": "les nos"
+        },
+        {
+          "label": "D",
+          "text": "nos les"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          23.8,
+          55,
+          5,
+          15
+        ],
+        "pValue": 55,
+        "failed": 1.2
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "Me he acordado _____ que no tengo dinero en absoluto.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "por"
+        },
+        {
+          "label": "B",
+          "text": "a"
+        },
+        {
+          "label": "C",
+          "text": "en"
+        },
+        {
+          "label": "D",
+          "text": "de"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          25,
+          3.8,
+          5,
+          65
+        ],
+        "pValue": 65,
+        "failed": 1.2
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "¡Ojalá ella _____ tan buena persona como usted nos asegura!",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "será"
+        },
+        {
+          "label": "B",
+          "text": "sea"
+        },
+        {
+          "label": "C",
+          "text": "era"
+        },
+        {
+          "label": "D",
+          "text": "sería"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          30,
+          43.8,
+          11.3,
+          13.8
+        ],
+        "pValue": 43.8,
+        "failed": 1.1
+      }
+    }
+  ]
+}

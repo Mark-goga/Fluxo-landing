@@ -1,0 +1,20 @@
+---
+// Every subject's official NMT tests, one page a year: /uk/nmt/<subject>/nmt-<year>/.
+import OfficialYearPage from "@site/components/tools/OfficialYearPage.astro";
+import { officialYears } from "@site/data/nmt-official";
+import { NMT_SUBJECTS, SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-official/subjects";
+
+export const getStaticPaths = () =>
+  NMT_SUBJECTS.flatMap((subject) =>
+    officialYears(subject).map((year) => ({ params: { subject: SUBJECT_NAMES[subject].slug, year: `nmt-${year}` }, props: { subject, year } })),
+  );
+
+interface Props {
+  subject: NmtSubject;
+  year: number;
+}
+
+const { subject, year } = Astro.props;
+---
+
+<OfficialYearPage subject={subject} year={year} />

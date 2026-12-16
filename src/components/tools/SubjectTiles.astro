@@ -1,0 +1,55 @@
+---
+// A subject's decks and tests as tiles (data/tools/nmt-tiles-uk.ts): one look on every page.
+import type { Tile } from "@site/data/tools/nmt-tiles-uk";
+
+interface Props {
+  tiles: Tile[];
+}
+
+const { tiles } = Astro.props;
+---
+
+<div class="decks">
+  {tiles.map((tile) =>
+    tile.type === "soon" ? (
+      <div class="deck deck--soon">
+        <span class="deck-kind">{tile.kind}</span>
+        <span class="deck-title">{tile.title}</span>
+        <span class="deck-meta">{tile.meta}</span>
+      </div>
+    ) : tile.type === "generator" ? (
+      <a class="deck deck--generator" href={tile.href}>
+        <span class="deck-kind">{tile.kind}</span>
+        <span class="deck-title">{tile.title}</span>
+        <span class="deck-meta">{tile.meta}</span>
+        <span class="deck-go">{tile.go}</span>
+      </a>
+    ) : (
+      <a class="deck tl-sheet" href={tile.href}>
+        <span class="deck-kind">{tile.kind}</span>
+        {tile.sample && "mark" in tile.sample && (
+          <span class="deck-sample tl-num">
+            <span class="tl-mark">{tile.sample.mark}</span>
+          </span>
+        )}
+        {tile.sample && "word" in tile.sample && <span class="deck-sample deck-sample--word">{tile.sample.word}</span>}
+        {tile.sample && "faces" in tile.sample && (
+          <span class="deck-faces" aria-hidden="true">
+            {tile.sample.faces.map((face) => (
+              <span>{face}</span>
+            ))}
+          </span>
+        )}
+        {tile.sample && "stressed" in tile.sample && (
+          <span class="deck-sample deck-sample--word">
+            {tile.sample.stressed[0]}
+            <span class="deck-stress">{tile.sample.stressed[1]}</span>
+            {tile.sample.stressed[2]}
+          </span>
+        )}
+        <span class="deck-title">{tile.title}</span>
+        <span class="deck-meta">{tile.meta}</span>
+      </a>
+    ),
+  )}
+</div>

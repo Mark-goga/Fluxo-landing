@@ -5,9 +5,11 @@
   "variant": "1",
   "title": "НМТ-2024, варіант 1",
   "source": {
-    "report": "https://testportal.gov.ua/wp-content/uploads/2024/09/Zvit-NMT_2024-Tom_2_red.pdf",
-    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2024/2024_hist-1.pdf"
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2024/2024_hist-1.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2024/09/Zvit-NMT_2024-Tom_2_red.pdf"
   },
+  "passages": [],
   "tasks": [
     {
       "number": 1,
@@ -542,21 +544,19 @@
     {
       "number": 13,
       "kind": "single",
-      "prompt": "Предмети експозиції, зображені на фото, доречно використовувати екскурсоводу під час розповіді відвідувачам музею про наслідки",
+      "prompt": "Предмети експозиції, зображені на фото, доречно використовувати екскурсоводу під час розповіді відвідувачам музею про наслідки «Підрахунок трудоднів в колгоспах» ТРУДОВА книжка колгоспника для запису трудоднів",
       "media": [
         {
           "src": "/nmt/history/2024-1/t13-1.webp",
           "width": 547,
           "height": 177,
-          "alt": "Фото до завдання 13, НМТ-2024, варіант 1",
-          "caption": "«Підрахунок трудоднів в колгоспах»"
+          "alt": "Фото до завдання 13, НМТ-2024, варіант 1"
         },
         {
           "src": "/nmt/history/2024-1/t13-2.webp",
           "width": 212,
           "height": 179,
-          "alt": "Фото до завдання 13, НМТ-2024, варіант 1",
-          "caption": "ТРУДОВА книжка колгоспника для запису трудоднів"
+          "alt": "Фото до завдання 13, НМТ-2024, варіант 1"
         },
         {
           "src": "/nmt/history/2024-1/t13-3.webp",

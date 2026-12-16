@@ -14,11 +14,11 @@ import {
   curveUk,
   nmtQuizLabelsUk,
   officialCopyUk,
-  officialPathUk,
   relatedUk,
   subjectsUk,
   toolPaths,
 } from "@site/data/tools/shared-uk";
+import { officialPath } from "@site/data/tools/nmt-subjects-uk";
 import { officialTests, officialYears } from "@site/data/nmt-official";
 import type { OfficialTask } from "@site/data/nmt-official/schema";
 import { officialMockSet, officialPool } from "@site/lib/tools/mixed-sets";
@@ -276,7 +276,7 @@ const jsonLd = learningResourceLd({
         </div>
         <div class="tl-related">
           {years.map((year) => (
-            <a class="tl-sheet" href={officialPathUk(year)}>
+            <a class="tl-sheet" href={officialPath("history", year)}>
               <span class="tl-related-kind">Офіційні завдання</span>
               <h3>НМТ-{year} з історії України</h3>
               <p>{pool.filter((entry) => entry.test.slug.startsWith(`history-${year}-`)).length} завдань з відповідями.</p>

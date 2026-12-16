@@ -1,0 +1,303 @@
+{
+  "slug": "nmt-french-participles",
+  "version": 1,
+  "subject": "french",
+  "kind": "verb",
+  "title": "Неправильні дієприкметники французьких дієслів (participe passé)",
+  "source": {
+    "label": "Wiktionary (fr): статті дієприкметників (participe passé)",
+    "url": "https://fr.wiktionary.org/wiki/Cat%C3%A9gorie%3AFormes_de_verbes_en_fran%C3%A7ais"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "u",
+      "title": "Причастя на -u",
+      "range": "20 дієслів",
+      "items": [
+        {
+          "key": "avoir",
+          "front": "avoir",
+          "back": "eu",
+          "extra": "мати"
+        },
+        {
+          "key": "lire",
+          "front": "lire",
+          "back": "lu",
+          "extra": "читати"
+        },
+        {
+          "key": "voir",
+          "front": "voir",
+          "back": "vu",
+          "extra": "бачити"
+        },
+        {
+          "key": "venir",
+          "front": "venir",
+          "back": "venu",
+          "extra": "приходити"
+        },
+        {
+          "key": "devenir",
+          "front": "devenir",
+          "back": "devenu",
+          "extra": "ставати"
+        },
+        {
+          "key": "revenir",
+          "front": "revenir",
+          "back": "revenu",
+          "extra": "повертатися"
+        },
+        {
+          "key": "tenir",
+          "front": "tenir",
+          "back": "tenu",
+          "extra": "тримати"
+        },
+        {
+          "key": "obtenir",
+          "front": "obtenir",
+          "back": "obtenu",
+          "extra": "отримувати, одержувати"
+        },
+        {
+          "key": "pouvoir",
+          "front": "pouvoir",
+          "back": "pu",
+          "extra": "могти"
+        },
+        {
+          "key": "vouloir",
+          "front": "vouloir",
+          "back": "voulu",
+          "extra": "хотіти"
+        },
+        {
+          "key": "savoir",
+          "front": "savoir",
+          "back": "su",
+          "extra": "знати"
+        },
+        {
+          "key": "devoir",
+          "front": "devoir",
+          "back": "dû",
+          "extra": "мусити, бути винним"
+        },
+        {
+          "key": "boire",
+          "front": "boire",
+          "back": "bu",
+          "extra": "пити"
+        },
+        {
+          "key": "croire",
+          "front": "croire",
+          "back": "cru",
+          "extra": "вірити"
+        },
+        {
+          "key": "connaitre",
+          "front": "connaître",
+          "back": "connu",
+          "extra": "знати"
+        },
+        {
+          "key": "recevoir",
+          "front": "recevoir",
+          "back": "reçu",
+          "extra": "отримувати, одержувати"
+        },
+        {
+          "key": "vivre",
+          "front": "vivre",
+          "back": "vécu",
+          "extra": "жити"
+        },
+        {
+          "key": "courir",
+          "front": "courir",
+          "back": "couru",
+          "extra": "бігти, бігати"
+        },
+        {
+          "key": "battre",
+          "front": "battre",
+          "back": "battu",
+          "extra": "бити"
+        },
+        {
+          "key": "plaire",
+          "front": "plaire",
+          "back": "plu",
+          "extra": "подобатися"
+        }
+      ]
+    },
+    {
+      "key": "i-is-it",
+      "title": "Причастя на -i, -is, -it",
+      "range": "13 дієслів",
+      "items": [
+        {
+          "key": "dire",
+          "front": "dire",
+          "back": "dit",
+          "extra": "казати, сказати"
+        },
+        {
+          "key": "ecrire",
+          "front": "écrire",
+          "back": "écrit",
+          "extra": "писати"
+        },
+        {
+          "key": "faire",
+          "front": "faire",
+          "back": "fait",
+          "extra": "робити"
+        },
+        {
+          "key": "conduire",
+          "front": "conduire",
+          "back": "conduit",
+          "extra": "вести, керувати"
+        },
+        {
+          "key": "construire",
+          "front": "construire",
+          "back": "construit",
+          "extra": "будувати"
+        },
+        {
+          "key": "prendre",
+          "front": "prendre",
+          "back": "pris",
+          "extra": "брати"
+        },
+        {
+          "key": "apprendre",
+          "front": "apprendre",
+          "back": "appris",
+          "extra": "вчити, вивчати"
+        },
+        {
+          "key": "comprendre",
+          "front": "comprendre",
+          "back": "compris",
+          "extra": "розуміти"
+        },
+        {
+          "key": "mettre",
+          "front": "mettre",
+          "back": "mis",
+          "extra": "класти, ставити"
+        },
+        {
+          "key": "permettre",
+          "front": "permettre",
+          "back": "permis",
+          "extra": "дозволяти"
+        },
+        {
+          "key": "promettre",
+          "front": "promettre",
+          "back": "promis",
+          "extra": "обіцяти"
+        },
+        {
+          "key": "rire",
+          "front": "rire",
+          "back": "ri",
+          "extra": "сміятися"
+        },
+        {
+          "key": "suivre",
+          "front": "suivre",
+          "back": "suivi",
+          "extra": "слідувати, іти за"
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "Інші причастя",
+      "range": "11 дієслів",
+      "items": [
+        {
+          "key": "etre",
+          "front": "être",
+          "back": "été",
+          "extra": "бути"
+        },
+        {
+          "key": "aller",
+          "front": "aller",
+          "back": "allé",
+          "extra": "іти, йти"
+        },
+        {
+          "key": "naitre",
+          "front": "naître",
+          "back": "né",
+          "extra": "народжуватися"
+        },
+        {
+          "key": "mourir",
+          "front": "mourir",
+          "back": "mort",
+          "extra": "помирати, вмирати"
+        },
+        {
+          "key": "ouvrir",
+          "front": "ouvrir",
+          "back": "ouvert",
+          "extra": "відкривати, відчиняти"
+        },
+        {
+          "key": "offrir",
+          "front": "offrir",
+          "back": "offert",
+          "extra": "дарувати, пропонувати"
+        },
+        {
+          "key": "couvrir",
+          "front": "couvrir",
+          "back": "couvert",
+          "extra": "покривати, накривати"
+        },
+        {
+          "key": "decouvrir",
+          "front": "découvrir",
+          "back": "découvert",
+          "extra": "відкривати"
+        },
+        {
+          "key": "souffrir",
+          "front": "souffrir",
+          "back": "souffert",
+          "extra": "страждати"
+        },
+        {
+          "key": "peindre",
+          "front": "peindre",
+          "back": "peint",
+          "extra": "фарбувати, малювати"
+        },
+        {
+          "key": "craindre",
+          "front": "craindre",
+          "back": "craint",
+          "extra": "боятися"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "79aae28c-6f73-512f-b8d0-4a052113a977",
+    "version": 1
+  }
+}

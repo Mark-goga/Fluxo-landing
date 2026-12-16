@@ -21,6 +21,8 @@ export type DeckPracticeCopy = {
   both: string;
   onSheet: string;
   sheetHint: string;
+  // A verb or pair deck asks its own question: "{x}: які друга і третя форми?".
+  ask?: { card: string; which: string; what: string };
 };
 
 export type PracticeCard = {
@@ -84,7 +86,11 @@ const choice = (
   explain: (item: DeckItem) => string,
   copy: DeckPracticeCopy,
 ): PracticeQuestion => {
-  const wrong = distinctBy(pool, answer, answer(target), OPTION_COUNT - 1);
+  // A distractor that shares the asked side would be a second right answer: two works of one
+  // author, two events of one year.
+  const asked = answer === front ? back : front;
+  const fair = pool.filter((item) => asked(item) !== asked(target));
+  const wrong = distinctBy(fair, answer, answer(target), OPTION_COUNT - 1);
   const options = shuffled([target, ...wrong], random);
   const others = wrong.map(explain).join("; ");
   return {
@@ -143,10 +149,12 @@ export const deckQuestion = (
       ? choice(item, pool, random, fill(copy.personWhat, escapeHtml(item.front)), back, explain, copy)
       : choice(item, pool, random, fill(copy.personWho, escapeHtml(item.back)), front, explain, copy);
   }
-  const explain = (entry: DeckItem) => `${escapeHtml(entry.front)}: ${escapeHtml(entry.back)}`;
+  const explain = (entry: DeckItem) => `${escapeHtml(entry.front)}: ${escapeHtml(entry.back)}${deck.kind === "verb" && entry.extra ? ` (${escapeHtml(entry.extra)})` : ""}`;
+  const which = (deck.kind === "verb" || deck.kind === "pair") && copy.ask ? copy.ask.which : copy.formulaWhich;
+  const what = (deck.kind === "verb" || deck.kind === "pair") && copy.ask ? copy.ask.what : copy.formulaWhat;
   return flip
-    ? choice(item, pool, random, fill(copy.formulaWhat, escapeHtml(item.back)), front, explain, copy)
-    : choice(item, pool, random, fill(copy.formulaWhich, escapeHtml(item.front)), back, explain, copy);
+    ? choice(item, pool, random, fill(what, escapeHtml(item.back)), front, explain, copy)
+    : choice(item, pool, random, fill(which, escapeHtml(item.front)), back, explain, copy);
 };
 
 export const deckQuiz = (
@@ -168,7 +176,7 @@ export const deckQuiz = (
 };
 
 const cardOf = (deck: Deck, item: DeckItem, topic: string, copy: DeckPracticeCopy): PracticeCard => {
-  const hint = `${copy.cardPrompt[deck.kind]} ${copy.cardHint}`;
+  const hint = `${copy.ask?.card ?? copy.cardPrompt[deck.kind]} ${copy.cardHint}`;
   const base = { key: item.key, topic, kicker: escapeHtml(topic), hint };
   if (deck.kind === "person") {
     return { ...base, front: escapeHtml(item.back), back: escapeHtml(item.front), backSub: escapeHtml(item.extra ?? "") };

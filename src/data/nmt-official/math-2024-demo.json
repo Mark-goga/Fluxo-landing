@@ -1,0 +1,859 @@
+{
+  "slug": "math-2024-demo",
+  "subject": "math",
+  "year": 2024,
+  "variant": "demo",
+  "title": "НМТ-2024, демоваріант",
+  "source": {
+    "page": "https://testportal.gov.ua/demonstratsijni-varianty-nmt-2026/",
+    "file": "https://testportal.gov.ua/wp-content/uploads/2024/02/NMT_2024-Matematyka-Demo_sajt.pdf"
+  },
+  "passages": [],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "У першу годину роботи на телефон гарячої лінії надійшло 145 дзвінків, а за другу годину – на 17 дзвінків більше. Скільки всього дзвінків надійшло на телефон гарячої лінії за дві години роботи?",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "307"
+        },
+        {
+          "label": "Б",
+          "text": "290"
+        },
+        {
+          "label": "В",
+          "text": "287"
+        },
+        {
+          "label": "Г",
+          "text": "273"
+        },
+        {
+          "label": "Д",
+          "text": "162"
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t02.webp",
+          "width": 1056,
+          "height": 241,
+          "alt": "Завдання 2, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "a sign missing from the text layer between \"1 3\"",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "На рисунку зображено пряму трикутну призму. Її бічною гранню є",
+      "media": [
+        {
+          "src": "/nmt/math/2024-demo/t03.webp",
+          "width": 67,
+          "height": 91,
+          "alt": "Зображення до завдання 3, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "options": [
+        {
+          "label": "А",
+          "text": "трикутник"
+        },
+        {
+          "label": "Б",
+          "text": "прямокутник"
+        },
+        {
+          "label": "В",
+          "text": "відрізок"
+        },
+        {
+          "label": "Г",
+          "text": "паралелограм, що не є прямокутником"
+        },
+        {
+          "label": "Д",
+          "text": "ромб, що не є квадратом"
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "Якщо <i>т = п –</i> 1, то 7 <i>– т</i> =",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "<i>п –</i> 8"
+        },
+        {
+          "label": "Б",
+          "text": "6 <i>– п</i>"
+        },
+        {
+          "label": "В",
+          "text": "8 <i>– п</i>"
+        },
+        {
+          "label": "Г",
+          "text": "<i>п –</i> 6"
+        },
+        {
+          "label": "Д",
+          "text": "6 <i>+ п</i>"
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "Кола із центрами в точках <i>О</i> і <i>О</i><sub>1</sub> мають внутрішній дотик (див. рисунок). Обчисліть відстань <i>ОО</i> , якщо радіуси кіл дорівнюють 12 см і 8 см. 1",
+      "media": [
+        {
+          "src": "/nmt/math/2024-demo/t05.webp",
+          "width": 204,
+          "height": 204,
+          "alt": "Зображення до завдання 5, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "options": [
+        {
+          "label": "А",
+          "text": "1,5 см"
+        },
+        {
+          "label": "Б",
+          "text": "2 см"
+        },
+        {
+          "label": "В",
+          "text": "3 см"
+        },
+        {
+          "label": "Г",
+          "text": "4 см"
+        },
+        {
+          "label": "Д",
+          "text": "8 см"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "Розв’яжіть нерівність 0,2<i>x</i>−54&lt;0.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "<sub>(</sub>−∞<sub>;270)</sub>"
+        },
+        {
+          "label": "Б",
+          "text": "(270;+∞)"
+        },
+        {
+          "label": "В",
+          "text": "<sub>(</sub>−∞<sub>;2,7)</sub>"
+        },
+        {
+          "label": "Г",
+          "text": "<sub>(</sub>−∞<sub>;27)</sub>"
+        },
+        {
+          "label": "Д",
+          "text": "(10,8;+∞)"
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "На рисунку зображено графік функції <i>y</i>= <i>f</i>(<i>x</i>), визначеної на проміжку [1;8]. Скільки нулів має ця функція на заданому проміжку?",
+      "media": [
+        {
+          "src": "/nmt/math/2024-demo/t07.webp",
+          "width": 318,
+          "height": 264,
+          "alt": "Зображення до завдання 7, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "options": [
+        {
+          "label": "А",
+          "text": "жодного"
+        },
+        {
+          "label": "Б",
+          "text": "один"
+        },
+        {
+          "label": "В",
+          "text": "два"
+        },
+        {
+          "label": "Г",
+          "text": "три"
+        },
+        {
+          "label": "Д",
+          "text": "чотири"
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Спростіть вираз <i>a</i>(<i>a +</i> 2<i>b</i>) <i>–</i> (<i>a + b</i>)<sup>2</sup>.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "4<i>ab + b</i><sup>2</sup>"
+        },
+        {
+          "label": "Б",
+          "text": "4<i>ab – b</i><sup>2</sup>"
+        },
+        {
+          "label": "В",
+          "text": "–<i>b</i><sup>2</sup>"
+        },
+        {
+          "label": "Г",
+          "text": "2<i>ab – b</i><sup>2</sup>"
+        },
+        {
+          "label": "Д",
+          "text": "<i>b</i><sup>2</sup>"
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t09.webp",
+          "width": 943,
+          "height": 330,
+          "alt": "Завдання 9, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "unreadable character in \"\"",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t10.webp",
+          "width": 1086,
+          "height": 123,
+          "alt": "Завдання 10, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "ink 82",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t11.webp",
+          "width": 1035,
+          "height": 161,
+          "alt": "Завдання 11, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "unreadable character in \"\"",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t12.webp",
+          "width": 1088,
+          "height": 231,
+          "alt": "Завдання 12, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "unplaced text: log | 1 | ( | x | + | 1 | )",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t13.webp",
+          "width": 1069,
+          "height": 103,
+          "alt": "Завдання 13, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "no question text",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t14.webp",
+          "width": 1045,
+          "height": 275,
+          "alt": "Завдання 14, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "unreadable character in \"\"",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t15.webp",
+          "width": 531,
+          "height": 298,
+          "alt": "Завдання 15, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "unplaced text: 5 | 2 | 5 | 2",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 16,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t16.webp",
+          "width": 1041,
+          "height": 418,
+          "alt": "Завдання 16, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "a formula set in several storeys",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Б, 2–Г, 3–Д",
+      "key": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "number": 17,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t17.webp",
+          "width": 1101,
+          "height": 316,
+          "alt": "Завдання 17, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "unplaced text: a | − | a | − | a | a",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Д, 2–Г, 3–В",
+      "key": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "number": 18,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t18.webp",
+          "width": 1107,
+          "height": 413,
+          "alt": "Завдання 18, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "choice А is empty",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Г, 2–Д, 3–А",
+      "key": [
+        3,
+        4,
+        0
+      ]
+    },
+    {
+      "number": 19,
+      "kind": "open",
+      "prompt": "<b>місці. Відповідь записуйте лише десятковим дробом, урахувавши положення коми. Знак «мінус» записуйте перед першою цифрою числа. 19</b> На рисунку зображено <b>фрагмент</b> частини поперечного перерізу стосу дерев’яних колод. У нижньому ряду стосу 13 колод, а у верхньому – одна. Визначте загальну кількість колод у цьому стосі. Відповідь: , .",
+      "media": [
+        {
+          "src": "/nmt/math/2024-demo/t19.webp",
+          "width": 289,
+          "height": 260,
+          "alt": "Зображення до завдання 19, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "answer": [
+        "91"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "91",
+      "key": []
+    },
+    {
+      "number": 20,
+      "kind": "open",
+      "prompt": "Редактор стрічки новин вирішує, у якій послідовності розмістити 6 різних новин: 2 політичні, 3 суспільні та 1 спортивну. Скільки всього є різних послідовностей розміщення цих 6 новин у стрічці за умови, що політичні новини мають передувати іншим, а спортивна новина має бути останньою? Уважайте, що кожна з цих 6 новин у стрічці не повторюватиметься. Відповідь: , .",
+      "media": [],
+      "answer": [
+        "12"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "12",
+      "key": []
+    },
+    {
+      "number": 21,
+      "kind": "open",
+      "prompt": "У прямокутній системі координат у просторі задано вектор <i>АВ</i>(−3;8;1) і точку <i>В</i>(7; –2; 0), точка <i>О</i> – початок координат. Обчисліть скалярний добуток <i>ОА</i>·<i>АВ</i>. Відповідь: , .",
+      "media": [],
+      "answer": [
+        "–111"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "–111",
+      "key": []
+    },
+    {
+      "number": 22,
+      "kind": "open",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2024-demo/t22-1.webp",
+          "width": 1009,
+          "height": 154,
+          "alt": "Завдання 22, НМТ-2024, демоваріант, з математики"
+        },
+        {
+          "src": "/nmt/math/2024-demo/t22-2.webp",
+          "width": 1005,
+          "height": 1404,
+          "alt": "Завдання 22, НМТ-2024, демоваріант, з математики"
+        },
+        {
+          "src": "/nmt/math/2024-demo/t22-3.webp",
+          "width": 995,
+          "height": 1483,
+          "alt": "Завдання 22, НМТ-2024, демоваріант, з математики"
+        },
+        {
+          "src": "/nmt/math/2024-demo/t22-4.webp",
+          "width": 1030,
+          "height": 1471,
+          "alt": "Завдання 22, НМТ-2024, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "unreadable character in \"\"",
+      "answer": [
+        "–3,5"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "–3,5",
+      "key": []
+    }
+  ]
+}

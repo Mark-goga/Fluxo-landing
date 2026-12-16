@@ -1,0 +1,387 @@
+{
+  "slug": "nmt-geography-capitals",
+  "version": 1,
+  "subject": "geography",
+  "kind": "pair",
+  "title": "Країни світу та їхні столиці",
+  "source": {
+    "label": "Вікідані: столиця держави (P36) для статей Української Вікіпедії",
+    "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D1%82%D0%BE%D0%BB%D0%B8%D1%86%D1%8C_%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%B2_%D1%81%D0%B2%D1%96%D1%82%D1%83"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "europe-west-north",
+      "title": "Європа: захід і північ",
+      "range": "18 країн",
+      "items": [
+        {
+          "key": "europe-west-north-1",
+          "front": "Велика Британія",
+          "back": "Лондон"
+        },
+        {
+          "key": "europe-west-north-2",
+          "front": "Ірландія",
+          "back": "Дублін"
+        },
+        {
+          "key": "europe-west-north-3",
+          "front": "Франція",
+          "back": "Париж"
+        },
+        {
+          "key": "europe-west-north-4",
+          "front": "Бельгія",
+          "back": "Брюссель"
+        },
+        {
+          "key": "europe-west-north-5",
+          "front": "Нідерланди",
+          "back": "Амстердам",
+          "extra": "уряд і парламент — Гаага"
+        },
+        {
+          "key": "europe-west-north-6",
+          "front": "Люксембург",
+          "back": "Люксембург"
+        },
+        {
+          "key": "europe-west-north-7",
+          "front": "Німеччина",
+          "back": "Берлін"
+        },
+        {
+          "key": "europe-west-north-8",
+          "front": "Швейцарія",
+          "back": "Берн"
+        },
+        {
+          "key": "europe-west-north-9",
+          "front": "Австрія",
+          "back": "Відень"
+        },
+        {
+          "key": "europe-west-north-10",
+          "front": "Ліхтенштейн",
+          "back": "Вадуц"
+        },
+        {
+          "key": "europe-west-north-11",
+          "front": "Данія",
+          "back": "Копенгаген"
+        },
+        {
+          "key": "europe-west-north-12",
+          "front": "Норвегія",
+          "back": "Осло"
+        },
+        {
+          "key": "europe-west-north-13",
+          "front": "Швеція",
+          "back": "Стокгольм"
+        },
+        {
+          "key": "europe-west-north-14",
+          "front": "Фінляндія",
+          "back": "Гельсінкі"
+        },
+        {
+          "key": "europe-west-north-15",
+          "front": "Ісландія",
+          "back": "Рейк'явік"
+        },
+        {
+          "key": "europe-west-north-16",
+          "front": "Естонія",
+          "back": "Таллінн"
+        },
+        {
+          "key": "europe-west-north-17",
+          "front": "Латвія",
+          "back": "Рига"
+        },
+        {
+          "key": "europe-west-north-18",
+          "front": "Литва",
+          "back": "Вільнюс"
+        }
+      ]
+    },
+    {
+      "key": "europe-south-east",
+      "title": "Європа: південь, центр і схід",
+      "range": "20 країн",
+      "items": [
+        {
+          "key": "europe-south-east-1",
+          "front": "Португалія",
+          "back": "Лісабон"
+        },
+        {
+          "key": "europe-south-east-2",
+          "front": "Іспанія",
+          "back": "Мадрид"
+        },
+        {
+          "key": "europe-south-east-3",
+          "front": "Андорра",
+          "back": "Андорра-ла-Велья"
+        },
+        {
+          "key": "europe-south-east-4",
+          "front": "Італія",
+          "back": "Рим"
+        },
+        {
+          "key": "europe-south-east-5",
+          "front": "Мальта",
+          "back": "Валлетта"
+        },
+        {
+          "key": "europe-south-east-6",
+          "front": "Греція",
+          "back": "Афіни"
+        },
+        {
+          "key": "europe-south-east-7",
+          "front": "Албанія",
+          "back": "Тирана"
+        },
+        {
+          "key": "europe-south-east-8",
+          "front": "Північна Македонія",
+          "back": "Скоп'є"
+        },
+        {
+          "key": "europe-south-east-9",
+          "front": "Чорногорія",
+          "back": "Подгориця"
+        },
+        {
+          "key": "europe-south-east-10",
+          "front": "Сербія",
+          "back": "Белград"
+        },
+        {
+          "key": "europe-south-east-11",
+          "front": "Боснія і Герцеговина",
+          "back": "Сараєво"
+        },
+        {
+          "key": "europe-south-east-12",
+          "front": "Хорватія",
+          "back": "Загреб"
+        },
+        {
+          "key": "europe-south-east-13",
+          "front": "Словенія",
+          "back": "Любляна"
+        },
+        {
+          "key": "europe-south-east-14",
+          "front": "Угорщина",
+          "back": "Будапешт"
+        },
+        {
+          "key": "europe-south-east-15",
+          "front": "Словаччина",
+          "back": "Братислава"
+        },
+        {
+          "key": "europe-south-east-16",
+          "front": "Чехія",
+          "back": "Прага"
+        },
+        {
+          "key": "europe-south-east-17",
+          "front": "Польща",
+          "back": "Варшава"
+        },
+        {
+          "key": "europe-south-east-18",
+          "front": "Румунія",
+          "back": "Бухарест"
+        },
+        {
+          "key": "europe-south-east-19",
+          "front": "Болгарія",
+          "back": "Софія"
+        },
+        {
+          "key": "europe-south-east-20",
+          "front": "Молдова",
+          "back": "Кишинів"
+        }
+      ]
+    },
+    {
+      "key": "asia",
+      "title": "Азія",
+      "range": "15 країн",
+      "items": [
+        {
+          "key": "asia-1",
+          "front": "Китай",
+          "back": "Пекін"
+        },
+        {
+          "key": "asia-2",
+          "front": "Японія",
+          "back": "Токіо"
+        },
+        {
+          "key": "asia-3",
+          "front": "Південна Корея",
+          "back": "Сеул"
+        },
+        {
+          "key": "asia-4",
+          "front": "Індія",
+          "back": "Нью-Делі"
+        },
+        {
+          "key": "asia-5",
+          "front": "Пакистан",
+          "back": "Ісламабад"
+        },
+        {
+          "key": "asia-6",
+          "front": "Казахстан",
+          "back": "Астана"
+        },
+        {
+          "key": "asia-7",
+          "front": "Туреччина",
+          "back": "Анкара"
+        },
+        {
+          "key": "asia-8",
+          "front": "Грузія",
+          "back": "Тбілісі"
+        },
+        {
+          "key": "asia-9",
+          "front": "Азербайджан",
+          "back": "Баку"
+        },
+        {
+          "key": "asia-10",
+          "front": "Вірменія",
+          "back": "Єреван"
+        },
+        {
+          "key": "asia-11",
+          "front": "Іран",
+          "back": "Тегеран"
+        },
+        {
+          "key": "asia-12",
+          "front": "Саудівська Аравія",
+          "back": "Ер-Ріяд"
+        },
+        {
+          "key": "asia-13",
+          "front": "В'єтнам",
+          "back": "Ханой"
+        },
+        {
+          "key": "asia-14",
+          "front": "Таїланд",
+          "back": "Бангкок"
+        },
+        {
+          "key": "asia-15",
+          "front": "М'янма",
+          "back": "Найп'їдо"
+        }
+      ]
+    },
+    {
+      "key": "americas-africa-oceania",
+      "title": "Америка, Африка, Австралія і Океанія",
+      "range": "15 країн",
+      "items": [
+        {
+          "key": "americas-africa-oceania-1",
+          "front": "США",
+          "back": "Вашингтон"
+        },
+        {
+          "key": "americas-africa-oceania-2",
+          "front": "Канада",
+          "back": "Оттава"
+        },
+        {
+          "key": "americas-africa-oceania-3",
+          "front": "Мексика",
+          "back": "Мехіко"
+        },
+        {
+          "key": "americas-africa-oceania-4",
+          "front": "Венесуела",
+          "back": "Каракас"
+        },
+        {
+          "key": "americas-africa-oceania-5",
+          "front": "Аргентина",
+          "back": "Буенос-Айрес"
+        },
+        {
+          "key": "americas-africa-oceania-6",
+          "front": "Чилі",
+          "back": "Сантьяго"
+        },
+        {
+          "key": "americas-africa-oceania-7",
+          "front": "Перу",
+          "back": "Ліма"
+        },
+        {
+          "key": "americas-africa-oceania-8",
+          "front": "Колумбія",
+          "back": "Богота"
+        },
+        {
+          "key": "americas-africa-oceania-9",
+          "front": "Єгипет",
+          "back": "Каїр"
+        },
+        {
+          "key": "americas-africa-oceania-10",
+          "front": "Нігерія",
+          "back": "Абуджа"
+        },
+        {
+          "key": "americas-africa-oceania-11",
+          "front": "Кенія",
+          "back": "Найробі"
+        },
+        {
+          "key": "americas-africa-oceania-12",
+          "front": "Ефіопія",
+          "back": "Аддис-Абеба"
+        },
+        {
+          "key": "americas-africa-oceania-13",
+          "front": "Марокко",
+          "back": "Рабат"
+        },
+        {
+          "key": "americas-africa-oceania-14",
+          "front": "Австралія",
+          "back": "Канберра"
+        },
+        {
+          "key": "americas-africa-oceania-15",
+          "front": "Нова Зеландія",
+          "back": "Веллінгтон"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "162f922f-22da-5af5-98be-4c08d5a3c3a8",
+    "version": 1
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "slug": "nmt-chemistry-elements",
+  "version": 1,
+  "subject": "chemistry",
+  "kind": "pair",
+  "title": "Хімічні елементи: символ і назва",
+  "source": {
+    "label": "Українська Вікіпедія: «Список хімічних елементів» і статті елементів і «Реформа української хімічної термінології» (назви за ДСТУ 2439)",
+    "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%85%D1%96%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D1%85_%D0%B5%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D1%96%D0%B2"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "first-twenty",
+      "title": "Елементи № 1–20",
+      "range": "20 елементів",
+      "items": [
+        {
+          "key": "el-h",
+          "front": "H",
+          "back": "Гідроген",
+          "extra": "№ 1 · проста речовина — водень"
+        },
+        {
+          "key": "el-he",
+          "front": "He",
+          "back": "Гелій",
+          "extra": "№ 2"
+        },
+        {
+          "key": "el-li",
+          "front": "Li",
+          "back": "Літій",
+          "extra": "№ 3"
+        },
+        {
+          "key": "el-be",
+          "front": "Be",
+          "back": "Берилій",
+          "extra": "№ 4"
+        },
+        {
+          "key": "el-b",
+          "front": "B",
+          "back": "Бор",
+          "extra": "№ 5"
+        },
+        {
+          "key": "el-c",
+          "front": "C",
+          "back": "Карбон",
+          "extra": "№ 6 · проста речовина — вуглець"
+        },
+        {
+          "key": "el-n",
+          "front": "N",
+          "back": "Нітроген",
+          "extra": "№ 7 · проста речовина — азот"
+        },
+        {
+          "key": "el-o",
+          "front": "O",
+          "back": "Оксиген",
+          "extra": "№ 8 · проста речовина — кисень"
+        },
+        {
+          "key": "el-f",
+          "front": "F",
+          "back": "Флуор",
+          "extra": "№ 9 · проста речовина — фтор"
+        },
+        {
+          "key": "el-ne",
+          "front": "Ne",
+          "back": "Неон",
+          "extra": "№ 10"
+        },
+        {
+          "key": "el-na",
+          "front": "Na",
+          "back": "Натрій",
+          "extra": "№ 11"
+        },
+        {
+          "key": "el-mg",
+          "front": "Mg",
+          "back": "Магній",
+          "extra": "№ 12"
+        },
+        {
+          "key": "el-al",
+          "front": "Al",
+          "back": "Алюміній",
+          "extra": "№ 13"
+        },
+        {
+          "key": "el-si",
+          "front": "Si",
+          "back": "Силіцій",
+          "extra": "№ 14 · проста речовина — кремній"
+        },
+        {
+          "key": "el-p",
+          "front": "P",
+          "back": "Фосфор",
+          "extra": "№ 15"
+        },
+        {
+          "key": "el-s",
+          "front": "S",
+          "back": "Сульфур",
+          "extra": "№ 16 · проста речовина — сірка"
+        },
+        {
+          "key": "el-cl",
+          "front": "Cl",
+          "back": "Хлор",
+          "extra": "№ 17"
+        },
+        {
+          "key": "el-ar",
+          "front": "Ar",
+          "back": "Аргон",
+          "extra": "№ 18"
+        },
+        {
+          "key": "el-k",
+          "front": "K",
+          "back": "Калій",
+          "extra": "№ 19"
+        },
+        {
+          "key": "el-ca",
+          "front": "Ca",
+          "back": "Кальцій",
+          "extra": "№ 20"
+        }
+      ]
+    },
+    {
+      "key": "beyond-twenty",
+      "title": "Інші елементи шкільного курсу",
+      "range": "13 елементів",
+      "items": [
+        {
+          "key": "el-cr",
+          "front": "Cr",
+          "back": "Хром",
+          "extra": "№ 24"
+        },
+        {
+          "key": "el-mn",
+          "front": "Mn",
+          "back": "Манган",
+          "extra": "№ 25"
+        },
+        {
+          "key": "el-fe",
+          "front": "Fe",
+          "back": "Ферум",
+          "extra": "№ 26 · проста речовина — залізо"
+        },
+        {
+          "key": "el-cu",
+          "front": "Cu",
+          "back": "Купрум",
+          "extra": "№ 29 · проста речовина — мідь"
+        },
+        {
+          "key": "el-zn",
+          "front": "Zn",
+          "back": "Цинк",
+          "extra": "№ 30"
+        },
+        {
+          "key": "el-br",
+          "front": "Br",
+          "back": "Бром",
+          "extra": "№ 35"
+        },
+        {
+          "key": "el-ag",
+          "front": "Ag",
+          "back": "Аргентум",
+          "extra": "№ 47 · проста речовина — срібло"
+        },
+        {
+          "key": "el-sn",
+          "front": "Sn",
+          "back": "Станум",
+          "extra": "№ 50 · проста речовина — олово"
+        },
+        {
+          "key": "el-i",
+          "front": "I",
+          "back": "Йод",
+          "extra": "№ 53"
+        },
+        {
+          "key": "el-ba",
+          "front": "Ba",
+          "back": "Барій",
+          "extra": "№ 56"
+        },
+        {
+          "key": "el-au",
+          "front": "Au",
+          "back": "Аурум",
+          "extra": "№ 79 · проста речовина — золото"
+        },
+        {
+          "key": "el-hg",
+          "front": "Hg",
+          "back": "Меркурій",
+          "extra": "№ 80 · проста речовина — ртуть"
+        },
+        {
+          "key": "el-pb",
+          "front": "Pb",
+          "back": "Плюмбум",
+          "extra": "№ 82 · проста речовина — свинець"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "0cf74968-e91d-5bdd-9d17-a679944506ea",
+    "version": 1
+  }
+}

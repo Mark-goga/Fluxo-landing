@@ -1,99 +1,34 @@
 // Turns УЦОЯО's official test PDFs into the site's data: tasks as JSON in src/data/nmt-official
-// and their pictures as WebP in public/nmt. Run: npm run nmt:import [-- history-2025-1 ...]
-// Needs poppler (pdftohtml) on PATH. A task that fails the schema stops the run, so a broken
-// transcription never reaches a page; scripts/nmt/fixes/<slug>.json corrects single tasks.
-import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import sharp from "sharp";
-import { officialTestSchema, type OfficialMedia, type OfficialTask } from "../../src/data/nmt-official/schema";
-import type { ImagePiece } from "./layout";
+// and their pictures as WebP in public/nmt. Run: npm run nmt:import [-- history-2025-1 math ...]
+// (a slug or its start). Needs poppler (pdftohtml, pdftoppm) on PATH. History is transcribed as
+// text (parse-tasks.ts); every other subject takes its structure from the report's tables and
+// its text from the PDF's text layer, a task at a time (scan-import.ts, text-tasks.ts), and is cut
+// out as printed only where the text layer cannot carry it. A task that fails the schema stops
+// the run, so a broken transcription never reaches a page; scripts/nmt/fixes/<slug>.json corrects single tasks.
+import { execFile } from "node:child_process";
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { join } from "node:path";
+import { officialTestSchema, type OfficialTask } from "../../src/data/nmt-official/schema";
+import { toTask } from "./images";
 import { readLayout } from "./layout";
-import { parseTasks, type ParsedChoice, type ParsedTask } from "./parse-tasks";
-import { officialSources, type OfficialSource } from "./sources";
+import { parseTasks } from "./parse-tasks";
+import { CACHE, cachedPdf, ROOT } from "./download";
+import { buildScanTest } from "./scan-import";
+import { officialSources, slugOf, type OfficialSource } from "./sources";
+import { CYRILLIC_TO_LATIN } from "./labels";
 
-const ROOT = join(dirname(new URL(import.meta.url).pathname), "..", "..");
-const CACHE = join(ROOT, "scripts", "nmt", ".cache");
 const DATA = join(ROOT, "src", "data", "nmt-official");
-const PUBLIC = join(ROOT, "public");
-const LATIN: Record<string, string> = { А: "a", Б: "b", В: "v", Г: "g", Д: "d" };
-
-const slugOf = (source: OfficialSource) => `${source.subject}-${source.year}-${source.variant}`;
-
-const download = async (url: string): Promise<string> => {
-  mkdirSync(CACHE, { recursive: true });
-  const file = join(CACHE, `${createHash("sha1").update(url).digest("hex").slice(0, 12)}.pdf`);
-  if (existsSync(file)) return file;
-  const response = await fetch(url, { headers: { "user-agent": "Mozilla/5.0 (fluxo.today NMT import)" } });
-  if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
-  writeFileSync(file, Buffer.from(await response.arrayBuffer()));
-  return file;
-};
-
-// What the picture shows, from the task's own words, so the alt text says more than "image".
-const pictureWord = (prompt: string): string => {
-  const rules: [RegExp, string][] = [
-    [/картосхем|карт[іу]/i, "Картосхема"],
-    [/карикатур/i, "Карикатура"],
-    [/плакат/i, "Плакат"],
-    [/монет/i, "Монета"],
-    [/марк/i, "Поштова марка"],
-    [/портрет|діяч|постат/i, "Портрет"],
-    [/картин|полотн/i, "Картина"],
-    [/фото/i, "Фото"],
-    [/ілюстрац|малюн/i, "Ілюстрація"],
-    [/документ|джерел|уривок/i, "Документ"],
-  ];
-  return rules.find(([pattern]) => pattern.test(prompt))?.[1] ?? "Зображення";
-};
-
-const FULL_WIDTH = 900;
-const SMALL_WIDTH = 480;
-const webp = { quality: 72, effort: 6, smartSubsample: true };
-
-// Wider than 900 px is wider than any task column (demo booklets carry print-size pictures); a
-// 480 px copy serves phones through srcset.
-const saveImage = async (piece: ImagePiece, src: string, alt: string, caption?: string): Promise<OfficialMedia> => {
-  const target = join(PUBLIC, src);
-  mkdirSync(dirname(target), { recursive: true });
-  const info = await sharp(piece.file).resize({ width: FULL_WIDTH, withoutEnlargement: true }).webp(webp).toFile(target);
-  const smallSrc = src.replace(/\.webp$/, `-${SMALL_WIDTH}.webp`);
-  const small =
-    info.width > SMALL_WIDTH * 1.2
-      ? await sharp(piece.file).resize({ width: SMALL_WIDTH }).webp(webp).toFile(join(PUBLIC, smallSrc)).then(() => ({ src: smallSrc, width: SMALL_WIDTH }))
-      : undefined;
-  return { src, width: info.width, height: info.height, alt, ...(small ? { small } : {}), ...(caption ? { caption } : {}) };
-};
-
-const toTask = async (task: ParsedTask, slug: string, title: string): Promise<OfficialTask> => {
-  const folder = `/nmt/${slug.replace(/^(\w+)-/, "$1/")}`;
-  const number = String(task.number).padStart(2, "0");
-  const word = pictureWord(task.prompt);
-  const where = `завдання ${task.number}, ${title}`;
-  const media = await Promise.all(
-    task.images.map((image, index) =>
-      saveImage(image.piece, `${folder}/t${number}${task.images.length > 1 ? `-${index + 1}` : ""}.webp`, `${word} до ${where}`, image.caption || undefined),
-    ),
+// A foreign-language booklet sometimes sets a Cyrillic letter that looks Latin inside an English,
+// German, French or Spanish word ("Рor favor", "сolourant"): such a word is all Latin.
+const FOREIGN = new Set(["english", "german", "french", "spanish"]);
+const latinWords = (text: string): string =>
+  text.replace(/\p{L}+/gu, (word) =>
+    /[A-Za-z]/.test(word) && Array.from(word).every((letter) => /[A-Za-z\u00C0-\u024F]/.test(letter) || CYRILLIC_TO_LATIN[letter] !== undefined)
+      ? Array.from(word).map((letter) => CYRILLIC_TO_LATIN[letter] ?? letter).join("")
+      : word,
   );
-  const choice = async (item: ParsedChoice, kind: "o" | "r"): Promise<OfficialTask["options"][number]> => {
-    const mark = LATIN[item.label] ?? item.label;
-    const saved = item.image
-      ? await saveImage(item.image, `${folder}/t${number}-${kind}${mark}.webp`, `${word} ${item.label} до ${where}`)
-      : undefined;
-    return { label: item.label, text: item.text, ...(saved ? { media: saved } : {}), ...(item.onImage ? { onImage: true } : {}) };
-  };
-  return {
-    number: task.number,
-    kind: task.kind,
-    prompt: task.prompt,
-    media,
-    options: await Promise.all(task.options.map((item) => choice(item, "o"))),
-    rows: await Promise.all(task.rows.map((item) => choice(item, "r"))),
-    keyText: task.keyText,
-    key: task.key,
-    ...(task.stats ? { stats: task.stats } : {}),
-  };
-};
+const PUBLIC = join(ROOT, "public");
 
 // A fix replaces text the PDF gives badly: a word set without spaces, a cartoon's hand-drawn
 // lettering. `captions` go to the task's pictures in order.
@@ -126,47 +61,102 @@ const readTopics = (subject: string): Record<string, string> => {
   return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as Record<string, string>) : {};
 };
 
-const run = async () => {
-  const wanted = process.argv.slice(2);
-  const sources = officialSources.filter((source) => wanted.length === 0 || wanted.includes(slugOf(source)));
-  mkdirSync(DATA, { recursive: true });
-  let failed = 0;
-  for (const source of sources) {
-    const slug = slugOf(source);
-    const pdf = await download(source.file);
-    const work = join(CACHE, slug);
-    rmSync(work, { recursive: true, force: true });
-    const { tasks, warnings } = parseTasks(readLayout(pdf, work, source.pages), source.expected);
-    const problems = [...warnings, ...tasks.flatMap((task) => task.warnings.map((warning) => `task ${task.number}: ${warning}`))];
-    rmSync(join(PUBLIC, "nmt", source.subject, `${source.year}-${source.variant}`), { recursive: true, force: true });
-    const topics = readTopics(source.subject);
-    const converted = applyFixes(await Promise.all(tasks.map((task) => toTask(task, slug, source.title))), slug).map((task) => {
-      const topic = topics[`${source.year}-${source.variant}#${task.number}`];
-      return topic ? { ...task, topic } : task;
-    });
-    const checked = officialTestSchema.safeParse({
+const buildTextTest = async (source: OfficialSource) => {
+  const slug = slugOf(source);
+  const pdf = await cachedPdf(source.file);
+  const work = join(CACHE, slug);
+  rmSync(work, { recursive: true, force: true });
+  const { tasks, warnings } = parseTasks(readLayout(pdf, work, source.pages), source.expected ?? 30);
+  const problems = [...warnings, ...tasks.flatMap((task) => task.warnings.map((warning) => `task ${task.number}: ${warning}`))];
+  const topics = readTopics(source.subject);
+  const converted = applyFixes(await Promise.all(tasks.map((task) => toTask(task, slug, source.title))), slug).map((task) => {
+    const topic = topics[`${source.year}-${source.variant}#${task.number}`];
+    return topic ? { ...task, topic } : task;
+  });
+  return {
+    data: {
       slug,
       subject: source.subject,
       year: source.year,
       variant: source.variant,
       title: source.title,
-      source: { report: source.report, file: source.file },
+      source: { page: source.page, file: source.file, ...(source.report ? { report: source.report } : {}) },
       tasks: converted,
-    });
-    if (!checked.success) {
-      failed += 1;
-      console.log(`${slug}: NOT WRITTEN`);
-      checked.error.issues.forEach((issue) => console.log(`  ${issue.path.slice(0, 2).join(".")}: ${issue.message}`));
-      problems.forEach((problem) => console.log(`  ${problem}`));
-      continue;
-    }
-    const test = checked.data;
-    writeFileSync(join(DATA, `${slug}.json`), `${JSON.stringify(test, null, 2)}\n`);
-    const pictures = test.tasks.reduce((sum, task) => sum + task.media.length + [...task.options, ...task.rows].filter((item) => item.media).length, 0);
-    console.log(`${slug}: ${test.tasks.length} tasks, ${pictures} pictures${problems.length ? `, ${problems.length} to review` : ""}`);
+    },
+    problems,
+  };
+};
+
+const importOne = async (source: OfficialSource): Promise<boolean> => {
+  const slug = slugOf(source);
+  // The pictures of the last good import are kept aside and put back when this one fails, so a
+  // failed run never leaves the written JSON pointing at deleted files.
+  const folder = join(PUBLIC, "nmt", source.subject, `${source.year}-${source.variant}`);
+  const kept = `${folder}.previous`;
+  rmSync(kept, { recursive: true, force: true });
+  if (existsSync(folder)) renameSync(folder, kept);
+  const restore = () => {
+    rmSync(folder, { recursive: true, force: true });
+    if (existsSync(kept)) renameSync(kept, folder);
+  };
+  const built = await (source.mode === "scan" ? buildScanTest(source) : buildTextTest(source).then((result) => ({ ...result, scannedAs: [] as string[], blocking: [] as string[] }))).catch((error: unknown) => {
+    restore();
+    throw error;
+  });
+  const { data, problems, scannedAs, blocking } = built;
+  const checked = officialTestSchema.safeParse(data);
+  // A cut through print or a scan short of its options is never published (edges.ts).
+  if (!checked.success || blocking.length) {
+    restore();
+    console.log(`${slug}: NOT WRITTEN`);
+    if (!checked.success) checked.error.issues.forEach((issue) => console.log(`  ${issue.path.slice(0, 2).join(".")}: ${issue.message}`));
+    blocking.forEach((problem) => console.log(`  ! ${problem}`));
     problems.forEach((problem) => console.log(`  ${problem}`));
+    return false;
   }
-  if (failed) process.exitCode = 1;
+  rmSync(kept, { recursive: true, force: true });
+  const test = checked.data;
+  const foreign = FOREIGN.has(source.subject);
+  writeFileSync(join(DATA, `${slug}.json`), `${JSON.stringify(test, (_key, value: unknown) => (foreign && typeof value === "string" ? latinWords(value) : value), 2)}\n`);
+  const pictures =
+    test.passages.reduce((sum, passage) => sum + passage.media.length, 0) +
+    test.passages.reduce((sum, passage) => sum + (passage.scan?.length ?? 0), 0) +
+    test.tasks.reduce((sum, task) => sum + task.media.length + (task.scan?.length ?? 0) + [...task.options, ...task.rows].filter((item) => item.media).length, 0);
+  const asText = test.tasks.filter((task) => task.scan === undefined).length;
+  console.log(`${slug}: ${test.tasks.length} tasks (${asText} as text), ${pictures} pictures${problems.length ? `, ${problems.length} to review` : ""}`);
+  problems.forEach((problem) => console.log(`  ${problem}`));
+  scannedAs.forEach((reason) => console.log(`  as printed: ${reason}`));
+  return true;
+};
+
+// Each test is imported in a process of its own. The transcription keeps the words of the test
+// it reads (parse-tasks.ts, for the hyphens at line ends) in one place per process; two tests read
+// side by side in one process mixed their words, and a test came out differently depending on
+// which others were imported with it.
+const importApart = (source: OfficialSource): Promise<{ ok: boolean; output: string }> =>
+  new Promise((resolve) => {
+    execFile(process.execPath, [...process.execArgv, fileURLToPath(import.meta.url), "--one", slugOf(source)], { maxBuffer: 16 * 1024 * 1024 }, (error, stdout, stderr) =>
+      resolve({ ok: !error, output: `${stdout}${error ? stderr : ""}` }),
+    );
+  });
+
+const run = async () => {
+  const args = process.argv.slice(2);
+  mkdirSync(DATA, { recursive: true });
+  const one = args[0] === "--one" ? officialSources.find((source) => slugOf(source) === args[1]) : undefined;
+  if (one) {
+    if (!(await importOne(one))) process.exitCode = 1;
+    return;
+  }
+  const sources = officialSources.filter((source) => args.length === 0 || args.some((want) => slugOf(source).startsWith(want)));
+  // Four tests at a time: each renders its pages with pdftoppm.
+  const results: boolean[] = [];
+  for (let index = 0; index < sources.length; index += 4) {
+    const batch = await Promise.all(sources.slice(index, index + 4).map(importApart));
+    batch.forEach((result) => process.stdout.write(result.output));
+    results.push(...batch.map((result) => result.ok));
+  }
+  if (results.includes(false)) process.exitCode = 1;
 };
 
 await run();

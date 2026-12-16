@@ -1,0 +1,1600 @@
+{
+  "slug": "spanish-2026-1",
+  "subject": "spanish",
+  "year": 2026,
+  "variant": "1",
+  "title": "НМТ-2026, варіант 1",
+  "source": {
+    "page": "https://testportal.gov.ua/zvity-dani-2026/",
+    "file": "https://testportal.gov.ua/wp-content/uploads/2026/09/NMT_2026_Zvit-Tom_II-.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2026/09/NMT_2026_Zvit-Tom_II-.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>La fascinante historia del cacao</b>\nCada 7 de julio, los amantes del chocolate en todo el mundo tienen una razón más para\ndisfrutar de su dulce favorito: ¡es el Día Mundial del Cacao! Pero, ¿qué sabes realmente sobre esta planta?\nAunque existen varias hipótesis sobre el origen del cacao, las recientes investigaciones genéticas indican que esta planta proviene de la Amazonia y que fue llevada posteriormente por los humanos a Centroamérica. El cultivo del cacao también se ha extendido fuera de América, en un área comprendida dentro de los 20º de latitud al norte y al sur del ecuador. Solo en esta región, el clima proporciona la temperatura constantemente alta que se requiere. Los principales países productores de cacao son Costa de Marfil, Ghana, Indonesia, Brasil, Ecuador y México.\nEl árbol del cacao puede alcanzar hasta seis metros de altura y requiere un suelo rico y bien drenado para crecer adecuadamente. Además, necesita protección contra el viento y la luz solar directa, por lo que antes de cultivarlo se plantan árboles altos que proporcionan sombra homogénea. El fruto del cacao es similar a un melón alargado, con unos treinta centímetros de longitud. Sus semillas, de sabor amargo, pueden ser púrpuras o blancuzcas y se parecen a las almendras.\nEl nombre científico del árbol es el de <i>Theobroma cacao. Theobroma</i> significa en griego “alimento de los dioses”, porque los indígenas creían que el dios Quetzalcóatl había enseñado el cultivo de esa planta a sus antepasados. Tanto los mayas como los aztecas creían en las propiedades divinas y mágicas del cacao, por eso lo utilizaban en sus ceremonias y rituales. La importancia del cacao en la sociedad maya era tal que se utilizaba como moneda de cambio en transacciones comerciales: los granos de cacao se intercambiaban por bienes de lujo, alimentos y servicios.\nHernán Cortés, conquistador español de México, conoció el chocolate en la corte del soberano azteca Moctezuma, quien lo invitó a probar una de sus bebidas favoritas. Era una bebida muy fuerte y nada parecida al chocolate que conocemos hoy, ya que se preparaba directamente con granos tostados. Fue el rey Carlos I de España quien tuvo la idea de mezclar el cacao con azúcar de caña para eliminar su amargor, introduciendo así el chocolate caliente en España. Casi un siglo después, esta bebida se difundió por el resto de Europa.\nHoy en día, el cacao sigue siendo mucho más que un ingrediente para el chocolate; es un símbolo de historia, cultura y tradición que une a millones de personas en todo el mundo. Celebrar el Día Mundial del Cacao es también reconocer el esfuerzo de quienes cultivan esta planta milenaria y valorar el legado que nos dejaron las antiguas civilizaciones.",
+      "media": []
+    },
+    {
+      "text": "<b>Cómo amueblar una casa desde cero</b>\nAmueblar una casa desde cero es una oportunidad ideal para crear un espacio que realmente refleje tu personalidad. Para que el proceso sea exitoso y <b>(17)</b>_____, ten en cuenta estos consejos:\nEs útil que midas bien cada espacio: así <b>(18)</b>_____.\nAl elegir muebles en general, opta por materiales que sean resistentes y fáciles de limpiar, especialmente si <b>(19)</b>_____.\nEs recomendable que <b>(20)</b>_____, ya que suele ser la pieza central de la sala de estar y un lugar de reunión clave.\nCuando <b>(21)</b>_____, considera que los tonos claros hacen que los espacios parezcan más grandes y luminosos.\nSi te sientes abrumado o no estás seguro de cómo combinar los diferentes elementos (muebles, colores, texturas), no olvides que <b>(22)</b>_____.",
+      "media": []
+    },
+    {
+      "text": "La siesta es mucho más que un simple descanso. Sus beneficios son múltiples y <b>(23)</b>_____ distintos aspectos de nuestra salud. Existen numerosos estudios que demuestran que la siesta favorece la conexión entre diferentes <b>(24)</b>_____ funcionales del cerebro, lo que puede estimular la creatividad y la resolución de problemas. También puede ayudar a <b>(25)</b>_____ los niveles de cortisol, la hormona del estrés, lo que a su vez <b>(26)</b>_____ a un mejor estado de ánimo y una mayor sensación de bienestar. Se afirma que la duración ideal de la siesta es de treinta minutos y que extenderla más allá de eso puede ser <b>(27)</b>_____, ya que podría dificultar el sueño nocturno.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "¿Te sientes abrumado por tanta información? A veces, lo mejor es desconectar y disfrutar de la tranquilidad. Al apagar el ordenador portátil y otros dispositivos digitales, permitimos que la mente descanse y se recupere del estrés diario. Un paseo por la naturaleza, un buen libro o una simple conversación pueden ser la clave para encontrar la paz interior.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La importancia de la actividad física"
+        },
+        {
+          "label": "B",
+          "text": "La dieta influye mucho en cómo nos sentimos"
+        },
+        {
+          "label": "C",
+          "text": "¿Es bueno tomar vitaminas mientras entrenas?"
+        },
+        {
+          "label": "D",
+          "text": "Aplicaciones para organizar tus menús semanales"
+        },
+        {
+          "label": "E",
+          "text": "Nunca es demasiado tarde para perseguir nuestros sueños"
+        },
+        {
+          "label": "F",
+          "text": "¿Cómo afectan las redes sociales a los jóvenes?"
+        },
+        {
+          "label": "G",
+          "text": "La calma después de la tormenta digital"
+        },
+        {
+          "label": "H",
+          "text": "La seguridad ante todo"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          11.3,
+          7,
+          4.2,
+          2.8,
+          5.6,
+          8.5,
+          60.6,
+          0
+        ],
+        "pValue": 60.6
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "En la era digital, proteger nuestros datos personales es más importante que nunca. Por eso, evita compartir información personal en redes sociales, utiliza contraseñas largas y únicas y ten cuidado con los correos electrónicos sospechosos. Además, es recomendable instalar programas antivirus y mantener el software actualizado.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La importancia de la actividad física"
+        },
+        {
+          "label": "B",
+          "text": "La dieta influye mucho en cómo nos sentimos"
+        },
+        {
+          "label": "C",
+          "text": "¿Es bueno tomar vitaminas mientras entrenas?"
+        },
+        {
+          "label": "D",
+          "text": "Aplicaciones para organizar tus menús semanales"
+        },
+        {
+          "label": "E",
+          "text": "Nunca es demasiado tarde para perseguir nuestros sueños"
+        },
+        {
+          "label": "F",
+          "text": "¿Cómo afectan las redes sociales a los jóvenes?"
+        },
+        {
+          "label": "G",
+          "text": "La calma después de la tormenta digital"
+        },
+        {
+          "label": "H",
+          "text": "La seguridad ante todo"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          3.5,
+          2.8,
+          4.9,
+          6.3,
+          4.9,
+          9.9,
+          9.2,
+          58.5
+        ],
+        "pValue": 58.5
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Los alimentos ricos en ácidos grasos omega-3 (pescado azul, aceites vegetales, semillas, etc.) te pueden ayudar a reducir los síntomas de la depresión. También es esencial consumir frutas y verduras que aporten vitaminas y minerales. Evita los alimentos procesados y las bebidas azucaradas, ya que pueden empeorar el estado de ánimo.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La importancia de la actividad física"
+        },
+        {
+          "label": "B",
+          "text": "La dieta influye mucho en cómo nos sentimos"
+        },
+        {
+          "label": "C",
+          "text": "¿Es bueno tomar vitaminas mientras entrenas?"
+        },
+        {
+          "label": "D",
+          "text": "Aplicaciones para organizar tus menús semanales"
+        },
+        {
+          "label": "E",
+          "text": "Nunca es demasiado tarde para perseguir nuestros sueños"
+        },
+        {
+          "label": "F",
+          "text": "¿Cómo afectan las redes sociales a los jóvenes?"
+        },
+        {
+          "label": "G",
+          "text": "La calma después de la tormenta digital"
+        },
+        {
+          "label": "H",
+          "text": "La seguridad ante todo"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          2.1,
+          52.8,
+          31.7,
+          4.9,
+          1.5,
+          1.4,
+          2.8,
+          2.8
+        ],
+        "pValue": 52.8
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "A sus 73 años, Juana Prieto decidió crear un blog de cocina tradicional. Le gustaba cocinar para sus familiares y siempre quería compartir sus recetas con otras personas. Al principio, le costó mucho entender cómo funcionaba un ordenador, pero, con paciencia y la ayuda de sus nietos, logró crear un espacio online donde todos pueden disfrutar de sus recetas.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La importancia de la actividad física"
+        },
+        {
+          "label": "B",
+          "text": "La dieta influye mucho en cómo nos sentimos"
+        },
+        {
+          "label": "C",
+          "text": "¿Es bueno tomar vitaminas mientras entrenas?"
+        },
+        {
+          "label": "D",
+          "text": "Aplicaciones para organizar tus menús semanales"
+        },
+        {
+          "label": "E",
+          "text": "Nunca es demasiado tarde para perseguir nuestros sueños"
+        },
+        {
+          "label": "F",
+          "text": "¿Cómo afectan las redes sociales a los jóvenes?"
+        },
+        {
+          "label": "G",
+          "text": "La calma después de la tormenta digital"
+        },
+        {
+          "label": "H",
+          "text": "La seguridad ante todo"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          2.9,
+          4.9,
+          2.8,
+          14.8,
+          54.2,
+          9.2,
+          6.3,
+          4.9
+        ],
+        "pValue": 54.2
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "¿Sabías que el ejercicio puede ser un gran aliado contra la depresión? Cuando hacemos ejercicio, el cuerpo libera endorfinas, unas sustancias químicas que nos hacen sentir bien y mejoran nuestro estado de ánimo. No es necesario que te apuntes a un gimnasio: empezar con caminatas diarias ya puede marcar la diferencia. ¡Muévete y notarás el cambio!",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La importancia de la actividad física"
+        },
+        {
+          "label": "B",
+          "text": "La dieta influye mucho en cómo nos sentimos"
+        },
+        {
+          "label": "C",
+          "text": "¿Es bueno tomar vitaminas mientras entrenas?"
+        },
+        {
+          "label": "D",
+          "text": "Aplicaciones para organizar tus menús semanales"
+        },
+        {
+          "label": "E",
+          "text": "Nunca es demasiado tarde para perseguir nuestros sueños"
+        },
+        {
+          "label": "F",
+          "text": "¿Cómo afectan las redes sociales a los jóvenes?"
+        },
+        {
+          "label": "G",
+          "text": "La calma después de la tormenta digital"
+        },
+        {
+          "label": "H",
+          "text": "La seguridad ante todo"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          68.3,
+          3.5,
+          3.5,
+          4.9,
+          9.2,
+          2.2,
+          4.9,
+          3.5
+        ],
+        "pValue": 68.3
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "Según el texto, el cacao es originario de",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "la antigua Grecia."
+        },
+        {
+          "label": "B",
+          "text": "la cuenca amazónica."
+        },
+        {
+          "label": "C",
+          "text": "América Central."
+        },
+        {
+          "label": "D",
+          "text": "Costa de Marfil."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          3.5,
+          78.9,
+          11.3,
+          6.3
+        ],
+        "pValue": 78.9
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "En la actualidad, el cultivo del cacao se centra",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "solo en el continente americano."
+        },
+        {
+          "label": "B",
+          "text": "en todos los continentes."
+        },
+        {
+          "label": "C",
+          "text": "en la franja ecuatorial."
+        },
+        {
+          "label": "D",
+          "text": "en los países europeos."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          28.9,
+          16.9,
+          46.5,
+          7.7
+        ],
+        "pValue": 46.5
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Las condiciones ambientales adecuadas para el desarrollo normal de la planta del cacao son:",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "radiación solar directa y alta frecuencia de vientos moderados."
+        },
+        {
+          "label": "B",
+          "text": "constancia de vientos húmedos y poca sombra."
+        },
+        {
+          "label": "C",
+          "text": "alternancia constante de periodos húmedos y secos."
+        },
+        {
+          "label": "D",
+          "text": "radiación solar indirecta y temperaturas altas."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          21.1,
+          17.6,
+          12.7,
+          48.6
+        ],
+        "pValue": 48.6
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "Del texto es posible deducir que al principio el chocolate era una bebida",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "amarga."
+        },
+        {
+          "label": "B",
+          "text": "dulce."
+        },
+        {
+          "label": "C",
+          "text": "agridulce."
+        },
+        {
+          "label": "D",
+          "text": "ácida."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          70.4,
+          14.8,
+          10.6,
+          4.2
+        ],
+        "pValue": 70.4
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "¿Cuál de las siguientes afirmaciones NO corresponde al contenido del texto leído?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "El fruto del cacao es pequeño y redondo, similar a una cereza."
+        },
+        {
+          "label": "B",
+          "text": "Los pueblos indígenas utilizaban los granos de cacao como forma de pago."
+        },
+        {
+          "label": "C",
+          "text": "El cacao era considerado un alimento divino por los pueblos prehispánicos."
+        },
+        {
+          "label": "D",
+          "text": "El cacao fue introducido en Europa por los españoles."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          55.6,
+          17.6,
+          11.3,
+          15.5
+        ],
+        "pValue": 55.6
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "<b>«El arte de correr bajo la lluvia» de Garth Stein</b> Es una novela encantadora y conmovedora narrada desde una perspectiva única: la de Enzo, un cachorro de bulldog francés. A través de sus ojos, seguimos la vida de su dueño, Denny Swift, un piloto de carreras. También vivimos los desafíos que enfrentan juntos. Es una lectura emotiva que invita a pensar en el poder de la lealtad y en la importancia de vivir cada momento.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La poesía ha sido siempre mi género preferido y escribirla es un sueño que mantengo vivo."
+        },
+        {
+          "label": "B",
+          "text": "Me apasionan las novelas de misterio donde los animales enigmáticos juegan un papel importante."
+        },
+        {
+          "label": "C",
+          "text": "Soy un gran aficionado a los libros de humor. Disfruto riéndome y pasando un buen rato con ellos."
+        },
+        {
+          "label": "D",
+          "text": "Disfruto mucho con los libros de cocina. Me gusta aprender cosas nuevas y ponerlas en práctica."
+        },
+        {
+          "label": "E",
+          "text": "Me gusta explorar nuevos lugares a través de la lectura. Así amplío mis horizontes sin salir de casa."
+        },
+        {
+          "label": "F",
+          "text": "Me atraen las obras de teatro. Me parece fascinante cómo las historias se desarrollan a través del diálogo."
+        },
+        {
+          "label": "G",
+          "text": "Me interesan los libros de autoayuda y desarrollo personal. Quiero aprender a mejorar mi vida y alcanzar mis metas."
+        },
+        {
+          "label": "H",
+          "text": "Las mascotas son mi pasión. Me encantan los libros que exploran la relación entre los humanos y los animales."
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          10.6,
+          23.2,
+          4.9,
+          4.2,
+          5.6,
+          4.2,
+          0.8,
+          46.5
+        ],
+        "pValue": 46.5
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "<b>«El mundo de los sabores» de Niki Segnit</b> «El mundo de los sabores» es una guía divertida para combinar ingredientes de forma creativa. La autora explica cómo mezclar sabores, apoyándose en ejemplos de chefs, así como en la ciencia y la cultura. El libro incluye recetas prácticas y consejos para experimentar en casa. Es ideal para quienes buscan innovar en sus platos y descubrir combinaciones que sorprenderán a sus invitados.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La poesía ha sido siempre mi género preferido y escribirla es un sueño que mantengo vivo."
+        },
+        {
+          "label": "B",
+          "text": "Me apasionan las novelas de misterio donde los animales enigmáticos juegan un papel importante."
+        },
+        {
+          "label": "C",
+          "text": "Soy un gran aficionado a los libros de humor. Disfruto riéndome y pasando un buen rato con ellos."
+        },
+        {
+          "label": "D",
+          "text": "Disfruto mucho con los libros de cocina. Me gusta aprender cosas nuevas y ponerlas en práctica."
+        },
+        {
+          "label": "E",
+          "text": "Me gusta explorar nuevos lugares a través de la lectura. Así amplío mis horizontes sin salir de casa."
+        },
+        {
+          "label": "F",
+          "text": "Me atraen las obras de teatro. Me parece fascinante cómo las historias se desarrollan a través del diálogo."
+        },
+        {
+          "label": "G",
+          "text": "Me interesan los libros de autoayuda y desarrollo personal. Quiero aprender a mejorar mi vida y alcanzar mis metas."
+        },
+        {
+          "label": "H",
+          "text": "Las mascotas son mi pasión. Me encantan los libros que exploran la relación entre los humanos y los animales."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          4.2,
+          5.6,
+          6.3,
+          66.9,
+          4.2,
+          2.9,
+          6.3,
+          3.6
+        ],
+        "pValue": 66.9
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "<b>«El arte de sentir y crear» de Pilar Benito</b> Si tienes el deseo de crear composiciones en verso, este libro es un excelente punto de partida. La autora guía a través de los elementos fundamentales de este tipo de escritura, explicando de forma clara y sencilla conceptos como el ritmo, la rima y las imágenes sensoriales. Con ejercicios prácticos y ejemplos inspiradores, anima a explorar tu propia voz y a dar forma a tus ideas en bellos escritos.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La poesía ha sido siempre mi género preferido y escribirla es un sueño que mantengo vivo."
+        },
+        {
+          "label": "B",
+          "text": "Me apasionan las novelas de misterio donde los animales enigmáticos juegan un papel importante."
+        },
+        {
+          "label": "C",
+          "text": "Soy un gran aficionado a los libros de humor. Disfruto riéndome y pasando un buen rato con ellos."
+        },
+        {
+          "label": "D",
+          "text": "Disfruto mucho con los libros de cocina. Me gusta aprender cosas nuevas y ponerlas en práctica."
+        },
+        {
+          "label": "E",
+          "text": "Me gusta explorar nuevos lugares a través de la lectura. Así amplío mis horizontes sin salir de casa."
+        },
+        {
+          "label": "F",
+          "text": "Me atraen las obras de teatro. Me parece fascinante cómo las historias se desarrollan a través del diálogo."
+        },
+        {
+          "label": "G",
+          "text": "Me interesan los libros de autoayuda y desarrollo personal. Quiero aprender a mejorar mi vida y alcanzar mis metas."
+        },
+        {
+          "label": "H",
+          "text": "Las mascotas son mi pasión. Me encantan los libros que exploran la relación entre los humanos y los animales."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          49.3,
+          6.3,
+          6.3,
+          5.6,
+          8.5,
+          12,
+          8.5,
+          3.5
+        ],
+        "pValue": 49.3
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "<b>«La conjura de los necios» de John Kennedy Toole</b> Esta novela es una joya de la literatura estadounidense. El protagonista, Ignatius Reilly, es un personaje único y extravagante que te hará vivir situaciones muy divertidas. Sus conversaciones con amigos y familiares son muy ocurrentes y te sacan una sonrisa en cada página. La forma en que el autor describe las aventuras de Ignatius en Nueva Orleans es simplemente genial.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La poesía ha sido siempre mi género preferido y escribirla es un sueño que mantengo vivo."
+        },
+        {
+          "label": "B",
+          "text": "Me apasionan las novelas de misterio donde los animales enigmáticos juegan un papel importante."
+        },
+        {
+          "label": "C",
+          "text": "Soy un gran aficionado a los libros de humor. Disfruto riéndome y pasando un buen rato con ellos."
+        },
+        {
+          "label": "D",
+          "text": "Disfruto mucho con los libros de cocina. Me gusta aprender cosas nuevas y ponerlas en práctica."
+        },
+        {
+          "label": "E",
+          "text": "Me gusta explorar nuevos lugares a través de la lectura. Así amplío mis horizontes sin salir de casa."
+        },
+        {
+          "label": "F",
+          "text": "Me atraen las obras de teatro. Me parece fascinante cómo las historias se desarrollan a través del diálogo."
+        },
+        {
+          "label": "G",
+          "text": "Me interesan los libros de autoayuda y desarrollo personal. Quiero aprender a mejorar mi vida y alcanzar mis metas."
+        },
+        {
+          "label": "H",
+          "text": "Las mascotas son mi pasión. Me encantan los libros que exploran la relación entre los humanos y los animales."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          5.7,
+          4.9,
+          59.2,
+          5.6,
+          7,
+          7,
+          4.3,
+          6.3
+        ],
+        "pValue": 59.2
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "<b>«Huellas en la nieve» de Javier Bernabé</b> La obra de Javier Bernabé te transporta a un remoto rincón del noreste del continente americano. A través de los ojos del autor, descubres paisajes impresionantes y conoces a gente con costumbres muy diferentes a las tuyas. La narración es sencilla y te hace sentir como si estuvieras allí experimentando cada momento. Es una experiencia que enriquece y cambia tu forma de ver el mundo.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La poesía ha sido siempre mi género preferido y escribirla es un sueño que mantengo vivo."
+        },
+        {
+          "label": "B",
+          "text": "Me apasionan las novelas de misterio donde los animales enigmáticos juegan un papel importante."
+        },
+        {
+          "label": "C",
+          "text": "Soy un gran aficionado a los libros de humor. Disfruto riéndome y pasando un buen rato con ellos."
+        },
+        {
+          "label": "D",
+          "text": "Disfruto mucho con los libros de cocina. Me gusta aprender cosas nuevas y ponerlas en práctica."
+        },
+        {
+          "label": "E",
+          "text": "Me gusta explorar nuevos lugares a través de la lectura. Así amplío mis horizontes sin salir de casa."
+        },
+        {
+          "label": "F",
+          "text": "Me atraen las obras de teatro. Me parece fascinante cómo las historias se desarrollan a través del diálogo."
+        },
+        {
+          "label": "G",
+          "text": "Me interesan los libros de autoayuda y desarrollo personal. Quiero aprender a mejorar mi vida y alcanzar mis metas."
+        },
+        {
+          "label": "H",
+          "text": "Las mascotas son mi pasión. Me encantan los libros que exploran la relación entre los humanos y los animales."
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          9.9,
+          3.6,
+          7.7,
+          4.2,
+          50,
+          12.7,
+          5.6,
+          6.3
+        ],
+        "pValue": 50
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "<b>«El poder de los hábitos» de Charles Duhigg</b> Este libro explica cómo funcionan nuestros hábitos y por qué hacemos las cosas que hacemos. Esta información puede ayudarte mucho a cambiar costumbres que no te gustan y a crear rutinas nuevas que te acerquen a tus metas. El autor muestra que los grandes logros nacen de hábitos simples y consistentes y ofrece consejos prácticos para entenderte mejor y tomar el control de tus acciones diarias.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "La poesía ha sido siempre mi género preferido y escribirla es un sueño que mantengo vivo."
+        },
+        {
+          "label": "B",
+          "text": "Me apasionan las novelas de misterio donde los animales enigmáticos juegan un papel importante."
+        },
+        {
+          "label": "C",
+          "text": "Soy un gran aficionado a los libros de humor. Disfruto riéndome y pasando un buen rato con ellos."
+        },
+        {
+          "label": "D",
+          "text": "Disfruto mucho con los libros de cocina. Me gusta aprender cosas nuevas y ponerlas en práctica."
+        },
+        {
+          "label": "E",
+          "text": "Me gusta explorar nuevos lugares a través de la lectura. Así amplío mis horizontes sin salir de casa."
+        },
+        {
+          "label": "F",
+          "text": "Me atraen las obras de teatro. Me parece fascinante cómo las historias se desarrollan a través del diálogo."
+        },
+        {
+          "label": "G",
+          "text": "Me interesan los libros de autoayuda y desarrollo personal. Quiero aprender a mejorar mi vida y alcanzar mis metas."
+        },
+        {
+          "label": "H",
+          "text": "Las mascotas son mi pasión. Me encantan los libros que exploran la relación entre los humanos y los animales."
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          4.9,
+          3.6,
+          7,
+          6.3,
+          7.7,
+          4.2,
+          62.7,
+          3.6
+        ],
+        "pValue": 62.7
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "tienes niños o mascotas"
+        },
+        {
+          "label": "B",
+          "text": "necesitas en cada habitación"
+        },
+        {
+          "label": "C",
+          "text": "elijas los colores de las paredes"
+        },
+        {
+          "label": "D",
+          "text": "puedes pedir ayuda a profesionales del diseño de interiores"
+        },
+        {
+          "label": "E",
+          "text": "evitarás comprar muebles demasiado grandes o pequeños"
+        },
+        {
+          "label": "F",
+          "text": "hayas transformado por completo un ambiente"
+        },
+        {
+          "label": "G",
+          "text": "disfrutes del resultado final"
+        },
+        {
+          "label": "H",
+          "text": "inviertas en un buen sofá"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          7,
+          10.6,
+          2,
+          11.3,
+          9.9,
+          9.2,
+          47.9,
+          2.1
+        ],
+        "pValue": 47.9
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "tienes niños o mascotas"
+        },
+        {
+          "label": "B",
+          "text": "necesitas en cada habitación"
+        },
+        {
+          "label": "C",
+          "text": "elijas los colores de las paredes"
+        },
+        {
+          "label": "D",
+          "text": "puedes pedir ayuda a profesionales del diseño de interiores"
+        },
+        {
+          "label": "E",
+          "text": "evitarás comprar muebles demasiado grandes o pequeños"
+        },
+        {
+          "label": "F",
+          "text": "hayas transformado por completo un ambiente"
+        },
+        {
+          "label": "G",
+          "text": "disfrutes del resultado final"
+        },
+        {
+          "label": "H",
+          "text": "inviertas en un buen sofá"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          2.2,
+          14.8,
+          5.6,
+          7,
+          48.6,
+          9.9,
+          6.3,
+          5.6
+        ],
+        "pValue": 48.6
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "tienes niños o mascotas"
+        },
+        {
+          "label": "B",
+          "text": "necesitas en cada habitación"
+        },
+        {
+          "label": "C",
+          "text": "elijas los colores de las paredes"
+        },
+        {
+          "label": "D",
+          "text": "puedes pedir ayuda a profesionales del diseño de interiores"
+        },
+        {
+          "label": "E",
+          "text": "evitarás comprar muebles demasiado grandes o pequeños"
+        },
+        {
+          "label": "F",
+          "text": "hayas transformado por completo un ambiente"
+        },
+        {
+          "label": "G",
+          "text": "disfrutes del resultado final"
+        },
+        {
+          "label": "H",
+          "text": "inviertas en un buen sofá"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          60.6,
+          5.6,
+          4.9,
+          4.2,
+          10.6,
+          4.9,
+          7,
+          2.2
+        ],
+        "pValue": 60.6
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "tienes niños o mascotas"
+        },
+        {
+          "label": "B",
+          "text": "necesitas en cada habitación"
+        },
+        {
+          "label": "C",
+          "text": "elijas los colores de las paredes"
+        },
+        {
+          "label": "D",
+          "text": "puedes pedir ayuda a profesionales del diseño de interiores"
+        },
+        {
+          "label": "E",
+          "text": "evitarás comprar muebles demasiado grandes o pequeños"
+        },
+        {
+          "label": "F",
+          "text": "hayas transformado por completo un ambiente"
+        },
+        {
+          "label": "G",
+          "text": "disfrutes del resultado final"
+        },
+        {
+          "label": "H",
+          "text": "inviertas en un buen sofá"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          5.6,
+          6.3,
+          7,
+          5.6,
+          5,
+          8.5,
+          5,
+          57
+        ],
+        "pValue": 57
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "tienes niños o mascotas"
+        },
+        {
+          "label": "B",
+          "text": "necesitas en cada habitación"
+        },
+        {
+          "label": "C",
+          "text": "elijas los colores de las paredes"
+        },
+        {
+          "label": "D",
+          "text": "puedes pedir ayuda a profesionales del diseño de interiores"
+        },
+        {
+          "label": "E",
+          "text": "evitarás comprar muebles demasiado grandes o pequeños"
+        },
+        {
+          "label": "F",
+          "text": "hayas transformado por completo un ambiente"
+        },
+        {
+          "label": "G",
+          "text": "disfrutes del resultado final"
+        },
+        {
+          "label": "H",
+          "text": "inviertas en un buen sofá"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          4.9,
+          4.9,
+          59.2,
+          4.9,
+          9.2,
+          7,
+          4.3,
+          5.6
+        ],
+        "pValue": 59.2
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "tienes niños o mascotas"
+        },
+        {
+          "label": "B",
+          "text": "necesitas en cada habitación"
+        },
+        {
+          "label": "C",
+          "text": "elijas los colores de las paredes"
+        },
+        {
+          "label": "D",
+          "text": "puedes pedir ayuda a profesionales del diseño de interiores"
+        },
+        {
+          "label": "E",
+          "text": "evitarás comprar muebles demasiado grandes o pequeños"
+        },
+        {
+          "label": "F",
+          "text": "hayas transformado por completo un ambiente"
+        },
+        {
+          "label": "G",
+          "text": "disfrutes del resultado final"
+        },
+        {
+          "label": "H",
+          "text": "inviertas en un buen sofá"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          2.9,
+          5.6,
+          6.3,
+          59.9,
+          3.5,
+          3.5,
+          13.4,
+          4.9
+        ],
+        "pValue": 59.9
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "suceden"
+        },
+        {
+          "label": "B",
+          "text": "evalúan"
+        },
+        {
+          "label": "C",
+          "text": "evitan"
+        },
+        {
+          "label": "D",
+          "text": "abarcan"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          29.6,
+          30.3,
+          21.1,
+          19
+        ],
+        "pValue": 19
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "áreas"
+        },
+        {
+          "label": "B",
+          "text": "sedes"
+        },
+        {
+          "label": "C",
+          "text": "estrenos"
+        },
+        {
+          "label": "D",
+          "text": "requisitos"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          55.6,
+          16.9,
+          16.9,
+          10.6
+        ],
+        "pValue": 55.6
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "producir"
+        },
+        {
+          "label": "B",
+          "text": "irrumpir"
+        },
+        {
+          "label": "C",
+          "text": "reducir"
+        },
+        {
+          "label": "D",
+          "text": "sugerir"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          31,
+          10.6,
+          48.6,
+          9.8
+        ],
+        "pValue": 48.6
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "contribuye"
+        },
+        {
+          "label": "B",
+          "text": "investiga"
+        },
+        {
+          "label": "C",
+          "text": "acoge"
+        },
+        {
+          "label": "D",
+          "text": "alaba"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          44.4,
+          33.8,
+          13.4,
+          8.4
+        ],
+        "pValue": 44.4
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "similar"
+        },
+        {
+          "label": "B",
+          "text": "perjudicial"
+        },
+        {
+          "label": "C",
+          "text": "extenso"
+        },
+        {
+          "label": "D",
+          "text": "flexible"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          17.7,
+          35.2,
+          22.5,
+          24.6
+        ],
+        "pValue": 35.2
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "Creo que no hay nada tan relajante ____ escuchar música antes de dormir.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "mientras"
+        },
+        {
+          "label": "B",
+          "text": "cómo"
+        },
+        {
+          "label": "C",
+          "text": "qué"
+        },
+        {
+          "label": "D",
+          "text": "como"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          11.3,
+          28.2,
+          23.9,
+          36.6
+        ],
+        "pValue": 36.6
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "Para que tu mente _____ mejor, descansa bien por la noche.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "funcione"
+        },
+        {
+          "label": "B",
+          "text": "funcionará"
+        },
+        {
+          "label": "C",
+          "text": "funcionaba"
+        },
+        {
+          "label": "D",
+          "text": "funciona"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          42.3,
+          19.7,
+          9.1,
+          28.9
+        ],
+        "pValue": 42.3
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "Me ha gustado mucho Barcelona. Por eso la volveré _____ visitar seguramente.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "por"
+        },
+        {
+          "label": "B",
+          "text": "a"
+        },
+        {
+          "label": "C",
+          "text": "de"
+        },
+        {
+          "label": "D",
+          "text": "en"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          14.1,
+          70.4,
+          11.3,
+          4.2
+        ],
+        "pValue": 70.4
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "Por favor, escuchad atentamente las instrucciones y no _____ mientras el profesor explica.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "hablad"
+        },
+        {
+          "label": "B",
+          "text": "hablaseis"
+        },
+        {
+          "label": "C",
+          "text": "habléis"
+        },
+        {
+          "label": "D",
+          "text": "habláis"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          18.3,
+          8.4,
+          47.9,
+          25.4
+        ],
+        "pValue": 47.9
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "Elvira sueña _____ encontrar un trabajo que le permita desarrollar su creatividad.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "por"
+        },
+        {
+          "label": "B",
+          "text": "de"
+        },
+        {
+          "label": "C",
+          "text": "a"
+        },
+        {
+          "label": "D",
+          "text": "con"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          31,
+          31,
+          11.2,
+          26.8
+        ],
+        "pValue": 26.8
+      }
+    }
+  ]
+}

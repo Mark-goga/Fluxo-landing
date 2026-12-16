@@ -1,0 +1,850 @@
+{
+  "slug": "math-2023-demo",
+  "subject": "math",
+  "year": 2023,
+  "variant": "demo",
+  "title": "НМТ-2023, демоваріант",
+  "source": {
+    "page": "https://testportal.gov.ua/matematyka-2023/",
+    "file": "https://testportal.gov.ua/wp-content/uploads/2023/03/NMT_2023_Matematyka_demo-1.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>спеціально відведеному місці. Відповідь записуйте лише десятковим дробом, урахувавши положення коми. Знак «мінус» записуйте перед першою цифрою числа.</b>",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t01.webp",
+          "width": 1093,
+          "height": 759,
+          "alt": "Завдання 1, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "a picture inside a line of text",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "У супермаркеті акція: купуєш три однакові шоколадки «Спокуса», а таку ж саму четверту супермаркет надає безкоштовно. Ціна кожної такої шоколадки – 35 грн. У покупця є 220 грн. Яку <i>максимальну</i> кількість шоколадок «Спокуса» він зможе отримати, узявши участь в акції?",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "5"
+        },
+        {
+          "label": "Б",
+          "text": "6"
+        },
+        {
+          "label": "В",
+          "text": "7"
+        },
+        {
+          "label": "Г",
+          "text": "8"
+        },
+        {
+          "label": "Д",
+          "text": "9"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Визначте кількість граней трикутної призми.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "3"
+        },
+        {
+          "label": "Б",
+          "text": "4"
+        },
+        {
+          "label": "В",
+          "text": "5"
+        },
+        {
+          "label": "Г",
+          "text": "6"
+        },
+        {
+          "label": "Д",
+          "text": "9"
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "У прямокутному трикутнику сума двох кутів дорівнює 115°. Визначте градусну міру найменшого кута цього трикутника.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "5°"
+        },
+        {
+          "label": "Б",
+          "text": "15°"
+        },
+        {
+          "label": "В",
+          "text": "25°"
+        },
+        {
+          "label": "Г",
+          "text": "35°"
+        },
+        {
+          "label": "Д",
+          "text": "65°"
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t05.webp",
+          "width": 1038,
+          "height": 134,
+          "alt": "Завдання 5, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "a formula set in several storeys",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t06.webp",
+          "width": 1053,
+          "height": 131,
+          "alt": "Завдання 6, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "a sign missing from the text layer between \"2 3\"",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t07.webp",
+          "width": 1013,
+          "height": 323,
+          "alt": "Завдання 7, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "unplaced text: 2",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Обчисліть значення виразу <sub>log2(8<i>a</i>)</sub>, якщо <sub>log2<i>a</i></sub>=<sub>4</sub>.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "6"
+        },
+        {
+          "label": "Б",
+          "text": "7"
+        },
+        {
+          "label": "В",
+          "text": "5"
+        },
+        {
+          "label": "Г",
+          "text": "8"
+        },
+        {
+          "label": "Д",
+          "text": "12"
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "Які з наведених тверджень є правильними? I. Діагоналі будь-якого ромба ділять його кути навпіл. ІІ. Діагоналі будь-якого чотирикутника точка перетину ділить навпіл. IIІ. Діагоналі будь-якого квадрата взаємно перпендикулярні.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "лише I"
+        },
+        {
+          "label": "Б",
+          "text": "І, II та ІІІ"
+        },
+        {
+          "label": "В",
+          "text": "лише III"
+        },
+        {
+          "label": "Г",
+          "text": "лише I та II"
+        },
+        {
+          "label": "Д",
+          "text": "лише I та IIІ"
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t10-1.webp",
+          "width": 462,
+          "height": 273,
+          "alt": "Завдання 10, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "underlined words",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t11.webp",
+          "width": 671,
+          "height": 291,
+          "alt": "Завдання 11, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "a brace or a bar drawn beside the text",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t12.webp",
+          "width": 1074,
+          "height": 326,
+          "alt": "Завдання 12, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "ink 114",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "В арифметичній прогресії <sub><i>a</i>1</sub> =<sub>4,<i>a</i>2</sub> =−<sub>1</sub>. Укажіть формулу для визначення <i>п</i> – го члена цієї прогресії.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "<sub><i>an</i></sub> =<sub>9</sub>−<sub>5<i>n</i></sub>"
+        },
+        {
+          "label": "Б",
+          "text": "<sub><i>an</i></sub> =<sub>7</sub>−<sub>3<i>n</i></sub>"
+        },
+        {
+          "label": "В",
+          "text": "<sub><i>an</i></sub> =<sub>5</sub>−<sub><i>n</i></sub>"
+        },
+        {
+          "label": "Г",
+          "text": "<sub><i>an</i></sub> =<sub>1</sub>+<sub>3<i>n</i></sub>"
+        },
+        {
+          "label": "Д",
+          "text": "<sub><i>an</i></sub> =−<sub>1</sub>+<sub>5<i>n</i></sub>"
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "Периметр основи правильної чотирикутної піраміди дорівнює 72 см. Визначте довжину висоти піраміди, якщо її апофема дорівнює 15 см.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "6 см"
+        },
+        {
+          "label": "Б",
+          "text": "9 см"
+        },
+        {
+          "label": "В",
+          "text": "10 см"
+        },
+        {
+          "label": "Г",
+          "text": "12 см"
+        },
+        {
+          "label": "Д",
+          "text": "14 см"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t15.webp",
+          "width": 882,
+          "height": 267,
+          "alt": "Завдання 15, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "a formula set in several storeys",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 16,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t16.webp",
+          "width": 1062,
+          "height": 875,
+          "alt": "Завдання 16, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "unreadable character in \"\"",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Г, 2–Д, 3–А",
+      "key": [
+        3,
+        4,
+        0
+      ]
+    },
+    {
+      "number": 17,
+      "kind": "match",
+      "prompt": "Доберіть до запитання (1–3) правильну відповідь на нього (А – Д).",
+      "columns": {
+        "rows": "Запитання Відповідь на запитання"
+      },
+      "media": [
+        {
+          "src": "/nmt/math/2023-demo/t17.webp",
+          "width": 273,
+          "height": 167,
+          "alt": "Зображення до завдання 17, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "options": [
+        {
+          "label": "А",
+          "text": "8"
+        },
+        {
+          "label": "Б",
+          "text": "16"
+        },
+        {
+          "label": "В",
+          "text": "17"
+        },
+        {
+          "label": "Г",
+          "text": "27"
+        },
+        {
+          "label": "Д",
+          "text": "56"
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": "Яке число є дільником 8?"
+        },
+        {
+          "label": "2",
+          "text": "Яке число є простим?"
+        },
+        {
+          "label": "3",
+          "text": "Яке число є квадратом натурального числа?"
+        }
+      ],
+      "keyText": "1–А, 2–В, 3–Б",
+      "key": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "number": 18,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t18.webp",
+          "width": 1082,
+          "height": 1386,
+          "alt": "Завдання 18, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "a picture inside a line of text",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Б, 2–Г, 3–Д",
+      "key": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "number": 19,
+      "kind": "open",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t19.webp",
+          "width": 1077,
+          "height": 252,
+          "alt": "Завдання 19, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "unreadable character in \"\"",
+      "passage": 0,
+      "answer": [
+        "38,5"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "38,5",
+      "key": []
+    },
+    {
+      "number": 20,
+      "kind": "open",
+      "prompt": "Михайло отримав з математики в першому семестрі такі оцінки: «8», «7», «9», «8». Яку кількість оцінок «10» протягом цього семестру треба отримати Михайлові з математики, щоб середнє арифметичне всіх отриманих у першому семестрі оцінок із цього предмета дорівнювало 9,5? Уважайте, що інших оцінок із математики, окрім «10», Михайло не отримуватиме. Відповідь: , .",
+      "media": [],
+      "passage": 0,
+      "answer": [
+        "12"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "12",
+      "key": []
+    },
+    {
+      "number": 21,
+      "kind": "open",
+      "prompt": "Об’єм конуса дорівнює 64 см<sup>3</sup>. Через середину висоти цього конуса паралельно його основі проведено площину. Утворений переріз є основою меншого конуса, вершина якого збігається з вершиною заданого. Обчисліть об’єм (см<sup>3</sup>) меншого конуса. Відповідь: , .",
+      "media": [],
+      "passage": 0,
+      "answer": [
+        "8"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "8",
+      "key": []
+    },
+    {
+      "number": 22,
+      "kind": "open",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2023-demo/t22-1.webp",
+          "width": 1080,
+          "height": 160,
+          "alt": "Завдання 22, НМТ-2023, демоваріант, з математики"
+        },
+        {
+          "src": "/nmt/math/2023-demo/t22-2.webp",
+          "width": 1005,
+          "height": 1404,
+          "alt": "Завдання 22, НМТ-2023, демоваріант, з математики"
+        },
+        {
+          "src": "/nmt/math/2023-demo/t22-3.webp",
+          "width": 995,
+          "height": 1483,
+          "alt": "Завдання 22, НМТ-2023, демоваріант, з математики"
+        },
+        {
+          "src": "/nmt/math/2023-demo/t22-4.webp",
+          "width": 1030,
+          "height": 1471,
+          "alt": "Завдання 22, НМТ-2023, демоваріант, з математики"
+        }
+      ],
+      "scanReason": "symbol font letter \"log\"",
+      "passage": 0,
+      "answer": [
+        "5"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "5",
+      "key": []
+    }
+  ]
+}

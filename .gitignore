@@ -9,3 +9,8 @@ dist_archive/
 .env.production
 
 scripts/nmt/.cache/
+
+scripts/decks/.cache/
+
+test-results/
+playwright-report/

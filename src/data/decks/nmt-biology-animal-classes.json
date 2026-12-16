@@ -1,0 +1,172 @@
+{
+  "slug": "nmt-biology-animal-classes",
+  "version": 1,
+  "subject": "biology",
+  "kind": "pair",
+  "title": "Тварини: до якого класу належать",
+  "source": {
+    "label": "Вікідані: таксономія тварин (батьківський таксон) і статті Української Вікіпедії",
+    "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D0%B8%D1%84%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F_%D1%82%D0%B2%D0%B0%D1%80%D0%B8%D0%BD"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "vertebrates",
+      "title": "Хордові: схожі на інший клас",
+      "range": "17 тварин",
+      "items": [
+        {
+          "key": "vertebrates-1",
+          "front": "Синій кит",
+          "back": "Ссавці"
+        },
+        {
+          "key": "vertebrates-2",
+          "front": "Дельфін афаліна",
+          "back": "Ссавці"
+        },
+        {
+          "key": "vertebrates-3",
+          "front": "Кажан вечірниця руда",
+          "back": "Ссавці"
+        },
+        {
+          "key": "vertebrates-4",
+          "front": "Качкодзьоб",
+          "back": "Ссавці"
+        },
+        {
+          "key": "vertebrates-5",
+          "front": "Єхидна",
+          "back": "Ссавці"
+        },
+        {
+          "key": "vertebrates-6",
+          "front": "Пінгвін імператорський",
+          "back": "Птахи"
+        },
+        {
+          "key": "vertebrates-7",
+          "front": "Страус африканський",
+          "back": "Птахи"
+        },
+        {
+          "key": "vertebrates-8",
+          "front": "Ківі",
+          "back": "Птахи"
+        },
+        {
+          "key": "vertebrates-9",
+          "front": "Крокодил нільський",
+          "back": "Плазуни"
+        },
+        {
+          "key": "vertebrates-10",
+          "front": "Черепаха болотяна",
+          "back": "Плазуни"
+        },
+        {
+          "key": "vertebrates-11",
+          "front": "Веретільниця ламка",
+          "back": "Плазуни"
+        },
+        {
+          "key": "vertebrates-12",
+          "front": "Тритон звичайний",
+          "back": "Земноводні"
+        },
+        {
+          "key": "vertebrates-13",
+          "front": "Саламандра плямиста",
+          "back": "Земноводні"
+        },
+        {
+          "key": "vertebrates-14",
+          "front": "Протей",
+          "back": "Земноводні"
+        },
+        {
+          "key": "vertebrates-15",
+          "front": "Морський коник",
+          "back": "Кісткові риби"
+        },
+        {
+          "key": "vertebrates-16",
+          "front": "Акула біла",
+          "back": "Хрящові риби"
+        },
+        {
+          "key": "vertebrates-17",
+          "front": "Скат електричний",
+          "back": "Хрящові риби"
+        }
+      ]
+    },
+    {
+      "key": "arthropods",
+      "title": "Членистоногі",
+      "range": "11 тварин",
+      "items": [
+        {
+          "key": "arthropods-1",
+          "front": "Павук-хрестовик",
+          "back": "Павукоподібні"
+        },
+        {
+          "key": "arthropods-2",
+          "front": "Сінокосець",
+          "back": "Павукоподібні"
+        },
+        {
+          "key": "arthropods-3",
+          "front": "Скорпіон",
+          "back": "Павукоподібні"
+        },
+        {
+          "key": "arthropods-4",
+          "front": "Мокриця",
+          "back": "Ракоподібні"
+        },
+        {
+          "key": "arthropods-5",
+          "front": "Рак річковий",
+          "back": "Ракоподібні"
+        },
+        {
+          "key": "arthropods-6",
+          "front": "Краб камчатський",
+          "back": "Ракоподібні"
+        },
+        {
+          "key": "arthropods-7",
+          "front": "Бджола медоносна",
+          "back": "Комахи"
+        },
+        {
+          "key": "arthropods-8",
+          "front": "Мураха",
+          "back": "Комахи"
+        },
+        {
+          "key": "arthropods-9",
+          "front": "Бабка",
+          "back": "Комахи"
+        },
+        {
+          "key": "arthropods-10",
+          "front": "Попелиця",
+          "back": "Комахи"
+        },
+        {
+          "key": "arthropods-11",
+          "front": "Тарган рудий (прусак)",
+          "back": "Комахи"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "b6ed6c17-7834-5a97-a589-57107927d55a",
+    "version": 1
+  }
+}

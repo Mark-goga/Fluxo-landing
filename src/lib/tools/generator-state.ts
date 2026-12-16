@@ -1,6 +1,7 @@
 // The generator's rules that do not touch the page: when the pasted text may be sent, what a
 // "make the other kind" press sends, and where "Save to Fluxo" leads. A result always belongs
 // to the text in the box: nothing is ever generated from a text the visitor removed.
+import { claimLink, claimLinkUrl } from "@site/lib/claim-link";
 import type { ToolKind } from "./tools-api";
 
 export const PRACTICE_MIN_LETTERS = 30;
@@ -27,14 +28,8 @@ export const requestFor = (wanted: ToolKind, boxText: string, maxChars: number):
   checkInput(boxText, maxChars).ready ? { kind: wanted, text: boxText } : null;
 
 // The web app screen that saves a draft into the account, with the page that made it as the
-// campaign. A path inside the web app; `claimUrl` makes it absolute for a plain link.
-export const claimPath = (draftId: string, page: string): string => {
-  const params = new URLSearchParams({
-    utm_source: "fluxo.today",
-    utm_medium: "tool",
-    utm_campaign: page.replace(/\//g, "-"),
-  });
-  return `/claim/${encodeURIComponent(draftId)}?${params.toString()}`;
-};
+// campaign (claim-link.ts). A path inside the web app; `claimUrl` makes it absolute.
+export const claimPath = (draftId: string, page: string): string =>
+  claimLink(`/claim/${encodeURIComponent(draftId)}`, "tool", page);
 
-export const claimUrl = (appUrl: string, draftId: string, page: string): string => new URL(claimPath(draftId, page), appUrl).href;
+export const claimUrl = (appUrl: string, draftId: string, page: string): string => claimLinkUrl(appUrl, claimPath(draftId, page));

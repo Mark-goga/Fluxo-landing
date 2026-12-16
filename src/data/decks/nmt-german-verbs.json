@@ -1,0 +1,513 @@
+{
+  "slug": "nmt-german-verbs",
+  "version": 1,
+  "subject": "german",
+  "kind": "verb",
+  "title": "Сильні й неправильні дієслова німецької мови",
+  "source": {
+    "label": "Wiktionary (de): статті дієслів, таблиця «Deutsch Verb Übersicht»",
+    "url": "https://de.wiktionary.org/wiki/Verzeichnis%3ADeutsch%2FUnregelm%C3%A4%C3%9Fige_Verben"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "ei-ie-ie",
+      "title": "ei — ie — ie",
+      "range": "bleiben – treiben",
+      "items": [
+        {
+          "key": "bleiben",
+          "front": "bleiben",
+          "back": "blieb — ist geblieben",
+          "extra": "залишатися"
+        },
+        {
+          "key": "schreiben",
+          "front": "schreiben",
+          "back": "schrieb — hat geschrieben",
+          "extra": "писати"
+        },
+        {
+          "key": "steigen",
+          "front": "steigen",
+          "back": "stieg — ist gestiegen",
+          "extra": "підніматися"
+        },
+        {
+          "key": "scheinen",
+          "front": "scheinen",
+          "back": "schien — hat geschienen",
+          "extra": "світити, здаватися"
+        },
+        {
+          "key": "schweigen",
+          "front": "schweigen",
+          "back": "schwieg — hat geschwiegen",
+          "extra": "мовчати"
+        },
+        {
+          "key": "leihen",
+          "front": "leihen",
+          "back": "lieh — hat geliehen",
+          "extra": "позичати"
+        },
+        {
+          "key": "treiben",
+          "front": "treiben",
+          "back": "trieb — hat getrieben",
+          "extra": "гнати"
+        }
+      ]
+    },
+    {
+      "key": "ei-i-i",
+      "title": "ei — i — i",
+      "range": "schneiden – leiden",
+      "items": [
+        {
+          "key": "schneiden",
+          "front": "schneiden",
+          "back": "schnitt — hat geschnitten",
+          "extra": "різати"
+        },
+        {
+          "key": "greifen",
+          "front": "greifen",
+          "back": "griff — hat gegriffen",
+          "extra": "схоплювати, хапати"
+        },
+        {
+          "key": "reiten",
+          "front": "reiten",
+          "back": "ritt — ist geritten",
+          "extra": "їздити верхи, скакати"
+        },
+        {
+          "key": "streiten",
+          "front": "streiten",
+          "back": "stritt — hat gestritten",
+          "extra": "сперечатися"
+        },
+        {
+          "key": "leiden",
+          "front": "leiden",
+          "back": "litt — hat gelitten",
+          "extra": "страждати"
+        }
+      ]
+    },
+    {
+      "key": "i-a-u",
+      "title": "i — a — u",
+      "range": "finden – sinken",
+      "items": [
+        {
+          "key": "finden",
+          "front": "finden",
+          "back": "fand — hat gefunden",
+          "extra": "знаходити"
+        },
+        {
+          "key": "singen",
+          "front": "singen",
+          "back": "sang — hat gesungen",
+          "extra": "співати"
+        },
+        {
+          "key": "trinken",
+          "front": "trinken",
+          "back": "trank — hat getrunken",
+          "extra": "пити"
+        },
+        {
+          "key": "beginnen",
+          "front": "beginnen",
+          "back": "begann — hat begonnen",
+          "extra": "починати"
+        },
+        {
+          "key": "schwimmen",
+          "front": "schwimmen",
+          "back": "schwamm — ist geschwommen",
+          "extra": "плавати"
+        },
+        {
+          "key": "gewinnen",
+          "front": "gewinnen",
+          "back": "gewann — hat gewonnen",
+          "extra": "вигравати, перемагати"
+        },
+        {
+          "key": "springen",
+          "front": "springen",
+          "back": "sprang — ist gesprungen",
+          "extra": "стрибати"
+        },
+        {
+          "key": "sinken",
+          "front": "sinken",
+          "back": "sank — ist gesunken",
+          "extra": "тонути"
+        }
+      ]
+    },
+    {
+      "key": "e-a-e",
+      "title": "e — a — e",
+      "range": "geben – treten",
+      "items": [
+        {
+          "key": "geben",
+          "front": "geben",
+          "back": "gab — hat gegeben",
+          "extra": "давати"
+        },
+        {
+          "key": "sehen",
+          "front": "sehen",
+          "back": "sah — hat gesehen",
+          "extra": "бачити"
+        },
+        {
+          "key": "lesen",
+          "front": "lesen",
+          "back": "las — hat gelesen",
+          "extra": "читати"
+        },
+        {
+          "key": "essen",
+          "front": "essen",
+          "back": "aß — hat gegessen",
+          "extra": "їсти"
+        },
+        {
+          "key": "vergessen",
+          "front": "vergessen",
+          "back": "vergaß — hat vergessen",
+          "extra": "забувати"
+        },
+        {
+          "key": "treten",
+          "front": "treten",
+          "back": "trat — hat getreten",
+          "extra": "ступати, наступати"
+        }
+      ]
+    },
+    {
+      "key": "e-a-o",
+      "title": "e — a — o",
+      "range": "sprechen – stehlen",
+      "items": [
+        {
+          "key": "sprechen",
+          "front": "sprechen",
+          "back": "sprach — hat gesprochen",
+          "extra": "говорити"
+        },
+        {
+          "key": "helfen",
+          "front": "helfen",
+          "back": "half — hat geholfen",
+          "extra": "допомагати"
+        },
+        {
+          "key": "nehmen",
+          "front": "nehmen",
+          "back": "nahm — hat genommen",
+          "extra": "брати"
+        },
+        {
+          "key": "treffen",
+          "front": "treffen",
+          "back": "traf — hat getroffen",
+          "extra": "зустрічати"
+        },
+        {
+          "key": "werfen",
+          "front": "werfen",
+          "back": "warf — hat geworfen",
+          "extra": "кидати"
+        },
+        {
+          "key": "sterben",
+          "front": "sterben",
+          "back": "starb — ist gestorben",
+          "extra": "помирати"
+        },
+        {
+          "key": "brechen",
+          "front": "brechen",
+          "back": "brach — hat gebrochen",
+          "extra": "ламати"
+        },
+        {
+          "key": "stehlen",
+          "front": "stehlen",
+          "back": "stahl — hat gestohlen",
+          "extra": "красти"
+        }
+      ]
+    },
+    {
+      "key": "a-ie-a",
+      "title": "a — ie — a та подібні",
+      "range": "schlafen – fangen",
+      "items": [
+        {
+          "key": "schlafen",
+          "front": "schlafen",
+          "back": "schlief — hat geschlafen",
+          "extra": "спати"
+        },
+        {
+          "key": "fallen",
+          "front": "fallen",
+          "back": "fiel — ist gefallen",
+          "extra": "падати"
+        },
+        {
+          "key": "halten",
+          "front": "halten",
+          "back": "hielt — hat gehalten",
+          "extra": "тримати"
+        },
+        {
+          "key": "lassen",
+          "front": "lassen",
+          "back": "ließ — hat gelassen",
+          "extra": "залишати, дозволяти"
+        },
+        {
+          "key": "laufen",
+          "front": "laufen",
+          "back": "lief — ist gelaufen",
+          "extra": "бігти, бігати"
+        },
+        {
+          "key": "rufen",
+          "front": "rufen",
+          "back": "rief — hat gerufen",
+          "extra": "кликати"
+        },
+        {
+          "key": "heissen",
+          "front": "heißen",
+          "back": "hieß — hat geheißen",
+          "extra": "називатися"
+        },
+        {
+          "key": "fangen",
+          "front": "fangen",
+          "back": "fing — hat gefangen",
+          "extra": "ловити"
+        }
+      ]
+    },
+    {
+      "key": "a-u-a",
+      "title": "a — u — a",
+      "range": "fahren – laden",
+      "items": [
+        {
+          "key": "fahren",
+          "front": "fahren",
+          "back": "fuhr — ist gefahren",
+          "extra": "їхати"
+        },
+        {
+          "key": "tragen",
+          "front": "tragen",
+          "back": "trug — hat getragen",
+          "extra": "носити"
+        },
+        {
+          "key": "waschen",
+          "front": "waschen",
+          "back": "wusch — hat gewaschen",
+          "extra": "мити, прати"
+        },
+        {
+          "key": "wachsen",
+          "front": "wachsen",
+          "back": "wuchs — ist gewachsen",
+          "extra": "рости"
+        },
+        {
+          "key": "schlagen",
+          "front": "schlagen",
+          "back": "schlug — hat geschlagen",
+          "extra": "бити"
+        },
+        {
+          "key": "laden",
+          "front": "laden",
+          "back": "lud — hat geladen",
+          "extra": "завантажувати, вантажити"
+        }
+      ]
+    },
+    {
+      "key": "ie-o-o",
+      "title": "ie — o — o",
+      "range": "fliegen – frieren",
+      "items": [
+        {
+          "key": "fliegen",
+          "front": "fliegen",
+          "back": "flog — ist geflogen",
+          "extra": "літати"
+        },
+        {
+          "key": "ziehen",
+          "front": "ziehen",
+          "back": "zog — hat gezogen",
+          "extra": "тягнути"
+        },
+        {
+          "key": "verlieren",
+          "front": "verlieren",
+          "back": "verlor — hat verloren",
+          "extra": "губити, втрачати"
+        },
+        {
+          "key": "schliessen",
+          "front": "schließen",
+          "back": "schloss — hat geschlossen",
+          "extra": "зачиняти, закривати"
+        },
+        {
+          "key": "fliessen",
+          "front": "fließen",
+          "back": "floss — ist geflossen",
+          "extra": "текти"
+        },
+        {
+          "key": "verbieten",
+          "front": "verbieten",
+          "back": "verbot — hat verboten",
+          "extra": "забороняти"
+        },
+        {
+          "key": "bieten",
+          "front": "bieten",
+          "back": "bot — hat geboten",
+          "extra": "пропонувати"
+        },
+        {
+          "key": "frieren",
+          "front": "frieren",
+          "back": "fror — hat gefroren",
+          "extra": "мерзнути, замерзати"
+        }
+      ]
+    },
+    {
+      "key": "special",
+      "title": "Неправильні й особливі",
+      "range": "sein – wissen",
+      "items": [
+        {
+          "key": "sein",
+          "front": "sein",
+          "back": "war — ist gewesen",
+          "extra": "бути"
+        },
+        {
+          "key": "haben",
+          "front": "haben",
+          "back": "hatte — hat gehabt",
+          "extra": "мати"
+        },
+        {
+          "key": "werden",
+          "front": "werden",
+          "back": "wurde — ist geworden",
+          "extra": "ставати"
+        },
+        {
+          "key": "gehen",
+          "front": "gehen",
+          "back": "ging — ist gegangen",
+          "extra": "іти, йти"
+        },
+        {
+          "key": "kommen",
+          "front": "kommen",
+          "back": "kam — ist gekommen",
+          "extra": "приходити"
+        },
+        {
+          "key": "tun",
+          "front": "tun",
+          "back": "tat — hat getan",
+          "extra": "робити"
+        },
+        {
+          "key": "stehen",
+          "front": "stehen",
+          "back": "stand — hat gestanden",
+          "extra": "стояти"
+        },
+        {
+          "key": "sitzen",
+          "front": "sitzen",
+          "back": "saß — hat gesessen",
+          "extra": "сидіти"
+        },
+        {
+          "key": "liegen",
+          "front": "liegen",
+          "back": "lag — hat gelegen",
+          "extra": "лежати"
+        },
+        {
+          "key": "bitten",
+          "front": "bitten",
+          "back": "bat — hat gebeten",
+          "extra": "просити"
+        },
+        {
+          "key": "bringen",
+          "front": "bringen",
+          "back": "brachte — hat gebracht",
+          "extra": "приносити"
+        },
+        {
+          "key": "denken",
+          "front": "denken",
+          "back": "dachte — hat gedacht",
+          "extra": "думати"
+        },
+        {
+          "key": "kennen",
+          "front": "kennen",
+          "back": "kannte — hat gekannt",
+          "extra": "знати"
+        },
+        {
+          "key": "nennen",
+          "front": "nennen",
+          "back": "nannte — hat genannt",
+          "extra": "називати"
+        },
+        {
+          "key": "rennen",
+          "front": "rennen",
+          "back": "rannte — ist gerannt",
+          "extra": "бігти, мчати"
+        },
+        {
+          "key": "wissen",
+          "front": "wissen",
+          "back": "wusste — hat gewusst",
+          "extra": "знати"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "2e29426f-8e26-561e-ad2f-87049120402c",
+    "version": 1
+  }
+}

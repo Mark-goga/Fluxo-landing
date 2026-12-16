@@ -1,0 +1,142 @@
+{
+  "slug": "nmt-physics-instruments",
+  "version": 1,
+  "subject": "physics",
+  "kind": "pair",
+  "title": "Вимірювальні прилади: що вимірюють",
+  "source": {
+    "label": "Українська Вікіпедія: статті вимірювальних приладів (вступ статті)",
+    "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D0%BC%D1%96%D1%80%D1%8E%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%B8%D0%BB%D0%B0%D0%B4"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "mechanics-heat",
+      "title": "Механіка і теплота",
+      "range": "12 приладів",
+      "items": [
+        {
+          "key": "mechanics-heat-1",
+          "front": "Терези",
+          "back": "маса"
+        },
+        {
+          "key": "mechanics-heat-2",
+          "front": "Мензурка",
+          "back": "об'єм рідини"
+        },
+        {
+          "key": "mechanics-heat-3",
+          "front": "Динамометр",
+          "back": "сила"
+        },
+        {
+          "key": "mechanics-heat-4",
+          "front": "Манометр",
+          "back": "тиск рідин і газів"
+        },
+        {
+          "key": "mechanics-heat-5",
+          "front": "Барометр",
+          "back": "атмосферний тиск"
+        },
+        {
+          "key": "mechanics-heat-6",
+          "front": "Ареометр",
+          "back": "густина рідини"
+        },
+        {
+          "key": "mechanics-heat-7",
+          "front": "Спідометр",
+          "back": "швидкість руху"
+        },
+        {
+          "key": "mechanics-heat-8",
+          "front": "Акселерометр",
+          "back": "прискорення"
+        },
+        {
+          "key": "mechanics-heat-9",
+          "front": "Тахометр",
+          "back": "частота обертання"
+        },
+        {
+          "key": "mechanics-heat-10",
+          "front": "Термометр",
+          "back": "температура"
+        },
+        {
+          "key": "mechanics-heat-11",
+          "front": "Гігрометр",
+          "back": "вологість повітря"
+        },
+        {
+          "key": "mechanics-heat-12",
+          "front": "Калориметр",
+          "back": "кількість теплоти"
+        }
+      ]
+    },
+    {
+      "key": "electricity-radiation",
+      "title": "Електрика і випромінювання",
+      "range": "10 приладів",
+      "items": [
+        {
+          "key": "electricity-radiation-1",
+          "front": "Амперметр",
+          "back": "сила струму"
+        },
+        {
+          "key": "electricity-radiation-2",
+          "front": "Вольтметр",
+          "back": "напруга"
+        },
+        {
+          "key": "electricity-radiation-3",
+          "front": "Омметр",
+          "back": "електричний опір"
+        },
+        {
+          "key": "electricity-radiation-4",
+          "front": "Ватметр",
+          "back": "потужність"
+        },
+        {
+          "key": "electricity-radiation-5",
+          "front": "Гальванометр",
+          "back": "дуже малі струми"
+        },
+        {
+          "key": "electricity-radiation-6",
+          "front": "Електроскоп",
+          "back": "наявність електричного заряду"
+        },
+        {
+          "key": "electricity-radiation-7",
+          "front": "Люксметр",
+          "back": "освітленість"
+        },
+        {
+          "key": "electricity-radiation-8",
+          "front": "Секундомір",
+          "back": "проміжки часу"
+        },
+        {
+          "key": "electricity-radiation-9",
+          "front": "Дозиметр",
+          "back": "доза іонізуючого випромінювання"
+        },
+        {
+          "key": "electricity-radiation-10",
+          "front": "Лічильник Гейгера",
+          "back": "кількість іонізуючих частинок"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "74d31e67-99a2-5974-adbe-25c81355b905",
+    "version": 1
+  }
+}

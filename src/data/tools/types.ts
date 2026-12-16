@@ -77,6 +77,8 @@ export type DeckContent = {
   primaryCta: string;
   secondaryCta: string;
   cardKind: "year" | "word" | "formula" | "text";
+  // The test's own question for a verb or pair deck; `{x}` is where the card goes.
+  ask?: { card: string; which: string; what: string };
   itemsWord: { one: string; few: string; many: string };
   test: { title: string; text: string; quizTitle: string };
   table: {

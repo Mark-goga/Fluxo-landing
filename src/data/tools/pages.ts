@@ -1,6 +1,8 @@
 import type { LocaleKey } from "@kit/config/site";
 import { officialYears } from "@site/data/nmt-official";
-import { officialPathUk, toolPaths } from "./shared-uk";
+import { NMT_SUBJECTS, SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-official/subjects";
+import { officialPath, subjectContentUk, subjectPath } from "./nmt-subjects-uk";
+import { toolPaths } from "./shared-uk";
 
 // Every tool and NMT page: all of them are indexed, linked from the site and listed in the
 // sitemap with their priority. `cover` is the page's own OG image in public/assets/covers/
@@ -18,6 +20,9 @@ export const generatorPaths: Record<LocaleKey, string> = {
   es: "/es/generador-de-flashcards/",
 };
 
+// A deck page without its own cover shares its subject's: the alt describes that picture.
+const officialCoverAlt = (subject: NmtSubject) => `НМТ ${SUBJECT_NAMES[subject].of}: офіційне завдання і ключ УЦОЯО`;
+
 export const toolPages: ToolPageEntry[] = [
   { path: toolPaths.hub, priority: "0.8", cover: "tool-nmt", coverAlt: "НМТ-2027: лічильник днів і план підготовки у Fluxo" },
   { path: toolPaths.history, priority: "0.8", cover: "tool-nmt-history", coverAlt: "НМТ з історії України: дати, персоналії і тести" },
@@ -30,13 +35,46 @@ export const toolPages: ToolPageEntry[] = [
   { path: NOTES_TO_FLASHCARDS_PATH, priority: "0.6", cover: "tool-notes-to-flashcards", coverAlt: "Notes turned into flashcards in Fluxo" },
   { path: generatorPaths.de, priority: "0.6", cover: "tool-notes-to-flashcards", coverAlt: "Notizen werden in Fluxo zu Karteikarten" },
   { path: generatorPaths.es, priority: "0.6", cover: "tool-notes-to-flashcards", coverAlt: "Apuntes convertidos en flashcards en Fluxo" },
-  ...officialYears("history").map((year) => ({
-    path: officialPathUk(year),
-   
-    priority: "0.7",
-    cover: "tool-nmt-history",
-    coverAlt: `НМТ-${year} з історії України: офіційні завдання з відповідями`,
+  { path: toolPaths.englishVerbs, priority: "0.8", cover: "tool-nmt-english", coverAlt: officialCoverAlt("english") },
+  { path: toolPaths.germanVerbs, priority: "0.7", cover: "tool-nmt-german", coverAlt: officialCoverAlt("german") },
+  { path: toolPaths.frenchVerbs, priority: "0.7", cover: "tool-nmt-french", coverAlt: officialCoverAlt("french") },
+  { path: toolPaths.physicsUnits, priority: "0.7", cover: "tool-nmt-physics", coverAlt: officialCoverAlt("physics") },
+  { path: toolPaths.chemistryNames, priority: "0.7", cover: "tool-nmt-chemistry", coverAlt: officialCoverAlt("chemistry") },
+  { path: toolPaths.geographyNomenclature, priority: "0.7", cover: "tool-nmt-geography", coverAlt: officialCoverAlt("geography") },
+  { path: toolPaths.literatureWorks, priority: "0.8", cover: "tool-nmt-literature", coverAlt: officialCoverAlt("literature") },
+  { path: toolPaths.spanishVerbs, priority: "0.7", cover: "tool-nmt-spanish", coverAlt: officialCoverAlt("spanish") },
+  { path: toolPaths.chemistryElements, priority: "0.7", cover: "tool-nmt-chemistry", coverAlt: officialCoverAlt("chemistry") },
+  { path: toolPaths.biologyCell, priority: "0.7", cover: "tool-nmt-biology", coverAlt: officialCoverAlt("biology") },
+  { path: toolPaths.biologyVitamins, priority: "0.7", cover: "tool-nmt-biology", coverAlt: officialCoverAlt("biology") },
+  { path: toolPaths.biologyScientists, priority: "0.7", cover: "tool-nmt-biology", coverAlt: officialCoverAlt("biology") },
+  { path: toolPaths.biologyAnimals, priority: "0.7", cover: "tool-nmt-biology", coverAlt: officialCoverAlt("biology") },
+  { path: toolPaths.geographyCapitals, priority: "0.7", cover: "tool-nmt-geography", coverAlt: officialCoverAlt("geography") },
+  { path: toolPaths.geographyOblasts, priority: "0.7", cover: "tool-nmt-geography", coverAlt: officialCoverAlt("geography") },
+  { path: toolPaths.physicsConstants, priority: "0.7", cover: "tool-nmt-physics", coverAlt: officialCoverAlt("physics") },
+  { path: toolPaths.physicsInstruments, priority: "0.7", cover: "tool-nmt-physics", coverAlt: officialCoverAlt("physics") },
+  { path: toolPaths.physicsScientists, priority: "0.7", cover: "tool-nmt-physics", coverAlt: officialCoverAlt("physics") },
+  { path: toolPaths.mathTrigonometry, priority: "0.7", cover: "tool-nmt-math", coverAlt: officialCoverAlt("math") },
+  { path: toolPaths.englishForms, priority: "0.7", cover: "tool-nmt-english", coverAlt: officialCoverAlt("english") },
+  { path: toolPaths.germanArticles, priority: "0.7", cover: "tool-nmt-german", coverAlt: officialCoverAlt("german") },
+  { path: toolPaths.frenchGender, priority: "0.7", cover: "tool-nmt-french", coverAlt: officialCoverAlt("french") },
+  { path: toolPaths.spanishGender, priority: "0.7", cover: "tool-nmt-spanish", coverAlt: officialCoverAlt("spanish") },
+  { path: toolPaths.ukrainianGender, priority: "0.7", cover: "tool-nmt-ukrainian", coverAlt: officialCoverAlt("ukrainian") },
+  { path: toolPaths.literatureCharacters, priority: "0.7", cover: "tool-nmt-literature", coverAlt: officialCoverAlt("literature") },
+  { path: toolPaths.historyMonuments, priority: "0.7", cover: "tool-nmt-history", coverAlt: "НМТ з історії України: дати, персоналії, пам'ятки і тести" },
+  ...NMT_SUBJECTS.filter((subject) => subject !== "history").map((subject) => ({
+    path: subjectPath(subject),
+    priority: "0.8",
+    cover: subjectContentUk[subject].cover,
+    coverAlt: officialCoverAlt(subject),
   })),
+  ...NMT_SUBJECTS.flatMap((subject) =>
+    officialYears(subject).map((year) => ({
+      path: officialPath(subject, year),
+      priority: "0.7",
+      cover: subjectContentUk[subject].cover,
+      coverAlt: `НМТ-${year} ${SUBJECT_NAMES[subject].of}: офіційні завдання з відповідями`,
+    })),
+  ),
 ];
 
 export const toolPage = (path: string): ToolPageEntry | undefined => toolPages.find((page) => page.path === path);

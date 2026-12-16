@@ -1,0 +1,158 @@
+{
+  "slug": "nmt-geography-oblasts",
+  "version": 1,
+  "subject": "geography",
+  "kind": "pair",
+  "title": "Області України та обласні центри",
+  "source": {
+    "label": "Вікідані: адміністративний центр (P36) для статей Української Вікіпедії про області",
+    "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%B4%D0%BC%D1%96%D0%BD%D1%96%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%B9_%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8"
+  },
+  "verifiedAt": "2026-12-15",
+  "topics": [
+    {
+      "key": "west-north",
+      "title": "Захід і північ",
+      "range": "12 регіонів",
+      "items": [
+        {
+          "key": "west-north-1",
+          "front": "Волинська область",
+          "back": "Луцьк"
+        },
+        {
+          "key": "west-north-2",
+          "front": "Рівненська область",
+          "back": "Рівне"
+        },
+        {
+          "key": "west-north-3",
+          "front": "Львівська область",
+          "back": "Львів"
+        },
+        {
+          "key": "west-north-4",
+          "front": "Закарпатська область",
+          "back": "Ужгород"
+        },
+        {
+          "key": "west-north-5",
+          "front": "Івано-Франківська область",
+          "back": "Івано-Франківськ"
+        },
+        {
+          "key": "west-north-6",
+          "front": "Тернопільська область",
+          "back": "Тернопіль"
+        },
+        {
+          "key": "west-north-7",
+          "front": "Чернівецька область",
+          "back": "Чернівці"
+        },
+        {
+          "key": "west-north-8",
+          "front": "Хмельницька область",
+          "back": "Хмельницький"
+        },
+        {
+          "key": "west-north-9",
+          "front": "Житомирська область",
+          "back": "Житомир"
+        },
+        {
+          "key": "west-north-10",
+          "front": "Київська область",
+          "back": "Київ"
+        },
+        {
+          "key": "west-north-11",
+          "front": "Чернігівська область",
+          "back": "Чернігів"
+        },
+        {
+          "key": "west-north-12",
+          "front": "Сумська область",
+          "back": "Суми"
+        }
+      ]
+    },
+    {
+      "key": "centre-east-south",
+      "title": "Центр, схід і південь",
+      "range": "13 регіонів",
+      "items": [
+        {
+          "key": "centre-east-south-1",
+          "front": "Вінницька область",
+          "back": "Вінниця"
+        },
+        {
+          "key": "centre-east-south-2",
+          "front": "Черкаська область",
+          "back": "Черкаси"
+        },
+        {
+          "key": "centre-east-south-3",
+          "front": "Кіровоградська область",
+          "back": "Кропивницький"
+        },
+        {
+          "key": "centre-east-south-4",
+          "front": "Полтавська область",
+          "back": "Полтава"
+        },
+        {
+          "key": "centre-east-south-5",
+          "front": "Харківська область",
+          "back": "Харків"
+        },
+        {
+          "key": "centre-east-south-6",
+          "front": "Дніпропетровська область",
+          "back": "Дніпро"
+        },
+        {
+          "key": "centre-east-south-7",
+          "front": "Донецька область",
+          "back": "Донецьк",
+          "extra": "тимчасовий адміністративний центр — Краматорськ"
+        },
+        {
+          "key": "centre-east-south-8",
+          "front": "Луганська область",
+          "back": "Луганськ"
+        },
+        {
+          "key": "centre-east-south-9",
+          "front": "Запорізька область",
+          "back": "Запоріжжя"
+        },
+        {
+          "key": "centre-east-south-10",
+          "front": "Миколаївська область",
+          "back": "Миколаїв"
+        },
+        {
+          "key": "centre-east-south-11",
+          "front": "Одеська область",
+          "back": "Одеса"
+        },
+        {
+          "key": "centre-east-south-12",
+          "front": "Херсонська область",
+          "back": "Херсон"
+        },
+        {
+          "key": "centre-east-south-13",
+          "front": "Автономна Республіка Крим",
+          "back": "Сімферополь"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "c8fbd045-979b-5486-94dd-c5cac54f440b",
+    "version": 1
+  }
+}

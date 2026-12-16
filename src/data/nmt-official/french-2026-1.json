@@ -1,0 +1,1700 @@
+{
+  "slug": "french-2026-1",
+  "subject": "french",
+  "year": 2026,
+  "variant": "1",
+  "title": "НМТ-2026, варіант 1",
+  "source": {
+    "page": "https://testportal.gov.ua/zvity-dani-2026/",
+    "file": "https://testportal.gov.ua/wp-content/uploads/2026/09/NMT_2026_Zvit-Tom_II-.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2026/09/NMT_2026_Zvit-Tom_II-.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>Comment bien choisir ses études supérieures ?</b>\nDe nombreux étudiants choisissent leurs études supérieures pour suivre leurs amis, à cause d’une pression familiale ou simplement par élimination. Et cela a bien souvent de grandes conséquences sur leur avenir. Pour bien choisir, il est conseillé de suivre ces étapes.\nAvez-vous une vocation, une passion, un intérêt particulier dans un domaine spécifique ? Si c’est le cas, vous avez de la chance, vous avez déjà un bon point de départ. Pour les autres, il faut tenter d’identifier le domaine dans lequel vous pourriez vous épanouir. Il existe un outil qui permet d’identifier six types de personnes au travail. Tout d’abord, le « réaliste », qui représente surtout le travailleur manuel. Ensuite, « l’investigateur », qui a un esprit d’analyse scientifique. Le troisième type est celui de « l’artiste », puis il y a le « social », celui qui aide les autres, ou encore « l’entrepreneur », qui fait preuve de leadership. Enfin, le dernier type est dit « conventionnel » et représente le travailleur qui aime respecter les instructions qu’on lui donne et effectuer une tâche régulière.\nUne fois votre domaine d’activité défini, rencontrer des étudiants et surtout des personnes travaillant dans ce domaine pourra vous permettre de valider (ou pas) vos premières impressions. C’est un bon moyen de se faire un avis objectif sur le métier. La plupart des gens seront ravis de pouvoir vous donner des informations sur leur travail et vous laisseront peut-être même les suivre dans leurs tâches. Un métier est, dans la pratique, parfois bien différent de l’idée que l’on s’en fait, cela pourra donc vous apporter une bonne dose de concret !\nIl va maintenant falloir choisir l’école ou l’université qui vous convient. Définissez tout d’abord une zone géographique : vous désirez étudier près de chez vous ou à l’étranger (Erasmus, deuxième année de licence etc.) ? Une fois la zone choisie, repérez toutes les écoles et universités qui proposent des formations dans le domaine que vous aimez. Il faut ensuite faire son choix en se basant sur différents critères. Tout d’abord les débouchés. Certaines écoles ou facultés sont très prisées par les recruteurs, d’autres pas du tout, il est bon de se renseigner à l’avance. Ensuite, les compétences. Certaines facultés exigent un examen d’entrée, d’autres un niveau élevé de connaissances scientifiques (médecine) ou linguistiques (interprète). Ces exigences ne doivent pas pour autant vous décourager. Vous pouvez par exemple utiliser les deux mois d’été pour vous mettre à niveau. Des conseillers pédagogiques peuvent aussi vous aider. Enfin, la durée des études doit aussi être prise en compte. Êtes-vous prêt à consacrer 5 ans ou plus de votre vie à vos études ou désirez-vous travailler le plus vite possible ? Le coût des études ne doit pas non plus être pris à la légère, surtout si vous étudiez loin de votre domicile. Il est important de se renseigner sur les bourses d’études bien à l’avance. Enfin, n’hésitez pas à aller visiter plusieurs écoles ou universités pour vous faire une idée. Il ne reste plus qu’à vous lancer !",
+      "media": []
+    },
+    {
+      "text": "<b>Papa, maman... que je t’aime !</b>\nSelon l’enquête de l’École des parents et des éducateurs d’Île-de-France, les parents et les enfants <b>(17)</b> __________ : être heureux. Comme quoi, il n’y a pas que des désaccords entre eux !\nLe <b>(18)</b> __________, c’est que leurs enfants soient heureux. Ensuite, <b>(19)</b> __________,\navoir des amis et des passions. Et pour les enfants ? C’est exactement pareil ! Ce qui compte, c’est le bonheur d’abord.\nCette enquête montre que les parents et les enfants arrivent à <b>(20)</b> __________.\nBien sûr, des disputes, il y en a toujours : au sujet des sorties, des amis, des résultats scolaires…\nMais dans l’ensemble, <b>(21)</b> __________, elles parlent plus. Les parents font davantage attention aux problèmes de leurs enfants, <b>(22)</b> __________.",
+      "media": []
+    },
+    {
+      "text": "Nos goûts musicaux dépendent tout d’abord de <b>(23)</b> _______ dans laquelle nous vivons. Nous n’écoutons pas la même chose en 2023 qu’il y a trois siècles. Ensuite, l’endroit où l’on vit va également <b>(24)</b> _______ nos goûts musicaux. « Les Chinois(e)s ou les Nigérien(ne)s n’écoutent pas la même chose que les Néerlandais(e)s, même si les chansons <b>(25)</b> _______ avec des mesures à 4/4 semblent avoir du succès à peu près partout sur la planète », explique Tomter Bogt à Vice. Et puis, il y a l’influence de <b>(26)</b> _______. Si vos parents écoutent plutôt du rock et que vous avez été bercé aux Beatles ou aux Stones, vous aimerez sans doute ce genre de musique. Mais ce sont les goûts de vos amis qui vous influenceront le plus. Et l’inverse est valable aussi : vos goûts musicaux influenceront vos choix <b>(27)</b> ______ d’amitié. Enfin, il existe également des liens entre votre personnalité (timide, sociable, désordonné) et vos musiques préférées, même s’ils ne sont pas très forts.",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "En France, cette profession est majoritairement exercée par des femmes. Elles se chargent de classer et conserver les ouvrages selon des méthodes très spécifiques. Elles participent aux choix d’acquisition des ouvrages qui enrichissent le fonds et veillent au renouvellement des collections. Cette spécialiste effectue diverses tâches au contact du public. Elle l’accueille, répond à ses besoins, le conseille et le guide dans sa recherche. Elle sait s’adapter à l’âge des lecteurs en éveillant la curiosité littéraire des plus jeunes...",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Facteur"
+        },
+        {
+          "label": "B",
+          "text": "Jardinier"
+        },
+        {
+          "label": "C",
+          "text": "Libraire"
+        },
+        {
+          "label": "D",
+          "text": "Vendeur"
+        },
+        {
+          "label": "E",
+          "text": "Cascadeur"
+        },
+        {
+          "label": "F",
+          "text": "Bibliothécaire"
+        },
+        {
+          "label": "G",
+          "text": "Vétérinaire"
+        },
+        {
+          "label": "H",
+          "text": "Zoologiste"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          12,
+          1,
+          16,
+          7,
+          6,
+          58,
+          0,
+          0
+        ],
+        "pValue": 58
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "Ce spécialiste des scènes d’action remplace un acteur pour le tournage de scènes nécessitant des compétences techniques particulières ou comportant des risques. En lien avec le réalisateur du film et l’acteur qu’il remplace, il répète minutieusement les scènes qu’il va réaliser.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Facteur"
+        },
+        {
+          "label": "B",
+          "text": "Jardinier"
+        },
+        {
+          "label": "C",
+          "text": "Libraire"
+        },
+        {
+          "label": "D",
+          "text": "Vendeur"
+        },
+        {
+          "label": "E",
+          "text": "Cascadeur"
+        },
+        {
+          "label": "F",
+          "text": "Bibliothécaire"
+        },
+        {
+          "label": "G",
+          "text": "Vétérinaire"
+        },
+        {
+          "label": "H",
+          "text": "Zoologiste"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          5,
+          2,
+          5,
+          1,
+          85,
+          2,
+          0,
+          0
+        ],
+        "pValue": 85
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Six jours sur sept, il/elle assure la distribution du courrier et des colis aux particuliers et aux entreprises. Pour réaliser ses missions, il/elle dispose d’un smartphone et d’un moyen de locomotion, le plus souvent électrique, adapté aux caractéristiques de sa tournée. Il/elle développe une relation de qualité avec les clients et contribue à la satisfaction des clients sur sa tournée.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Facteur"
+        },
+        {
+          "label": "B",
+          "text": "Jardinier"
+        },
+        {
+          "label": "C",
+          "text": "Libraire"
+        },
+        {
+          "label": "D",
+          "text": "Vendeur"
+        },
+        {
+          "label": "E",
+          "text": "Cascadeur"
+        },
+        {
+          "label": "F",
+          "text": "Bibliothécaire"
+        },
+        {
+          "label": "G",
+          "text": "Vétérinaire"
+        },
+        {
+          "label": "H",
+          "text": "Zoologiste"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          42,
+          3,
+          11,
+          39,
+          1,
+          2,
+          2,
+          0
+        ],
+        "pValue": 42
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "Véritable technicien/ne de la nature, ce/cette spécialiste doit créer, aménager et entretenir des espaces verts. Pour cela, il/elle effectue différentes activités selon les saisons : – prépare les sols avant de planter les végétaux : il/elle peut bêcher et désherber le sol ; – effectue les semis (fleurs, plantes ou arbustes) et les bouturages ; – protège les plantations et les remplace en fin de cycle ; – entretient les pelouses et le gazon...",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Facteur"
+        },
+        {
+          "label": "B",
+          "text": "Jardinier"
+        },
+        {
+          "label": "C",
+          "text": "Libraire"
+        },
+        {
+          "label": "D",
+          "text": "Vendeur"
+        },
+        {
+          "label": "E",
+          "text": "Cascadeur"
+        },
+        {
+          "label": "F",
+          "text": "Bibliothécaire"
+        },
+        {
+          "label": "G",
+          "text": "Vétérinaire"
+        },
+        {
+          "label": "H",
+          "text": "Zoologiste"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          2,
+          91,
+          1,
+          0,
+          0,
+          0,
+          1,
+          5
+        ],
+        "pValue": 91
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "Scientifique avant tout, il/elle voue sa carrière à l’étude des animaux, de leur mode de vie au fonctionnement de leur organisme. Grâce à ses études, il/elle joue un rôle indispensable dans la lutte contre l’extinction animale. Il/elle participe aux projets de protection d’une ou plusieurs espèces, en alertant éventuellement les autorités publiques sur le danger d’une extinction animale. Son domaine d’études englobe toutes les branches de l’étude des animaux : physiologie, biologie du développement, écologie, éthologie ou encore biologie de l’évolution.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Facteur"
+        },
+        {
+          "label": "B",
+          "text": "Jardinier"
+        },
+        {
+          "label": "C",
+          "text": "Libraire"
+        },
+        {
+          "label": "D",
+          "text": "Vendeur"
+        },
+        {
+          "label": "E",
+          "text": "Cascadeur"
+        },
+        {
+          "label": "F",
+          "text": "Bibliothécaire"
+        },
+        {
+          "label": "G",
+          "text": "Vétérinaire"
+        },
+        {
+          "label": "H",
+          "text": "Zoologiste"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          26,
+          71
+        ],
+        "pValue": 71
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "Qu’est-ce qui facilite le choix de profession ?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "l’élimination des activités qu’on n’aime pas faire"
+        },
+        {
+          "label": "B",
+          "text": "le soutien amical des personnes proches"
+        },
+        {
+          "label": "C",
+          "text": "la curiosité pour des choses dans les sphères étroites"
+        },
+        {
+          "label": "D",
+          "text": "les conseils des membres de la famille"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          29,
+          19,
+          38,
+          14
+        ],
+        "pValue": 38
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "En créant un monument, à quel type de personne au travail appartient-on ?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "« réaliste »"
+        },
+        {
+          "label": "B",
+          "text": "« artiste »"
+        },
+        {
+          "label": "C",
+          "text": "« social »"
+        },
+        {
+          "label": "D",
+          "text": "« entrepreneur »"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          48,
+          30,
+          9,
+          13
+        ],
+        "pValue": 30
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Comment obtient-on beaucoup d’informations pratiques sur le métier ?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "en lisant des brochures spécialisées"
+        },
+        {
+          "label": "B",
+          "text": "en fréquentant les expositions"
+        },
+        {
+          "label": "C",
+          "text": "en contactant des professionnels"
+        },
+        {
+          "label": "D",
+          "text": "en tournant les vidéos sur les pros"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          12,
+          8,
+          78,
+          2
+        ],
+        "pValue": 78
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "Que signifie le mot « débouchés » dans ce texte ?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "les entreprises prestigieuses"
+        },
+        {
+          "label": "B",
+          "text": "les postes occupés"
+        },
+        {
+          "label": "C",
+          "text": "les salaires payés"
+        },
+        {
+          "label": "D",
+          "text": "les perspectives d’avenir"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          19,
+          22,
+          14,
+          45
+        ],
+        "pValue": 45
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "Dans quel objectif a-t-on publié ce texte ?",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "de démontrer les erreurs à éviter pendant le choix du métier"
+        },
+        {
+          "label": "B",
+          "text": "d’effectuer une consultation psychologique gratuite"
+        },
+        {
+          "label": "C",
+          "text": "de décrire le système d’enseignement supérieur"
+        },
+        {
+          "label": "D",
+          "text": "de donner des conseils sur le choix de sa future profession"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          12,
+          6,
+          8,
+          74
+        ],
+        "pValue": 74
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "<b>La Piscine à Roubaix (Nord)</b> La Piscine – Musée d’art et d’industrie André Diligent (ancien maire de Roubaix) occupe effectivement une ancienne piscine, de style Art déco. Désaffectée et restaurée, elle s’est métamorphosée en musée en 2001, l’architecte Jean-Paul Philippon ayant pris soin de conserver notamment les cabines qui ornent sa superbe nef, au-dessus d’un bassin d’eau. Des collections de textiles allant de l’Antiquité à aujourd’hui – qui rappellent l’industrie qui fut reine à Roubaix – de mode, de céramiques, de vitraux et verreries, de mobiliers et bijoux font honneur aux arts appliqués (Picasso, Dufy, Grüber, Gallé, Bugatti, Mallet-Stevens…). <b>Lequel de ces musées _____________ ?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "abrite-t-il les échantillons des céramiques chinoises rares"
+        },
+        {
+          "label": "B",
+          "text": "expose-t-il les collections de différentes matières à tisser"
+        },
+        {
+          "label": "C",
+          "text": "garde-t-il les traces de l’inspiration de plusieurs peintres connus"
+        },
+        {
+          "label": "D",
+          "text": "possède-t-il la collection de vieilles photos de son bâtiment"
+        },
+        {
+          "label": "E",
+          "text": "conserve-t-il les dessins d’un inventeur célèbre italien"
+        },
+        {
+          "label": "F",
+          "text": "a-t-il beaucoup d’objets rares venant de sa région"
+        },
+        {
+          "label": "G",
+          "text": "témoigne-t-il du respect pour les artistes originaires de son pays"
+        },
+        {
+          "label": "H",
+          "text": "accueille-t-il ses visiteurs par une grande œuvre sculptée"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          11,
+          50,
+          14,
+          2,
+          10,
+          5,
+          5,
+          3
+        ],
+        "pValue": 50
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "<b>Musée Condé à Chantilly (Oise)</b> Au plaisir de visiter le château de Chantilly, son parc (comprenant un jardin dessiné par Le Nôtre) et ses grandes écuries, s’ajoute celui de la découverte du musée Condé, lequel recèle une collection de peintures exceptionnelle. On y admire par exemple « Les Trois Grâces » de Raphaël au côté d’autres œuvres du même artiste et de Poussin, Watteau, Ingres, Corot, Delacroix… La collection de photographies anciennes du musée Condé (y compris son édifice) sont également remarquables, de même que les meubles et objets d’art qui rendent la déambulation dans les appartements de ce palais assez époustouflante. <b>Lequel de ces musées _____________ ?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "abrite-t-il les échantillons des céramiques chinoises rares"
+        },
+        {
+          "label": "B",
+          "text": "expose-t-il les collections de différentes matières à tisser"
+        },
+        {
+          "label": "C",
+          "text": "garde-t-il les traces de l’inspiration de plusieurs peintres connus"
+        },
+        {
+          "label": "D",
+          "text": "possède-t-il la collection de vieilles photos de son bâtiment"
+        },
+        {
+          "label": "E",
+          "text": "conserve-t-il les dessins d’un inventeur célèbre italien"
+        },
+        {
+          "label": "F",
+          "text": "a-t-il beaucoup d’objets rares venant de sa région"
+        },
+        {
+          "label": "G",
+          "text": "témoigne-t-il du respect pour les artistes originaires de son pays"
+        },
+        {
+          "label": "H",
+          "text": "accueille-t-il ses visiteurs par une grande œuvre sculptée"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          2,
+          4,
+          10,
+          62,
+          6,
+          3,
+          6,
+          7
+        ],
+        "pValue": 62
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "<b>Musée Unterlinden à Colmar (Haut-Rhin)</b> S’étendant dans un couvent du XIII<sup>e</sup> siècle avec cloître, le musée Unterlinden possède des collections variées : archéologie, Moyen Âge et Renaissance, arts du décor et de la vie quotidienne, XIX<sup>e</sup> siècle et art moderne. Une grande part des pièces exposées provient d’Alsace, ce qui permet de réaliser à quel point cette région a été un foyer culturel, de la Préhistoire à nos jours ! À voir notamment : la mosaïque romaine de Bergheim, de précieuses céramiques du XVIII<sup>e</sup> siècle, des œuvres de Schongauer, Holbein, Cranach, Schuler, Rouault, Monet, Bonnard, de Staël, Picasso, Dubuffet… <b>Lequel de ces musées _____________ ?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "abrite-t-il les échantillons des céramiques chinoises rares"
+        },
+        {
+          "label": "B",
+          "text": "expose-t-il les collections de différentes matières à tisser"
+        },
+        {
+          "label": "C",
+          "text": "garde-t-il les traces de l’inspiration de plusieurs peintres connus"
+        },
+        {
+          "label": "D",
+          "text": "possède-t-il la collection de vieilles photos de son bâtiment"
+        },
+        {
+          "label": "E",
+          "text": "conserve-t-il les dessins d’un inventeur célèbre italien"
+        },
+        {
+          "label": "F",
+          "text": "a-t-il beaucoup d’objets rares venant de sa région"
+        },
+        {
+          "label": "G",
+          "text": "témoigne-t-il du respect pour les artistes originaires de son pays"
+        },
+        {
+          "label": "H",
+          "text": "accueille-t-il ses visiteurs par une grande œuvre sculptée"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          14,
+          9,
+          13,
+          6,
+          1,
+          50,
+          5,
+          2
+        ],
+        "pValue": 50
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "<b>Musée de Pont-Aven (Finistère)</b> Située près du port de Concarneau, Pont-Aven a accueilli beaucoup de peintres à partir du XIX<sup>e</sup> siècle. Ils y trouvèrent des sujets à leur goût en plus de pouvoir confronter leurs points de vue. Quand on se balade dans cette petite ville, on comprend immédiatement ce qui a séduit tant d’artistes français, britanniques ou nord-américains. Une nature et une lumière paisibles et harmonieuses, de belles maisons placées au bord de la rivière Aven, la chapelle de Trémalo qui inspira Gauguin… Installé dans l’hôtel Julia, le musée présente des dessins, gravures ou tableaux d’Émile Bernard, Maurice Denis, Paul Gauguin, Georges Lacombe, Paul Sérusier… <b>Lequel de ces musées _____________ ?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "abrite-t-il les échantillons des céramiques chinoises rares"
+        },
+        {
+          "label": "B",
+          "text": "expose-t-il les collections de différentes matières à tisser"
+        },
+        {
+          "label": "C",
+          "text": "garde-t-il les traces de l’inspiration de plusieurs peintres connus"
+        },
+        {
+          "label": "D",
+          "text": "possède-t-il la collection de vieilles photos de son bâtiment"
+        },
+        {
+          "label": "E",
+          "text": "conserve-t-il les dessins d’un inventeur célèbre italien"
+        },
+        {
+          "label": "F",
+          "text": "a-t-il beaucoup d’objets rares venant de sa région"
+        },
+        {
+          "label": "G",
+          "text": "témoigne-t-il du respect pour les artistes originaires de son pays"
+        },
+        {
+          "label": "H",
+          "text": "accueille-t-il ses visiteurs par une grande œuvre sculptée"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          1,
+          4,
+          44,
+          3,
+          7,
+          12,
+          25,
+          4
+        ],
+        "pValue": 44
+      }
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "<b>Musée d’art moderne André-Malraux, Le Havre (Seine-Maritime)</b> Donnant sur la mer, il fait partie des bâtiments construits après les ravages de la Seconde Guerre mondiale. Ce fut la première Maison de la Culture, inaugurée en 1961 par Malraux, quand celui-ci était ministre des Affaires culturelles. Sur son parvis, on voit s’élever « Le Signal », une sculpture de Henri-Georges Adam haute de 7 m et longue de 22 m. En ce qui concerne ses collections, elles font la joie des amoureux des courants d’art apparus à partir de la fin du XIX<sup>e</sup> siècle, impressionnisme et fauvisme en particulier. <b>Lequel de ces musées _____________ ?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "abrite-t-il les échantillons des céramiques chinoises rares"
+        },
+        {
+          "label": "B",
+          "text": "expose-t-il les collections de différentes matières à tisser"
+        },
+        {
+          "label": "C",
+          "text": "garde-t-il les traces de l’inspiration de plusieurs peintres connus"
+        },
+        {
+          "label": "D",
+          "text": "possède-t-il la collection de vieilles photos de son bâtiment"
+        },
+        {
+          "label": "E",
+          "text": "conserve-t-il les dessins d’un inventeur célèbre italien"
+        },
+        {
+          "label": "F",
+          "text": "a-t-il beaucoup d’objets rares venant de sa région"
+        },
+        {
+          "label": "G",
+          "text": "témoigne-t-il du respect pour les artistes originaires de son pays"
+        },
+        {
+          "label": "H",
+          "text": "accueille-t-il ses visiteurs par une grande œuvre sculptée"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          2,
+          9,
+          2,
+          13,
+          3,
+          4,
+          6,
+          61
+        ],
+        "pValue": 61
+      }
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "<b>Musée Ingres Bourdelle à Montauban (Tarn-et-Garonne)</b> Un ancien palais épiscopal (XVII<sup>e</sup> siècle) abrite les collections de ce musée qui rend un hommage particulier à deux natifs de Montauban, le peintre Jean-Auguste- Dominique Ingres (1780-1867) et le sculpteur Antoine Bourdelle (1861-1929). En sous-sol et sur deux étages, ce beau lieu présente des œuvres de ces grands artistes offrant un survol de leur parcours. On y voit, par exemple, le très étonnant tableau « Le Songe d’Ossian » d’Ingres. Des collections de peintures anciennes et contemporaines sont également à découvrir (Boucher, Vieira da Silva, Zao Wou-ki…), des pièces archéologiques, des faïences du XVIII<sup>e</sup> siècle… <b>Lequel de ces musées _____________ ?</b>",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "abrite-t-il les échantillons des céramiques chinoises rares"
+        },
+        {
+          "label": "B",
+          "text": "expose-t-il les collections de différentes matières à tisser"
+        },
+        {
+          "label": "C",
+          "text": "garde-t-il les traces de l’inspiration de plusieurs peintres connus"
+        },
+        {
+          "label": "D",
+          "text": "possède-t-il la collection de vieilles photos de son bâtiment"
+        },
+        {
+          "label": "E",
+          "text": "conserve-t-il les dessins d’un inventeur célèbre italien"
+        },
+        {
+          "label": "F",
+          "text": "a-t-il beaucoup d’objets rares venant de sa région"
+        },
+        {
+          "label": "G",
+          "text": "témoigne-t-il du respect pour les artistes originaires de son pays"
+        },
+        {
+          "label": "H",
+          "text": "accueille-t-il ses visiteurs par une grande œuvre sculptée"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          12,
+          8,
+          9,
+          3,
+          9,
+          11,
+          33,
+          15
+        ],
+        "pValue": 33
+      }
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "les deux générations s’entendent mieux qu’avant"
+        },
+        {
+          "label": "B",
+          "text": "plus important pour les parents responsables"
+        },
+        {
+          "label": "C",
+          "text": "ils doivent être en bonne santé, réussir à l’école"
+        },
+        {
+          "label": "D",
+          "text": "l’État exige de tous les parents sans exception"
+        },
+        {
+          "label": "E",
+          "text": "tomber d’accord plus souvent qu’on ne l’imagine"
+        },
+        {
+          "label": "F",
+          "text": "les enfants sont irrités par la réaction des parents"
+        },
+        {
+          "label": "G",
+          "text": "souhaitent la même chose dans la vie"
+        },
+        {
+          "label": "H",
+          "text": "les enfants se montrent plus raisonnables"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          9,
+          6,
+          9,
+          3,
+          5,
+          6,
+          61,
+          1
+        ],
+        "pValue": 61
+      }
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "les deux générations s’entendent mieux qu’avant"
+        },
+        {
+          "label": "B",
+          "text": "plus important pour les parents responsables"
+        },
+        {
+          "label": "C",
+          "text": "ils doivent être en bonne santé, réussir à l’école"
+        },
+        {
+          "label": "D",
+          "text": "l’État exige de tous les parents sans exception"
+        },
+        {
+          "label": "E",
+          "text": "tomber d’accord plus souvent qu’on ne l’imagine"
+        },
+        {
+          "label": "F",
+          "text": "les enfants sont irrités par la réaction des parents"
+        },
+        {
+          "label": "G",
+          "text": "souhaitent la même chose dans la vie"
+        },
+        {
+          "label": "H",
+          "text": "les enfants se montrent plus raisonnables"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          2,
+          83,
+          2,
+          1,
+          3,
+          1,
+          8,
+          0
+        ],
+        "pValue": 83
+      }
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "les deux générations s’entendent mieux qu’avant"
+        },
+        {
+          "label": "B",
+          "text": "plus important pour les parents responsables"
+        },
+        {
+          "label": "C",
+          "text": "ils doivent être en bonne santé, réussir à l’école"
+        },
+        {
+          "label": "D",
+          "text": "l’État exige de tous les parents sans exception"
+        },
+        {
+          "label": "E",
+          "text": "tomber d’accord plus souvent qu’on ne l’imagine"
+        },
+        {
+          "label": "F",
+          "text": "les enfants sont irrités par la réaction des parents"
+        },
+        {
+          "label": "G",
+          "text": "souhaitent la même chose dans la vie"
+        },
+        {
+          "label": "H",
+          "text": "les enfants se montrent plus raisonnables"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          7,
+          5,
+          64,
+          9,
+          0,
+          8,
+          2,
+          5
+        ],
+        "pValue": 64
+      }
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "les deux générations s’entendent mieux qu’avant"
+        },
+        {
+          "label": "B",
+          "text": "plus important pour les parents responsables"
+        },
+        {
+          "label": "C",
+          "text": "ils doivent être en bonne santé, réussir à l’école"
+        },
+        {
+          "label": "D",
+          "text": "l’État exige de tous les parents sans exception"
+        },
+        {
+          "label": "E",
+          "text": "tomber d’accord plus souvent qu’on ne l’imagine"
+        },
+        {
+          "label": "F",
+          "text": "les enfants sont irrités par la réaction des parents"
+        },
+        {
+          "label": "G",
+          "text": "souhaitent la même chose dans la vie"
+        },
+        {
+          "label": "H",
+          "text": "les enfants se montrent plus raisonnables"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          8,
+          2,
+          0,
+          21,
+          55,
+          3,
+          9,
+          2
+        ],
+        "pValue": 55
+      }
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "les deux générations s’entendent mieux qu’avant"
+        },
+        {
+          "label": "B",
+          "text": "plus important pour les parents responsables"
+        },
+        {
+          "label": "C",
+          "text": "ils doivent être en bonne santé, réussir à l’école"
+        },
+        {
+          "label": "D",
+          "text": "l’État exige de tous les parents sans exception"
+        },
+        {
+          "label": "E",
+          "text": "tomber d’accord plus souvent qu’on ne l’imagine"
+        },
+        {
+          "label": "F",
+          "text": "les enfants sont irrités par la réaction des parents"
+        },
+        {
+          "label": "G",
+          "text": "souhaitent la même chose dans la vie"
+        },
+        {
+          "label": "H",
+          "text": "les enfants se montrent plus raisonnables"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          45,
+          3,
+          7,
+          4,
+          6,
+          16,
+          7,
+          12
+        ],
+        "pValue": 45
+      }
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "les deux générations s’entendent mieux qu’avant"
+        },
+        {
+          "label": "B",
+          "text": "plus important pour les parents responsables"
+        },
+        {
+          "label": "C",
+          "text": "ils doivent être en bonne santé, réussir à l’école"
+        },
+        {
+          "label": "D",
+          "text": "l’État exige de tous les parents sans exception"
+        },
+        {
+          "label": "E",
+          "text": "tomber d’accord plus souvent qu’on ne l’imagine"
+        },
+        {
+          "label": "F",
+          "text": "les enfants sont irrités par la réaction des parents"
+        },
+        {
+          "label": "G",
+          "text": "souhaitent la même chose dans la vie"
+        },
+        {
+          "label": "H",
+          "text": "les enfants se montrent plus raisonnables"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ],
+      "stats": {
+        "picks": [
+          7,
+          3,
+          10,
+          12,
+          10,
+          19,
+          6,
+          33
+        ],
+        "pValue": 33
+      }
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "en matière"
+        },
+        {
+          "label": "B",
+          "text": "charmer"
+        },
+        {
+          "label": "C",
+          "text": "l’époque"
+        },
+        {
+          "label": "D",
+          "text": "délicates"
+        },
+        {
+          "label": "E",
+          "text": "l’entourage"
+        },
+        {
+          "label": "F",
+          "text": "entraînantes"
+        },
+        {
+          "label": "G",
+          "text": "déterminer"
+        },
+        {
+          "label": "H",
+          "text": "l’humeur"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          3,
+          6,
+          77,
+          4,
+          5,
+          1,
+          1,
+          3
+        ],
+        "pValue": 77
+      }
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "en matière"
+        },
+        {
+          "label": "B",
+          "text": "charmer"
+        },
+        {
+          "label": "C",
+          "text": "l’époque"
+        },
+        {
+          "label": "D",
+          "text": "délicates"
+        },
+        {
+          "label": "E",
+          "text": "l’entourage"
+        },
+        {
+          "label": "F",
+          "text": "entraînantes"
+        },
+        {
+          "label": "G",
+          "text": "déterminer"
+        },
+        {
+          "label": "H",
+          "text": "l’humeur"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ],
+      "stats": {
+        "picks": [
+          7,
+          27,
+          2,
+          3,
+          7,
+          5,
+          46,
+          3
+        ],
+        "pValue": 46
+      }
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "en matière"
+        },
+        {
+          "label": "B",
+          "text": "charmer"
+        },
+        {
+          "label": "C",
+          "text": "l’époque"
+        },
+        {
+          "label": "D",
+          "text": "délicates"
+        },
+        {
+          "label": "E",
+          "text": "l’entourage"
+        },
+        {
+          "label": "F",
+          "text": "entraînantes"
+        },
+        {
+          "label": "G",
+          "text": "déterminer"
+        },
+        {
+          "label": "H",
+          "text": "l’humeur"
+        }
+      ],
+      "rows": [],
+      "keyText": "F",
+      "key": [
+        5
+      ],
+      "stats": {
+        "picks": [
+          10,
+          16,
+          3,
+          25,
+          7,
+          30,
+          5,
+          4
+        ],
+        "pValue": 30
+      }
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "en matière"
+        },
+        {
+          "label": "B",
+          "text": "charmer"
+        },
+        {
+          "label": "C",
+          "text": "l’époque"
+        },
+        {
+          "label": "D",
+          "text": "délicates"
+        },
+        {
+          "label": "E",
+          "text": "l’entourage"
+        },
+        {
+          "label": "F",
+          "text": "entraînantes"
+        },
+        {
+          "label": "G",
+          "text": "déterminer"
+        },
+        {
+          "label": "H",
+          "text": "l’humeur"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          0,
+          4,
+          6,
+          3,
+          62,
+          8,
+          6,
+          11
+        ],
+        "pValue": 62
+      }
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "en matière"
+        },
+        {
+          "label": "B",
+          "text": "charmer"
+        },
+        {
+          "label": "C",
+          "text": "l’époque"
+        },
+        {
+          "label": "D",
+          "text": "délicates"
+        },
+        {
+          "label": "E",
+          "text": "l’entourage"
+        },
+        {
+          "label": "F",
+          "text": "entraînantes"
+        },
+        {
+          "label": "G",
+          "text": "déterminer"
+        },
+        {
+          "label": "H",
+          "text": "l’humeur"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          40,
+          6,
+          2,
+          18,
+          3,
+          10,
+          7,
+          14
+        ],
+        "pValue": 40
+      }
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "Vous savez, tous les enfants de ma classe ont le même âge. Cependant, __________ élèves ont plus de difficultés que d’autres pour apprendre à lire et à écrire.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "aucun"
+        },
+        {
+          "label": "B",
+          "text": "autres"
+        },
+        {
+          "label": "C",
+          "text": "certains"
+        },
+        {
+          "label": "D",
+          "text": "tous les"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          10,
+          8,
+          64,
+          18
+        ],
+        "pValue": 64
+      }
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "– Qui a mangé le pain ? – J’ai pris ___________ pain et de la confiture.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "du"
+        },
+        {
+          "label": "B",
+          "text": "de la"
+        },
+        {
+          "label": "C",
+          "text": "de"
+        },
+        {
+          "label": "D",
+          "text": "d’un"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          78,
+          9,
+          9,
+          4
+        ],
+        "pValue": 78
+      }
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "– Je ne sais pas si elle viendra à la soirée. Mais si je la ___________ chez André, j’enverrai un message.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "verrai"
+        },
+        {
+          "label": "B",
+          "text": "verrais"
+        },
+        {
+          "label": "C",
+          "text": "vois"
+        },
+        {
+          "label": "D",
+          "text": "vis"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          34,
+          18,
+          44,
+          4
+        ],
+        "pValue": 44
+      }
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "– Si vous étiez un sportif ? – Je suis un grand sportif. Mais ce qui me manque __________ c’est l’escrime.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "le plus"
+        },
+        {
+          "label": "B",
+          "text": "mieux"
+        },
+        {
+          "label": "C",
+          "text": "autant"
+        },
+        {
+          "label": "D",
+          "text": "aussi"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          72,
+          13,
+          3,
+          12
+        ],
+        "pValue": 72
+      }
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "– Je ne vois plus Marguerite dans le bureau. Elle est où ? – Elle n’est plus là. Elle a dit qu’elle en _________ eu par-dessus la tête des caprices de directrice.",
+      "media": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "aura"
+        },
+        {
+          "label": "B",
+          "text": "aurait"
+        },
+        {
+          "label": "C",
+          "text": "avait"
+        },
+        {
+          "label": "D",
+          "text": "eut"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          14,
+          19,
+          64,
+          3
+        ],
+        "pValue": 64
+      }
+    }
+  ]
+}

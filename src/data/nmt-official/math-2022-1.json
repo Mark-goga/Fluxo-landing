@@ -1,0 +1,1027 @@
+{
+  "slug": "math-2022-1",
+  "subject": "math",
+  "year": 2022,
+  "variant": "1",
+  "title": "НМТ-2022",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2022/2022-mat.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2023/02/Zvit_NMT_2022_na-sajt.pdf"
+  },
+  "passages": [],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "На рисунку показано точками найвищу і найнижчу температури повітря з понеділка до п’ятниці в деякому місті України. У який день різниця між найвищою та найнижчою температурами повітря була найбільшою?",
+      "media": [
+        {
+          "src": "/nmt/math/2022-1/t01.webp",
+          "width": 828,
+          "height": 465,
+          "small": {
+            "src": "/nmt/math/2022-1/t01-480.webp",
+            "width": 480
+          },
+          "alt": "Зображення до завдання 1, НМТ-2022, з математики"
+        }
+      ],
+      "options": [
+        {
+          "label": "А",
+          "text": "Понеділок"
+        },
+        {
+          "label": "Б",
+          "text": "Вівторок"
+        },
+        {
+          "label": "В",
+          "text": "Середа"
+        },
+        {
+          "label": "Г",
+          "text": "Четвер"
+        },
+        {
+          "label": "Д",
+          "text": "П’ятниця"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          6.1,
+          3.8,
+          6.3,
+          80.8,
+          3
+        ],
+        "pValue": 80.5,
+        "failed": 19.5
+      }
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "У під’їзді шістнадцятиповерхового будинку на першому поверсі розташовано 6 квартир, а на кожному з решти поверхів – по 8. На якому поверсі квартира № 31, якщо квартири від № 1 і далі пронумеровано послідовно від першого до останнього поверху?",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "3"
+        },
+        {
+          "label": "Б",
+          "text": "4"
+        },
+        {
+          "label": "В",
+          "text": "5"
+        },
+        {
+          "label": "Г",
+          "text": "6"
+        },
+        {
+          "label": "Д",
+          "text": "7"
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          2.7,
+          14.1,
+          78,
+          4.3,
+          0.9
+        ],
+        "pValue": 77.7,
+        "failed": 22.3
+      }
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Розгортку якого з наведених многогранників зображено на рисунку?",
+      "media": [
+        {
+          "src": "/nmt/math/2022-1/t03.webp",
+          "width": 210,
+          "height": 208,
+          "alt": "Зображення до завдання 3, НМТ-2022, з математики"
+        }
+      ],
+      "options": [
+        {
+          "label": "А",
+          "text": "",
+          "media": {
+            "src": "/nmt/math/2022-1/t03-oa.webp",
+            "width": 62,
+            "height": 128,
+            "alt": "Зображення А до завдання 3, НМТ-2022, з математики"
+          }
+        },
+        {
+          "label": "Б",
+          "text": "",
+          "media": {
+            "src": "/nmt/math/2022-1/t03-ob.webp",
+            "width": 88,
+            "height": 122,
+            "alt": "Зображення Б до завдання 3, НМТ-2022, з математики"
+          }
+        },
+        {
+          "label": "В",
+          "text": "",
+          "media": {
+            "src": "/nmt/math/2022-1/t03-ov.webp",
+            "width": 64,
+            "height": 118,
+            "alt": "Зображення В до завдання 3, НМТ-2022, з математики"
+          }
+        },
+        {
+          "label": "Г",
+          "text": "",
+          "media": {
+            "src": "/nmt/math/2022-1/t03-og.webp",
+            "width": 72,
+            "height": 118,
+            "alt": "Зображення Г до завдання 3, НМТ-2022, з математики"
+          }
+        },
+        {
+          "label": "Д",
+          "text": "",
+          "media": {
+            "src": "/nmt/math/2022-1/t03-od.webp",
+            "width": 86,
+            "height": 138,
+            "alt": "Зображення Д до завдання 3, НМТ-2022, з математики"
+          }
+        }
+      ],
+      "rows": [],
+      "keyText": "Б",
+      "key": [
+        1
+      ],
+      "stats": {
+        "picks": [
+          1.2,
+          90.9,
+          3.3,
+          0.7,
+          3.9
+        ],
+        "pValue": 90.7,
+        "failed": 9.3
+      }
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "Обчисліть добуток коренів рівняння <i>х</i><sup>2</sup> + 6<i>х</i> – 55 = 0.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "–55"
+        },
+        {
+          "label": "Б",
+          "text": "55"
+        },
+        {
+          "label": "В",
+          "text": "–6"
+        },
+        {
+          "label": "Г",
+          "text": "6"
+        },
+        {
+          "label": "Д",
+          "text": "–49"
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          44.5,
+          9.9,
+          16.8,
+          11.3,
+          17.5
+        ],
+        "pValue": 44.1,
+        "failed": 55.9
+      }
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "Прямі <i>АВ</i> і <i>СK</i> паралельні, <i>СВ</i> – бісектриса кута <i>АСK</i>. Визначте градусну міру кута <i>АВС</i>, якщо ∠<i>ВАС</i> = 52°.",
+      "media": [
+        {
+          "src": "/nmt/math/2022-1/t05.webp",
+          "width": 230,
+          "height": 170,
+          "alt": "Зображення до завдання 5, НМТ-2022, з математики"
+        }
+      ],
+      "options": [
+        {
+          "label": "А",
+          "text": "38<sup>o</sup>"
+        },
+        {
+          "label": "Б",
+          "text": "52<sup>o</sup>"
+        },
+        {
+          "label": "В",
+          "text": "64<sup>o</sup>"
+        },
+        {
+          "label": "Г",
+          "text": "69<sup>o</sup>"
+        },
+        {
+          "label": "Д",
+          "text": "128<sup>o</sup>"
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          10.4,
+          19.3,
+          54.4,
+          4.7,
+          11.2
+        ],
+        "pValue": 54.2,
+        "failed": 45.8
+      }
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "Графік функції, визначеної на проміжку [–5; 4], проходить через одну з наведених точок (див. рисунок). Укажіть цю точку.",
+      "media": [
+        {
+          "src": "/nmt/math/2022-1/t06.webp",
+          "width": 342,
+          "height": 228,
+          "alt": "Зображення до завдання 6, НМТ-2022, з математики"
+        }
+      ],
+      "options": [
+        {
+          "label": "А",
+          "text": "(–5; –2)"
+        },
+        {
+          "label": "Б",
+          "text": "(1; –3)"
+        },
+        {
+          "label": "В",
+          "text": "(–1; 4)"
+        },
+        {
+          "label": "Г",
+          "text": "(–3; 1)"
+        },
+        {
+          "label": "Д",
+          "text": "(0; –2)"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          20.9,
+          3.7,
+          5.6,
+          50.3,
+          19.5
+        ],
+        "pValue": 50.1,
+        "failed": 49.9
+      }
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "Скоротіть дріб <tex>\\dfrac{10ab^{3}}{5a^{2}b}</tex>.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "<tex>\\dfrac{2b^{2}}{a}</tex>"
+        },
+        {
+          "label": "Б",
+          "text": "<tex>\\dfrac{b^{4}}{2a^{3}}</tex>"
+        },
+        {
+          "label": "В",
+          "text": "50<i>a</i><sup>3</sup><i>b</i><sup>4</sup>"
+        },
+        {
+          "label": "Г",
+          "text": "<tex>\\dfrac{2b^{4}}{a^{3}}</tex>"
+        },
+        {
+          "label": "Д",
+          "text": "<tex>\\dfrac{b^{2}}{a^{2}}</tex>"
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          77.5,
+          4,
+          6.1,
+          8.3,
+          4.1
+        ],
+        "pValue": 77.1,
+        "failed": 22.9
+      }
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "Графік довільної функції <i>y</i> = <i>f</i>(<i>x</i>) паралельно перенесли вздовж осі <i>у</i> на 3 одиниці вниз. Графік якої з наведених функцій отримали?",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "<i>y</i> = <i>f</i>(<i>x</i> + 3)"
+        },
+        {
+          "label": "Б",
+          "text": "<i>y</i> = <i>f</i>(<i>x</i>) + 3"
+        },
+        {
+          "label": "В",
+          "text": "<i>y</i> = 3<i>f</i>(<i>x</i>)"
+        },
+        {
+          "label": "Г",
+          "text": "<i>y</i> = <i>f</i>(<i>x</i>) – 3"
+        },
+        {
+          "label": "Д",
+          "text": "<i>y</i> = <i>f</i>(<i>x</i> – 3)"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          7.4,
+          9.8,
+          4.1,
+          57.6,
+          21.1
+        ],
+        "pValue": 57.3,
+        "failed": 42.7
+      }
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2022-1/t09.webp",
+          "width": 1006,
+          "height": 180,
+          "alt": "Завдання 9, НМТ-2022, з математики"
+        }
+      ],
+      "scanReason": "a formula set in several storeys",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          11.5,
+          12.4,
+          21.4,
+          16.4,
+          38.3
+        ],
+        "pValue": 37.9,
+        "failed": 62.1
+      }
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "Об’єм циліндра дорівнює 72π. Визначте висоту цього циліндра, якщо радіус його основи дорівнює 3.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "24"
+        },
+        {
+          "label": "Б",
+          "text": "12"
+        },
+        {
+          "label": "В",
+          "text": "9"
+        },
+        {
+          "label": "Г",
+          "text": "8"
+        },
+        {
+          "label": "Д",
+          "text": "6"
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          20.7,
+          13.6,
+          7.6,
+          55.5,
+          2.6
+        ],
+        "pValue": 55.3,
+        "failed": 44.7
+      }
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2022-1/t11.webp",
+          "width": 1006,
+          "height": 222,
+          "alt": "Завдання 11, НМТ-2022, з математики"
+        }
+      ],
+      "scanReason": "ink 264",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "А",
+      "key": [
+        0
+      ],
+      "stats": {
+        "picks": [
+          38.6,
+          18.8,
+          15.5,
+          15.5,
+          11.6
+        ],
+        "pValue": 38.1,
+        "failed": 61.9
+      }
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "Обчисліть значення похідної функції <i>f</i>(<i>x</i>) = 2<i>x</i><sup>3</sup> – 5 у точці <i>x</i><sub>0</sub> = –1.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "–11"
+        },
+        {
+          "label": "Б",
+          "text": "–7"
+        },
+        {
+          "label": "В",
+          "text": "1"
+        },
+        {
+          "label": "Г",
+          "text": "3"
+        },
+        {
+          "label": "Д",
+          "text": "6"
+        }
+      ],
+      "rows": [],
+      "keyText": "Д",
+      "key": [
+        4
+      ],
+      "stats": {
+        "picks": [
+          5.4,
+          20.4,
+          13.6,
+          17,
+          43.6
+        ],
+        "pValue": 43.3,
+        "failed": 56.7
+      }
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "Розв’яжіть нерівність 10<sup><i>x</i> + 1</sup>&gt; 0,01.",
+      "media": [],
+      "options": [
+        {
+          "label": "А",
+          "text": "(–∞; –3)"
+        },
+        {
+          "label": "Б",
+          "text": "(–∞; –2)"
+        },
+        {
+          "label": "В",
+          "text": "(–3; +∞)"
+        },
+        {
+          "label": "Г",
+          "text": "(–2; +∞)"
+        },
+        {
+          "label": "Д",
+          "text": "(1; +∞)"
+        }
+      ],
+      "rows": [],
+      "keyText": "В",
+      "key": [
+        2
+      ],
+      "stats": {
+        "picks": [
+          5.7,
+          11,
+          39.2,
+          15.6,
+          28.5
+        ],
+        "pValue": 38.8,
+        "failed": 61.2
+      }
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2022-1/t14.webp",
+          "width": 1010,
+          "height": 174,
+          "alt": "Завдання 14, НМТ-2022, з математики"
+        }
+      ],
+      "scanReason": "unreadable character in \", якщо 4cos\"",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [],
+      "keyText": "Г",
+      "key": [
+        3
+      ],
+      "stats": {
+        "picks": [
+          23.8,
+          27.6,
+          13.5,
+          23.7,
+          11.4
+        ],
+        "pValue": 23.4,
+        "failed": 76.6
+      }
+    },
+    {
+      "number": 15,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2022-1/t15.webp",
+          "width": 1015,
+          "height": 691,
+          "alt": "Завдання 15, НМТ-2022, з математики"
+        }
+      ],
+      "scanReason": "choice 2 is empty",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Б, 2–А, 3–Д",
+      "key": [
+        1,
+        0,
+        4
+      ],
+      "stats": {
+        "scores": [
+          27.4,
+          28.1,
+          21.2,
+          23.3
+        ],
+        "pValue": 46.8
+      }
+    },
+    {
+      "number": 16,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2022-1/t16.webp",
+          "width": 1003,
+          "height": 509,
+          "alt": "Завдання 16, НМТ-2022, з математики"
+        }
+      ],
+      "scanReason": "unplaced text: 1/2 | 1/2",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Г, 2–Б, 3–В",
+      "key": [
+        3,
+        1,
+        2
+      ],
+      "stats": {
+        "scores": [
+          20.1,
+          23.6,
+          23.9,
+          32.4
+        ],
+        "pValue": 56.2
+      }
+    },
+    {
+      "number": 17,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2022-1/t17.webp",
+          "width": 1005,
+          "height": 937,
+          "alt": "Завдання 17, НМТ-2022, з математики"
+        }
+      ],
+      "scanReason": "text differs from the print: missing none, extra а×1 б×1 в×1 г×1",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Г, 2–Б, 3–В",
+      "key": [
+        3,
+        1,
+        2
+      ],
+      "stats": {
+        "scores": [
+          17.4,
+          28.9,
+          27.4,
+          26.3
+        ],
+        "pValue": 54.2
+      }
+    },
+    {
+      "number": 18,
+      "kind": "match",
+      "prompt": "",
+      "media": [],
+      "scan": [
+        {
+          "src": "/nmt/math/2022-1/t18.webp",
+          "width": 1011,
+          "height": 788,
+          "alt": "Завдання 18, НМТ-2022, з математики"
+        }
+      ],
+      "scanReason": "a formula set in several storeys",
+      "options": [
+        {
+          "label": "А",
+          "text": ""
+        },
+        {
+          "label": "Б",
+          "text": ""
+        },
+        {
+          "label": "В",
+          "text": ""
+        },
+        {
+          "label": "Г",
+          "text": ""
+        },
+        {
+          "label": "Д",
+          "text": ""
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "text": ""
+        },
+        {
+          "label": "2",
+          "text": ""
+        },
+        {
+          "label": "3",
+          "text": ""
+        }
+      ],
+      "keyText": "1–Г, 2–Д, 3–А",
+      "key": [
+        3,
+        4,
+        0
+      ],
+      "stats": {
+        "scores": [
+          28.6,
+          25,
+          14.8,
+          31.6
+        ],
+        "pValue": 49.8
+      }
+    },
+    {
+      "number": 19,
+      "kind": "open",
+      "prompt": "У геометричній прогресії (<i>b</i><sub><i>n</i></sub>) <i>b</i><sub>3</sub> = 0,2, <i>b</i><sub>4</sub> = <tex>\\dfrac{3}{4}</tex>. Визначте знаменник цієї прогресії. Упишіть відповідь:",
+      "media": [],
+      "answer": [
+        "3,75"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "3,75",
+      "key": [],
+      "stats": {
+        "scores": [
+          77.6,
+          22.4
+        ],
+        "pValue": 22.4
+      }
+    },
+    {
+      "number": 20,
+      "kind": "open",
+      "prompt": "У прямокутній трапеції <i>АВСD</i> проведено середню лінію <i>MN</i> (див. рисунок). <i>ВС</i> = 9 см, <i>MN</i> = 13 см, ∠<i>АDC</i> = 45°. Визначте довжину (см) сторони <i>AB</i>. Упишіть відповідь:",
+      "media": [
+        {
+          "src": "/nmt/math/2022-1/t20.webp",
+          "width": 318,
+          "height": 150,
+          "alt": "Зображення до завдання 20, НМТ-2022, з математики"
+        }
+      ],
+      "answer": [
+        "8"
+      ],
+      "options": [],
+      "rows": [],
+      "keyText": "8",
+      "key": [],
+      "stats": {
+        "scores": [
+          67.9,
+          32.1
+        ],
+        "pValue": 32.1
+      }
+    }
+  ]
+}

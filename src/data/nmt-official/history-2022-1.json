@@ -5,9 +5,11 @@
   "variant": "1",
   "title": "НМТ-2022",
   "source": {
-    "report": "https://testportal.gov.ua/wp-content/uploads/2023/02/Zvit_NMT_2022_na-sajt.pdf",
-    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2022/2022-his.pdf"
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2022/2022-his.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2023/02/Zvit_NMT_2022_na-sajt.pdf"
   },
+  "passages": [],
   "tasks": [
     {
       "number": 1,

@@ -4,6 +4,9 @@
 // NMT tasks add two answer forms: `order` (pick every option in order; `correct` lists them
 // in the right order) and `rows` (matching: one option per row; `correct[row]` is its option).
 // `media` are pictures under the prompt; an option or a row may hold its own (media.ts).
+// Official tasks shown as printed add `open` (the answer is typed: one field per part, `open`
+// holds the right ones) and `context` (the shared text the task is about, above the question).
+// An option with no text is a bare letter button: the letters are on the task's picture.
 // A test loaded with a save slot keeps its progress in localStorage (saved.ts): a reload
 // returns to the same question with the same answers. The slot also stores `set`, the
 // caller's own description of how to rebuild the questions, so a random set comes back
@@ -23,6 +26,11 @@ export type PlayableQuestion = {
   order?: boolean;
   rows?: string[];
   letters?: string[];
+  open?: string[];
+  context?: { title: string; html: string; open: boolean };
+  scanned?: boolean;
+  // A hint of the question's own, in place of the one for its kind.
+  note?: string;
 };
 
 export type QuizLabels = {
@@ -43,6 +51,8 @@ export type QuizLabels = {
   mistakesTitle: string;
   perfect: string;
   zoomClose?: string;
+  open?: string;
+  openPart?: string;
 };
 
 export type QuizAnswer = { key: string; ok: boolean; prompt: string; answer: string };
@@ -53,8 +63,8 @@ const savedQuizSchema = z.object({
   set: z.unknown(),
   keys: z.array(z.string()),
   index: z.number().int().min(0),
-  picks: z.array(z.array(z.number().int().nullable())),
-  pending: z.array(z.number().int().nullable()),
+  picks: z.array(z.array(z.union([z.number().int(), z.string()]).nullable())),
+  pending: z.array(z.union([z.number().int(), z.string()]).nullable()),
   done: z.boolean(),
 });
 
@@ -77,10 +87,24 @@ const part = <T extends HTMLElement>(root: HTMLElement, name: string): T => {
 const sameSet = (a: number[], b: number[]) => a.length === b.length && a.every((value) => b.includes(value));
 const sameList = (a: number[], b: number[]) => a.length === b.length && a.every((value, position) => b[position] === value);
 
+type Choice = number | string | null;
+
 const isMatch = (question: PlayableQuestion) => Boolean(question.rows?.length);
-const needsCheck = (question: PlayableQuestion) => Boolean(question.multiple || question.order || isMatch(question));
+const isOpen = (question: PlayableQuestion) => Boolean(question.open?.length);
+const needsCheck = (question: PlayableQuestion) => Boolean(question.multiple || question.order || isMatch(question) || isOpen(question));
+const numbersOf = (chosen: Choice[]): number[] => chosen.filter((value): value is number => typeof value === "number");
+
+// "-2.5", "–2,5" and " -2,50" are the same answer; a typed answer that is not a number is
+// compared as text.
+const normalAnswer = (value: string) => value.trim().toLowerCase().replace(/\s+/g, "").replace(/[−–—‒]/g, "-").replace(".", ",");
+const sameAnswer = (typed: string, right: string) => {
+  const [a, b] = [normalAnswer(typed), normalAnswer(right)];
+  const [x, y] = [Number(a.replace(",", ".")), Number(b.replace(",", "."))];
+  return a !== "" && (a === b || (Number.isFinite(x) && Number.isFinite(y) && Math.abs(x - y) < 1e-9));
+};
 
 const rightAnswer = (question: PlayableQuestion, letters: string[]): string => {
+  if (question.open) return question.open.join("; ");
   if (question.rows) {
     return question.rows
       .map((row, position) => `${position + 1} — ${letters[question.correct[position] ?? -1] ?? ""} ${question.options[question.correct[position] ?? -1] ?? ""}`)
@@ -113,12 +137,14 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
     again: part<HTMLButtonElement>(root, "again"),
     mistakesAgain: part<HTMLButtonElement>(root, "mistakes-again"),
   };
+  const contextPart = root.querySelector<HTMLElement>('[data-qp="context"]');
 
   let questions: PlayableQuestion[] = [];
   let index = 0;
   let picked: number[] = [];
   let answers: QuizAnswer[] = [];
-  let answeredPicks: (number | null)[][] = [];
+  let answeredPicks: Choice[][] = [];
+  let typed: string[] = [];
   let done = false;
   let slot: QuizSlot | null = null;
 
@@ -127,12 +153,25 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
   const optionButtons = () => Array.from(parts.list.querySelectorAll<HTMLButtonElement>(".qp-option"));
   const lettersOf = (question: PlayableQuestion) => question.letters ?? letters;
 
+  const openInputs = () => Array.from(parts.list.querySelectorAll<HTMLInputElement>(".qp-open-input"));
+
   const optionsHtml = (question: PlayableQuestion) => {
     const marks = lettersOf(question);
+    if (question.open) {
+      const many = question.open.length > 1;
+      return `<li class="qp-open">${question.open
+        .map(
+          (_, part) =>
+            `<label class="qp-open-field">${many ? `<span class="qp-open-part">${part + 1}</span>` : ""}<input class="qp-open-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" data-part="${part}" aria-label="${labels.openPart ?? ""} ${part + 1}"><span class="qp-verdict" aria-hidden="true"></span></label>`,
+        )
+        .join("")}</li>`;
+    }
     if (isMatch(question)) {
-      const choices = question.options
-        .map((option, position) => `<li class="qp-static"><span class="qp-letter">${marks[position] ?? position + 1}</span><span class="qp-text">${option}</span></li>`)
-        .join("");
+      const choices = question.options.every((option) => !option)
+        ? ""
+        : question.options
+            .map((option, position) => `<li class="qp-static"><span class="qp-letter">${marks[position] ?? position + 1}</span><span class="qp-text">${option}</span></li>`)
+            .join("");
       const rows = (question.rows ?? [])
         .map(
           (row, rowIndex) =>
@@ -163,8 +202,8 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
 
   const matchPicks: number[] = [];
 
-  const chosenOf = (question: PlayableQuestion): (number | null)[] =>
-    isMatch(question) ? (question.rows ?? []).map((_, row) => matchPicks[row] ?? null) : [...picked];
+  const chosenOf = (question: PlayableQuestion): Choice[] =>
+    isOpen(question) ? [...typed] : isMatch(question) ? (question.rows ?? []).map((_, row) => matchPicks[row] ?? null) : [...picked];
 
   const persist = () => {
     if (!slot || questions.length === 0) return;
@@ -181,6 +220,7 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
   };
 
   const ready = (question: PlayableQuestion) => {
+    if (question.open) return question.open.every((_, part) => (typed[part] ?? "").trim() !== "");
     if (isMatch(question)) return (question.rows ?? []).every((_, row) => matchPicks[row] !== undefined);
     if (question.order) return picked.length === question.options.length;
     return picked.length > 0;
@@ -203,19 +243,28 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
     const question = current();
     if (!question) return;
     picked = [];
+    typed = [];
     parts.body.hidden = false;
     parts.result.hidden = true;
     parts.pos.textContent = String(index + 1);
     parts.total.textContent = String(questions.length);
     matchPicks.length = 0;
     parts.question.innerHTML = question.prompt;
-    parts.media.innerHTML = (question.media ?? []).map((media) => mediaHtml(media)).join("");
+    parts.media.innerHTML = (question.media ?? []).map((media) => mediaHtml(media, question.scanned ? "scan" : "task")).join("");
     parts.media.hidden = !question.media?.length;
-    const note = isMatch(question) ? labels.match : question.order ? labels.order : question.multiple ? labels.multiple : undefined;
+    if (contextPart) {
+      contextPart.innerHTML = question.context
+        ? `<details class="qp-context"${question.context.open ? " open" : ""}><summary>${question.context.title}</summary>${question.context.html}</details>`
+        : "";
+      contextPart.hidden = !question.context;
+    }
+    const note = question.note ?? (isOpen(question) ? labels.open : isMatch(question) ? labels.match : question.order ? labels.order : question.multiple ? labels.multiple : undefined);
     parts.note.hidden = !note;
     parts.note.textContent = note ?? "";
     parts.list.classList.toggle("qp-options--match", isMatch(question));
     parts.list.classList.toggle("qp-options--media", question.options.some(hasMedia) || (question.rows ?? []).some(hasMedia));
+    parts.list.classList.toggle("qp-options--letters", !isMatch(question) && !isOpen(question) && question.options.length > 0 && question.options.every((option) => !option));
+    parts.list.classList.toggle("qp-options--open", isOpen(question));
     parts.list.innerHTML = optionsHtml(question);
     parts.explain.hidden = true;
     parts.check.hidden = !needsCheck(question);
@@ -226,7 +275,9 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
   };
 
   const isRight = (question: PlayableQuestion) =>
-    isMatch(question)
+    question.open
+      ? question.open.every((right, part) => sameAnswer(typed[part] ?? "", right))
+      : isMatch(question)
       ? sameList(matchPicks, question.correct)
       : question.order
         ? sameList(picked, question.correct)
@@ -241,7 +292,16 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
 
   // Paints the checked state of the current question from `picked` / `matchPicks`.
   const paintReveal = (question: PlayableQuestion, ok: boolean) => {
-    if (isMatch(question)) {
+    if (question.open) {
+      openInputs().forEach((input) => {
+        const part = Number(input.dataset.part);
+        input.value = typed[part] ?? "";
+        input.disabled = true;
+        const right = sameAnswer(typed[part] ?? "", question.open?.[part] ?? "");
+        input.closest(".qp-open-field")?.classList.toggle("is-right", right);
+        input.closest(".qp-open-field")?.classList.toggle("is-wrong", !right);
+      });
+    } else if (isMatch(question)) {
       parts.list.querySelectorAll<HTMLButtonElement>(".qp-cell").forEach((cell) => {
         cell.disabled = true;
         const row = Number(cell.dataset.row);
@@ -286,10 +346,15 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
   };
 
   // Puts a stored choice back into `picked` / `matchPicks` for the current question.
-  const restoreChoice = (question: PlayableQuestion, chosen: (number | null)[]) => {
-    if (isMatch(question)) {
+  const restoreChoice = (question: PlayableQuestion, chosen: Choice[]) => {
+    if (isOpen(question)) {
+      typed = chosen.map((value) => (typeof value === "string" ? value : ""));
+      openInputs().forEach((input) => {
+        input.value = typed[Number(input.dataset.part)] ?? "";
+      });
+    } else if (isMatch(question)) {
       chosen.forEach((value, row) => {
-        if (value !== null) matchPicks[row] = value;
+        if (typeof value === "number") matchPicks[row] = value;
       });
       parts.list.querySelectorAll<HTMLButtonElement>(".qp-cell").forEach((cell) => {
         const on = matchPicks[Number(cell.dataset.row)] === Number(cell.dataset.index);
@@ -297,7 +362,7 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
         cell.setAttribute("aria-pressed", String(on));
       });
     } else {
-      picked = chosen.filter((value): value is number => value !== null && value < question.options.length);
+      picked = numbersOf(chosen).filter((value) => value < question.options.length);
       if (question.order) markOrder();
       else
         optionButtons().forEach((button) => {
@@ -326,6 +391,22 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
     renderProgress();
     persist();
   };
+
+  parts.list.addEventListener("input", (event) => {
+    const question = current();
+    const input = (event.target as HTMLElement).closest<HTMLInputElement>(".qp-open-input");
+    if (!question || !input) return;
+    typed[Number(input.dataset.part)] = input.value;
+    parts.check.disabled = !ready(question);
+    persist();
+  });
+
+  parts.list.addEventListener("keydown", (event) => {
+    const question = current();
+    if (event.key !== "Enter" || !question || !isOpen(question) || !ready(question)) return;
+    event.preventDefault();
+    reveal();
+  });
 
   parts.list.addEventListener("click", (event) => {
     const question = current();
@@ -364,13 +445,15 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
   // A picture in the task opens full size: maps and documents are unreadable at column width.
   const zoom = root.querySelector<HTMLDialogElement>("[data-qp-zoom]");
   const zoomImage = zoom?.querySelector("img");
-  parts.media.addEventListener("click", (event) => {
+  const openZoom = (event: Event) => {
     const image = (event.target as HTMLElement).closest("img");
     if (!image || !zoom || !zoomImage) return;
     zoomImage.src = image.currentSrc || image.src;
     zoomImage.alt = image.alt;
     zoom.showModal();
-  });
+  };
+  parts.media.addEventListener("click", openZoom);
+  contextPart?.addEventListener("click", openZoom);
   zoom?.addEventListener("click", () => zoom.close());
 
   parts.check.addEventListener("click", reveal);
@@ -422,12 +505,14 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
         const question = rebuilt[position] as PlayableQuestion;
         index = position;
         picked = [];
+        typed = [];
         matchPicks.length = 0;
-        if (isMatch(question))
+        if (isOpen(question)) typed = chosen.map((value) => (typeof value === "string" ? value : ""));
+        else if (isMatch(question))
           chosen.forEach((value, row) => {
-            if (value !== null) matchPicks[row] = value;
+            if (typeof value === "number") matchPicks[row] = value;
           });
-        else picked = chosen.filter((value): value is number => value !== null);
+        else picked = numbersOf(chosen);
         return answerOf(question, isRight(question));
       });
       if (saved.done && answers.length === rebuilt.length) {

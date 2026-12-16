@@ -1,0 +1,1272 @@
+{
+  "slug": "spanish-2025-2",
+  "subject": "spanish",
+  "year": 2025,
+  "variant": "2",
+  "title": "НМТ-2025, варіант 2",
+  "source": {
+    "page": "https://lv.testportal.gov.ua/?page_id=229",
+    "file": "https://lv.testportal.gov.ua/wp-content/arhiv/2025/2025_isp-2.pdf",
+    "report": "https://testportal.gov.ua/wp-content/uploads/2025/09/NMT_2025-Zvit-Tom_II__.pdf"
+  },
+  "passages": [
+    {
+      "text": "<b>TAREA 1</b>\n<b>Lea los siguientes textos (1–5) y emparéjelos con los títulos adecuados (A–H). Cada título se puede usar solo una vez. Hay más títulos que textos.</b>",
+      "media": []
+    },
+    {
+      "text": "<b>TAREA 2</b>\n<b>Después de leer el siguiente texto, elija para cada pregunta (6–10) la respuesta correcta entre las cuatro que se le ofrecen (A–D).</b>\n<b>El nuevo proyecto de un músico conocido</b>\nEl año pasado, el famoso guitarrista José Cervera, de la banda <i>Tus Amigos Nuevos</i>, decidió formar un nuevo grupo musical llamado <i>Los Bravos</i>. Desde sus comienzos en la música en los años 90 hemos seguido muy de cerca la carrera de José. Es evidente que ahora a José le cuesta trabajo armonizar su participación en estos grupos, ya que los dos son muy exitosos y tocan en todas partes. En nuestra última conversación, José nos contó que él estaba feliz tocando con <i>Tus Amigos Nuevos</i> y que no sentía la necesidad de crear su propia banda o hacer otro tipo de música, pero que sus fans insistían en que se hiciera independiente y que probara como cantante y líder de su propio grupo. Al final, José les hizo caso y decidió probar. Y aunque <i>Los Bravos</i> hacen una música diferente, los dos grupos tienen en común las buenas críticas y la facilidad con la que han conseguido el éxito.\nEn relación con el nombre del grupo José dice: “Fui yo quien propuso este nombre tan corto. Al principio todo el grupo estaba en contra, pero ya se han acostumbrado. Yo quería algo que se pudiera recordar sin problemas y este fue el primer nombre que se me ocurrió. Algunos críticos nos reprocharon poca originalidad y mucho cálculo en cuanto a nuestro nombre, pero eso es una tontería. Estoy convencido de que no es el nombre lo que explica nuestro éxito, lo que cuenta al final es la calidad de la música.”\n<i>Los Bravos</i> empezaron como un típico grupo roquero, igual que <i>Tus Amigos Nuevos</i>, pero tras algunos éxitos de ritmo ska*, los críticos musicales empezaron a clasificarlos como un grupo ska. Sin embargo, en <i>Los Bravos</i> José combina el pop de sus inicios con el rock y el ska de modo que no se puede decir que en su música destaque un género específico. Y también esta vez lo ha hecho con una increíble facilidad.\n<i>Los Bravos</i> comenzaron a tocar en clubs donde se ganaron al público enseguida. Su éxito fue rápido y ellos mismos confiesan que lo han tenido más fácil que otros grupos. Durante esta temporada sus conciertos han sido los más presenciados en todos los importantes festivales al aire libre. Al mismo tiempo, siguen poniendo sus vídeos en las redes sociales porque saben que la clave está en dejarse ver en Internet; no obstante, la televisión también tiene su importancia y a <i>Los Bravos</i> les gustaría presentar su nuevo videoclip también allí. Por desgracia, aún no han tenido esta oportunidad. ¿Y sobre sus planes para el futuro? Dicen que sobre todo quieren satisfacer a sus admiradores y también conquistar a un público nuevo. Su plan es simple: seguir haciendo buena música.\n____________________\n* ska – estilo musical originario de Jamaica.",
+      "media": []
+    },
+    {
+      "text": "<b>TAREA 3</b>\n<b>Lea seis textos (11–16) y ocho enunciados (A–H). Seleccione el enunciado que corresponde a cada texto. Hay dos enunciados de más.</b>",
+      "media": []
+    },
+    {
+      "text": "<b>TAREA 4</b>\n<b>Lea el texto del que se han extraído seis fragmentos. A continuación, lea los fragmentos propuestos (A–H) y decida en qué lugar del texto (17–22) hay que colocar cada uno de ellos. Hay dos fragmentos que no debe utilizar.</b>\n<b>Prepararse para un examen: trucos y estrategias</b>\nNo dejes nada para el último minuto. Mientras más rápido empieces a prepararte para un examen, más tiempo <b>(17)</b>_____ todo el contenido.\nLa preparación para un examen requiere que <b>(18)</b>_____, donde puedas concentrarte. Organiza bien el estudio. Estudiar durante una semana treinta minutos al día <b>(19)</b>_____ que estudiar toda la noche antes de un examen.\nUsa la tecnología. Hay muchas aplicaciones y sitios web gratuitos que <b>(20)</b>_____ de una manera divertida.\nEs importante descansar lo suficiente y mantener una alimentación saludable para que tu cerebro <b>(21)</b>_____.\nEl día previo al examen <b>(22)</b>_____ con la que puedas desconectarte y relajarte. Te ayudará a manejar los nervios y la ansiedad.",
+      "media": []
+    },
+    {
+      "text": "<b>TAREA 5</b>\n<b>Lea el texto y rellene los huecos (23–27) con alguna de las opciones que se le proponen (A–D).</b>\nEl aguacate es una fruta muy popular que contiene un sinfín de propiedades muy <b>(23)</b>_____ para nuestro organismo. Los primeros seres humanos que tuvieron el <b>(24)</b>_____ de probarlo fueron los habitantes de México, donde el aguacate se cultiva desde <b>(25)</b>_____ miles de años. Aunque hoy en día existen plantaciones de aguacates por todo el mundo, este país sigue <b>(26)</b>_____ el que más cantidad produce. Son tantos miles de toneladas los que allí se <b>(27)</b>_____ al año que una buena parte se vende a otros países. Entre los grandes productores también están Colombia, Indonesia, Brasil y Perú.",
+      "media": []
+    },
+    {
+      "text": "<b>TAREA 6</b>\n<b>Complete las oraciones eligiendo para cada uno de los huecos (28–32) una de las cuatro opciones que se le ofrecen (A–D).</b>",
+      "media": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "single",
+      "prompt": "En un artículo publicado en <i>Nature Communications</i>, el equipo de científicos afirma que los gatos son los peores agresores. Los autores del estudio estiman que en Estados Unidos los gatos matan a entre 1.400 y 3.700 millones de aves y a entre 6.900 y 9.200 millones de mamíferos anualmente. Al mismo tiempo, los gatos albergan una serie de enfermedades que afectan a la salud humana y de la fauna salvaje.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Formas seguras de adoptar una mascota"
+        },
+        {
+          "label": "B",
+          "text": "La inteligencia artificial al servicio de la fauna salvaje"
+        },
+        {
+          "label": "C",
+          "text": "Especialistas en reconocer emociones humanas"
+        },
+        {
+          "label": "D",
+          "text": "Una amenaza para la biodiversidad"
+        },
+        {
+          "label": "E",
+          "text": "¿Mascotas en la oficina? ¿Sí o no?"
+        },
+        {
+          "label": "F",
+          "text": "La ley que prohíbe vender animales en tienda"
+        },
+        {
+          "label": "G",
+          "text": "Calcula bien antes de tomar una decisión"
+        },
+        {
+          "label": "H",
+          "text": "Tener un lugar de trabajo con plantas es importante"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 2,
+      "kind": "single",
+      "prompt": "Si quieres conseguir un gatito, lo mejor es hacerlo a través de un amigo o un vecino, ya que así probablemente podrás conocer a la madre del pequeño. También es una buena idea recoger un gato de algún centro que se dedica a alojar animales abandonados para tener la garantía de que el animalito está sano. Si te interesa conseguir una cría de raza pura, lo mejor es ir a una tienda especializada.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Formas seguras de adoptar una mascota"
+        },
+        {
+          "label": "B",
+          "text": "La inteligencia artificial al servicio de la fauna salvaje"
+        },
+        {
+          "label": "C",
+          "text": "Especialistas en reconocer emociones humanas"
+        },
+        {
+          "label": "D",
+          "text": "Una amenaza para la biodiversidad"
+        },
+        {
+          "label": "E",
+          "text": "¿Mascotas en la oficina? ¿Sí o no?"
+        },
+        {
+          "label": "F",
+          "text": "La ley que prohíbe vender animales en tienda"
+        },
+        {
+          "label": "G",
+          "text": "Calcula bien antes de tomar una decisión"
+        },
+        {
+          "label": "H",
+          "text": "Tener un lugar de trabajo con plantas es importante"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 3,
+      "kind": "single",
+      "prompt": "Varios estudios y entrevistas realizadas a trabajadores de distintos sectores han demostrado que trabajar cerca del animal de compañía mejora el estado anímico de las personas. Algunas multinacionales como <i>Google</i> o <i>Amazon</i> ya se han dado cuenta de los beneficios de contar con canes en sus oficinas y permiten a sus empleados trabajar junto a sus perros.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Formas seguras de adoptar una mascota"
+        },
+        {
+          "label": "B",
+          "text": "La inteligencia artificial al servicio de la fauna salvaje"
+        },
+        {
+          "label": "C",
+          "text": "Especialistas en reconocer emociones humanas"
+        },
+        {
+          "label": "D",
+          "text": "Una amenaza para la biodiversidad"
+        },
+        {
+          "label": "E",
+          "text": "¿Mascotas en la oficina? ¿Sí o no?"
+        },
+        {
+          "label": "F",
+          "text": "La ley que prohíbe vender animales en tienda"
+        },
+        {
+          "label": "G",
+          "text": "Calcula bien antes de tomar una decisión"
+        },
+        {
+          "label": "H",
+          "text": "Tener un lugar de trabajo con plantas es importante"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 4,
+      "kind": "single",
+      "prompt": "A la hora de adquirir una mascota, debemos tener en cuenta los gastos derivados de su cuidado. Alimentación, vacunas, accesorios... Siempre pensamos en las cosas más evidentes y básicas en referencia a los cuidados de una mascota, pero también es necesario tener en cuenta otros gastos añadidos (peluquería, residencia canina si debemos ausentarnos, servicios de un etólogo si surge un problema de conducta, etc.).",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Formas seguras de adoptar una mascota"
+        },
+        {
+          "label": "B",
+          "text": "La inteligencia artificial al servicio de la fauna salvaje"
+        },
+        {
+          "label": "C",
+          "text": "Especialistas en reconocer emociones humanas"
+        },
+        {
+          "label": "D",
+          "text": "Una amenaza para la biodiversidad"
+        },
+        {
+          "label": "E",
+          "text": "¿Mascotas en la oficina? ¿Sí o no?"
+        },
+        {
+          "label": "F",
+          "text": "La ley que prohíbe vender animales en tienda"
+        },
+        {
+          "label": "G",
+          "text": "Calcula bien antes de tomar una decisión"
+        },
+        {
+          "label": "H",
+          "text": "Tener un lugar de trabajo con plantas es importante"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ]
+    },
+    {
+      "number": 5,
+      "kind": "single",
+      "prompt": "Al vivir en contacto cercano con nosotros, los perros han desarrollado habilidades específicas que les permiten interactuar y comunicarse de manera eficaz con las personas. Según un nuevo estudio publicado por científicos británicos en la revista <i>Current Biology</i>, los perros tienen capacidad para leer las expresiones faciales, así como el tono de voz, y en definitiva, para reconocer cuál es nuestro estado de ánimo.",
+      "media": [],
+      "passage": 0,
+      "options": [
+        {
+          "label": "A",
+          "text": "Formas seguras de adoptar una mascota"
+        },
+        {
+          "label": "B",
+          "text": "La inteligencia artificial al servicio de la fauna salvaje"
+        },
+        {
+          "label": "C",
+          "text": "Especialistas en reconocer emociones humanas"
+        },
+        {
+          "label": "D",
+          "text": "Una amenaza para la biodiversidad"
+        },
+        {
+          "label": "E",
+          "text": "¿Mascotas en la oficina? ¿Sí o no?"
+        },
+        {
+          "label": "F",
+          "text": "La ley que prohíbe vender animales en tienda"
+        },
+        {
+          "label": "G",
+          "text": "Calcula bien antes de tomar una decisión"
+        },
+        {
+          "label": "H",
+          "text": "Tener un lugar de trabajo con plantas es importante"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 6,
+      "kind": "single",
+      "prompt": "¿Por qué decidió José formar el grupo musical <i>Los Bravos</i>?",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Porque quería hacer otro tipo de música."
+        },
+        {
+          "label": "B",
+          "text": "Para realizar los deseos de sus admiradores."
+        },
+        {
+          "label": "C",
+          "text": "Para cumplir su sueño de formar su propio grupo."
+        },
+        {
+          "label": "D",
+          "text": "Porque el grupo en el que tocaba antes dejó de existir."
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 7,
+      "kind": "single",
+      "prompt": "¿Qué dice José sobre la elección del nombre para el grupo <i>Los Bravos</i>?",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Dice que quería elegir un nombre fácil de recordar."
+        },
+        {
+          "label": "B",
+          "text": "La elección del nombre para el grupo estuvo muy calculada."
+        },
+        {
+          "label": "C",
+          "text": "El nombre elegido ha causado el éxito de <i>Los Bravos.</i>"
+        },
+        {
+          "label": "D",
+          "text": "Todos los músicos querían que su grupo tuviera un nombre corto."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 8,
+      "kind": "single",
+      "prompt": "¿Qué caracteriza al grupo <i>Los Bravos</i> actualmente?",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Este grupo evita el género ska."
+        },
+        {
+          "label": "B",
+          "text": "<i>Los Bravos</i> son un grupo roquero."
+        },
+        {
+          "label": "C",
+          "text": "El grupo toca exclusivamente pop."
+        },
+        {
+          "label": "D",
+          "text": "El grupo mezcla varios estilos musicales."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 9,
+      "kind": "single",
+      "prompt": "¿Dónde no se ha podido ver a <i>Los Bravos</i> hasta ahora?",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "En clubs."
+        },
+        {
+          "label": "B",
+          "text": "En Internet."
+        },
+        {
+          "label": "C",
+          "text": "En televisión."
+        },
+        {
+          "label": "D",
+          "text": "En festivales."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 10,
+      "kind": "single",
+      "prompt": "¿A qué tipo de texto corresponde la lectura?",
+      "media": [],
+      "passage": 1,
+      "options": [
+        {
+          "label": "A",
+          "text": "Es un artículo periodístico."
+        },
+        {
+          "label": "B",
+          "text": "Es un fragmento de una novela."
+        },
+        {
+          "label": "C",
+          "text": "Es una corta autobiografía."
+        },
+        {
+          "label": "D",
+          "text": "Es una reseña crítica."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 11,
+      "kind": "single",
+      "prompt": "<b>La Maquinista</b> Es uno de los centros comerciales más grandes de la capital catalana. Está ubicado en el barrio de Sant Andreu, al norte de la ciudad. Con más de 230 tiendas, es un lugar muy popular para hacer compras. Si os apetece pasear por el centro comercial y explorar nuestras tiendas, ahora podréis hacerlo con vuestras mascotas. ¡Os esperamos! Horario de apertura: de lunes a sábado, de 09:00 a 21:00.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Allí se puede comprar ropa de marca muy barata."
+        },
+        {
+          "label": "B",
+          "text": "Este centro comercial acoge un museo."
+        },
+        {
+          "label": "C",
+          "text": "Está permitido el acceso a los perros."
+        },
+        {
+          "label": "D",
+          "text": "Se puede ver una película allí."
+        },
+        {
+          "label": "E",
+          "text": "Está situado cerca del mar."
+        },
+        {
+          "label": "F",
+          "text": "Es un edificio recién construido."
+        },
+        {
+          "label": "G",
+          "text": "No hay que pagar para aparcar el coche."
+        },
+        {
+          "label": "H",
+          "text": "Se puede visitarlo en cualquier fecha del año."
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 12,
+      "kind": "single",
+      "prompt": "<b>Maremagnum</b> Al momento de su inauguración en 1995, la oferta de este centro comercial se centró en locales de ocio nocturno. En la actualidad, sin embargo, Maremagnum ha apostado por el ocio diurno y familiar. Es un sitio ideal para familias con niños, ya sea para ir de compras, comer o disfrutar de juegos infantiles. Cuenta con la ventaja de ser el único centro comercial de Barcelona que abre los 365 días del año.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Allí se puede comprar ropa de marca muy barata."
+        },
+        {
+          "label": "B",
+          "text": "Este centro comercial acoge un museo."
+        },
+        {
+          "label": "C",
+          "text": "Está permitido el acceso a los perros."
+        },
+        {
+          "label": "D",
+          "text": "Se puede ver una película allí."
+        },
+        {
+          "label": "E",
+          "text": "Está situado cerca del mar."
+        },
+        {
+          "label": "F",
+          "text": "Es un edificio recién construido."
+        },
+        {
+          "label": "G",
+          "text": "No hay que pagar para aparcar el coche."
+        },
+        {
+          "label": "H",
+          "text": "Se puede visitarlo en cualquier fecha del año."
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ]
+    },
+    {
+      "number": 13,
+      "kind": "single",
+      "prompt": "<b>The Style Outlets</b> ¿Un día de compras aprovechando las mejores ofertas y disfrutando de un buen aperitivo? Más de una centena de establecimientos te va a recibir para que pases una jornada de compras única. The Style Outlets ofrece descuentos de hasta un 70 % en bisutería, moda de lujo, prendas deportivas, etc. Marcas como Nike, Mango, Calvin Klein convierten este centro comercial en uno de los mejores outlets de Cataluña.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Allí se puede comprar ropa de marca muy barata."
+        },
+        {
+          "label": "B",
+          "text": "Este centro comercial acoge un museo."
+        },
+        {
+          "label": "C",
+          "text": "Está permitido el acceso a los perros."
+        },
+        {
+          "label": "D",
+          "text": "Se puede ver una película allí."
+        },
+        {
+          "label": "E",
+          "text": "Está situado cerca del mar."
+        },
+        {
+          "label": "F",
+          "text": "Es un edificio recién construido."
+        },
+        {
+          "label": "G",
+          "text": "No hay que pagar para aparcar el coche."
+        },
+        {
+          "label": "H",
+          "text": "Se puede visitarlo en cualquier fecha del año."
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 14,
+      "kind": "single",
+      "prompt": "<b>Gran Vía 2</b> Entre las características destacables de Gran Vía 2 se encuentra su diseño interior que incorpora una gran cantidad de luz natural gracias a sus amplios ventanales y a su techo acristalado. Inaugurado en 2002, cuenta con una superficie de más de 200.000 metros cuadrados y ofrece una amplia variedad de tiendas, restaurantes y otros servicios. Además, dispone de 3.000 plazas de aparcamiento gratuito.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Allí se puede comprar ropa de marca muy barata."
+        },
+        {
+          "label": "B",
+          "text": "Este centro comercial acoge un museo."
+        },
+        {
+          "label": "C",
+          "text": "Está permitido el acceso a los perros."
+        },
+        {
+          "label": "D",
+          "text": "Se puede ver una película allí."
+        },
+        {
+          "label": "E",
+          "text": "Está situado cerca del mar."
+        },
+        {
+          "label": "F",
+          "text": "Es un edificio recién construido."
+        },
+        {
+          "label": "G",
+          "text": "No hay que pagar para aparcar el coche."
+        },
+        {
+          "label": "H",
+          "text": "Se puede visitarlo en cualquier fecha del año."
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ]
+    },
+    {
+      "number": 15,
+      "kind": "single",
+      "prompt": "<b>Diagonal</b> Diagonal es uno de los mayores centros comerciales de Barcelona. Situado en el distrito de Sant Martí, es un lugar ideal para ir de compras y comer después de un día en la playa que está a unos cinco minutos a pie. Ofrece una mezcla de marcas españolas e internacionales, así como un enorme supermercado Alcampo. Muy cerca del centro comercial se encuentra el Museo Blau, un lugar perfecto para pasar el día en familia.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Allí se puede comprar ropa de marca muy barata."
+        },
+        {
+          "label": "B",
+          "text": "Este centro comercial acoge un museo."
+        },
+        {
+          "label": "C",
+          "text": "Está permitido el acceso a los perros."
+        },
+        {
+          "label": "D",
+          "text": "Se puede ver una película allí."
+        },
+        {
+          "label": "E",
+          "text": "Está situado cerca del mar."
+        },
+        {
+          "label": "F",
+          "text": "Es un edificio recién construido."
+        },
+        {
+          "label": "G",
+          "text": "No hay que pagar para aparcar el coche."
+        },
+        {
+          "label": "H",
+          "text": "Se puede visitarlo en cualquier fecha del año."
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 16,
+      "kind": "single",
+      "prompt": "<b>El Triangle</b> Está ubicado en la Plaza de Cataluña. En El Triangle se puede encontrar de todo, desde el supermercado Mercadona hasta multicines, además de una selección de tiendas especializadas (artículos para repostería, materiales de oficina, productos para mascotas, etc.). También cuenta con una hermosa zona de restauración, que a menudo ofrece degustaciones. Horario de apertura: de lunes a sábado, de 09:30 a 22:00.",
+      "media": [],
+      "passage": 2,
+      "options": [
+        {
+          "label": "A",
+          "text": "Allí se puede comprar ropa de marca muy barata."
+        },
+        {
+          "label": "B",
+          "text": "Este centro comercial acoge un museo."
+        },
+        {
+          "label": "C",
+          "text": "Está permitido el acceso a los perros."
+        },
+        {
+          "label": "D",
+          "text": "Se puede ver una película allí."
+        },
+        {
+          "label": "E",
+          "text": "Está situado cerca del mar."
+        },
+        {
+          "label": "F",
+          "text": "Es un edificio recién construido."
+        },
+        {
+          "label": "G",
+          "text": "No hay que pagar para aparcar el coche."
+        },
+        {
+          "label": "H",
+          "text": "Se puede visitarlo en cualquier fecha del año."
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 17,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "es mucho más productivo"
+        },
+        {
+          "label": "B",
+          "text": "obtengan suficiente tiempo de estudio"
+        },
+        {
+          "label": "C",
+          "text": "pueda funcionar al máximo rendimiento"
+        },
+        {
+          "label": "D",
+          "text": "encuentres un lugar apropiado sin distracciones"
+        },
+        {
+          "label": "E",
+          "text": "pueden ayudarte a estudiar diferentes conceptos"
+        },
+        {
+          "label": "F",
+          "text": "detalle cuándo y cómo vas a estudiarlos"
+        },
+        {
+          "label": "G",
+          "text": "intenta realizar alguna actividad"
+        },
+        {
+          "label": "H",
+          "text": "vas a tener para cubrir"
+        }
+      ],
+      "rows": [],
+      "keyText": "H",
+      "key": [
+        7
+      ]
+    },
+    {
+      "number": 18,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "es mucho más productivo"
+        },
+        {
+          "label": "B",
+          "text": "obtengan suficiente tiempo de estudio"
+        },
+        {
+          "label": "C",
+          "text": "pueda funcionar al máximo rendimiento"
+        },
+        {
+          "label": "D",
+          "text": "encuentres un lugar apropiado sin distracciones"
+        },
+        {
+          "label": "E",
+          "text": "pueden ayudarte a estudiar diferentes conceptos"
+        },
+        {
+          "label": "F",
+          "text": "detalle cuándo y cómo vas a estudiarlos"
+        },
+        {
+          "label": "G",
+          "text": "intenta realizar alguna actividad"
+        },
+        {
+          "label": "H",
+          "text": "vas a tener para cubrir"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 19,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "es mucho más productivo"
+        },
+        {
+          "label": "B",
+          "text": "obtengan suficiente tiempo de estudio"
+        },
+        {
+          "label": "C",
+          "text": "pueda funcionar al máximo rendimiento"
+        },
+        {
+          "label": "D",
+          "text": "encuentres un lugar apropiado sin distracciones"
+        },
+        {
+          "label": "E",
+          "text": "pueden ayudarte a estudiar diferentes conceptos"
+        },
+        {
+          "label": "F",
+          "text": "detalle cuándo y cómo vas a estudiarlos"
+        },
+        {
+          "label": "G",
+          "text": "intenta realizar alguna actividad"
+        },
+        {
+          "label": "H",
+          "text": "vas a tener para cubrir"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 20,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "es mucho más productivo"
+        },
+        {
+          "label": "B",
+          "text": "obtengan suficiente tiempo de estudio"
+        },
+        {
+          "label": "C",
+          "text": "pueda funcionar al máximo rendimiento"
+        },
+        {
+          "label": "D",
+          "text": "encuentres un lugar apropiado sin distracciones"
+        },
+        {
+          "label": "E",
+          "text": "pueden ayudarte a estudiar diferentes conceptos"
+        },
+        {
+          "label": "F",
+          "text": "detalle cuándo y cómo vas a estudiarlos"
+        },
+        {
+          "label": "G",
+          "text": "intenta realizar alguna actividad"
+        },
+        {
+          "label": "H",
+          "text": "vas a tener para cubrir"
+        }
+      ],
+      "rows": [],
+      "keyText": "E",
+      "key": [
+        4
+      ]
+    },
+    {
+      "number": 21,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "es mucho más productivo"
+        },
+        {
+          "label": "B",
+          "text": "obtengan suficiente tiempo de estudio"
+        },
+        {
+          "label": "C",
+          "text": "pueda funcionar al máximo rendimiento"
+        },
+        {
+          "label": "D",
+          "text": "encuentres un lugar apropiado sin distracciones"
+        },
+        {
+          "label": "E",
+          "text": "pueden ayudarte a estudiar diferentes conceptos"
+        },
+        {
+          "label": "F",
+          "text": "detalle cuándo y cómo vas a estudiarlos"
+        },
+        {
+          "label": "G",
+          "text": "intenta realizar alguna actividad"
+        },
+        {
+          "label": "H",
+          "text": "vas a tener para cubrir"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 22,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 3,
+      "options": [
+        {
+          "label": "A",
+          "text": "es mucho más productivo"
+        },
+        {
+          "label": "B",
+          "text": "obtengan suficiente tiempo de estudio"
+        },
+        {
+          "label": "C",
+          "text": "pueda funcionar al máximo rendimiento"
+        },
+        {
+          "label": "D",
+          "text": "encuentres un lugar apropiado sin distracciones"
+        },
+        {
+          "label": "E",
+          "text": "pueden ayudarte a estudiar diferentes conceptos"
+        },
+        {
+          "label": "F",
+          "text": "detalle cuándo y cómo vas a estudiarlos"
+        },
+        {
+          "label": "G",
+          "text": "intenta realizar alguna actividad"
+        },
+        {
+          "label": "H",
+          "text": "vas a tener para cubrir"
+        }
+      ],
+      "rows": [],
+      "keyText": "G",
+      "key": [
+        6
+      ]
+    },
+    {
+      "number": 23,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "beneficiosas"
+        },
+        {
+          "label": "B",
+          "text": "recreativas"
+        },
+        {
+          "label": "C",
+          "text": "profundas"
+        },
+        {
+          "label": "D",
+          "text": "flexibles"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 24,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "resto"
+        },
+        {
+          "label": "B",
+          "text": "ocio"
+        },
+        {
+          "label": "C",
+          "text": "placer"
+        },
+        {
+          "label": "D",
+          "text": "suceso"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 25,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "elabora"
+        },
+        {
+          "label": "B",
+          "text": "hace"
+        },
+        {
+          "label": "C",
+          "text": "crea"
+        },
+        {
+          "label": "D",
+          "text": "fabrica"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 26,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "haciendo"
+        },
+        {
+          "label": "B",
+          "text": "siendo"
+        },
+        {
+          "label": "C",
+          "text": "estando"
+        },
+        {
+          "label": "D",
+          "text": "plantando"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 27,
+      "kind": "single",
+      "prompt": "",
+      "media": [],
+      "passage": 4,
+      "options": [
+        {
+          "label": "A",
+          "text": "reproducen"
+        },
+        {
+          "label": "B",
+          "text": "suman"
+        },
+        {
+          "label": "C",
+          "text": "cosechan"
+        },
+        {
+          "label": "D",
+          "text": "introducen"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 28,
+      "kind": "single",
+      "prompt": "Me pone nervioso que siempre _____ tener razón.",
+      "media": [],
+      "passage": 5,
+      "options": [
+        {
+          "label": "A",
+          "text": "querías"
+        },
+        {
+          "label": "B",
+          "text": "quieres"
+        },
+        {
+          "label": "C",
+          "text": "quieras"
+        },
+        {
+          "label": "D",
+          "text": "querrías"
+        }
+      ],
+      "rows": [],
+      "keyText": "C",
+      "key": [
+        2
+      ]
+    },
+    {
+      "number": 29,
+      "kind": "single",
+      "prompt": "Mira, cuando llueva, no te mojarás con _____ paraguas.",
+      "media": [],
+      "passage": 5,
+      "options": [
+        {
+          "label": "A",
+          "text": "esa"
+        },
+        {
+          "label": "B",
+          "text": "ese"
+        },
+        {
+          "label": "C",
+          "text": "estas"
+        },
+        {
+          "label": "D",
+          "text": "esas"
+        }
+      ],
+      "rows": [],
+      "keyText": "B",
+      "key": [
+        1
+      ]
+    },
+    {
+      "number": 30,
+      "kind": "single",
+      "prompt": "Cuando Gabriel se enteró de lo que _____, se enfadó de veras.",
+      "media": [],
+      "passage": 5,
+      "options": [
+        {
+          "label": "A",
+          "text": "había pasado"
+        },
+        {
+          "label": "B",
+          "text": "pasara"
+        },
+        {
+          "label": "C",
+          "text": "pase"
+        },
+        {
+          "label": "D",
+          "text": "haya pasado"
+        }
+      ],
+      "rows": [],
+      "keyText": "A",
+      "key": [
+        0
+      ]
+    },
+    {
+      "number": 31,
+      "kind": "single",
+      "prompt": "Ningún ruido me molesta tanto _____ el de los tranvías.",
+      "media": [],
+      "passage": 5,
+      "options": [
+        {
+          "label": "A",
+          "text": "cómo"
+        },
+        {
+          "label": "B",
+          "text": "que"
+        },
+        {
+          "label": "C",
+          "text": "qué"
+        },
+        {
+          "label": "D",
+          "text": "como"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ]
+    },
+    {
+      "number": 32,
+      "kind": "single",
+      "prompt": "Es necesario que _______ la razón por la que estamos hoy aquí.",
+      "media": [],
+      "passage": 5,
+      "options": [
+        {
+          "label": "A",
+          "text": "sabréis"
+        },
+        {
+          "label": "B",
+          "text": "sabéis"
+        },
+        {
+          "label": "C",
+          "text": "supisteis"
+        },
+        {
+          "label": "D",
+          "text": "sepáis"
+        }
+      ],
+      "rows": [],
+      "keyText": "D",
+      "key": [
+        3
+      ]
+    }
+  ]
+}

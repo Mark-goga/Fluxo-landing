@@ -1,0 +1,249 @@
+---
+// One page per NMT subject (/uk/nmt/<subject>/): the test's format by УЦОЯО, a countdown, the
+// subject's decks and official tests of past years, a month plan and the FAQ. Everything comes
+// from data/tools/nmt-subjects-uk.ts and nmt-tiles-uk.ts, so every subject page is the same page.
+import ToolPage from "@site/components/tools/ToolPage.astro";
+import ExamCountdown from "@site/components/tools/ExamCountdown.astro";
+import SaveToFluxo from "@site/components/tools/SaveToFluxo.astro";
+import SubjectTiles from "@site/components/tools/SubjectTiles.astro";
+import Breadcrumb from "@kit/components/Breadcrumb.astro";
+import FaqAccordion from "@kit/components/FaqAccordion.astro";
+import { SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-official/subjects";
+import { officialYears } from "@site/data/nmt-official";
+import { SOURCE_LABEL_UK, UPDATED_ISO, UPDATED_UK, curveUk, examUk, relatedUk, toolPaths } from "@site/data/tools/shared-uk";
+import { officialPath, subjectContentUk, subjectPath } from "@site/data/tools/nmt-subjects-uk";
+import { subjectTilesUk } from "@site/data/tools/nmt-tiles-uk";
+import { learningResourceLd } from "@site/lib/tools/structured-data";
+
+interface Props {
+  subject: NmtSubject;
+}
+
+const { subject } = Astro.props;
+const names = SUBJECT_NAMES[subject];
+const content = subjectContentUk[subject];
+const latest = officialYears(subject)[0];
+const tiles = subjectTilesUk(subject, "subject");
+const firstDeck = tiles.find((tile) => tile.type === "link" && tile.kind === "Колода");
+const primary = content.actions?.primary ?? (latest ? { label: `Пройти НМТ-${latest}`, href: officialPath(subject, latest) } : { label: "До тестів", href: "#decks" });
+const secondary =
+  content.actions?.secondary ?? (firstDeck && firstDeck.type === "link" ? { label: `Колода: ${firstDeck.title.charAt(0).toLowerCase()}${firstDeck.title.slice(1)}`, href: firstDeck.href } : { label: "План по місяцях", href: "#plan" });
+const countdownHtml =
+  content.countdownHtml ?? "<b>Тести минулих років</b> → <b>один варіант</b> на тиждень з квітня, а до того — база щодня потроху.";
+const related = [subject === "history" ? relatedUk.tests : undefined, relatedUk.hub, relatedUk.generator].filter((link) => link !== undefined);
+const jsonLd = learningResourceLd({
+  type: "LearningResource",
+  name: content.title,
+  description: content.description,
+  path: subjectPath(subject),
+  subject: names.name,
+  resourceTypes: ["Practice test", "Study guide"],
+  basedOn: content.program,
+  dateModified: UPDATED_ISO,
+});
+---
+
+<ToolPage locale="uk" title={content.title} description={content.description} routePath={subjectPath(subject)} jsonLd={jsonLd}>
+  <section class="tl-hero">
+    <div class="tl-wrap tl-hero-grid subject-hero">
+      <div class="tl-hero-copy">
+        <Breadcrumb items={[{ label: "Fluxo", href: "/uk/" }, { label: "НМТ", href: toolPaths.hub }, { label: names.name }]} />
+        <span class="tl-eyebrow">НМТ-2027 · {content.mandatory ? "Обов'язковий предмет" : "Предмет на вибір"}</span>
+        <h1 class="tl-h1" set:html={content.h1} />
+        <p class="tl-lead">{content.lead}</p>
+        <p class="tl-meta">
+          Оновлено {UPDATED_UK} · Джерело: <a href={content.program} rel="noopener" target="_blank">{SOURCE_LABEL_UK}</a>
+        </p>
+        <div class="tl-actions">
+          <a class="tl-btn tl-btn--primary" href={primary.href}>{primary.label}</a>
+          <a class="tl-btn tl-btn--ghost" href={secondary.href}>{secondary.label}</a>
+        </div>
+      </div>
+
+      <div class="tl-facts tl-sheet">
+        <p class="tl-kicker">Тест {names.of}</p>
+        <div class="exam-stats">
+          <p><span class="tl-num">{content.stats.tasks}</span> завдань</p>
+          <p><span class="tl-num">{content.stats.points}</span> бали макс.</p>
+          <p><span class="tl-num">120</span> хв на блок</p>
+        </div>
+        <ul class="tl-facts-list" role="list">
+          {content.format.map((item) => (
+            <li>
+              <span class="tl-num">{item.value}</span>
+              <span>{item.text}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="tl-facts-note">{content.formatNote}</p>
+      </div>
+    </div>
+    <div class="tl-wrap subject-countdown">
+      <ExamCountdown {...examUk} planHtml={countdownHtml} planLink={{ label: "Порахувати план для всіх предметів", href: `${toolPaths.hub}#plan` }} />
+    </div>
+  </section>
+
+  <section class="tl-section" id="decks">
+    <div class="tl-wrap">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">Тести і флеш-картки {names.of}</h2>
+        <p>Офіційні завдання НМТ минулих років з ключами УЦОЯО{tiles.some((tile) => tile.type === "link" && tile.kind === "Колода") ? " і колоди: таблиця, флеш-картки і тест на одній сторінці" : ""}. Усе працює без реєстрації.</p>
+      </div>
+      <SubjectTiles tiles={tiles} />
+    </div>
+  </section>
+
+  <section class="tl-section" id="plan">
+    <div class="tl-wrap">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">План підготовки до НМТ {names.of} по місяцях</h2>
+        <p>Рахуємо від грудня до орієнтовної дати НМТ у травні. Якщо починаєш пізніше, етап «щодня потроху» стає коротшим, але порядок той самий.</p>
+      </div>
+      <ol class="months" role="list">
+        {content.plan.map((step) => (
+          <li class="month tl-sheet">
+            <span class="month-when">{step.when}</span>
+            <h3 class="tl-h3">{step.title}</h3>
+            <p>{step.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap">
+      <SaveToFluxo
+        eyebrow="Вчити з нагадуваннями"
+        title={content.saveTitle ?? "Вивчене забувають не на іспиті, <em>а за місяць до нього</em>"}
+        text="Встав конспект теми в генератор — отримаєш тест і картки. Збережи їх у Fluxo, і він нагадає повторити саме те, що ти починаєш забувати, — тільки в дні, які обереш."
+        cta="Тест зі свого конспекту"
+        target={{ kind: "generator" }}
+        fineprint="Безкоштовно і без реєстрації. Зберегти результат у Fluxo можна одним входом через Google, Apple або пошту."
+        curve={curveUk}
+      />
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap tl-faq">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">Часті питання про НМТ {names.of}</h2>
+      </div>
+      <FaqAccordion items={content.faq} />
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">Ще до НМТ</h2>
+      </div>
+      <div class="tl-related">
+        {related.map((link) => (
+          <a class="tl-sheet" href={link.href}>
+            <span class="tl-related-kind">{link.kind}</span>
+            <h3>{link.title}</h3>
+            <p>{link.text}</p>
+            <span class="tl-related-go">{link.go} →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</ToolPage>
+
+<style>
+  .subject-hero {
+    align-items: stretch;
+  }
+
+  .subject-hero .tl-hero-copy {
+    align-self: center;
+  }
+
+  .subject-countdown {
+    margin-top: clamp(32px, 4vw, 56px);
+  }
+
+  .exam-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--tl-line-strong);
+  }
+
+  .exam-stats p {
+    display: grid;
+    gap: 4px;
+    font-size: 15px;
+  }
+
+  .exam-stats .tl-num {
+    font-size: clamp(48px, 5vw, 72px);
+    line-height: 0.85;
+    color: var(--tl-violet);
+  }
+
+  .months {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .month {
+    position: relative;
+    padding: var(--tl-pad);
+    display: grid;
+    gap: 10px;
+    align-content: start;
+  }
+
+  .month::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 22px;
+    right: 22px;
+    height: 4px;
+    border-radius: 0 0 4px 4px;
+    background: var(--tl-violet-soft);
+  }
+
+  .month:first-child::before {
+    background: var(--tl-violet);
+  }
+
+  .month:last-child::before {
+    background: var(--tl-marker);
+  }
+
+  .month-when {
+    font: var(--tl-kicker);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--tl-violet);
+  }
+
+  .month p {
+    font-size: var(--tl-text-sm);
+  }
+
+  @media (max-width: 960px) {
+    .months {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 560px) {
+    .months {
+      grid-template-columns: 1fr;
+    }
+
+    .exam-stats .tl-num {
+      font-size: 44px;
+    }
+  }
+</style>

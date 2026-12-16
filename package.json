@@ -16,18 +16,25 @@
     "contracts:check": "npm run contracts:generate && git diff --exit-code -- landing-kit/src/api/generated",
     "contracts:sync": "node landing-kit/src/scripts/pull-mindai-spec.mjs",
     "contracts:tools": "orval --config orval.tools.config.ts",
-    "test:tools": "tsx --test src/lib/tools/*.test.ts src/data/nmt-official/*.test.ts landing-kit/src/lib/*.test.ts",
+    "test:tools": "tsx --test src/lib/tools/*.test.ts src/lib/sets/*.test.ts src/lib/release/*.test.ts src/data/nmt-official/*.test.ts scripts/nmt/*.test.ts landing-kit/src/lib/*.test.ts",
+    "test:e2e": "playwright test",
     "nmt:import": "tsx scripts/nmt/import.ts",
     "nmt:verify": "tsx scripts/nmt/verify.ts",
-    "nmt:inspect": "tsx scripts/nmt/inspect.ts"
+    "nmt:inspect": "tsx scripts/nmt/inspect.ts",
+    "nmt:links": "tsx scripts/nmt/links.ts",
+    "nmt:gaps": "tsx scripts/nmt/gaps.ts",
+    "sync:sets": "tsx scripts/sets/sync.ts",
+    "decks:build": "tsx scripts/decks/build-all.ts"
   },
   "dependencies": {
     "@astrojs/mdx": "^7.0.5",
+    "katex": "^0.19.1",
     "yaml": "^2.5.1",
     "zod": "^4.4.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
+    "@playwright/test": "1.64.1",
     "astro": "^7.1.6",
     "orval": "^7.14.1",
     "tsx": "^4.19.2",
