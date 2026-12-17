@@ -1,6 +1,8 @@
 {
   "slug": "nmt-history-persons",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "history",
   "kind": "person",
   "title": "Персоналії з історії України",

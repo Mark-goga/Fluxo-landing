@@ -15,6 +15,8 @@ type ResourceInput = {
   basedOn: string;
   dateModified: string;
   inLanguage?: string;
+  // The NMT decks name the exam; a deck for school in general passes null and names none.
+  educationalLevel?: string | null;
 };
 
 export const learningResourceLd = (input: ResourceInput) => ({
@@ -24,7 +26,7 @@ export const learningResourceLd = (input: ResourceInput) => ({
   url: absoluteUrl(input.path),
   inLanguage: input.inLanguage ?? "uk",
   isAccessibleForFree: true,
-  educationalLevel: "НМТ",
+  ...(input.educationalLevel === null ? {} : { educationalLevel: input.educationalLevel ?? "НМТ" }),
   learningResourceType: input.resourceTypes,
   about: { "@type": "Thing", name: input.subject },
   isBasedOn: input.basedOn,

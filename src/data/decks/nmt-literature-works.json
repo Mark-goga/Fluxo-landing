@@ -1,6 +1,8 @@
 {
   "slug": "nmt-literature-works",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "literature",
   "kind": "pair",
   "title": "Твори і автори програми НМТ з української літератури",

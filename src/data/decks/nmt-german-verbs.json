@@ -1,6 +1,8 @@
 {
   "slug": "nmt-german-verbs",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "german",
   "kind": "verb",
   "title": "Сильні й неправильні дієслова німецької мови",

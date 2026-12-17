@@ -1,6 +1,8 @@
 {
   "slug": "nmt-english-verbs",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "english",
   "kind": "verb",
   "title": "Неправильні дієслова англійської мови",

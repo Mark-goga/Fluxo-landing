@@ -287,7 +287,9 @@ export const publicSetsControllerByIdResponse = zod.object({
 export const officialSetsControllerListResponseDecksItemDeckSlugRegExp = new RegExp('^[a-z0-9-]+$');
 export const officialSetsControllerListResponseDecksItemDeckVersionMax = 9007199254740991;
 
-export const officialSetsControllerListResponseDecksItemDeckTitleMax = 200;
+export const officialSetsControllerListResponseDecksItemDeckLanguageDefault = "uk";export const officialSetsControllerListResponseDecksItemDeckExamMaxOne = 24;
+
+export const officialSetsControllerListResponseDecksItemDeckExamDefault = "НМТ";export const officialSetsControllerListResponseDecksItemDeckTitleMax = 200;
 
 export const officialSetsControllerListResponseDecksItemDeckSourceLabelMax = 200;
 
@@ -318,7 +320,9 @@ export const officialSetsControllerListResponse = zod.object({
   "deck": zod.object({
   "slug": zod.string().regex(officialSetsControllerListResponseDecksItemDeckSlugRegExp),
   "version": zod.number().max(officialSetsControllerListResponseDecksItemDeckVersionMax),
-  "subject": zod.enum(['history', 'ukrainian', 'math', 'english', 'literature', 'biology', 'geography', 'physics', 'chemistry', 'german', 'french', 'spanish']),
+  "language": zod.enum(['en', 'uk', 'pl', 'de', 'fr', 'pt', 'cs', 'sv', 'nb', 'es', 'nl']).default(officialSetsControllerListResponseDecksItemDeckLanguageDefault),
+  "exam": zod.union([zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckExamMaxOne),zod.null()]).default(officialSetsControllerListResponseDecksItemDeckExamDefault),
+  "subject": zod.enum(['history', 'ukrainian', 'math', 'english', 'literature', 'biology', 'geography', 'physics', 'chemistry', 'german', 'french', 'spanish', 'latin']),
   "kind": zod.enum(['date', 'person', 'stress', 'formula', 'verb', 'pair']),
   "title": zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckTitleMax),
   "source": zod.object({

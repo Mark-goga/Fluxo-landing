@@ -1,6 +1,8 @@
 {
   "slug": "nmt-french-participles",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "french",
   "kind": "verb",
   "title": "Неправильні дієприкметники французьких дієслів (participe passé)",

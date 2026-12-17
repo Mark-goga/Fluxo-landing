@@ -6,6 +6,8 @@ import { NOTES_TO_FLASHCARDS_PATH } from "@site/data/tools/pages";
 import { toolPaths } from "@site/data/tools/shared-uk";
 import { officialPath, subjectPath } from "@site/data/tools/nmt-subjects-uk";
 import { officialYears } from "@site/data/nmt-official";
+import { landingFr } from "@site/data/landing-content/fr";
+import { landingPl } from "@site/data/landing-content/pl";
 
 const nmtFooterLinks = [
   { label: "Скільки днів до НМТ-2027", href: toolPaths.hub },
@@ -1649,6 +1651,8 @@ export const landingContent = {
       },
     },
   },
+  fr: landingFr,
+  pl: landingPl,
 } satisfies Record<LocaleKey, LandingContent>;
 
 export const localeMeta: Record<LocaleKey, { code: string; name: string }> = {
@@ -1656,9 +1660,11 @@ export const localeMeta: Record<LocaleKey, { code: string; name: string }> = {
   uk: { code: "UA", name: "Українська" },
   es: { code: "ES", name: "Español" },
   de: { code: "DE", name: "Deutsch" },
+  fr: { code: "FR", name: "Français" },
+  pl: { code: "PL", name: "Polski" },
 };
 
-const localeOrder: LocaleKey[] = ["en", "uk", "es", "de"];
+const localeOrder: LocaleKey[] = ["en", "uk", "es", "de", "fr", "pl"];
 
 export type LanguageOption = {
   locale: LocaleKey;

@@ -1,6 +1,8 @@
 {
   "slug": "nmt-history-dates",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "history",
   "kind": "date",
   "title": "Дати з історії України",

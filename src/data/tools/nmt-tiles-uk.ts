@@ -1,6 +1,6 @@
 // The tiles that lead to a subject's decks and tests, drawn by SubjectTiles.astro on the NMT hub
 // and on every subject page, so a deck looks and links the same wherever it is shown.
-import { decks, type DeckId } from "@site/data/decks";
+import { decks, type NmtDeckId } from "@site/data/decks";
 import { deckItems } from "@site/data/decks/deck-schema";
 import { officialYears } from "@site/data/nmt-official";
 import { SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-official/subjects";
@@ -21,7 +21,7 @@ type DeckTile = { subject: NmtSubject; href: string; title: string; sample: Tile
 const verbsWord = (count: number) => `${count} ${pluralUk(count, { one: "дієслово", few: "дієслова", many: "дієслів" })}`;
 const cardsWord = (count: number) => `${count} ${pluralUk(count, { one: "картка", few: "картки", many: "карток" })}`;
 
-export const deckTiles: Record<DeckId, DeckTile> = {
+export const deckTiles: Record<NmtDeckId, DeckTile> = {
   dates: { subject: "history", href: toolPaths.dates, title: "Дати", sample: { mark: "1648" }, meta: (cards, topics) => `${cardsWord(cards)} · ${topics} періодів` },
   persons: {
     subject: "history",
@@ -73,7 +73,7 @@ export const deckTiles: Record<DeckId, DeckTile> = {
 };
 
 const deckTilesOf = (subject: NmtSubject): Tile[] =>
-  (Object.keys(deckTiles) as DeckId[])
+  (Object.keys(deckTiles) as NmtDeckId[])
     .filter((id) => deckTiles[id].subject === subject)
     .map((id) => {
       const tile = deckTiles[id];

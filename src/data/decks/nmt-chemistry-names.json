@@ -1,6 +1,8 @@
 {
   "slug": "nmt-chemistry-names",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "chemistry",
   "kind": "pair",
   "title": "Тривіальні назви хімічних речовин",

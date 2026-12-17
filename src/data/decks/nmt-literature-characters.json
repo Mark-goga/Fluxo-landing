@@ -1,6 +1,8 @@
 {
   "slug": "nmt-literature-characters",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "literature",
   "kind": "pair",
   "title": "Персонажі творів: з якого вони твору",

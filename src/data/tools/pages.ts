@@ -3,6 +3,7 @@ import { officialYears } from "@site/data/nmt-official";
 import { NMT_SUBJECTS, SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-official/subjects";
 import { officialPath, subjectContentUk, subjectPath } from "./nmt-subjects-uk";
 import { toolPaths } from "./shared-uk";
+import { studyDeckPaths } from "./study-decks/paths";
 
 // Every tool and NMT page: all of them are indexed, linked from the site and listed in the
 // sitemap with their priority. `cover` is the page's own OG image in public/assets/covers/
@@ -18,6 +19,8 @@ export const generatorPaths: Record<LocaleKey, string> = {
   uk: toolPaths.generator,
   de: "/de/ki-karteikarten-generator/",
   es: "/es/generador-de-flashcards/",
+  fr: "/fr/fiches-de-revision-ia/",
+  pl: "/pl/generator-fiszek/",
 };
 
 // A deck page without its own cover shares its subject's: the alt describes that picture.
@@ -35,6 +38,10 @@ export const toolPages: ToolPageEntry[] = [
   { path: NOTES_TO_FLASHCARDS_PATH, priority: "0.6", cover: "tool-notes-to-flashcards", coverAlt: "Notes turned into flashcards in Fluxo" },
   { path: generatorPaths.de, priority: "0.6", cover: "tool-notes-to-flashcards", coverAlt: "Notizen werden in Fluxo zu Karteikarten" },
   { path: generatorPaths.es, priority: "0.6", cover: "tool-notes-to-flashcards", coverAlt: "Apuntes convertidos en flashcards en Fluxo" },
+  { path: generatorPaths.fr, priority: "0.6", cover: "tool-generator-fr", coverAlt: "Un cours transformé en fiches de révision dans Fluxo" },
+  { path: generatorPaths.pl, priority: "0.6", cover: "tool-generator-pl", coverAlt: "Notatki zamienione w fiszki w aplikacji Fluxo" },
+  { path: studyDeckPaths.englishVerbs.fr, priority: "0.8", cover: "tool-verbs-fr", coverAlt: "Fiches des verbes irréguliers anglais avec traduction dans Fluxo" },
+  { path: studyDeckPaths.englishVerbs.pl, priority: "0.8", cover: "tool-verbs-pl", coverAlt: "Fiszki z angielskimi czasownikami nieregularnymi w aplikacji Fluxo" },
   { path: toolPaths.englishVerbs, priority: "0.8", cover: "tool-nmt-english", coverAlt: officialCoverAlt("english") },
   { path: toolPaths.germanVerbs, priority: "0.7", cover: "tool-nmt-german", coverAlt: officialCoverAlt("german") },
   { path: toolPaths.frenchVerbs, priority: "0.7", cover: "tool-nmt-french", coverAlt: officialCoverAlt("french") },

@@ -1,6 +1,8 @@
 {
   "slug": "nmt-ukrainian-gender",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "ukrainian",
   "kind": "pair",
   "title": "Рід іменників: слова, у яких легко помилитися",

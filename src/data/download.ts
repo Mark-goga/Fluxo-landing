@@ -200,4 +200,84 @@ export const downloadContent: Record<LocaleKey, DownloadContent> = {
       },
     ],
   },
+  fr: {
+    metaTitle: "Télécharger l’app de flashcards : iPhone, Android, web",
+    metaDescription: "Fluxo est gratuit sur iPhone, Android et dans ton navigateur. Transforme tes notes en quiz et en flashcards, puis retiens-les avec la répétition espacée.",
+    breadcrumb: "Télécharger",
+    titleHtml: "Télécharge <span class=\"hero-keyword\">Fluxo</span> sur iPhone, Android et le web",
+    lead: "Transforme tes notes en quiz et en flashcards, et retiens-les grâce à la répétition espacée. Gratuit sur tous tes appareils, avec un seul compte partout.",
+    yourDevice: "Ton appareil",
+    platforms: {
+      ios: {
+        name: "iPhone et iPad",
+        desc: "Pour iPhone et iPad sous iOS 16.4 ou version ultérieure.",
+        cta: "Télécharger dans l’App Store",
+      },
+      android: { name: "Android", desc: "Gratuit sur Google Play.", cta: "Télécharger sur Google Play" },
+      web: {
+        name: "Web",
+        desc: "Rien à installer. Ouvre Fluxo dans ton navigateur.",
+        cta: "Ouvrir dans le navigateur",
+      },
+    },
+    faqTitle: "Questions sur le téléchargement de Fluxo",
+    faq: [
+      {
+        question: "Fluxo est-il gratuit ?",
+        answer: "Oui. Fluxo se télécharge et s’utilise gratuitement. Fluxo Boost est un abonnement mensuel ou annuel facultatif qui débloque les espaces et les notes illimités, plus de fichiers dans tes notes et plus d’IA de Fluxo.",
+      },
+      {
+        question: "Existe-t-il une app Fluxo pour iPad ?",
+        answer: "Oui. La version de l’App Store fonctionne sur iPhone et iPad sous iOS 16.4 ou version ultérieure.",
+      },
+      {
+        question: "Puis-je utiliser Fluxo sur mon ordinateur ?",
+        answer: "Oui. Ouvre app.fluxo.today dans ton navigateur et connecte-toi. Il n’y a rien à installer.",
+      },
+      {
+        question: "Mes notes se synchronisent-elles entre mon téléphone et le web ?",
+        answer: "Oui. Connecte-toi avec le même compte sur chaque appareil, et tes notes se synchronisent de l’un à l’autre.",
+      },
+    ],
+  },
+  pl: {
+    metaTitle: "Pobierz aplikację do fiszek: iPhone, Android, przeglądarka",
+    metaDescription: "Fluxo za darmo: App Store, Google Play i przeglądarka. Zamieniaj notatki w quizy i fiszki i zapamiętuj je dzięki powtórkom rozłożonym w czasie.",
+    breadcrumb: "Pobierz",
+    titleHtml: "Pobierz <span class=\"hero-keyword\">Fluxo</span> na iPhone’a, Androida i do przeglądarki",
+    lead: "Zamieniaj notatki w quizy i fiszki, a potem zapamiętuj je dzięki powtórkom rozłożonym w czasie. Za darmo na każdym urządzeniu, z jednym kontem wszędzie.",
+    yourDevice: "Twoje urządzenie",
+    platforms: {
+      ios: {
+        name: "iPhone i iPad",
+        desc: "Na iPhone’a i iPada z iOS 16.4 lub nowszym.",
+        cta: "Pobierz w App Store",
+      },
+      android: { name: "Android", desc: "Za darmo w Google Play.", cta: "Pobierz z Google Play" },
+      web: {
+        name: "Przeglądarka",
+        desc: "Bez instalacji. Otwórz Fluxo w przeglądarce.",
+        cta: "Otwórz w przeglądarce",
+      },
+    },
+    faqTitle: "Pytania o pobieranie Fluxo",
+    faq: [
+      {
+        question: "Czy z Fluxo można korzystać za darmo?",
+        answer: "Tak. Fluxo możesz pobrać i używać za darmo. Fluxo Boost to opcjonalna subskrypcja miesięczna lub roczna, która daje nieograniczoną liczbę przestrzeni i notatek, więcej plików w notatkach i więcej Fluxo AI.",
+      },
+      {
+        question: "Czy jest aplikacja Fluxo na iPada?",
+        answer: "Tak. Wersja z App Store działa na iPhonie i iPadzie z iOS 16.4 lub nowszym.",
+      },
+      {
+        question: "Czy mogę korzystać z Fluxo na komputerze?",
+        answer: "Tak. Otwórz app.fluxo.today w przeglądarce i zaloguj się. Niczego nie trzeba instalować.",
+      },
+      {
+        question: "Czy notatki synchronizują się między telefonem a przeglądarką?",
+        answer: "Tak. Zaloguj się na to samo konto na każdym urządzeniu, a notatki będą się między nimi synchronizować.",
+      },
+    ],
+  },
 };

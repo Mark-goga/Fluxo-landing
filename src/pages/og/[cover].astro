@@ -3,7 +3,7 @@
 // the blog covers use, has neither Roboto Flex nor Asap Condensed). Dev only: open
 // /og/<cover>/ and screenshot #og at 1200x630 into public/assets/covers/<cover>.png.
 import { brandTokens } from "@site/config/brand";
-import { covers, type Cover } from "@site/data/tools/covers";
+import { covers, type Cover, type CoverCards } from "@site/data/tools/covers";
 
 export function getStaticPaths() {
   if (import.meta.env.PROD) return [];
@@ -11,6 +11,15 @@ export function getStaticPaths() {
 }
 
 const { cover } = Astro.props as { cover: Cover };
+const cards: CoverCards = cover.cards ?? {
+  kicker: "Your notes",
+  note: "The Calvin cycle runs in the stroma. It uses ATP and NADPH…",
+  minis: [
+    ["Where does the Calvin cycle run?", "In the stroma"],
+    ["Which pigment absorbs light?", "Chlorophyll"],
+    ["RuBisCO", "Fixes carbon dioxide"],
+  ],
+};
 const weeks = [5, 4, 4, 5, 4, 3];
 const months = ["гру", "січ", "лют", "бер", "кві", "тра"];
 ---
@@ -111,13 +120,13 @@ const months = ["гру", "січ", "лют", "бер", "кві", "тра"];
         {cover.visual === "cards" && (
           <>
             <div class="card card--notes card--back">
-              <p class="kicker">Your notes</p>
-              <p class="note-text">The Calvin cycle runs in the stroma. It uses ATP and NADPH…</p>
+              <p class="kicker">{cards.kicker}</p>
+              <p class="note-text">{cards.note}</p>
               <i class="line" /><i class="line" /><i class="line short" />
             </div>
-            <div class="mini mini--1"><p class="mq">Where does the Calvin cycle run?</p><p class="ma">In the stroma</p></div>
-            <div class="mini mini--2"><p class="mq">Which pigment absorbs light?</p><p class="ma">Chlorophyll</p></div>
-            <div class="mini mini--3"><p class="mq">RuBisCO</p><p class="ma">Fixes carbon dioxide</p></div>
+            {cards.minis.map(([question, answer], index) => (
+              <div class:list={["mini", `mini--${index + 1}`]}><p class="mq">{question}</p><p class="ma">{answer}</p></div>
+            ))}
           </>
         )}
       </div>

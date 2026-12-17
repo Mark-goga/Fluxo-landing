@@ -1,6 +1,8 @@
 {
   "slug": "nmt-physics-instruments",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "physics",
   "kind": "pair",
   "title": "Вимірювальні прилади: що вимірюють",

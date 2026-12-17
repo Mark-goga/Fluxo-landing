@@ -1,6 +1,8 @@
 {
   "slug": "nmt-geography-nomenclature",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "geography",
   "kind": "pair",
   "title": "Географічна номенклатура материків",

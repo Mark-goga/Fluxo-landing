@@ -1,6 +1,8 @@
 {
   "slug": "nmt-biology-animal-classes",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "biology",
   "kind": "pair",
   "title": "Тварини: до якого класу належать",

@@ -123,12 +123,17 @@ export const kebab = (text: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-// Every Ukrainian translation on an English Wiktionary entry and its translation subpage.
-export const ukrainianOfEnglish = async (word: string): Promise<Set<string>> => {
+// Every translation into one language (Wiktionary code: "uk", "fr", "pl") on an English
+// Wiktionary entry and its translation subpage.
+export const translationsOfEnglish = async (word: string, language: string): Promise<Set<string>> => {
   const english = languageSection(await wikitext("en.wiktionary.org", word), "English");
   const subpage = /translation subpage|trans-see/.test(english) ? await wikitext("en.wiktionary.org", `${word}/translations`) : "";
-  return new Set([...`${english}\n${subpage}`.matchAll(/\{\{tt?\+?\|uk\|([^|}]+)/g)].map((match) => plain(match[1] ?? "")));
+  const pattern = new RegExp(`\\{\\{tt?\\+?\\|${language}\\|([^|}]+)`, "g");
+  return new Set([...`${english}\n${subpage}`.matchAll(pattern)].map((match) => plain((match[1] ?? "").replace(/\[\[|\]\]/g, ""))));
 };
+
+// Every Ukrainian translation on an English Wiktionary entry and its translation subpage.
+export const ukrainianOfEnglish = (word: string): Promise<Set<string>> => translationsOfEnglish(word, "uk");
 
 // A foreign word's meaning through English: the English words its English Wiktionary definitions
 // link ("# to [[make]], [[do]]"), and those they name through a template ("# {{l|en|silence}}",

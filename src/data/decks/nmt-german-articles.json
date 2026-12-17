@@ -1,6 +1,8 @@
 {
   "slug": "nmt-german-articles",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "german",
   "kind": "pair",
   "title": "Артиклі німецьких іменників: der, die, das",

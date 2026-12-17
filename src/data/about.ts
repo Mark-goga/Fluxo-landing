@@ -26,7 +26,7 @@ export type AboutContent = {
   founders: [{ name: string; role: string }, { name: string; role: string }];
 };
 
-const aboutLocaleOrder: LocaleKey[] = ["en", "uk", "es", "de"];
+const aboutLocaleOrder: LocaleKey[] = ["en", "uk", "es", "de", "fr", "pl"];
 
 export const aboutPath = (locale: LocaleKey) => (locale === "en" ? "/about/" : `/${locale}/about/`);
 
@@ -249,6 +249,132 @@ export const aboutContent: Record<LocaleKey, AboutContent> = {
     founders: [
       { name: "Sofiya", role: "Mitgründerin & Product\u00a0Designer" },
       { name: "Markiian", role: "Mitgründer & Full\u00a0Stack\u00a0Developer" },
+    ],
+  },
+  fr: {
+    metaTitle: "À propos",
+    metaDescription: "Apprendre ne devrait pas s’arrêter quand on referme ses notes. Voici Sofiya et Markiian, la designer et le développeur derrière Fluxo.",
+    breadcrumb: "À propos",
+    title: "Apprendre ne devrait pas s’arrêter quand on referme ses notes",
+    lead: "On passe des heures à apprendre de nouvelles choses. On lit des articles, on regarde des vidéos, on suit des cours et on enregistre tout ce qui semble mériter d’être retenu. Mais en chemin, l’essentiel de ce savoir se perd.",
+    scrollAria: "Aller à notre histoire",
+    storyTitle: "Notre histoire",
+    story: [
+      [
+        { b: "Fluxo est né d’un problème tout simple, qu’on a vécu nous-mêmes." },
+      ],
+      [
+        "Nous sommes Sofiya et Markiian, une designer et un développeur qui avaient envie depuis longtemps de créer quelque chose ensemble.",
+      ],
+      [
+        "Tout a commencé quand Markiian cherchait une meilleure façon d’organiser tout ce qu’il apprenait. Comme beaucoup, il avait des notes et des ressources utiles éparpillées un peu partout.",
+      ],
+      [
+        "Mais plus on en parlait, plus on se rendait compte que l’organisation n’était qu’une partie du problème.",
+      ],
+      [
+        { b: "Le vrai défi, c’était de se souvenir de ce qu’on avait appris." },
+      ],
+      [
+        "On n’avait pas besoin d’un endroit de plus pour stocker des informations. ",
+        { b: "On avait besoin d’une raison d’y revenir." },
+      ],
+    ],
+    builtTitle: "Alors, on a commencé à créer Fluxo",
+    gallery: {
+      prev: "Photo précédente",
+      next: "Photo suivante",
+      alts: [
+        "La page d’accueil de Fluxo ouverte dans Figma sur un écran posé sur un bureau, avec un carlin endormi sur le clavier",
+        "Un ordinateur portable avec des écrans de l’app Fluxo en cours de conception, sur une table de jardin au coucher du soleil",
+        "Les écrans de prise en main et d’abonnement de Fluxo disposés dans Figma, tard le soir",
+      ],
+    },
+    journey: [
+      [
+        "Nos premières idées n’étaient pas parfaites. Certaines ont complètement changé après nos échanges avec d’autres apprenants. C’est devenu une part importante de notre façon de concevoir le produit : ",
+        { b: "comprendre comment les gens apprennent vraiment, plutôt que de croire qu’on le sait déjà." },
+      ],
+      [
+        "Nous n’en sommes qu’au début, et il y a encore beaucoup de choses qu’on veut améliorer.",
+      ],
+    ],
+    whyTitle: "Pourquoi on crée Fluxo",
+    why: [
+      [
+        "Pour nous, apprendre, ce n’est pas accumuler des informations qu’on ne relira jamais. Ce doit être quelque chose qu’on reprend naturellement, qu’on pratique par petites étapes et qui devient peu à peu un savoir durable.",
+      ],
+      [
+        "C’est pour ça qu’on réunit les notes, des rappels intelligents et des exercices interactifs dans une seule expérience, toute simple. Pas pour que les gens apprennent plus. Pour qu’ils retiennent davantage de ce qu’ils apprennent déjà. C’est tout le sens de Fluxo.",
+      ],
+    ],
+    peopleQuote: "Né de nos besoins, façonné par les tiens",
+    peopleLabel: "L’équipe derrière Fluxo",
+    founders: [
+      { name: "Sofiya", role: "Cofondatrice et designer produit" },
+      { name: "Markiian", role: "Cofondateur et développeur full stack" },
+    ],
+  },
+  pl: {
+    metaTitle: "O nas",
+    metaDescription: "Nauka nie powinna się kończyć, kiedy zamykasz notatki. Za Fluxo stoją Sofiya i Markiian – projektantka i programista. Poznaj historię aplikacji.",
+    breadcrumb: "O nas",
+    title: "Nauka nie powinna się kończyć, kiedy zamykasz notatki",
+    lead: "Spędzamy godziny na nauce nowych rzeczy. Czytamy artykuły, oglądamy filmy, robimy kursy i zapisujemy wszystko, co wydaje się warte zapamiętania. Ale gdzieś po drodze większość tej wiedzy przepada.",
+    scrollAria: "Przewiń do naszej historii",
+    storyTitle: "Nasza historia",
+    story: [
+      [
+        { b: "Pomysł na Fluxo wziął się z prostego problemu, który znaliśmy z własnego doświadczenia." },
+      ],
+      [
+        "Jesteśmy Sofiya i Markiian – projektantka i programista, którzy od dawna chcieli stworzyć coś razem.",
+      ],
+      [
+        "Wszystko zaczęło się, gdy Markiian szukał lepszego sposobu na uporządkowanie tego, czego się uczył. Jak wiele osób, miał notatki i przydatne materiały porozrzucane w różnych miejscach.",
+      ],
+      [
+        "Ale im dłużej o tym rozmawialiśmy, tym wyraźniej widzieliśmy, że porządek to tylko część problemu.",
+      ],
+      [
+        { b: "Prawdziwym wyzwaniem było zapamiętanie tego, czego się nauczyliśmy." },
+      ],
+      [
+        "Nie potrzebowaliśmy kolejnego miejsca do zbierania informacji. ",
+        { b: "Potrzebowaliśmy powodu, żeby do nich wracać." },
+      ],
+    ],
+    builtTitle: "Tak zaczęliśmy tworzyć Fluxo",
+    gallery: {
+      prev: "Poprzednie zdjęcie",
+      next: "Następne zdjęcie",
+      alts: [
+        "Strona Fluxo otwarta w Figmie na monitorze przy biurku, a na klawiaturze śpi mops",
+        "Laptop z niedokończonymi ekranami aplikacji Fluxo na ogrodowym stoliku o zachodzie słońca",
+        "Ekrany powitalne i ekran subskrypcji Fluxo rozłożone w Figmie późno w nocy",
+      ],
+    },
+    journey: [
+      [
+        "Nasze pierwsze pomysły nie były idealne. Niektóre zmieniły się całkowicie po rozmowach z innymi osobami, które się uczą. I to stało się ważną częścią naszego podejścia do produktu: ",
+        { b: "zrozumieć, jak ludzie naprawdę się uczą, zamiast zakładać, że już to wiemy." },
+      ],
+      ["Wciąż jesteśmy na początku drogi i wiele rzeczy chcemy jeszcze ulepszyć."],
+    ],
+    whyTitle: "Dlaczego tworzymy Fluxo",
+    why: [
+      [
+        "Wierzymy, że nauka to coś więcej niż zbieranie informacji, do których nigdy się nie wraca. To coś, do czego można naturalnie wracać, co można ćwiczyć małymi krokami i stopniowo zamieniać w wiedzę, która zostaje na dłużej.",
+      ],
+      [
+        "Dlatego łączymy notatki, mądre przypomnienia i interaktywne ćwiczenia w jedną prostą całość. Nie po to, żeby ludzie uczyli się więcej. Po to, żeby pamiętali więcej z tego, czego już się uczą. I właśnie po to tworzymy Fluxo.",
+      ],
+    ],
+    peopleQuote: "Powstaje z naszych potrzeb i rośnie dzięki waszym",
+    peopleLabel: "Ludzie, którzy tworzą Fluxo",
+    founders: [
+      { name: "Sofiya", role: "Współzałożycielka i projektantka produktu" },
+      { name: "Markiian", role: "Współzałożyciel i programista Full Stack" },
     ],
   },
 };

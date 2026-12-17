@@ -1,6 +1,8 @@
 {
   "slug": "nmt-biology-scientists",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "biology",
   "kind": "person",
   "title": "Вчені-біологи та їхні відкриття",

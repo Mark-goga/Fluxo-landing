@@ -1,6 +1,8 @@
 {
   "slug": "nmt-geography-oblasts",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "geography",
   "kind": "pair",
   "title": "Області України та обласні центри",

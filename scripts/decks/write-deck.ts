@@ -11,9 +11,10 @@ import { ROOT } from "./wiki";
 
 export type BuiltTopic = Deck["topics"][number];
 
-type BuiltDeck = Pick<Deck, "slug" | "subject" | "kind" | "title" | "source" | "topics">;
+// A deck without a language or an exam is a Ukrainian NMT deck (the schema's defaults).
+type BuiltDeck = Pick<Deck, "slug" | "subject" | "kind" | "title" | "source" | "topics"> & Partial<Pick<Deck, "language" | "exam">>;
 
-const BACKEND_DECKS_DIR =
+export const BACKEND_DECKS_DIR =
   process.env.FLUXO_OFFICIAL_DECKS_DIR ??
   resolve(ROOT, "..", "turborepo-apps", "apps", "backends", "MindAI-backend", "src", "modules", "applications", "fluxo", "sets", "official", "decks");
 

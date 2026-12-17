@@ -1,6 +1,8 @@
 {
   "slug": "nmt-chemistry-elements",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "chemistry",
   "kind": "pair",
   "title": "Хімічні елементи: символ і назва",

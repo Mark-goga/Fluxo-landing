@@ -1,6 +1,8 @@
 {
   "slug": "nmt-biology-cell",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "biology",
   "kind": "pair",
   "title": "Будова клітини: органели та їхні функції",

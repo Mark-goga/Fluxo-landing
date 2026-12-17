@@ -1,0 +1,370 @@
+---
+// A deck page for any site language outside the NMT (/fr/fiches/…, /pl/fiszki/…). The same deck
+// JSON, cards, test and table as the NMT deck pages, but the copy comes from the language's own
+// files (src/data/tools/study-decks) and there is no exam countdown. The table comes right after
+// the hero, with a search box, because a list is what people searching these queries want.
+import ToolPage from "./ToolPage.astro";
+import FlashcardStage from "./FlashcardStage.astro";
+import QuizPlayer from "./QuizPlayer.astro";
+import DeckTable from "./DeckTable.astro";
+import SaveToFluxo from "./SaveToFluxo.astro";
+import Breadcrumb from "@kit/components/Breadcrumb.astro";
+import FaqAccordion from "@kit/components/FaqAccordion.astro";
+import { siteConfig } from "@kit/config/site";
+import { downloadPath } from "@kit/lib/download";
+import { landingContent } from "@site/data/locales";
+import { decks } from "@site/data/decks";
+import { deckCards, deckGroups, deckQuiz, type DeckPracticeCopy } from "@site/lib/tools/deck-practice";
+import { seededRandom } from "@site/lib/tools/random";
+import { learningResourceLd } from "@site/lib/tools/structured-data";
+import { saveHref } from "@site/lib/tools/save-target";
+import { claimSetPath } from "@site/lib/sets/claim-set";
+import { deckSavesOn, savableSet } from "@site/lib/release/deck-saves";
+import { generatorPaths } from "@site/data/tools/pages";
+import { studyDeckTranslations, studyDeckUi } from "@site/data/tools/study-decks";
+import type { StudyDeckContent, StudyDeckTarget } from "@site/data/tools/study-decks/types";
+
+interface Props {
+  page: StudyDeckContent;
+}
+
+const TEST_SIZE = 20;
+const UPDATED_ISO = "2026-12-17";
+
+const { page } = Astro.props;
+const ui = studyDeckUi[page.locale];
+const data = decks[page.deck];
+const copy: DeckPracticeCopy = { ...ui.practice, onSheet: "", sheetHint: "", ask: page.ask };
+const cards = deckCards(data, copy);
+const firstQuiz = deckQuiz(data, TEST_SIZE, seededRandom(`${data.slug}@${data.version}`), copy);
+const groups = deckGroups(data, copy);
+const itemsTotal = cards.length;
+const published = savableSet(data.set, deckSavesOn(process.env));
+const generatorPath = generatorPaths[page.locale];
+const targetHref: Record<StudyDeckTarget, string> = { generator: generatorPath, download: downloadPath(page.locale) };
+const fill = (text: string, value: string) => text.replace("{x}", value);
+const checkedOn = (day: string) => new Intl.DateTimeFormat(page.locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${day}T00:00:00Z`));
+const verified = data.verifiedAt ? ` ${fill(ui.verified, checkedOn(data.verifiedAt))}` : "";
+const tableSource = `${fill(ui.tableSource, data.source.label)}${verified}`;
+const pageData = JSON.stringify({ deck: data, cards, copy, quizLabels: ui.quiz, letters: ui.letters }).replace(/</g, "\\u003c");
+const jsonLd = learningResourceLd({
+  type: "LearningResource",
+  name: page.metaTitle,
+  description: page.metaDescription,
+  path: page.path,
+  subject: page.subjectName,
+  resourceTypes: ["Flashcards", "Quiz"],
+  basedOn: data.source.url,
+  dateModified: UPDATED_ISO,
+  inLanguage: page.locale,
+  educationalLevel: null,
+});
+const breadcrumbs = [{ label: ui.home, href: landingContent[page.locale].path }, { label: page.breadcrumb }];
+const searchEmpty = page.table.searchEmpty.split("{x}");
+---
+
+<ToolPage locale={page.locale} title={page.metaTitle} description={page.metaDescription} routePath={page.path} translations={studyDeckTranslations(page.group)} jsonLd={jsonLd}>
+  <div data-deck-page>
+    <script type="application/json" data-deck-json set:html={pageData} />
+    <section class="tl-hero">
+      <div class="tl-wrap tl-hero-grid">
+        <div class="tl-hero-copy">
+          <Breadcrumb items={breadcrumbs} />
+          <span class="tl-eyebrow">{page.eyebrow}</span>
+          <h1 class="tl-h1" set:html={page.titleHtml} />
+          <p class="tl-lead">{page.lead}</p>
+          <ul class="sd-facts" role="list">
+            {page.facts.map((fact) => (
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
+                {fact}
+              </li>
+            ))}
+          </ul>
+          <p class="tl-meta">
+            {ui.updated} {ui.updatedDate} · {ui.source} <a href={data.source.url} rel="noopener" target="_blank">{data.source.label}</a>
+          </p>
+          {published ? (
+            <div class="tl-actions">
+              <a
+                class="tl-btn tl-btn--primary"
+                href={saveHref({ kind: "set", ...published, page: page.path })}
+                data-web-app-link
+                data-deck-save={claimSetPath(published.setId, published.version, page.path)}
+                data-deck-check={`${siteConfig.leadsApiUrl}/public/fluxo/sets/${published.setId}`}
+                data-deck-fallback={generatorPath}
+              >
+                {ui.saveDeck}
+              </a>
+              <a class="tl-btn tl-btn--ghost" href="#test">{page.primaryCta}</a>
+            </div>
+          ) : (
+            <div class="tl-actions">
+              <a class="tl-btn tl-btn--primary" href="#test">{page.primaryCta}</a>
+              <a class="tl-btn tl-btn--ghost" href={generatorPath}>{page.secondaryCta}</a>
+            </div>
+          )}
+        </div>
+        <div class="sd-stage" id="cards">
+          <div class="tl-rail sd-topics" role="group" aria-label={ui.topicsAria}>
+            <button class="tl-chip" type="button" data-deck-topic="" aria-pressed="true">{ui.allTopics} <small>{itemsTotal}</small></button>
+            {data.topics.map((topic) => (
+              <button class="tl-chip" type="button" data-deck-topic={topic.title} aria-pressed="false">
+                {topic.title} <small>{topic.items.length}</small>
+              </button>
+            ))}
+          </div>
+          <FlashcardStage first={cards[0]} kind={page.cardKind} total={cards.length} labels={ui.flashcards} />
+        </div>
+      </div>
+    </section>
+
+    <section class="tl-section" id="all">
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">{page.table.title}</h2>
+          <p>{page.table.text}</p>
+        </div>
+        <div class="sd-search" data-sd-search>
+          <label class="sd-search-label" for="sd-search-input">{page.table.searchLabel}</label>
+          <div class="sd-search-field">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            <input id="sd-search-input" type="search" autocomplete="off" spellcheck="false" placeholder={page.table.searchPlaceholder} data-sd-search-input />
+          </div>
+          <p class="sd-search-empty" role="status" data-sd-search-empty hidden>{searchEmpty[0]}<b data-sd-search-term></b>{searchEmpty[1]}</p>
+        </div>
+        <DeckTable groups={groups} columns={page.table.columns} keyStyle={page.table.keyStyle} source={tableSource} />
+      </div>
+    </section>
+
+    <section class="tl-section" id="test">
+      <div class="tl-wrap tl-play">
+        <div class="tl-play-aside">
+          <div class="tl-section-head">
+            <h2 class="tl-h2">{page.test.title}</h2>
+            <p>{page.test.text}</p>
+          </div>
+          <div class="sd-mistakes tl-sheet" data-deck-mistakes-box hidden>
+            <p class="sd-mistakes-title">{ui.mistakesTitle} <span class="tl-num" data-deck-mistakes-count>0</span></p>
+            <ul role="list" data-deck-mistakes></ul>
+            <button class="tl-btn tl-btn--quiet tl-btn--sm" type="button" data-deck-mistakes-again>{ui.mistakesAgain}</button>
+          </div>
+        </div>
+        <QuizPlayer title={page.test.quizTitle} labels={ui.quiz} letters={ui.letters} first={firstQuiz[0]} total={firstQuiz.length} />
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap">
+        <SaveToFluxo
+          eyebrow={page.save.eyebrow}
+          title={page.save.title}
+          text={page.save.text}
+          cta={page.save.cta}
+          ctaHref={generatorPath}
+          fineprint={ui.fineprint}
+          curve={ui.curve}
+        />
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap tl-split">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">{page.tips.title}</h2>
+          <p>{page.tips.text}</p>
+        </div>
+        <ul class="tl-tips" role="list">
+          {page.tips.items.map((tip) => (
+            <li>
+              <h3>{tip.title}</h3>
+              <p set:html={tip.text} />
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap tl-faq">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">{page.faqTitle}</h2>
+        </div>
+        <FaqAccordion items={page.faq} />
+      </div>
+    </section>
+
+    <section class="tl-section">
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">{page.relatedTitle}</h2>
+        </div>
+        <div class="tl-related">
+          {page.related.map((link) => (
+            <a class="tl-sheet" href={targetHref[link.target]}>
+              <span class="tl-related-kind">{link.kind}</span>
+              <h3>{link.title}</h3>
+              <p>{link.text}</p>
+              <span class="tl-related-go">{link.go} →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  </div>
+</ToolPage>
+
+<script>
+  import { mountDeckPage } from "@site/lib/tools/deck-page";
+  import { mountTableSearch } from "@site/lib/tools/table-search";
+
+  document.querySelectorAll<HTMLElement>("[data-deck-page]").forEach((root) => {
+    mountDeckPage(root);
+    mountTableSearch(root);
+  });
+</script>
+
+<style>
+  .sd-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    min-width: 0;
+  }
+
+  .sd-topics {
+    width: min(100%, 540px);
+    justify-self: center;
+  }
+
+  .sd-facts {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin: 18px 0 0;
+    padding: 0;
+    font-size: var(--tl-text-sm);
+    font-weight: 600;
+    color: var(--tl-ink);
+  }
+
+  .sd-facts li {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .sd-facts svg {
+    color: var(--tl-ok);
+  }
+
+  .sd-search {
+    display: grid;
+    gap: 8px;
+    max-width: 520px;
+    margin-bottom: 24px;
+  }
+
+  .sd-search-label {
+    font: var(--tl-kicker);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--tl-ink-3);
+  }
+
+  .sd-search-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 16px;
+    border: 1px solid var(--tl-line-strong);
+    border-radius: var(--tl-radius-sm);
+    background: var(--tl-sheet);
+    color: var(--tl-ink-3);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .sd-search-field:focus-within {
+    border-color: var(--tl-violet);
+    box-shadow: 0 0 0 3px var(--tl-violet-soft);
+  }
+
+  .sd-search-field input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 16px;
+    color: var(--tl-ink);
+    outline: none;
+  }
+
+  .sd-search-empty {
+    font-size: var(--tl-text-sm);
+    color: var(--tl-ink-3);
+  }
+
+  .sd-search-empty[hidden],
+  [data-deck-page] :global(.dt-group[hidden]),
+  [data-deck-page] :global(.dt-table tr[hidden]),
+  [data-deck-page] :global(.dt-nav .tl-chip[hidden]) {
+    display: none !important;
+  }
+
+  .sd-mistakes {
+    padding: var(--tl-pad);
+    display: grid;
+    gap: 14px;
+    justify-items: start;
+  }
+
+  .sd-mistakes[hidden] {
+    display: none !important;
+  }
+
+  .sd-mistakes-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font: var(--tl-kicker);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--tl-bad);
+  }
+
+  .sd-mistakes-title .tl-num {
+    display: inline-grid;
+    place-items: center;
+    min-width: 22px;
+    height: 22px;
+    border-radius: 11px;
+    background: var(--tl-bad-soft);
+    color: var(--tl-bad);
+    font-size: 14px;
+  }
+
+  .sd-mistakes ul {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+    width: 100%;
+    max-height: 320px;
+    overflow-y: auto;
+  }
+
+  .sd-mistakes :global(li) {
+    display: grid;
+    gap: 2px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--tl-line);
+    font-size: var(--tl-text-sm);
+  }
+
+  .sd-mistakes :global(li b) {
+    font-weight: 600;
+    color: var(--tl-ok);
+  }
+</style>

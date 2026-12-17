@@ -1,6 +1,8 @@
 {
   "slug": "nmt-ukrainian-stress",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "ukrainian",
   "kind": "stress",
   "title": "Наголоси НМТ",

@@ -1,6 +1,8 @@
 {
   "slug": "nmt-english-forms",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "english",
   "kind": "verb",
   "title": "Неправильна множина і ступені порівняння",

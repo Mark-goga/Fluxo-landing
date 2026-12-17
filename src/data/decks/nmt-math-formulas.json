@@ -1,6 +1,8 @@
 {
   "slug": "nmt-math-formulas",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "math",
   "kind": "formula",
   "title": "Формули НМТ з математики",

@@ -5,7 +5,9 @@ import { NMT_SUBJECTS, SUBJECT_NAMES } from "@site/data/nmt-official/subjects";
 export type Visual = "weeks" | "history" | "year" | "persons" | "stress" | "generator" | "cards" | "official";
 // "official" draws the first task of the subject's latest test with УЦОЯО's real key.
 export type CoverQuiz = { kicker: string; question: string; options: string[]; right: number };
-export type Cover = { id: string; lang: "uk" | "en"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz };
+// The "cards" visual in another language: the notes card and three small cards (question, answer).
+export type CoverCards = { kicker: string; note: string; minis: [[string, string], [string, string], [string, string]] };
+export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards };
 
 const UK_FOOT = "Безкоштовно · без реєстрації";
 
@@ -17,6 +19,74 @@ export const covers: Cover[] = [
   { id: "tool-nmt-stress", lang: "uk", eyebrow: "НМТ · Українська мова", title: "Наголоси НМТ: тренажер з картками", footnote: "Картки · тест · увесь список", visual: "stress" },
   { id: "tool-test-generator", lang: "uk", eyebrow: "Інструмент · ШІ", title: "Генератор тестів з конспекту", footnote: UK_FOOT, visual: "generator" },
   { id: "tool-notes-to-flashcards", lang: "en", eyebrow: "Free tool · AI", title: "Turn your notes into flashcards", footnote: "Free · no sign-up", visual: "cards" },
+  {
+    id: "tool-generator-fr",
+    lang: "fr",
+    eyebrow: "Outil gratuit · IA",
+    title: "Tes fiches de révision avec l’IA, à partir de ton cours",
+    footnote: "Gratuit · sans inscription",
+    visual: "cards",
+    cards: {
+      kicker: "Ton cours",
+      note: "Le cycle de Calvin se déroule dans le stroma. Il utilise l’ATP et le NADPH…",
+      minis: [
+        ["Où se déroule le cycle de Calvin\u00a0?", "Dans le stroma"],
+        ["Quel pigment absorbe la lumière\u00a0?", "La chlorophylle"],
+        ["RuBisCO", "Fixe le dioxyde de carbone"],
+      ],
+    },
+  },
+  {
+    id: "tool-generator-pl",
+    lang: "pl",
+    eyebrow: "Darmowe narzędzie · AI",
+    title: "Fiszki z notatek w kilka sekund",
+    footnote: "Za darmo · bez rejestracji",
+    visual: "cards",
+    cards: {
+      kicker: "Twoje notatki",
+      note: "Cykl Calvina zachodzi w stromie chloroplastu. Wykorzystuje ATP i NADPH…",
+      minis: [
+        ["Gdzie zachodzi cykl Calvina?", "W stromie"],
+        ["Który barwnik pochłania światło?", "Chlorofil"],
+        ["RuBisCO", "Wiąże dwutlenek węgla"],
+      ],
+    },
+  },
+  {
+    id: "tool-verbs-fr",
+    lang: "fr",
+    eyebrow: "Anglais · Fiches gratuites",
+    title: "Verbes irréguliers anglais\u00a0: liste, fiches et quiz",
+    footnote: "102 verbes · avec traduction",
+    visual: "cards",
+    cards: {
+      kicker: "Verbes irréguliers",
+      note: "be — was/were — been · begin — began — begun · bring — brought — brought…",
+      minis: [
+        ["go", "went — gone · aller"],
+        ["take", "took — taken · prendre"],
+        ["write", "wrote — written · écrire"],
+      ],
+    },
+  },
+  {
+    id: "tool-verbs-pl",
+    lang: "pl",
+    eyebrow: "Angielski · Darmowe fiszki",
+    title: "Czasowniki nieregularne: tabela, fiszki i test",
+    footnote: "102 czasowniki · z tłumaczeniem",
+    visual: "cards",
+    cards: {
+      kicker: "Czasowniki nieregularne",
+      note: "be — was/were — been · begin — began — begun · bring — brought — brought…",
+      minis: [
+        ["go", "went — gone · iść"],
+        ["take", "took — taken · brać"],
+        ["write", "wrote — written · pisać"],
+      ],
+    },
+  },
   ...NMT_SUBJECTS.filter((subject) => subject !== "history").map((subject): Cover => {
     const years = officialYears(subject);
     const test = officialTests.find((candidate) => candidate.subject === subject && candidate.year === years[0] && candidate.variant !== "demo");

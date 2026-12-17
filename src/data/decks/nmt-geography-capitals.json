@@ -1,6 +1,8 @@
 {
   "slug": "nmt-geography-capitals",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "geography",
   "kind": "pair",
   "title": "Країни світу та їхні столиці",

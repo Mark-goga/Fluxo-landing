@@ -24,12 +24,12 @@ const quizLabels = {
 export const generatorDe: GeneratorPageContent = {
   locale: "de",
   routePath: generatorPaths.de,
-  metaTitle: "KI-Karteikarten-Generator: aus Notizen, kostenlos",
+  metaTitle: "Karteikarten erstellen mit KI: kostenlos aus Notizen",
   metaDescription:
     "Füge deine Notizen ein und erhalte in Sekunden Karteikarten oder ein Quiz mit Erklärungen. Kostenlos, ohne Anmeldung. Fluxo erinnert dich, bevor du es vergisst.",
   breadcrumbs: [{ label: "Fluxo", href: "/de/" }, { label: "Karteikarten-Generator" }],
   eyebrow: "Kostenloses Tool · KI",
-  titleHtml: "KI-Karteikarten-Generator: <em>Karteikarten aus deinen Notizen</em>",
+  titleHtml: "Karteikarten erstellen mit KI: <em>aus deinen Notizen, kostenlos</em>",
   lead: "Füge eine Vorlesung, ein Kapitel oder deine eigenen Notizen ein. Du bekommst Karteikarten oder ein Quiz zum Üben direkt hier — und Fluxo sorgt dafür, dass du es nicht wieder vergisst.",
   facts: ["Ohne Anmeldung", "In jeder Sprache", "Karteikarten oder Quiz"],
   tool: {

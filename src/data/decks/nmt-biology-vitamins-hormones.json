@@ -1,6 +1,8 @@
 {
   "slug": "nmt-biology-vitamins-hormones",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "biology",
   "kind": "pair",
   "title": "Вітаміни і гормони",

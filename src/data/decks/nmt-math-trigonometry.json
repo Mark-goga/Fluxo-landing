@@ -1,6 +1,8 @@
 {
   "slug": "nmt-math-trigonometry",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "math",
   "kind": "pair",
   "title": "Значення тригонометричних функцій",

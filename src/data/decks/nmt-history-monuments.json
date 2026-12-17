@@ -1,6 +1,8 @@
 {
   "slug": "nmt-history-monuments",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "history",
   "kind": "pair",
   "title": "Пам'ятки культури: де і коли",

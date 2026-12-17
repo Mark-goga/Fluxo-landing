@@ -1,6 +1,8 @@
 {
   "slug": "nmt-french-gender",
   "version": 1,
+  "language": "uk",
+  "exam": "НМТ",
   "subject": "french",
   "kind": "pair",
   "title": "Рід французьких іменників: le чи la",
