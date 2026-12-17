@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: November 30, 2026**
+**Last updated: December 17, 2026**
 
 This Privacy Policy explains how **Fluxo**, operated by **Markiian Halabut** ("Fluxo", "we", "us", or "our"), collects, uses, stores, and shares personal information when you use:
 
@@ -119,11 +119,11 @@ Depending on the platform and configuration, RevenueCat and the relevant app sto
 
 We also keep a record of your AI credit balance and its usage so that we can provide AI features included in your plan.
 
-If you purchase a subscription on the Fluxo website, the order is processed by our online reseller, the Merchant of Record for website orders, which is named on the checkout page and on your receipt. The reseller collects the information needed to complete and support the purchase, such as your email address, country, postal code where required, and payment details, and processes it under its own privacy notice, which is linked on the checkout page.
+If you purchase a subscription on the Fluxo website, the order is processed by **Creem** (Armitage Labs OÜ, Estonia), our online reseller and the Merchant of Record for website orders, which is also named on the checkout page and on your receipt. Creem collects the information needed to complete and support the purchase, such as your email address, country, postal code where required, and payment details, and processes it under its own [Privacy Notice](https://www.creem.io/privacy), which is linked on the checkout page as well.
 
-We receive from the reseller and RevenueCat the information needed to provide your subscription, such as your email address, the plan purchased, its price and currency, your country, and the subscription's status and renewal dates.
+We receive from Creem and RevenueCat the information needed to provide your subscription, such as your email address, the plan purchased, its price and currency, your country, and the subscription's status and renewal dates.
 
-We do not receive your complete payment-card details from Apple, Google, the reseller, or RevenueCat.
+We do not receive your complete payment-card details from Apple, Google, Creem, or RevenueCat.
 
 ### 2.8 Crash and Diagnostic Information
 
@@ -304,9 +304,11 @@ Used to manage subscription status, purchase information, and entitlements acros
 
 Privacy information: https://www.revenuecat.com/privacy/
 
-### Website reseller
+### Creem
 
-Used to sell and bill subscriptions purchased on the Fluxo website, as our reseller and Merchant of Record. It is named on the checkout page, and its privacy notice is linked there.
+Used to sell and bill subscriptions purchased on the Fluxo website, as our reseller and Merchant of Record. Operated by Armitage Labs OÜ, Estonia.
+
+Privacy information: https://www.creem.io/privacy
 
 ### Apple
 

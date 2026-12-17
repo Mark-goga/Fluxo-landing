@@ -1,6 +1,6 @@
 # Refund Policy
 
-**Last updated: November 30, 2026**
+**Last updated: December 17, 2026**
 
 This Refund Policy explains how refunds work for **Fluxo Boost** subscriptions. Fluxo is operated by **Markiian Halabut** ("Fluxo", "we", "us", or "our").
 
@@ -20,20 +20,20 @@ Request a refund through Google Play (https://support.google.com/googleplay/answ
 
 ## 3. Purchases on the Fluxo website
 
-Subscriptions bought on the Fluxo website are sold by our online reseller, which is the Merchant of Record for these orders: it processes the payment, issues the receipt, and handles refunds. The reseller is named on the checkout page and on your receipt.
+Subscriptions bought on the Fluxo website are sold by **Creem** (Armitage Labs OÜ, Estonia), our online reseller and the Merchant of Record for these orders: it processes the payment, issues the receipt, and handles refunds. Creem is also named on the checkout page and on your receipt.
 
-These purchases are subject to the reseller's buyer terms and refund policy, which are linked on the checkout page.
+These purchases are subject to Creem's [Buyer Terms](https://www.creem.io/buyer-terms), including its refund rules, which are linked on the checkout page as well.
 
 To request a refund for a website purchase:
 
 * use the link in your receipt email; or
-* contact us at **[fluxo.admin@gmail.com](mailto:fluxo.admin@gmail.com)** with the email address you used at checkout, and we will pass your request to the reseller.
+* contact us at **[fluxo.admin@gmail.com](mailto:fluxo.admin@gmail.com)** with the email address you used at checkout, and we will pass your request to Creem.
 
 ## 4. Your statutory rights
 
 Nothing in this policy limits rights you have under mandatory consumer law.
 
-If you live in the European Union, the European Economic Area, Switzerland, or the United Kingdom, you may have a 14-day right to withdraw from a digital subscription and receive a full refund, as described in the reseller's refund policy for website purchases and in Apple's and Google's terms for store purchases. Where a website subscription starts with a free trial, the withdrawal period for the first payment is counted as the reseller's refund policy describes.
+If you live in the European Union, the European Economic Area, Switzerland, or the United Kingdom, you may have a 14-day right to withdraw from a digital subscription and receive a full refund, as described in Creem's Buyer Terms for website purchases and in Apple's and Google's terms for store purchases. Where a website subscription starts with a free trial, the withdrawal period for the first payment is counted as Creem's Buyer Terms describe.
 
 ## 5. Charged by mistake or something does not work
 

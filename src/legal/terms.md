@@ -1,6 +1,6 @@
 # Terms of Use
 
-**Last updated: November 30, 2026**
+**Last updated: December 17, 2026**
 
 These Terms of Use ("Terms") govern your access to and use of **Fluxo**, an educational note-taking and learning application operated by **Markiian Halabut** ("Fluxo", "we", "us", or "our").
 
@@ -163,21 +163,21 @@ Fluxo does not guarantee refunds outside the rights provided by applicable law o
 
 ### 8.3 Purchases on the Fluxo website
 
-Subscriptions purchased on the Fluxo website are sold by our online reseller, which is the Merchant of Record for these orders. The reseller is named on the checkout page and on your receipt. It processes the payment, collects any applicable sales tax, issues the receipt, and handles billing support and refunds.
+Subscriptions purchased on the Fluxo website are sold by **Creem** (Armitage Labs OÜ, Rotermanni 14, Tallinn 10111, Estonia), our online reseller and the Merchant of Record for these orders. Creem is also named on the checkout page and on your receipt. It processes the payment, collects any applicable sales tax, issues the receipt, and handles billing support and refunds.
 
-These purchases are also subject to the reseller's buyer terms, which are linked on the checkout page.
+These purchases are also subject to Creem's [Buyer Terms](https://www.creem.io/buyer-terms), which are linked on the checkout page as well.
 
 Unless otherwise stated at the time of purchase, a website subscription renews for additional billing periods until cancelled. You can cancel it in Fluxo under Settings → Your plan → Manage subscription, or through the link in your receipt email.
 
 Deleting your Fluxo account does not automatically cancel a website subscription.
 
-Refunds for website purchases are described in our [Refund Policy](/refund/) and in the reseller's refund policy.
+Refunds for website purchases are described in our [Refund Policy](/refund/) and in Creem's Buyer Terms.
 
 ### 8.4 RevenueCat
 
 We may use RevenueCat to manage subscription entitlements and synchronize purchase status across platforms.
 
-RevenueCat does not replace Apple, Google, or our website reseller as the billing platform for purchases made through them.
+RevenueCat does not replace Apple, Google, or Creem as the billing platform for purchases made through them.
 
 ### 8.5 Trials and promotional offers
 
@@ -251,7 +251,7 @@ Fluxo may depend on or integrate with third-party services, including services p
 * TypeSafe AI;
 * Cloudflare;
 * RevenueCat;
-* our online reseller for website purchases;
+* Creem, our online reseller for website purchases;
 * Sentry;
 * Google Analytics;
 * Microsoft; and
