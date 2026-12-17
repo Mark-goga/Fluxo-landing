@@ -1,4 +1,5 @@
 import type { LocaleKey } from "@kit/config/site";
+import { siteLocales } from "@site/config/locales";
 import { localeMeta, type LanguageOption } from "./locales";
 
 // A paragraph is a list of runs: plain text, or { b } for a highlighted (bold) phrase.
@@ -26,7 +27,7 @@ export type AboutContent = {
   founders: [{ name: string; role: string }, { name: string; role: string }];
 };
 
-const aboutLocaleOrder: LocaleKey[] = ["en", "uk", "es", "de", "fr", "pl"];
+const aboutLocaleOrder: readonly LocaleKey[] = siteLocales;
 
 export const aboutPath = (locale: LocaleKey) => (locale === "en" ? "/about/" : `/${locale}/about/`);
 

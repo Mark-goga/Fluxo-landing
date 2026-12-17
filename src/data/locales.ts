@@ -1,3 +1,4 @@
+import { siteLocales } from "@site/config/locales";
 import { siteConfig, type LocaleKey } from "@kit/config/site";
 import type { WebAppAuthCopy } from "@kit/lib/web-app-auth";
 import { brandProfiles } from "@site/config/brand-profiles";
@@ -1664,7 +1665,7 @@ export const localeMeta: Record<LocaleKey, { code: string; name: string }> = {
   pl: { code: "PL", name: "Polski" },
 };
 
-const localeOrder: LocaleKey[] = ["en", "uk", "es", "de", "fr", "pl"];
+const localeOrder: readonly LocaleKey[] = siteLocales;
 
 export type LanguageOption = {
   locale: LocaleKey;
