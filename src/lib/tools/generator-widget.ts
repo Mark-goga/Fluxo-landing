@@ -1,6 +1,7 @@
 // The generator widget on tool pages (plans/fluxo-feature-pages §3.2): paste text, get a quiz
 // or flashcards made by the same prompts as the app, practise them right here, then save the
-// result into Fluxo through the web app's /claim screen. "Save" asks the page's sign-in dialog
+// result into Fluxo through the web app's /claim screen (off for now: lib/release/tool-saves.ts
+// leaves the save link out of the page, and the widget works without it). "Save" asks the page's sign-in dialog
 // (landing-kit WebAppAuthDialog) first: it signs a new visitor in here and sends one the web app
 // already knows straight to the claim. Every request sends the text that is
 // in the box at that moment (generator-state.ts); "Clear" drops the result with the text. The
@@ -102,7 +103,7 @@ export const mountGenerator = (root: HTMLElement) => {
     failureCta: part<HTMLAnchorElement>(root, "failure-cta"),
     resultLabel: part(root, "result-label"),
     save: part(root, "save"),
-    saveLink: part<HTMLAnchorElement>(root, "save-link"),
+    saveLink: root.querySelector<HTMLAnchorElement>('[data-gt="save-link"]'),
     quota: part(root, "quota"),
     again: part<HTMLButtonElement>(root, "again"),
     captcha: part(root, "captcha"),
@@ -148,7 +149,7 @@ export const mountGenerator = (root: HTMLElement) => {
       const filled = next === "quiz" ? Boolean(result.quiz) : Boolean(result.flashcards);
       panel.dataset.filled = String(filled);
     });
-    if (draft) parts.saveLink.href = claimUrl(appUrl, draft.draftId, page);
+    if (draft && parts.saveLink) parts.saveLink.href = claimUrl(appUrl, draft.draftId, page);
     persist();
   };
 
@@ -193,7 +194,7 @@ export const mountGenerator = (root: HTMLElement) => {
     root.dataset.state = "idle";
     parts.resultLabel.textContent = copy.sample;
     parts.save.hidden = true;
-    parts.saveLink.href = appUrl;
+    if (parts.saveLink) parts.saveLink.href = appUrl;
     showFailure(null);
   };
 
@@ -288,7 +289,7 @@ export const mountGenerator = (root: HTMLElement) => {
     parts.text.select();
     parts.text.scrollIntoView({ behavior: "smooth", block: "center" });
   });
-  parts.saveLink.addEventListener("click", (event) => {
+  parts.saveLink?.addEventListener("click", (event) => {
     track("tool_save_click", { page, kind: tab });
     if (!draft) return;
     if (requestWebAppEntry(saveEntry(claimPath(draft.draftId, page), "tool-save"))) event.preventDefault();
