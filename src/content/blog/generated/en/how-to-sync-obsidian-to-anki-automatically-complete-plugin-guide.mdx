@@ -7,7 +7,7 @@ pageType: "how_to"
 title: "How to Sync Obsidian to Anki Automatically"
 metaDescription: "Sync Obsidian to Anki automatically with the community plugin: AnkiConnect setup, deck targeting, card formats, and fixes for connection errors."
 createdAt: "2026-08-28T03:47:52.643Z"
-modifiedAt: "2026-08-28T07:49:09.339Z"
+modifiedAt: "2026-12-19T11:14:11.788Z"
 translationGroupId: "01a0467b-2c47-710b-96e1-198ce3f6c0bb"
 heroImage: "/assets/blog/card-4.webp"
 relatedPosts:
@@ -57,6 +57,8 @@ sources:
     creator: "Santi Younger"
     publishedAt: "1970-01-01T00:00:00.000Z"
 ---
+
+<KeyTakeaways items={["The plugin sends Obsidian notes to Anki through AnkiConnect, so install AnkiConnect first and keep Anki open while you sync.", "Add the webCorsOriginList line to the AnkiConnect config, copied verbatim from its documentation, so Obsidian is allowed to connect.", "Start each note with Target Deck: followed by the deck name, then use the START and END format or the Neuro cache style with a #flashcard tag.", "Never edit the generated ID comments; if the sync fails, check the config, confirm Anki is open, restart both and disable other plugins."]} />
 
 ## Why Sync Obsidian Notes to Anki
 
