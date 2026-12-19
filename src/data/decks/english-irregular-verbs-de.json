@@ -1,0 +1,688 @@
+{
+  "slug": "english-irregular-verbs-de",
+  "version": 1,
+  "language": "de",
+  "exam": null,
+  "subject": "english",
+  "kind": "verb",
+  "title": "Unregelmäßige Verben Englisch",
+  "source": {
+    "label": "Wiktionary: Appendix:English irregular verbs",
+    "url": "https://en.wiktionary.org/wiki/Appendix%3AEnglish_irregular_verbs"
+  },
+  "verifiedAt": "2026-12-18",
+  "topics": [
+    {
+      "key": "aaa",
+      "title": "Alle drei Formen gleich",
+      "range": "cost – spread",
+      "items": [
+        {
+          "key": "cost",
+          "front": "cost",
+          "back": "cost — cost",
+          "extra": "kosten"
+        },
+        {
+          "key": "cut",
+          "front": "cut",
+          "back": "cut — cut",
+          "extra": "schneiden, ausschneiden"
+        },
+        {
+          "key": "hit",
+          "front": "hit",
+          "back": "hit — hit",
+          "extra": "schlagen, treffen"
+        },
+        {
+          "key": "hurt",
+          "front": "hurt",
+          "back": "hurt — hurt",
+          "extra": "weh tun, verletzen, schmerzen"
+        },
+        {
+          "key": "let",
+          "front": "let",
+          "back": "let — let",
+          "extra": "lassen"
+        },
+        {
+          "key": "put",
+          "front": "put",
+          "back": "put — put",
+          "extra": "setzen, stellen, legen"
+        },
+        {
+          "key": "read",
+          "front": "read",
+          "back": "read — read",
+          "extra": "lesen, vorlesen"
+        },
+        {
+          "key": "set",
+          "front": "set",
+          "back": "set — set",
+          "extra": "setzen, stellen, legen"
+        },
+        {
+          "key": "shut",
+          "front": "shut",
+          "back": "shut — shut",
+          "extra": "schließen, zumachen"
+        },
+        {
+          "key": "spread",
+          "front": "spread",
+          "back": "spread — spread",
+          "extra": "verbreiten, ausbreiten, verteilen"
+        }
+      ]
+    },
+    {
+      "key": "aba",
+      "title": "Infinitiv und Past Participle gleich",
+      "range": "become – run",
+      "items": [
+        {
+          "key": "become",
+          "front": "become",
+          "back": "became — become",
+          "extra": "werden"
+        },
+        {
+          "key": "come",
+          "front": "come",
+          "back": "came — come",
+          "extra": "kommen, ankommen"
+        },
+        {
+          "key": "run",
+          "front": "run",
+          "back": "ran — run",
+          "extra": "laufen, rennen"
+        }
+      ]
+    },
+    {
+      "key": "abb-1",
+      "title": "Simple Past und Past Participle gleich, Teil 1",
+      "range": "bend – have",
+      "items": [
+        {
+          "key": "bend",
+          "front": "bend",
+          "back": "bent — bent",
+          "extra": "biegen, beugen"
+        },
+        {
+          "key": "bleed",
+          "front": "bleed",
+          "back": "bled — bled",
+          "extra": "bluten"
+        },
+        {
+          "key": "bring",
+          "front": "bring",
+          "back": "brought — brought",
+          "extra": "bringen, holen"
+        },
+        {
+          "key": "build",
+          "front": "build",
+          "back": "built — built",
+          "extra": "bauen"
+        },
+        {
+          "key": "burn",
+          "front": "burn",
+          "back": "burnt/burned — burnt/burned",
+          "extra": "brennen, verbrennen"
+        },
+        {
+          "key": "buy",
+          "front": "buy",
+          "back": "bought — bought",
+          "extra": "kaufen"
+        },
+        {
+          "key": "catch",
+          "front": "catch",
+          "back": "caught — caught",
+          "extra": "fangen, erwischen"
+        },
+        {
+          "key": "dig",
+          "front": "dig",
+          "back": "dug — dug",
+          "extra": "graben"
+        },
+        {
+          "key": "dream",
+          "front": "dream",
+          "back": "dreamt/dreamed — dreamt/dreamed",
+          "extra": "träumen"
+        },
+        {
+          "key": "feed",
+          "front": "feed",
+          "back": "fed — fed",
+          "extra": "füttern, ernähren"
+        },
+        {
+          "key": "feel",
+          "front": "feel",
+          "back": "felt — felt",
+          "extra": "fühlen, spüren"
+        },
+        {
+          "key": "fight",
+          "front": "fight",
+          "back": "fought — fought",
+          "extra": "kämpfen, streiten"
+        },
+        {
+          "key": "find",
+          "front": "find",
+          "back": "found — found",
+          "extra": "finden"
+        },
+        {
+          "key": "get",
+          "front": "get",
+          "back": "got — got",
+          "extra": "bekommen, kriegen, holen"
+        },
+        {
+          "key": "hang",
+          "front": "hang",
+          "back": "hung — hung",
+          "extra": "hängen, aufhängen"
+        },
+        {
+          "key": "have",
+          "front": "have",
+          "back": "had — had",
+          "extra": "haben, besitzen"
+        }
+      ]
+    },
+    {
+      "key": "abb-2",
+      "title": "Simple Past und Past Participle gleich, Teil 2",
+      "range": "hear – sell",
+      "items": [
+        {
+          "key": "hear",
+          "front": "hear",
+          "back": "heard — heard",
+          "extra": "hören"
+        },
+        {
+          "key": "hold",
+          "front": "hold",
+          "back": "held — held",
+          "extra": "halten"
+        },
+        {
+          "key": "keep",
+          "front": "keep",
+          "back": "kept — kept",
+          "extra": "behalten, halten, aufheben"
+        },
+        {
+          "key": "lay",
+          "front": "lay",
+          "back": "laid — laid",
+          "extra": "legen"
+        },
+        {
+          "key": "lead",
+          "front": "lead",
+          "back": "led — led",
+          "extra": "führen, leiten"
+        },
+        {
+          "key": "learn",
+          "front": "learn",
+          "back": "learnt/learned — learnt/learned",
+          "extra": "lernen"
+        },
+        {
+          "key": "leave",
+          "front": "leave",
+          "back": "left — left",
+          "extra": "verlassen, zurücklassen, weggehen"
+        },
+        {
+          "key": "lend",
+          "front": "lend",
+          "back": "lent — lent",
+          "extra": "leihen, verleihen"
+        },
+        {
+          "key": "light",
+          "front": "light",
+          "back": "lit — lit",
+          "extra": "anzünden, anstecken"
+        },
+        {
+          "key": "lose",
+          "front": "lose",
+          "back": "lost — lost",
+          "extra": "verlieren"
+        },
+        {
+          "key": "make",
+          "front": "make",
+          "back": "made — made",
+          "extra": "machen"
+        },
+        {
+          "key": "mean",
+          "front": "mean",
+          "back": "meant — meant",
+          "extra": "bedeuten, meinen"
+        },
+        {
+          "key": "meet",
+          "front": "meet",
+          "back": "met — met",
+          "extra": "treffen, begegnen"
+        },
+        {
+          "key": "pay",
+          "front": "pay",
+          "back": "paid — paid",
+          "extra": "bezahlen, zahlen"
+        },
+        {
+          "key": "say",
+          "front": "say",
+          "back": "said — said",
+          "extra": "sagen"
+        },
+        {
+          "key": "sell",
+          "front": "sell",
+          "back": "sold — sold",
+          "extra": "verkaufen"
+        }
+      ]
+    },
+    {
+      "key": "abb-3",
+      "title": "Simple Past und Past Participle gleich, Teil 3",
+      "range": "send – win",
+      "items": [
+        {
+          "key": "send",
+          "front": "send",
+          "back": "sent — sent",
+          "extra": "senden, schicken"
+        },
+        {
+          "key": "shine",
+          "front": "shine",
+          "back": "shone — shone",
+          "extra": "scheinen, leuchten, glänzen"
+        },
+        {
+          "key": "shoot",
+          "front": "shoot",
+          "back": "shot — shot",
+          "extra": "schießen"
+        },
+        {
+          "key": "sit",
+          "front": "sit",
+          "back": "sat — sat",
+          "extra": "sitzen"
+        },
+        {
+          "key": "sleep",
+          "front": "sleep",
+          "back": "slept — slept",
+          "extra": "schlafen"
+        },
+        {
+          "key": "smell",
+          "front": "smell",
+          "back": "smelt/smelled — smelt/smelled",
+          "extra": "riechen, stinken"
+        },
+        {
+          "key": "spend",
+          "front": "spend",
+          "back": "spent — spent",
+          "extra": "ausgeben, verbringen"
+        },
+        {
+          "key": "stand",
+          "front": "stand",
+          "back": "stood — stood",
+          "extra": "stehen"
+        },
+        {
+          "key": "stick",
+          "front": "stick",
+          "back": "stuck — stuck",
+          "extra": "kleben, anheften"
+        },
+        {
+          "key": "sweep",
+          "front": "sweep",
+          "back": "swept — swept",
+          "extra": "fegen, kehren"
+        },
+        {
+          "key": "teach",
+          "front": "teach",
+          "back": "taught — taught",
+          "extra": "lehren, unterrichten, beibringen"
+        },
+        {
+          "key": "tell",
+          "front": "tell",
+          "back": "told — told",
+          "extra": "sagen, erzählen, mitteilen"
+        },
+        {
+          "key": "think",
+          "front": "think",
+          "back": "thought — thought",
+          "extra": "denken, glauben, meinen"
+        },
+        {
+          "key": "understand",
+          "front": "understand",
+          "back": "understood — understood",
+          "extra": "verstehen, begreifen"
+        },
+        {
+          "key": "win",
+          "front": "win",
+          "back": "won — won",
+          "extra": "gewinnen, siegen"
+        }
+      ]
+    },
+    {
+      "key": "abc-1",
+      "title": "Alle drei Formen verschieden, Teil 1",
+      "range": "be – fly",
+      "items": [
+        {
+          "key": "be",
+          "front": "be",
+          "back": "was/were — been",
+          "extra": "sein"
+        },
+        {
+          "key": "beat",
+          "front": "beat",
+          "back": "beat — beaten",
+          "extra": "schlagen"
+        },
+        {
+          "key": "begin",
+          "front": "begin",
+          "back": "began — begun",
+          "extra": "beginnen, anfangen"
+        },
+        {
+          "key": "bite",
+          "front": "bite",
+          "back": "bit — bitten",
+          "extra": "beißen"
+        },
+        {
+          "key": "blow",
+          "front": "blow",
+          "back": "blew — blown",
+          "extra": "blasen, wehen"
+        },
+        {
+          "key": "break",
+          "front": "break",
+          "back": "broke — broken",
+          "extra": "brechen, zerbrechen"
+        },
+        {
+          "key": "choose",
+          "front": "choose",
+          "back": "chose — chosen",
+          "extra": "wählen, auswählen"
+        },
+        {
+          "key": "do",
+          "front": "do",
+          "back": "did — done",
+          "extra": "tun, machen"
+        },
+        {
+          "key": "draw",
+          "front": "draw",
+          "back": "drew — drawn",
+          "extra": "zeichnen, malen, ziehen"
+        },
+        {
+          "key": "drink",
+          "front": "drink",
+          "back": "drank — drunk",
+          "extra": "trinken"
+        },
+        {
+          "key": "drive",
+          "front": "drive",
+          "back": "drove — driven",
+          "extra": "fahren"
+        },
+        {
+          "key": "eat",
+          "front": "eat",
+          "back": "ate — eaten",
+          "extra": "essen, fressen"
+        },
+        {
+          "key": "fall",
+          "front": "fall",
+          "back": "fell — fallen",
+          "extra": "fallen"
+        },
+        {
+          "key": "fly",
+          "front": "fly",
+          "back": "flew — flown",
+          "extra": "fliegen"
+        }
+      ]
+    },
+    {
+      "key": "abc-2",
+      "title": "Alle drei Formen verschieden, Teil 2",
+      "range": "forbid – see",
+      "items": [
+        {
+          "key": "forbid",
+          "front": "forbid",
+          "back": "forbade — forbidden",
+          "extra": "verbieten, untersagen"
+        },
+        {
+          "key": "forget",
+          "front": "forget",
+          "back": "forgot — forgotten",
+          "extra": "vergessen"
+        },
+        {
+          "key": "forgive",
+          "front": "forgive",
+          "back": "forgave — forgiven",
+          "extra": "verzeihen, vergeben"
+        },
+        {
+          "key": "freeze",
+          "front": "freeze",
+          "back": "froze — frozen",
+          "extra": "frieren, gefrieren, einfrieren"
+        },
+        {
+          "key": "give",
+          "front": "give",
+          "back": "gave — given",
+          "extra": "geben"
+        },
+        {
+          "key": "go",
+          "front": "go",
+          "back": "went — gone",
+          "extra": "gehen"
+        },
+        {
+          "key": "grow",
+          "front": "grow",
+          "back": "grew — grown",
+          "extra": "wachsen, anbauen"
+        },
+        {
+          "key": "hide",
+          "front": "hide",
+          "back": "hid — hidden",
+          "extra": "verstecken, verbergen"
+        },
+        {
+          "key": "know",
+          "front": "know",
+          "back": "knew — known",
+          "extra": "wissen, kennen"
+        },
+        {
+          "key": "lie",
+          "front": "lie",
+          "back": "lay — lain",
+          "extra": "liegen"
+        },
+        {
+          "key": "ride",
+          "front": "ride",
+          "back": "rode — ridden",
+          "extra": "reiten, fahren"
+        },
+        {
+          "key": "ring",
+          "front": "ring",
+          "back": "rang — rung",
+          "extra": "klingeln, läuten, anrufen"
+        },
+        {
+          "key": "rise",
+          "front": "rise",
+          "back": "rose — risen",
+          "extra": "steigen, aufsteigen"
+        },
+        {
+          "key": "see",
+          "front": "see",
+          "back": "saw — seen",
+          "extra": "sehen"
+        }
+      ]
+    },
+    {
+      "key": "abc-3",
+      "title": "Alle drei Formen verschieden, Teil 3",
+      "range": "shake – write",
+      "items": [
+        {
+          "key": "shake",
+          "front": "shake",
+          "back": "shook — shaken",
+          "extra": "schütteln"
+        },
+        {
+          "key": "show",
+          "front": "show",
+          "back": "showed — shown",
+          "extra": "zeigen"
+        },
+        {
+          "key": "sing",
+          "front": "sing",
+          "back": "sang — sung",
+          "extra": "singen"
+        },
+        {
+          "key": "sink",
+          "front": "sink",
+          "back": "sank — sunk",
+          "extra": "sinken, versenken"
+        },
+        {
+          "key": "speak",
+          "front": "speak",
+          "back": "spoke — spoken",
+          "extra": "sprechen, reden"
+        },
+        {
+          "key": "steal",
+          "front": "steal",
+          "back": "stole — stolen",
+          "extra": "stehlen, klauen"
+        },
+        {
+          "key": "swear",
+          "front": "swear",
+          "back": "swore — sworn",
+          "extra": "schwören, fluchen"
+        },
+        {
+          "key": "swim",
+          "front": "swim",
+          "back": "swam — swum",
+          "extra": "schwimmen"
+        },
+        {
+          "key": "take",
+          "front": "take",
+          "back": "took — taken",
+          "extra": "nehmen"
+        },
+        {
+          "key": "tear",
+          "front": "tear",
+          "back": "tore — torn",
+          "extra": "reißen, zerreißen"
+        },
+        {
+          "key": "throw",
+          "front": "throw",
+          "back": "threw — thrown",
+          "extra": "werfen"
+        },
+        {
+          "key": "wake",
+          "front": "wake",
+          "back": "woke — woken",
+          "extra": "aufwachen, aufwecken, wecken"
+        },
+        {
+          "key": "wear",
+          "front": "wear",
+          "back": "wore — worn",
+          "extra": "tragen, anhaben"
+        },
+        {
+          "key": "write",
+          "front": "write",
+          "back": "wrote — written",
+          "extra": "schreiben"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "582e8cea-ed3c-5548-a9fb-12dd28678630",
+    "version": 1
+  }
+}

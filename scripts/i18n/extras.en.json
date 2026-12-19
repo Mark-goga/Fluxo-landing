@@ -1,0 +1,17 @@
+{
+  "_about": "Short texts the site needs around the translated pages: the footer column of a language without a blog, the card that links a deck page from the generator, the subject name of the English deck for search engines, and the card that sends a generator visitor to the home page when the language has no deck yet.",
+  "toolsTitle": "Free tools",
+  "subjectName": "English",
+  "deckLink": {
+    "kind": "Free flashcards",
+    "title": "English irregular verbs",
+    "text": "The full list with translation, flashcards and a quiz.",
+    "go": "Learn the verbs"
+  },
+  "homeLink": {
+    "kind": "Fluxo",
+    "title": "How Fluxo helps you remember what you study",
+    "text": "Notes, quizzes and flashcards, with each review right before you would forget.",
+    "go": "See how it works"
+  }
+}

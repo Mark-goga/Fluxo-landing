@@ -2,9 +2,9 @@ import type { StudyDeckId } from "@site/data/decks";
 import type { CardLabels } from "@site/data/tools/types";
 import type { DeckPracticeCopy } from "@site/lib/tools/deck-practice";
 import type { QuizLabels } from "@site/lib/tools/quiz-player";
+import type { StudyLocale } from "@site/config/locales";
 
-// The site languages that have deck pages outside the NMT.
-export type StudyLocale = "fr" | "pl";
+export type { StudyLocale } from "@site/config/locales";
 
 // The words every deck page of one language shares: buttons, labels, the memory chart.
 // A new deck in that language reuses them and brings only its own page copy.

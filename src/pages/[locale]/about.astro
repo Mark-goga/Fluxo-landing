@@ -1,0 +1,11 @@
+---
+import AboutPage from "@site/components/AboutPage.astro";
+import { siteLocales, type SiteLocale } from "@site/config/locales";
+
+export const getStaticPaths = () =>
+  siteLocales.filter((locale) => locale !== "en").map((locale) => ({ params: { locale } }));
+
+const locale = Astro.params.locale as SiteLocale;
+---
+
+<AboutPage locale={locale} />

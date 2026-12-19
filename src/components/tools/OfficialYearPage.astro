@@ -85,7 +85,8 @@ const hasDemo = tests.some((test) => test.variant === "demo");
 const reportTest = tests.find((test) => test.variant !== "demo" && test.source.report);
 const sourceWords = reportTest && hasDemo ? "зі звіту й демоваріанта УЦОЯО" : hasDemo ? "з демоваріанта УЦОЯО" : reportTest ? "зі звіту УЦОЯО" : "з публікацій УЦОЯО";
 const variantsWord = `${tests.length} ${pluralUk(tests.length, { one: "варіант", few: "варіанти", many: "варіантів" })}`;
-const metaTitle = `НМТ-${year} ${names.of}: завдання онлайн з відповідями`;
+const fullTitle = `НМТ-${year} ${names.of}: завдання онлайн з відповідями`;
+const metaTitle = fullTitle.length > 60 ? fullTitle.replace(" онлайн", "") : fullTitle;
 const metaDescription = `Офіційні завдання НМТ-${year} ${names.of} з відповідями: ${variantsWord}, ${total} завдань ${sourceWords}. Онлайн, безкоштовно, без реєстрації.`;
 // The page where УЦОЯО publishes the PDFs: УЦОЯО asks to credit it as the primary source.
 const primaryPages = [...new Set(tests.map((test) => test.source.page))];

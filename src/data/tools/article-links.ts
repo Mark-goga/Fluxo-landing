@@ -1,3 +1,4 @@
+import { localeConfig } from "@site/config/locales";
 import { NOTES_TO_FLASHCARDS_PATH } from "./pages";
 import { toolPaths } from "./shared-uk";
 
@@ -111,5 +112,75 @@ export const articleToolLinks: Record<string, ArticleToolLink> = {
     title: "Make a quiz from the notes you were going to reread",
     text: "Paste them in and answer questions instead of reading the same page again.",
     cta: "Make a quiz",
+  },
+  "en/forgetting-curve-explained-why-memory-fades-fast": {
+    href: NOTES_TO_FLASHCARDS_PATH,
+    eyebrow: "Beat the curve with your own notes",
+    title: "Flashcards that come back before you forget",
+    text: "Paste what you studied today and get cards and a quiz. Fluxo brings them back right before the curve drops.",
+    cta: "Make flashcards",
+  },
+  "en/best-way-to-learn-new-vocabulary": {
+    href: NOTES_TO_FLASHCARDS_PATH,
+    eyebrow: "From word list to cards",
+    title: "Turn your vocabulary list into flashcards",
+    text: "Paste the words with their meanings and get cards and a quick quiz, free and without an account.",
+    cta: "Make word cards",
+  },
+  "es/best-way-to-learn-new-vocabulary": {
+    href: localeConfig.es.englishVerbs,
+    eyebrow: "¿Aprendes inglés?",
+    title: "Verbos irregulares en inglés con traducción",
+    text: "La lista de 102 verbos con sus tres formas, fichas para repasar y un test de 20 preguntas.",
+    cta: "Ver la lista",
+  },
+  "es/how-to-make-good-flashcards-that-actually-stick": {
+    href: localeConfig.es.generator,
+    eyebrow: "Aplica las reglas",
+    title: "Flashcards de un solo dato a partir de tus apuntes",
+    text: "Pega tus apuntes y obtén fichas cortas con una idea cada una, gratis y sin registro.",
+    cta: "Crear flashcards",
+  },
+  "es/why-rereading-notes-doesn-t-work-and-what-does": {
+    href: localeConfig.es.generator,
+    eyebrow: "Ponte a prueba",
+    title: "Un test con los apuntes que ibas a releer",
+    text: "Pégalos y responde preguntas en lugar de leer otra vez la misma página.",
+    cta: "Crear un test",
+  },
+  "es/forgetting-curve-explained-why-memory-fades-fast": {
+    href: localeConfig.es.generator,
+    eyebrow: "Frena la curva del olvido",
+    title: "Fichas que vuelven antes de que olvides",
+    text: "Pega lo que estudiaste hoy y obtén fichas y un test. Fluxo te las devuelve justo a tiempo.",
+    cta: "Probar gratis",
+  },
+  "es/ai-flashcards-vs-premade-decks-which-method-actually-sticks": {
+    href: localeConfig.es.generator,
+    eyebrow: "Compáralo tú mismo",
+    title: "Generador de flashcards con IA desde tus apuntes",
+    text: "Mira qué fichas salen de tu propio material antes de elegir entre mazos hechos y propios.",
+    cta: "Generar fichas",
+  },
+  "de/best-way-to-learn-new-vocabulary": {
+    href: localeConfig.de.englishVerbs,
+    eyebrow: "Du lernst Englisch?",
+    title: "Unregelmäßige Verben Englisch mit Übersetzung",
+    text: "Die Liste mit 102 Verben und ihren drei Formen, Karteikarten zum Wiederholen und ein Quiz mit 20 Fragen.",
+    cta: "Zur Liste",
+  },
+  "de/how-to-remember-what-you-learn": {
+    href: localeConfig.de.generator,
+    eyebrow: "Teste es mit deinen Notizen",
+    title: "Karteikarten und Quiz aus deinen Notizen",
+    text: "Füge deine Notizen ein und bekomm ein Quiz mit Erklärungen und Karteikarten, kostenlos und ohne Anmeldung.",
+    cta: "Karteikarten erstellen",
+  },
+  "de/the-second-brain-for-learning": {
+    href: localeConfig.de.generator,
+    eyebrow: "Von Notizen zur Wiederholung",
+    title: "KI-Karteikarten-Generator für deine Notizen",
+    text: "Aus einer Notiz werden Fragen und Karten, die nach Plan wiederkommen.",
+    cta: "Ausprobieren",
   },
 };

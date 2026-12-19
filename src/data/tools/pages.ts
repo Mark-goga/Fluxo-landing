@@ -3,25 +3,19 @@ import { officialYears } from "@site/data/nmt-official";
 import { NMT_SUBJECTS, SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-official/subjects";
 import { officialPath, subjectContentUk, subjectPath } from "./nmt-subjects-uk";
 import { toolPaths } from "./shared-uk";
-import { studyDeckPaths } from "./study-decks/paths";
+import { localeConfig, siteLocales } from "@site/config/locales";
 
 // Every tool and NMT page: all of them are indexed, linked from the site and listed in the
 // sitemap with their priority. `cover` is the page's own OG image in public/assets/covers/
 // (drawn at /og/<cover>/ in dev).
 export type ToolPageEntry = { path: string; priority: string; cover: string; coverAlt: string };
 
-export const NOTES_TO_FLASHCARDS_PATH = "/tools/notes-to-flashcards/";
+export const NOTES_TO_FLASHCARDS_PATH = localeConfig.en.generator;
 
-// The generator in every site language: one tool, so the pages are each other's hreflang
-// alternates. The Ukrainian page targets "test generator" queries, the others flashcards.
-export const generatorPaths: Record<LocaleKey, string> = {
-  en: NOTES_TO_FLASHCARDS_PATH,
-  uk: toolPaths.generator,
-  de: "/de/ki-karteikarten-generator/",
-  es: "/es/generador-de-flashcards/",
-  fr: "/fr/fiches-de-revision-ia/",
-  pl: "/pl/generator-fiszek/",
-};
+export const generatorPaths = Object.fromEntries(siteLocales.map((locale) => [locale, localeConfig[locale].generator])) as Record<
+  LocaleKey,
+  string
+>;
 
 // A deck page without its own cover shares its subject's: the alt describes that picture.
 const officialCoverAlt = (subject: NmtSubject) => `НМТ ${SUBJECT_NAMES[subject].of}: офіційне завдання і ключ УЦОЯО`;
@@ -40,8 +34,11 @@ export const toolPages: ToolPageEntry[] = [
   { path: generatorPaths.es, priority: "0.6", cover: "tool-notes-to-flashcards", coverAlt: "Apuntes convertidos en flashcards en Fluxo" },
   { path: generatorPaths.fr, priority: "0.6", cover: "tool-generator-fr", coverAlt: "Un cours transformé en fiches de révision dans Fluxo" },
   { path: generatorPaths.pl, priority: "0.6", cover: "tool-generator-pl", coverAlt: "Notatki zamienione w fiszki w aplikacji Fluxo" },
-  { path: studyDeckPaths.englishVerbs.fr, priority: "0.8", cover: "tool-verbs-fr", coverAlt: "Fiches des verbes irréguliers anglais avec traduction dans Fluxo" },
-  { path: studyDeckPaths.englishVerbs.pl, priority: "0.8", cover: "tool-verbs-pl", coverAlt: "Fiszki z angielskimi czasownikami nieregularnymi w aplikacji Fluxo" },
+  { path: generatorPaths.cs, priority: "0.6", cover: "tool-generator-cs", coverAlt: "Kartičky na učení a kvíz vytvořené AI z poznámek o fotosyntéze" },
+  { path: localeConfig.fr.englishVerbs, priority: "0.8", cover: "tool-verbs-fr", coverAlt: "Fiches des verbes irréguliers anglais avec traduction dans Fluxo" },
+  { path: localeConfig.pl.englishVerbs, priority: "0.8", cover: "tool-verbs-pl", coverAlt: "Fiszki z angielskimi czasownikami nieregularnymi w aplikacji Fluxo" },
+  { path: localeConfig.es.englishVerbs, priority: "0.8", cover: "tool-verbs-es", coverAlt: "Fichas de verbos irregulares en inglés con traducción en Fluxo" },
+  { path: localeConfig.de.englishVerbs, priority: "0.8", cover: "tool-verbs-de", coverAlt: "Karteikarten zu unregelmäßigen Verben Englisch mit Übersetzung in Fluxo" },
   { path: toolPaths.englishVerbs, priority: "0.8", cover: "tool-nmt-english", coverAlt: officialCoverAlt("english") },
   { path: toolPaths.germanVerbs, priority: "0.7", cover: "tool-nmt-german", coverAlt: officialCoverAlt("german") },
   { path: toolPaths.frenchVerbs, priority: "0.7", cover: "tool-nmt-french", coverAlt: officialCoverAlt("french") },

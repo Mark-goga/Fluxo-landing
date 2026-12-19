@@ -33,6 +33,8 @@ import { siteConfig } from "@kit/config/site";
 import { saveHref } from "@site/lib/tools/save-target";
 import { claimSetPath } from "@site/lib/sets/claim-set";
 import { deckSavesOn, savableSet } from "@site/lib/release/deck-saves";
+import { deckTiles } from "@site/data/tools/nmt-tiles-uk";
+import { SUBJECT_NAMES } from "@site/data/nmt-official/subjects";
 
 interface Props {
   deck: DeckContent;
@@ -52,6 +54,8 @@ const groups = deckGroups(data, copy);
 const published = savableSet(data.set, deckSavesOn(process.env));
 const routePath = toolPaths[deck.slug];
 const subject = subjectsUk[deck.subject];
+// The other decks of the subject: a deck page otherwise links only up to its subject and the hub.
+const siblingDecks = Object.values(deckTiles).filter((tile) => tile.subject === deck.subject && tile.href !== routePath);
 const today = new Date();
 const daysLeft = Math.round((Date.parse(`${examUk.examDate}T00:00:00Z`) - Date.UTC(today.getFullYear(), today.getMonth(), today.getDate())) / DAY);
 const perDay = cardsPerDay(items.length, daysLeft) ?? 0;
@@ -216,6 +220,16 @@ const breadcrumbs = [
             );
           })}
         </div>
+        {
+          siblingDecks.length > 0 && (
+            <p class="tl-siblings">
+              <span>Ще колоди {SUBJECT_NAMES[deck.subject].of}:</span>
+              {siblingDecks.map((tile) => (
+                <a href={tile.href}>{tile.title}</a>
+              ))}
+            </p>
+          )
+        }
       </div>
     </section>
   </div>

@@ -31,6 +31,8 @@ import literatureCharacters from "./nmt-literature-characters.json";
 import historyMonuments from "./nmt-history-monuments.json";
 import englishVerbsFr from "./english-irregular-verbs-fr.json";
 import englishVerbsPl from "./english-irregular-verbs-pl.json";
+import englishVerbsEs from "./english-irregular-verbs-es.json";
+import englishVerbsDe from "./english-irregular-verbs-de.json";
 
 // Every deck is checked against the schema when the site builds, so a broken data file
 // fails the build instead of a page.
@@ -67,11 +69,13 @@ export const decks = {
   historyMonuments: deckSchema.parse(historyMonuments),
   englishVerbsFr: deckSchema.parse(englishVerbsFr),
   englishVerbsPl: deckSchema.parse(englishVerbsPl),
+  englishVerbsEs: deckSchema.parse(englishVerbsEs),
+  englishVerbsDe: deckSchema.parse(englishVerbsDe),
 } as const;
 
 export type DeckId = keyof typeof decks;
 
 // Decks shown outside the NMT, on a site language's own deck pages (src/data/tools/study-decks).
-export type StudyDeckId = "englishVerbsFr" | "englishVerbsPl";
+export type StudyDeckId = "englishVerbsFr" | "englishVerbsPl" | "englishVerbsEs" | "englishVerbsDe";
 
 export type NmtDeckId = Exclude<DeckId, StudyDeckId>;

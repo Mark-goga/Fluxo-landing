@@ -7,7 +7,7 @@ export type Visual = "weeks" | "history" | "year" | "persons" | "stress" | "gene
 export type CoverQuiz = { kicker: string; question: string; options: string[]; right: number };
 // The "cards" visual in another language: the notes card and three small cards (question, answer).
 export type CoverCards = { kicker: string; note: string; minis: [[string, string], [string, string], [string, string]] };
-export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards };
+export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl" | "es" | "de" | "cs"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards };
 
 const UK_FOOT = "Безкоштовно · без реєстрації";
 
@@ -84,6 +84,57 @@ export const covers: Cover[] = [
         ["go", "went — gone · iść"],
         ["take", "took — taken · brać"],
         ["write", "wrote — written · pisać"],
+      ],
+    },
+  },
+  {
+    id: "tool-generator-cs",
+    lang: "cs",
+    eyebrow: "Nástroj zdarma · AI",
+    title: "Kartičky na učení z tvých poznámek pomocí AI",
+    footnote: "Zdarma · bez registrace",
+    visual: "cards",
+    cards: {
+      kicker: "Tvoje poznámky",
+      note: "Calvinův cyklus probíhá ve stromatu. Využívá ATP a NADPH…",
+      minis: [
+        ["Kde probíhá Calvinův cyklus?", "Ve stromatu"],
+        ["Který pigment pohlcuje světlo?", "Chlorofyl"],
+        ["RuBisCO", "Fixuje oxid uhličitý"],
+      ],
+    },
+  },
+  {
+    id: "tool-verbs-es",
+    lang: "es",
+    eyebrow: "Inglés · Fichas gratis",
+    title: "Verbos irregulares inglés: lista, fichas y test",
+    footnote: "102 verbos · con traducción",
+    visual: "cards",
+    cards: {
+      kicker: "Verbos irregulares",
+      note: "be — was/were — been · begin — began — begun · bring — brought — brought…",
+      minis: [
+        ["go", "went — gone · ir"],
+        ["take", "took — taken · tomar"],
+        ["write", "wrote — written · escribir"],
+      ],
+    },
+  },
+  {
+    id: "tool-verbs-de",
+    lang: "de",
+    eyebrow: "Englisch · Kostenlose Karteikarten",
+    title: "Unregelmäßige Verben Englisch: Liste und Quiz",
+    footnote: "102 Verben · mit Übersetzung",
+    visual: "cards",
+    cards: {
+      kicker: "Unregelmäßige Verben",
+      note: "be — was/were — been · begin — began — begun · bring — brought — brought…",
+      minis: [
+        ["go", "went — gone · gehen"],
+        ["take", "took — taken · nehmen"],
+        ["write", "wrote — written · schreiben"],
       ],
     },
   },

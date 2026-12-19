@@ -1,0 +1,47 @@
+import type { DownloadContent } from "@kit/lib/download";
+import type { GeneratorPageContent } from "@site/components/tools/GeneratorPage.astro";
+import { siteLocales, type SiteLocale, type StudyLocale } from "@site/config/locales";
+import type { AboutContent } from "@site/data/about";
+import type { LandingContent } from "@site/data/locales";
+import type { StudyDeckContent, StudyDeckUi } from "@site/data/tools/study-decks/types";
+import * as cs from "./cs";
+import * as de from "./de";
+import * as en from "./en";
+import * as es from "./es";
+import * as fr from "./fr";
+import * as pl from "./pl";
+import * as uk from "./uk";
+
+// Every text of the site, one folder per language. A language with a deck page adds its deck
+// texts; the type makes the folder of every language in src/config/locales.ts complete.
+type LocaleTexts = {
+  landing: LandingContent;
+  about: AboutContent;
+  download: DownloadContent;
+  generator: GeneratorPageContent;
+};
+
+type DeckTexts = { deckUi: StudyDeckUi; englishVerbs: StudyDeckContent };
+
+type SiteTexts = { [L in SiteLocale]: L extends StudyLocale ? LocaleTexts & DeckTexts : LocaleTexts };
+
+export const texts: SiteTexts = { en, uk, es, de, fr, pl, cs };
+
+const textsOf = <K extends keyof LocaleTexts>(part: K) =>
+  Object.fromEntries(siteLocales.map((locale) => [locale, texts[locale][part]])) as Record<SiteLocale, LocaleTexts[K]>;
+
+export const landingTexts = textsOf("landing");
+export const aboutTexts = textsOf("about");
+export const downloadTexts = textsOf("download");
+export const generatorTexts = textsOf("generator");
+
+const hasDeck = (locale: SiteLocale): locale is StudyLocale => "deckUi" in texts[locale];
+
+export const studyLocales = siteLocales.filter(hasDeck);
+
+export const deckUiTexts = Object.fromEntries(studyLocales.map((locale) => [locale, texts[locale].deckUi])) as Record<
+  StudyLocale,
+  StudyDeckUi
+>;
+
+export const studyDeckTexts: StudyDeckContent[] = studyLocales.map((locale) => texts[locale].englishVerbs);

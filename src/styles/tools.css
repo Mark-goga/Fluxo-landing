@@ -639,6 +639,26 @@ html[data-theme="dark"] .tl-sheet {
   color: var(--tl-violet);
 }
 
+.tl-siblings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 18px 0 0;
+  font-size: var(--tl-text-sm);
+  color: var(--tl-ink-2);
+}
+
+.tl-siblings a {
+  color: var(--tl-ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tl-siblings a:hover {
+  color: var(--tl-violet);
+}
+
 /* ── Steps (a real sequence) ── */
 .tl-steps {
   list-style: none;

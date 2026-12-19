@@ -52,7 +52,7 @@ git commit -m "chore: bump landing-kit to <sha>"
 ```
 
 The landing is split into purpose-specific sections: header, hero, "Why Fluxo", features, pricing, FAQ, CTA,
-and footer. All copy and SEO metadata live in `src/data/locales.ts` for both English and Ukrainian.
+and footer. Every text lives in `src/i18n/<language>/`; the languages themselves are listed once in `src/config/locales.ts`.
 
 ## What Is Included
 
@@ -60,7 +60,7 @@ and footer. All copy and SEO metadata live in `src/data/locales.ts` for both Eng
 - English main page at `/`.
 - Ukrainian page at `/uk/` (fully translated).
 - No `/en/` route, because English is already canonical at `/`.
-- Centralized SEO and localized copy in `src/data/locales.ts`.
+- One folder of texts per language in `src/i18n/<language>/`, one list of languages in `src/config/locales.ts`.
 - Environment-driven site config in `src/config/site.ts`.
 - Generated `robots.txt` and `sitemap.xml`.
 - MDX-generated blog articles with shared editorial callout components.
@@ -113,7 +113,7 @@ asset URLs to relative paths.
 3. Replace `SITE_NAME` with the product or brand name.
 4. Add the real Microsoft Clarity project id to `CLARITY_PROJECT_ID`.
 5. Replace `public/assets/hero-template.png` or point `HERO_IMAGE_PATH` to a new image.
-6. Edit English and Ukrainian content in `src/data/locales.ts`.
+6. Edit a language's texts in `src/i18n/<language>/`.
 7. Add new components only when the landing needs more than the current header, hero, and footer.
 8. Run `npm run build`.
 9. Check `dist_archive/index.html`, `dist_archive/uk/index.html`, `dist_archive/sitemap.xml`, and `dist_archive/robots.txt`.
@@ -123,8 +123,14 @@ asset URLs to relative paths.
 - `src/config/site.ts`  
   Reads required environment variables and defines locale routes.
 
+- `src/config/locales.ts`  
+  The one list of the site's languages (`siteLocales`, `blogLocales`) and everything a language needs besides its texts (`localeConfig`).
+
+- `src/i18n/<language>/`  
+  Every text of one language: `landing.ts`, `about.ts`, `download.ts`, `generator.ts`, and `deck-ui.ts` + `english-verbs.ts` where the language has the irregular verbs deck. `src/i18n/index.ts` registers each folder; the types make a folder complete.
+
 - `src/data/locales.ts`  
-  Main place to edit localized text, SEO metadata, hero copy, CTA labels, footer links, and JSON-LD descriptions.
+  The text shapes the landing kit renders (`LandingContent`) and the assembled `landingContent` the kit reads.
 
 - `src/layouts/LandingLayout.astro`  
   Owns `<html>`, `<head>`, canonical, hreflang, OG, Twitter cards, JSON-LD, Clarity, CSS, and JS loading.
@@ -207,13 +213,11 @@ Use short, stable event names:
 
 ## Adding Another Language
 
-1. Add a new key to `LocaleKey` in `src/config/site.ts`.
-2. Add the route to `supportedLocales`.
-3. Add a matching content object in `src/data/locales.ts`.
-4. Create a page in `src/pages/<locale>/index.astro`.
-5. Update language links in each locale object.
-6. Run `npm run build` and inspect `dist_archive/sitemap.xml`.
-
+1. Add the code to `KitLocale` in `landing-kit/src/config/site.ts` and fill the kit's word tables (blog list, RSS, Open Graph).
+2. Add the code to `siteLocales` and its entry to `localeConfig` in `src/config/locales.ts`.
+3. Create `src/i18n/<language>/` with the same files as `src/i18n/en/` and an `index.ts`, then `import * as <language> from "./<language>"` in `src/i18n/index.ts`.
+4. The home, About and Download pages come from `src/pages/[locale]/`; nothing to add there.
+5. Run `npm run build` and inspect `dist/sitemap.xml`.
 Keep one canonical URL per language. Avoid alias routes unless you intentionally need a redirect or compatibility page.
 
 ## Guidance For AI Agents
@@ -223,7 +227,7 @@ This repository is a landing-page template, not a finished product landing. When
 - Preserve static Astro output.
 - Preserve canonical, hreflang, sitemap, robots.txt, OG, Twitter, JSON-LD, and Clarity behavior.
 - Do not introduce duplicated language routes such as `/en/` when `/` is already English.
-- Edit content in `src/data/locales.ts` before changing components.
+- Edit content in `src/i18n/<language>/` before changing components.
 - Keep components small and purpose-specific.
 - Add sections as new components only when the landing needs them.
 - Keep `src/layouts/LandingLayout.astro` responsible for SEO and document-level markup.

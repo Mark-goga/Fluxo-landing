@@ -1,0 +1,12 @@
+---
+import DownloadPage from "@kit/components/DownloadPage.astro";
+import { siteLocales, type SiteLocale } from "@site/config/locales";
+import { storeLinks } from "@site/config/stores";
+
+export const getStaticPaths = () =>
+  siteLocales.filter((locale) => locale !== "en").map((locale) => ({ params: { locale } }));
+
+const locale = Astro.params.locale as SiteLocale;
+---
+
+<DownloadPage locale={locale} storeLinks={storeLinks} />

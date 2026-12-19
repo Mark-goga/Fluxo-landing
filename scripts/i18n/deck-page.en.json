@@ -1,0 +1,165 @@
+{
+  "_about": "English master copy of the 'English irregular verbs' deck page. NOT published in English: it is the brief the deck pages in the other site languages are written from. Adapt to the local search (see keywords file), do not translate word for word. Strings ending in Html may hold <em>…</em> (accent) and <b>…</b>; keep tags balanced. {x} is where the verb goes.",
+  "page": {
+    "metaTitle": "English irregular verbs: list with translation, flashcards and quiz",
+    "metaDescription": "All common English irregular verbs with translation: printable table of the three forms, flashcards and a 20-question quiz. Free, no sign-up.",
+    "breadcrumb": "Irregular verbs",
+    "eyebrow": "English · Free flashcards",
+    "titleHtml": "English irregular verbs: <em>list, flashcards and quiz</em>",
+    "lead": "Over a hundred irregular verbs with translation, grouped by how their forms change. Learn them with flashcards, check yourself with a quiz and print the table.",
+    "facts": ["102 verbs", "With translation", "Free, no sign-up"],
+    "primaryCta": "Take the 20-verb quiz",
+    "secondaryCta": "Flashcards from your own notes",
+    "ask": {
+      "card": "Past simple and past participle?",
+      "which": "{x}: what are the past simple and the past participle?",
+      "what": "{x}: which verb is this?"
+    },
+    "itemsWord": { "one": "verb", "other": "verbs" },
+    "table": {
+      "title": "English irregular verbs list with translation",
+      "text": "Infinitive, past simple and past participle with the translation. Where British and American English differ, both forms are given with a slash.",
+      "columns": ["Infinitive", "Past simple — Past participle", "Translation"],
+      "searchLabel": "Find a verb",
+      "searchPlaceholder": "Type a verb: go, went, gone…",
+      "searchEmpty": "No verb matches “{x}”."
+    },
+    "test": {
+      "title": "Irregular verbs quiz",
+      "text": "A new set of 20 questions every time: find the forms of a verb, or the verb behind its forms. The wrong options come from the same group, so guessing does not help.",
+      "quizTitle": "Quiz · irregular verbs"
+    },
+    "save": {
+      "eyebrow": "Your own word list works too",
+      "title": "The verbs you keep forgetting <em>come back more often</em>",
+      "text": "Paste a word list from class or your textbook and get a quiz and flashcards in half a minute. Save them to Fluxo: it reminds you to review just before you would forget.",
+      "cta": "Make flashcards from my notes"
+    },
+    "tips": {
+      "title": "How to learn irregular verbs",
+      "text": "Four habits that work with or without Fluxo.",
+      "items": [
+        {
+          "title": "Learn them in groups, not alphabetically",
+          "text": "cut — cut — cut, put — put — put: once you see the forms are the same, ten verbs are as easy as one. The table above is sorted exactly this way."
+        },
+        {
+          "title": "Say the three forms out loud",
+          "text": "begin — began — begun has a rhythm. What you say out loud sticks better than what you only read."
+        },
+        {
+          "title": "Spot them in real texts",
+          "text": "Songs, series, articles: when you notice a past form, recall the other two."
+        },
+        {
+          "title": "Come back after a few days",
+          "text": "A quiz right after reading tests your short-term memory. The same quiz three to six days later shows what will last until the test."
+        }
+      ]
+    },
+    "faqTitle": "Questions about English irregular verbs",
+    "faq": [
+      {
+        "question": "How many irregular verbs are there in English?",
+        "answer": "About two hundred, but most are rare. The hundred or so in this list cover almost every irregular verb you meet in texts, exercises and tests at school."
+      },
+      {
+        "question": "Why do some verbs have two forms?",
+        "answer": "British and American English sometimes differ: learnt and learned, dreamt and dreamed. Both are correct, so the table gives both."
+      },
+      {
+        "question": "Can I study without signing up?",
+        "answer": "Yes. The flashcards, the quiz and the table work in the browser with no account and no limits."
+      },
+      {
+        "question": "Where do the forms come from?",
+        "answer": "Every form and every translation is checked against Wiktionary before it is published: a card goes into the deck only if it matches the word's page. The source is linked under the table."
+      }
+    ],
+    "relatedTitle": "Keep learning",
+    "related": [
+      {
+        "kind": "Free tool",
+        "title": "Flashcards from your notes",
+        "text": "Paste any text and get flashcards or a quiz with AI.",
+        "go": "Open the tool",
+        "target": "generator"
+      },
+      {
+        "kind": "App",
+        "title": "Fluxo on your phone",
+        "text": "Your decks with spaced repetition reminders on iPhone and Android.",
+        "go": "Download",
+        "target": "download"
+      }
+    ]
+  },
+  "ui": {
+    "_about": "Words of every deck page in this language (reused by future decks). Keep them short.",
+    "home": "Fluxo",
+    "topicsAria": "Topic",
+    "allTopics": "All",
+    "updated": "Updated",
+    "updatedDate": "17 December 2026",
+    "source": "Source",
+    "verified": "Every item was checked against the source on {x}.",
+    "tableSource": "Source: {x}.",
+    "mistakesTitle": "Mistakes in this quiz",
+    "mistakesAgain": "Repeat the mistakes",
+    "fineprint": "Free and with no sign-up: paste your notes, get a quiz and flashcards. Saving them to Fluxo takes one sign-in with Google, Apple or email.",
+    "saveDeck": "Save the deck to Fluxo",
+    "practice": {
+      "cardHint": "Tap to check",
+      "cardPrompt": {
+        "date": "What happened?",
+        "person": "Who is it?",
+        "stress": "Where is the stress?",
+        "formula": "How is it written?",
+        "verb": "Which forms?",
+        "pair": "What is the answer?"
+      },
+      "dateWhat": "Which event matches the date {x}?",
+      "dateWhen": "When was it: {x}?",
+      "personWho": "Who is this about: {x}?",
+      "personWhat": "What is {x} known for?",
+      "formulaWhich": "{x}: which formula is right?",
+      "formulaWhat": "What does the formula {x} stand for?",
+      "stressWhere": "Where is the stress?",
+      "correctIs": "Correct:",
+      "othersAre": "Other options:",
+      "both": "and"
+    },
+    "flashcards": {
+      "flip": "Flip the card",
+      "forgot": "Don't remember",
+      "remember": "Remember",
+      "of": "of",
+      "done": "You remembered every card in this round. One more round and they will last longer.",
+      "restart": "One more round"
+    },
+    "quiz": {
+      "question": "Question",
+      "of": "of",
+      "next": "Next question",
+      "check": "Check",
+      "finish": "See result",
+      "right": "Correct.",
+      "wrong": "Not quite.",
+      "score": "Correct",
+      "multiple": "More than one answer is right",
+      "result": "{ok} of {all} correct",
+      "again": "New set",
+      "mistakesAgain": "Repeat the mistakes",
+      "mistakesTitle": "Worth another look",
+      "perfect": "No mistakes. Take it again in a few days: that shows what will last.",
+      "zoomClose": "Close the image"
+    },
+    "letters": ["A", "B", "C", "D", "E"],
+    "curve": {
+      "labels": ["today", "+2 days", "+6 days", "+2 weeks", "+1 month"],
+      "withLabel": "with reviews in Fluxo",
+      "withoutLabel": "read once",
+      "ariaLabel": "Memory chart: after one reading almost nothing is left in two weeks; with reviews in Fluxo memory returns to 100% each time and fades more slowly."
+    }
+  }
+}

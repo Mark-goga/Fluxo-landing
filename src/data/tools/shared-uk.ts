@@ -1,4 +1,5 @@
 // Copy shared by the Ukrainian tool and NMT deck pages.
+import { localeConfig } from "@site/config/locales";
 import { webAppLinks } from "@site/config/stores";
 import { NMT_SUBJECTS, SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-official/subjects";
 import { subjectContentUk, subjectPath } from "./nmt-subjects-uk";
@@ -16,7 +17,7 @@ export const toolPaths = {
   tests: "/uk/nmt/istoriia-ukrainy/testy/",
   stress: "/uk/nmt/ukrainska-mova/naholosy/",
   formulas: "/uk/nmt/matematyka/formuly/",
-  generator: "/uk/henerator-testiv/",
+  generator: localeConfig.uk.generator,
   ukrainian: subjectPath("ukrainian"),
   math: subjectPath("math"),
   english: subjectPath("english"),
