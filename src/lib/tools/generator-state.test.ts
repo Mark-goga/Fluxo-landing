@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { checkInput, claimPath, claimUrl, PRACTICE_MIN_LETTERS, requestFor } from "./generator-state";
+import { checkInput, PRACTICE_MIN_LETTERS, requestFor, resultPath, resultUrl } from "./generator-state";
 
 const enough = "Фотосинтез іде в хлоропластах і дає глюкозу та кисень.";
 const MAX = 6000;
@@ -32,16 +32,16 @@ describe("requestFor", () => {
   });
 });
 
-describe("claimPath", () => {
-  it("leads to the web app's claim screen with the page as the campaign", () => {
+describe("resultPath", () => {
+  it("leads to the web app's open screen with the page as the campaign", () => {
     assert.equal(
-      claimPath("019fae01-6f2c-7a51-9c0e-3f4d5a6b7c8d", "uk/henerator-testiv"),
-      "/claim/019fae01-6f2c-7a51-9c0e-3f4d5a6b7c8d?utm_source=fluxo.today&utm_medium=tool&utm_campaign=uk-henerator-testiv",
+      resultPath("K7MQ9X", "uk/henerator-testiv"),
+      "/open/K7MQ9X?utm_source=fluxo.today&utm_medium=tool&utm_campaign=uk-henerator-testiv",
     );
   });
 
-  it("stays a path inside the web app for any draft id", () => {
-    assert.ok(claimPath("../../x", "p").startsWith("/claim/..%2F..%2Fx?"));
-    assert.equal(new URL(claimUrl("https://app.fluxo.today", "d1", "p")).origin, "https://app.fluxo.today");
+  it("stays a path inside the web app for any code", () => {
+    assert.ok(resultPath("../../x", "p").startsWith("/open/..%2F..%2Fx?"));
+    assert.equal(new URL(resultUrl("https://app.fluxo.today", "K7MQ9X", "p")).origin, "https://app.fluxo.today");
   });
 });

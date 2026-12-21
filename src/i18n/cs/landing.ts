@@ -293,6 +293,7 @@ export const landing: LandingContent = {
         title: "Bezplatné nástroje",
         links: [
           { label: "Kartičky na učení", href: localeConfig.cs.generator },
+          { label: "Nepravidelná slovesa", href: localeConfig.cs.englishVerbs },
         ],
       },
     ],

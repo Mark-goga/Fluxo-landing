@@ -1,0 +1,688 @@
+{
+  "slug": "english-irregular-verbs-cs",
+  "version": 1,
+  "language": "cs",
+  "exam": null,
+  "subject": "english",
+  "kind": "verb",
+  "title": "Nepravidelná slovesa v angličtině",
+  "source": {
+    "label": "Wiktionary: Appendix:English irregular verbs",
+    "url": "https://en.wiktionary.org/wiki/Appendix%3AEnglish_irregular_verbs"
+  },
+  "verifiedAt": "2026-12-21",
+  "topics": [
+    {
+      "key": "aaa",
+      "title": "Všechny tři tvary jsou stejné",
+      "range": "cost – spread",
+      "items": [
+        {
+          "key": "cost",
+          "front": "cost",
+          "back": "cost — cost",
+          "extra": "stát"
+        },
+        {
+          "key": "cut",
+          "front": "cut",
+          "back": "cut — cut",
+          "extra": "řezat, přeříznout"
+        },
+        {
+          "key": "hit",
+          "front": "hit",
+          "back": "hit — hit",
+          "extra": "uhodit, praštit, udeřit"
+        },
+        {
+          "key": "hurt",
+          "front": "hurt",
+          "back": "hurt — hurt",
+          "extra": "bolet, ranit, poranit"
+        },
+        {
+          "key": "let",
+          "front": "let",
+          "back": "let — let",
+          "extra": "nechat, dovolit"
+        },
+        {
+          "key": "put",
+          "front": "put",
+          "back": "put — put",
+          "extra": "dát, umístit, postavit"
+        },
+        {
+          "key": "read",
+          "front": "read",
+          "back": "read — read",
+          "extra": "číst"
+        },
+        {
+          "key": "set",
+          "front": "set",
+          "back": "set — set",
+          "extra": "nastavit"
+        },
+        {
+          "key": "shut",
+          "front": "shut",
+          "back": "shut — shut",
+          "extra": "zavřít"
+        },
+        {
+          "key": "spread",
+          "front": "spread",
+          "back": "spread — spread",
+          "extra": "šířit, rozšířit"
+        }
+      ]
+    },
+    {
+      "key": "aba",
+      "title": "Infinitiv a příčestí jsou stejné",
+      "range": "become – run",
+      "items": [
+        {
+          "key": "become",
+          "front": "become",
+          "back": "became — become",
+          "extra": "stát se, stávat se"
+        },
+        {
+          "key": "come",
+          "front": "come",
+          "back": "came — come",
+          "extra": "přicházet, přijít, přijet"
+        },
+        {
+          "key": "run",
+          "front": "run",
+          "back": "ran — run",
+          "extra": "běhat, běžet"
+        }
+      ]
+    },
+    {
+      "key": "abb-1",
+      "title": "Préteritum a příčestí jsou stejné, část 1",
+      "range": "bend – have",
+      "items": [
+        {
+          "key": "bend",
+          "front": "bend",
+          "back": "bent — bent",
+          "extra": "ohnout"
+        },
+        {
+          "key": "bleed",
+          "front": "bleed",
+          "back": "bled — bled",
+          "extra": "krvácet"
+        },
+        {
+          "key": "bring",
+          "front": "bring",
+          "back": "brought — brought",
+          "extra": "přinášet, přinést"
+        },
+        {
+          "key": "build",
+          "front": "build",
+          "back": "built — built",
+          "extra": "stavět, postavit, budovat"
+        },
+        {
+          "key": "burn",
+          "front": "burn",
+          "back": "burnt/burned — burnt/burned",
+          "extra": "hořet, pálit, spálit"
+        },
+        {
+          "key": "buy",
+          "front": "buy",
+          "back": "bought — bought",
+          "extra": "kupovat, koupit"
+        },
+        {
+          "key": "catch",
+          "front": "catch",
+          "back": "caught — caught",
+          "extra": "chytat, chytit"
+        },
+        {
+          "key": "dig",
+          "front": "dig",
+          "back": "dug — dug",
+          "extra": "kopat, rýt"
+        },
+        {
+          "key": "dream",
+          "front": "dream",
+          "back": "dreamt/dreamed — dreamt/dreamed",
+          "extra": "snít"
+        },
+        {
+          "key": "feed",
+          "front": "feed",
+          "back": "fed — fed",
+          "extra": "krmit"
+        },
+        {
+          "key": "feel",
+          "front": "feel",
+          "back": "felt — felt",
+          "extra": "cítit"
+        },
+        {
+          "key": "fight",
+          "front": "fight",
+          "back": "fought — fought",
+          "extra": "bojovat, zápasit"
+        },
+        {
+          "key": "find",
+          "front": "find",
+          "back": "found — found",
+          "extra": "najít, nalézt, nacházet"
+        },
+        {
+          "key": "get",
+          "front": "get",
+          "back": "got — got",
+          "extra": "dostat, dostávat"
+        },
+        {
+          "key": "hang",
+          "front": "hang",
+          "back": "hung — hung",
+          "extra": "viset, pověsit"
+        },
+        {
+          "key": "have",
+          "front": "have",
+          "back": "had — had",
+          "extra": "mít"
+        }
+      ]
+    },
+    {
+      "key": "abb-2",
+      "title": "Préteritum a příčestí jsou stejné, část 2",
+      "range": "hear – sell",
+      "items": [
+        {
+          "key": "hear",
+          "front": "hear",
+          "back": "heard — heard",
+          "extra": "slyšet"
+        },
+        {
+          "key": "hold",
+          "front": "hold",
+          "back": "held — held",
+          "extra": "držet, zadržet"
+        },
+        {
+          "key": "keep",
+          "front": "keep",
+          "back": "kept — kept",
+          "extra": "nechat si, udržet"
+        },
+        {
+          "key": "lay",
+          "front": "lay",
+          "back": "laid — laid",
+          "extra": "položit, klást, uložit"
+        },
+        {
+          "key": "lead",
+          "front": "lead",
+          "back": "led — led",
+          "extra": "vést, vodit"
+        },
+        {
+          "key": "learn",
+          "front": "learn",
+          "back": "learnt/learned — learnt/learned",
+          "extra": "učit se"
+        },
+        {
+          "key": "leave",
+          "front": "leave",
+          "back": "left — left",
+          "extra": "opustit, zanechat"
+        },
+        {
+          "key": "lend",
+          "front": "lend",
+          "back": "lent — lent",
+          "extra": "půjčovat, půjčit"
+        },
+        {
+          "key": "light",
+          "front": "light",
+          "back": "lit — lit",
+          "extra": "zapálit, osvětlit"
+        },
+        {
+          "key": "lose",
+          "front": "lose",
+          "back": "lost — lost",
+          "extra": "ztrácet, ztratit"
+        },
+        {
+          "key": "make",
+          "front": "make",
+          "back": "made — made",
+          "extra": "dělat, udělat, vyrábět"
+        },
+        {
+          "key": "mean",
+          "front": "mean",
+          "back": "meant — meant",
+          "extra": "znamenat, chtít"
+        },
+        {
+          "key": "meet",
+          "front": "meet",
+          "back": "met — met",
+          "extra": "potkat, potkávat"
+        },
+        {
+          "key": "pay",
+          "front": "pay",
+          "back": "paid — paid",
+          "extra": "platit, vyplatit"
+        },
+        {
+          "key": "say",
+          "front": "say",
+          "back": "said — said",
+          "extra": "říkat, říct"
+        },
+        {
+          "key": "sell",
+          "front": "sell",
+          "back": "sold — sold",
+          "extra": "prodávat, prodat"
+        }
+      ]
+    },
+    {
+      "key": "abb-3",
+      "title": "Préteritum a příčestí jsou stejné, část 3",
+      "range": "send – win",
+      "items": [
+        {
+          "key": "send",
+          "front": "send",
+          "back": "sent — sent",
+          "extra": "poslat, posílat"
+        },
+        {
+          "key": "shine",
+          "front": "shine",
+          "back": "shone — shone",
+          "extra": "svítit, zářit"
+        },
+        {
+          "key": "shoot",
+          "front": "shoot",
+          "back": "shot — shot",
+          "extra": "střílet, zastřelit"
+        },
+        {
+          "key": "sit",
+          "front": "sit",
+          "back": "sat — sat",
+          "extra": "sedět"
+        },
+        {
+          "key": "sleep",
+          "front": "sleep",
+          "back": "slept — slept",
+          "extra": "spát"
+        },
+        {
+          "key": "smell",
+          "front": "smell",
+          "back": "smelt/smelled — smelt/smelled",
+          "extra": "čichat, vonět"
+        },
+        {
+          "key": "spend",
+          "front": "spend",
+          "back": "spent — spent",
+          "extra": "utratit, utrácet, trávit"
+        },
+        {
+          "key": "stand",
+          "front": "stand",
+          "back": "stood — stood",
+          "extra": "stát, vstát"
+        },
+        {
+          "key": "stick",
+          "front": "stick",
+          "back": "stuck — stuck",
+          "extra": "lepit, zapíchnout"
+        },
+        {
+          "key": "sweep",
+          "front": "sweep",
+          "back": "swept — swept",
+          "extra": "zametat, zamést"
+        },
+        {
+          "key": "teach",
+          "front": "teach",
+          "back": "taught — taught",
+          "extra": "učit"
+        },
+        {
+          "key": "tell",
+          "front": "tell",
+          "back": "told — told",
+          "extra": "říci, vyprávět"
+        },
+        {
+          "key": "think",
+          "front": "think",
+          "back": "thought — thought",
+          "extra": "myslet, přemýšlet"
+        },
+        {
+          "key": "understand",
+          "front": "understand",
+          "back": "understood — understood",
+          "extra": "rozumět, pochopit, chápat"
+        },
+        {
+          "key": "win",
+          "front": "win",
+          "back": "won — won",
+          "extra": "vyhrát, vítězit"
+        }
+      ]
+    },
+    {
+      "key": "abc-1",
+      "title": "Všechny tři tvary jsou různé, část 1",
+      "range": "be – fly",
+      "items": [
+        {
+          "key": "be",
+          "front": "be",
+          "back": "was/were — been",
+          "extra": "být"
+        },
+        {
+          "key": "beat",
+          "front": "beat",
+          "back": "beat — beaten",
+          "extra": "bít, tlouct"
+        },
+        {
+          "key": "begin",
+          "front": "begin",
+          "back": "began — begun",
+          "extra": "začít, začínat"
+        },
+        {
+          "key": "bite",
+          "front": "bite",
+          "back": "bit — bitten",
+          "extra": "kousat, kousnout"
+        },
+        {
+          "key": "blow",
+          "front": "blow",
+          "back": "blew — blown",
+          "extra": "foukat, vanout"
+        },
+        {
+          "key": "break",
+          "front": "break",
+          "back": "broke — broken",
+          "extra": "rozbít, zlomit, porušit"
+        },
+        {
+          "key": "choose",
+          "front": "choose",
+          "back": "chose — chosen",
+          "extra": "vybrat, vybírat, zvolit"
+        },
+        {
+          "key": "do",
+          "front": "do",
+          "back": "did — done",
+          "extra": "dělat, udělat"
+        },
+        {
+          "key": "draw",
+          "front": "draw",
+          "back": "drew — drawn",
+          "extra": "kreslit, nakreslit"
+        },
+        {
+          "key": "drink",
+          "front": "drink",
+          "back": "drank — drunk",
+          "extra": "pít"
+        },
+        {
+          "key": "drive",
+          "front": "drive",
+          "back": "drove — driven",
+          "extra": "řídit"
+        },
+        {
+          "key": "eat",
+          "front": "eat",
+          "back": "ate — eaten",
+          "extra": "jíst, sníst"
+        },
+        {
+          "key": "fall",
+          "front": "fall",
+          "back": "fell — fallen",
+          "extra": "padat, padnout"
+        },
+        {
+          "key": "fly",
+          "front": "fly",
+          "back": "flew — flown",
+          "extra": "létat, letět"
+        }
+      ]
+    },
+    {
+      "key": "abc-2",
+      "title": "Všechny tři tvary jsou různé, část 2",
+      "range": "forbid – see",
+      "items": [
+        {
+          "key": "forbid",
+          "front": "forbid",
+          "back": "forbade — forbidden",
+          "extra": "zakazovat, zakázat"
+        },
+        {
+          "key": "forget",
+          "front": "forget",
+          "back": "forgot — forgotten",
+          "extra": "zapomínat, zapomenout"
+        },
+        {
+          "key": "forgive",
+          "front": "forgive",
+          "back": "forgave — forgiven",
+          "extra": "odpouštět, odpustit"
+        },
+        {
+          "key": "freeze",
+          "front": "freeze",
+          "back": "froze — frozen",
+          "extra": "zmrznout, mrznout, zmrazit"
+        },
+        {
+          "key": "give",
+          "front": "give",
+          "back": "gave — given",
+          "extra": "dávat, dát"
+        },
+        {
+          "key": "go",
+          "front": "go",
+          "back": "went — gone",
+          "extra": "jít, chodit"
+        },
+        {
+          "key": "grow",
+          "front": "grow",
+          "back": "grew — grown",
+          "extra": "růst, pěstovat"
+        },
+        {
+          "key": "hide",
+          "front": "hide",
+          "back": "hid — hidden",
+          "extra": "schovat, skrýt, schovávat"
+        },
+        {
+          "key": "know",
+          "front": "know",
+          "back": "knew — known",
+          "extra": "vědět, znát"
+        },
+        {
+          "key": "lie",
+          "front": "lie",
+          "back": "lay — lain",
+          "extra": "ležet"
+        },
+        {
+          "key": "ride",
+          "front": "ride",
+          "back": "rode — ridden",
+          "extra": "jet, jezdit"
+        },
+        {
+          "key": "ring",
+          "front": "ring",
+          "back": "rang — rung",
+          "extra": "zvonit"
+        },
+        {
+          "key": "rise",
+          "front": "rise",
+          "back": "rose — risen",
+          "extra": "stoupat, vstávat"
+        },
+        {
+          "key": "see",
+          "front": "see",
+          "back": "saw — seen",
+          "extra": "vidět"
+        }
+      ]
+    },
+    {
+      "key": "abc-3",
+      "title": "Všechny tři tvary jsou různé, část 3",
+      "range": "shake – write",
+      "items": [
+        {
+          "key": "shake",
+          "front": "shake",
+          "back": "shook — shaken",
+          "extra": "třást"
+        },
+        {
+          "key": "show",
+          "front": "show",
+          "back": "showed — shown",
+          "extra": "ukazovat, ukázat"
+        },
+        {
+          "key": "sing",
+          "front": "sing",
+          "back": "sang — sung",
+          "extra": "zpívat"
+        },
+        {
+          "key": "sink",
+          "front": "sink",
+          "back": "sank — sunk",
+          "extra": "potopit se, klesat"
+        },
+        {
+          "key": "speak",
+          "front": "speak",
+          "back": "spoke — spoken",
+          "extra": "mluvit, hovořit"
+        },
+        {
+          "key": "steal",
+          "front": "steal",
+          "back": "stole — stolen",
+          "extra": "krást, ukrást"
+        },
+        {
+          "key": "swear",
+          "front": "swear",
+          "back": "swore — sworn",
+          "extra": "přísahat, klít"
+        },
+        {
+          "key": "swim",
+          "front": "swim",
+          "back": "swam — swum",
+          "extra": "plavat, plout"
+        },
+        {
+          "key": "take",
+          "front": "take",
+          "back": "took — taken",
+          "extra": "brát, vzít"
+        },
+        {
+          "key": "tear",
+          "front": "tear",
+          "back": "tore — torn",
+          "extra": "trhat, roztrhnout"
+        },
+        {
+          "key": "throw",
+          "front": "throw",
+          "back": "threw — thrown",
+          "extra": "házet, hodit"
+        },
+        {
+          "key": "wake",
+          "front": "wake",
+          "back": "woke — woken",
+          "extra": "probudit, vzbudit"
+        },
+        {
+          "key": "wear",
+          "front": "wear",
+          "back": "wore — worn",
+          "extra": "nosit"
+        },
+        {
+          "key": "write",
+          "front": "write",
+          "back": "wrote — written",
+          "extra": "psát, napsat"
+        }
+      ]
+    }
+  ],
+  "set": {
+    "setId": "058bd6fd-7593-5a16-880b-840fa7cdff94",
+    "version": 1
+  }
+}

@@ -7,7 +7,7 @@ export type Visual = "weeks" | "history" | "year" | "persons" | "stress" | "gene
 export type CoverQuiz = { kicker: string; question: string; options: string[]; right: number };
 // The "cards" visual in another language: the notes card and three small cards (question, answer).
 export type CoverCards = { kicker: string; note: string; minis: [[string, string], [string, string], [string, string]] };
-export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl" | "es" | "de" | "cs"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards };
+export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl" | "es" | "de" | "cs" | "nl"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards };
 
 const UK_FOOT = "Безкоштовно · без реєстрації";
 
@@ -135,6 +135,57 @@ export const covers: Cover[] = [
         ["go", "went — gone · gehen"],
         ["take", "took — taken · nehmen"],
         ["write", "wrote — written · schreiben"],
+      ],
+    },
+  },
+  {
+    id: "tool-verbs-cs",
+    lang: "cs",
+    eyebrow: "Angličtina · Kartičky zdarma",
+    title: "Nepravidelná slovesa: tabulka, kartičky a\u00a0test",
+    footnote: "102 sloves · s\u00a0překladem",
+    visual: "cards",
+    cards: {
+      kicker: "Nepravidelná slovesa",
+      note: "be — was/were — been · begin — began — begun · bring — brought — brought…",
+      minis: [
+        ["go", "went — gone · jít"],
+        ["take", "took — taken · brát"],
+        ["write", "wrote — written · psát"],
+      ],
+    },
+  },
+  {
+    id: "tool-generator-nl",
+    lang: "nl",
+    eyebrow: "Gratis tool · AI",
+    title: "Flashcards maken van je notities met AI",
+    footnote: "Gratis · zonder account",
+    visual: "cards",
+    cards: {
+      kicker: "Je notities",
+      note: "De lichtreacties vinden plaats in de thylakoïdmembranen…",
+      minis: [
+        ["Waar verloopt de Calvincyclus?", "In het stroma"],
+        ["Waar komt de zuurstof vandaan?", "Uit water"],
+        ["RuBisCO", "Legt CO2 vast"],
+      ],
+    },
+  },
+  {
+    id: "tool-verbs-nl",
+    lang: "nl",
+    eyebrow: "Engels · Gratis flashcards",
+    title: "Onregelmatige werkwoorden Engels: lijst en quiz",
+    footnote: "102 werkwoorden · met vertaling",
+    visual: "cards",
+    cards: {
+      kicker: "Onregelmatige werkwoorden",
+      note: "be — was/were — been · begin — began — begun · bring — brought — brought…",
+      minis: [
+        ["go", "went — gone · gaan"],
+        ["take", "took — taken · nemen"],
+        ["write", "wrote — written · schrijven"],
       ],
     },
   },

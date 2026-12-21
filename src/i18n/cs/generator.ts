@@ -247,6 +247,13 @@ export const generator: GeneratorPageContent = {
   relatedTitle: "Čti dál",
   related: [
     {
+      kind: "Kartičky zdarma",
+      title: "Nepravidelná slovesa angličtina",
+      text: "Kompletní seznam s překladem, kartičky a test.",
+      href: localeConfig.cs.englishVerbs,
+      go: "Učit se slovesa",
+    },
+    {
       kind: "Aplikace",
       title: "Fluxo pro iPhone, Android a web",
       text: "Poznámky, kartičky a opakování s odstupem na jednom místě.",

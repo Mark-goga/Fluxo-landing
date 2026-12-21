@@ -3,11 +3,13 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { keepTaggedOperations } from "./landing-kit/src/openapi/keep-tagged-operations";
 
-// The free tool pages call only the public Fluxo tools operations of the MindAI API, and the
-// deck pages read the official decks from the public sets operations.
+// The free tool pages call only the public Fluxo tools operations of the MindAI API, the deck
+// pages read the official decks from the public sets operations and ask the public catalog for
+// a deck's code.
 // `npm run contracts:sync -- --source <mindai.json>` refreshes the spec they are generated from.
 const TOOLS_TAG = "public/fluxo/tools";
 const SETS_TAG = "public/fluxo/sets";
+const CATALOG_TAG = "public/catalog";
 
 const configDir = path.dirname(fileURLToPath(import.meta.url));
 
@@ -39,6 +41,21 @@ export default defineConfig({
       client: "zod",
       mode: "single",
       fileExtension: ".zod.ts",
+    },
+  },
+  publicCatalogZod: {
+    input: {
+      target: path.join(configDir, "landing-kit/src/openapi/mindai.json"),
+      parserOptions: { validate: false },
+      filters: { tags: [CATALOG_TAG] },
+      override: { transformer: keepTaggedOperations(CATALOG_TAG) },
+    },
+    output: {
+      target: "./src/api/catalog/public-catalog.zod.ts",
+      client: "zod",
+      mode: "single",
+      fileExtension: ".zod.ts",
+      override: { zod: { generateEachHttpStatus: true } },
     },
   },
 });

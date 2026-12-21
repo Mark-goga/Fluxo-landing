@@ -4,7 +4,7 @@ import type { KitLocale } from "@kit/config/site";
 // its texts are in src/i18n/<code>/, and src/i18n/index.ts registers that folder.
 // The kit builds the home, About and Download pages, the sitemap, hreflang and the language
 // switcher from `siteLocales` only.
-export const siteLocales = ["en", "uk", "es", "de", "fr", "pl", "cs"] as const satisfies readonly KitLocale[];
+export const siteLocales = ["en", "uk", "es", "de", "fr", "pl", "cs", "nl"] as const satisfies readonly KitLocale[];
 
 export type SiteLocale = (typeof siteLocales)[number];
 
@@ -17,7 +17,7 @@ type LocaleConfig = {
   name: string;
   // The flashcard generator: one tool, so the pages are each other's hreflang alternates.
   generator: string;
-  // The English irregular verbs deck, in the languages that have one (fr, pl, es, de).
+  // The English irregular verbs deck, in the languages that have one.
   englishVerbs?: string;
 };
 
@@ -48,7 +48,18 @@ export const localeConfig = {
     generator: "/pl/generator-fiszek/",
     englishVerbs: "/pl/fiszki/czasowniki-nieregularne-angielski/",
   },
-  cs: { code: "CS", name: "Čeština", generator: "/cs/karticky-na-uceni/" },
+  cs: {
+    code: "CS",
+    name: "Čeština",
+    generator: "/cs/karticky-na-uceni/",
+    englishVerbs: "/cs/karticky/nepravidelna-slovesa-anglictina/",
+  },
+  nl: {
+    code: "NL",
+    name: "Nederlands",
+    generator: "/nl/flashcards-maken/",
+    englishVerbs: "/nl/flashcards/onregelmatige-werkwoorden-engels/",
+  },
 } as const satisfies Record<SiteLocale, LocaleConfig>;
 
 // The languages with deck pages outside the NMT.

@@ -1,9 +1,9 @@
 // The generator widget on tool pages (plans/fluxo-feature-pages §3.2): paste text, get a quiz
 // or flashcards made by the same prompts as the app, practise them right here, then save the
-// result into Fluxo through the web app's /claim screen (off for now: lib/release/tool-saves.ts
-// leaves the save link out of the page, and the widget works without it). "Save" asks the page's sign-in dialog
+// result into Fluxo through the web app's /open/<code> screen (TOOL_SAVES in config/release.ts turns the save
+// link on or off; the widget works without it). "Save" asks the page's sign-in dialog
 // (landing-kit WebAppAuthDialog) first: it signs a new visitor in here and sends one the web app
-// already knows straight to the claim. Every request sends the text that is
+// already knows straight to the code. Every request sends the text that is
 // in the box at that moment (generator-state.ts); "Clear" drops the result with the text. The
 // pasted text never reaches analytics: events carry only the kind, a length bucket and the
 // failure code. The pasted text, the last result and the progress in it stay in this browser's
@@ -12,13 +12,13 @@ import { z } from "zod";
 import { toolGenerateControllerGenerateResponse } from "@site/api/tools/fluxo-tools.zod";
 import { appPathOf, requestWebAppEntry } from "@kit/lib/web-app-auth";
 import { mountCards } from "./card-player";
-import { saveEntry } from "@site/lib/claim-link";
-import { checkInput, claimPath, claimUrl, requestFor } from "./generator-state";
+import { saveEntry } from "@site/lib/catalog/open-link";
+import { checkInput, requestFor, resultPath, resultUrl } from "./generator-state";
 import { resultCards, resultQuestions, type GeneratorResult } from "./generator-result";
 import { mountQuiz, type QuizLabels } from "./quiz-player";
 import { savedState } from "./saved";
 import { generateTool, ToolRequestError, type GeneratedTool, type ToolFailure, type ToolKind } from "./tools-api";
-import { createTurnstile } from "./turnstile";
+import { createTurnstile } from "@kit/lib/turnstile";
 
 const copySchema = z.object({
   submit: z.object({ quiz: z.string(), flashcards: z.string() }),
@@ -149,7 +149,7 @@ export const mountGenerator = (root: HTMLElement) => {
       const filled = next === "quiz" ? Boolean(result.quiz) : Boolean(result.flashcards);
       panel.dataset.filled = String(filled);
     });
-    if (draft && parts.saveLink) parts.saveLink.href = claimUrl(appUrl, draft.draftId, page);
+    if (draft && parts.saveLink) parts.saveLink.href = resultUrl(appUrl, draft.code, page);
     persist();
   };
 
@@ -226,7 +226,7 @@ export const mountGenerator = (root: HTMLElement) => {
       const response = await generateTool(apiBase, { text, kind: wanted, locale, page, turnstileToken: token });
       draft = response;
       result = response;
-      resultKey = response.draftId;
+      resultKey = response.code;
       root.dataset.state = "result";
       parts.resultLabel.textContent = copy.ready;
       parts.save.hidden = false;
@@ -292,7 +292,7 @@ export const mountGenerator = (root: HTMLElement) => {
   parts.saveLink?.addEventListener("click", (event) => {
     track("tool_save_click", { page, kind: tab });
     if (!draft) return;
-    if (requestWebAppEntry(saveEntry(claimPath(draft.draftId, page), "tool-save"))) event.preventDefault();
+    if (requestWebAppEntry(saveEntry(resultPath(draft.code, page), "tool-save"))) event.preventDefault();
   });
   parts.failureCta.addEventListener("click", (event) => {
     const entry = { mode: "signIn", next: appPathOf(parts.failureCta.href), from: "tool-limit" } as const;
@@ -311,7 +311,7 @@ export const mountGenerator = (root: HTMLElement) => {
     if (saved.response) {
       draft = saved.response;
       result = saved.response;
-      resultKey = saved.response.draftId;
+      resultKey = saved.response.code;
       root.dataset.state = "result";
       parts.resultLabel.textContent = copy.ready;
       parts.save.hidden = false;

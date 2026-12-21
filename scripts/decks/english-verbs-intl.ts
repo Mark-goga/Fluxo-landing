@@ -26,6 +26,15 @@ const TRANSLATIONS: Translation[] = readdirSync(TRANSLATIONS_DIR)
   .sort()
   .map((file) => JSON.parse(readFileSync(join(TRANSLATIONS_DIR, file), "utf8")) as Translation);
 
+// Wiktionary writes a Czech reflexive verb as the linked verb plus a bare particle ("{{t+|cs|učit}} se"),
+// so the particle is not part of the translation it lists.
+const REFLEXIVE_PARTICLES: Partial<Record<Translation["language"], RegExp>> = { cs: / s[ei]$/ };
+
+const withoutParticle = (word: string, language: Translation["language"]) => {
+  const particle = REFLEXIVE_PARTICLES[language];
+  return particle ? word.replace(particle, "") : word;
+};
+
 const run = async () => {
   const base = deckSchema.parse(JSON.parse(readFileSync(join(BACKEND_DECKS_DIR, "nmt-english-verbs.json"), "utf8")));
   const items = base.topics.flatMap((topic) => topic.items);
@@ -38,7 +47,7 @@ const run = async () => {
         const meaning = translation.meanings[item.key];
         if (!meaning) return `${translation.language} ${item.front}: no meaning`;
         const found = await translationsOfEnglish(item.front, translation.language);
-        return meaning.split(", ").some((word) => found.has(plain(word)))
+        return meaning.split(", ").some((word) => found.has(withoutParticle(plain(word), translation.language)))
           ? null
           : `${translation.language} ${item.front}: none of "${meaning}" among [${[...found].slice(0, 30).join(", ")}]`;
       }),

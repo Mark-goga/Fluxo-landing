@@ -7,7 +7,7 @@ import FlashcardStage from "./FlashcardStage.astro";
 import { siteConfig } from "@kit/config/site";
 import { webAppLinks } from "@site/config/stores";
 import { resultCards, resultQuestions } from "@site/lib/tools/generator-result";
-import { toolSavesOn } from "@site/lib/release/tool-saves";
+import { RELEASE } from "@site/config/release";
 import type { GeneratorTool } from "@site/data/tools/types";
 
 interface Props {
@@ -22,7 +22,7 @@ const { copy, sample } = tool;
 const firstQuestion = resultQuestions(sample, "sample")[0];
 const firstCard = resultCards(sample, "sample", copy.runtime.cardHint)[0];
 const fmt = (n: number) => n.toLocaleString(copy.numberLocale);
-const savesOn = toolSavesOn(process.env);
+const savesOn = RELEASE.toolSaves;
 ---
 
 <div

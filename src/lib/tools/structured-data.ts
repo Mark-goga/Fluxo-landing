@@ -1,6 +1,6 @@
-// schema.org objects for the tool pages. No rich result depends on them (FAQ and flashcard
+// schema.org objects for the deck pages. No rich result depends on them (FAQ and flashcard
 // results are gone for Ukrainian), but they tell search engines what the page is: a free
-// learning resource built on the NMT program, or a free web app.
+// learning resource built on the NMT program. The web app object is the kit's webApplicationLd.
 import { absoluteUrl, siteConfig } from "@kit/config/site";
 
 const provider = { "@type": "Organization", name: siteConfig.name, url: absoluteUrl("/") };
@@ -31,20 +31,5 @@ export const learningResourceLd = (input: ResourceInput) => ({
   about: { "@type": "Thing", name: input.subject },
   isBasedOn: input.basedOn,
   dateModified: input.dateModified,
-  provider,
-});
-
-type AppInput = { name: string; description: string; path: string; inLanguage: string };
-
-export const webApplicationLd = (input: AppInput) => ({
-  "@type": "WebApplication",
-  name: input.name,
-  description: input.description,
-  url: absoluteUrl(input.path),
-  inLanguage: input.inLanguage,
-  applicationCategory: "EducationalApplication",
-  operatingSystem: "Any",
-  isAccessibleForFree: true,
-  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
   provider,
 });

@@ -31,8 +31,8 @@ import type { DeckContent } from "@site/data/tools/types";
 import { learningResourceLd } from "@site/lib/tools/structured-data";
 import { siteConfig } from "@kit/config/site";
 import { saveHref } from "@site/lib/tools/save-target";
-import { claimSetPath } from "@site/lib/sets/claim-set";
-import { deckSavesOn, savableSet } from "@site/lib/release/deck-saves";
+import { webAppAuth } from "@site/config/stores";
+import { RELEASE } from "@site/config/release";
 import { deckTiles } from "@site/data/tools/nmt-tiles-uk";
 import { SUBJECT_NAMES } from "@site/data/nmt-official/subjects";
 
@@ -51,7 +51,7 @@ const copy = deck.ask ? { ...deckCopyUk, ask: deck.ask } : deckCopyUk;
 const cards = deckCards(data, copy);
 const firstQuiz = deckQuiz(data, TEST_SIZE, seededRandom(`${data.slug}@${data.version}`), copy);
 const groups = deckGroups(data, copy);
-const published = savableSet(data.set, deckSavesOn(process.env));
+const published = RELEASE.deckSaves ? data.set : null;
 const routePath = toolPaths[deck.slug];
 const subject = subjectsUk[deck.subject];
 // The other decks of the subject: a deck page otherwise links only up to its subject and the hub.
@@ -103,13 +103,18 @@ const breadcrumbs = [
                 class="tl-btn tl-btn--primary"
                 href={saveHref({ kind: "set", ...published, page: routePath })}
                 data-web-app-link
-                data-deck-save={claimSetPath(published.setId, published.version, routePath)}
-                data-deck-check={`${siteConfig.leadsApiUrl}/public/fluxo/sets/${published.setId}`}
+                data-deck-set={published.setId}
+                data-deck-version={published.version}
+                data-deck-page={routePath}
                 data-deck-fallback={toolPaths.generator}
+                data-api-base={siteConfig.leadsApiUrl}
+                data-site-key={siteConfig.turnstileSiteKey}
+                data-app-url={webAppAuth.appUrl}
               >
                 Зберегти колоду у Fluxo
               </a>
               <a class="tl-btn tl-btn--ghost" href="#test">{deck.primaryCta}</a>
+              <div class="tl-captcha" data-deck-captcha></div>
             </div>
           ) : (
             <div class="tl-actions">

@@ -3,10 +3,11 @@
 // draw; "repeat mistakes" asks only the items answered wrong. The test, the card round, the
 // topic and the mistakes are kept in localStorage, so a reload continues where it stopped.
 import { z } from "zod";
-import { tunnelHeaders } from "@kit/lib/tunnel-headers";
+import { createTurnstile } from "@kit/lib/turnstile";
 import { requestWebAppEntry } from "@kit/lib/web-app-auth";
 import { deckSchema } from "@site/data/decks/deck-schema";
-import { saveEntry } from "@site/lib/claim-link";
+import { CatalogDraftError, createCatalogDraft } from "@site/lib/catalog/catalog-api";
+import { openPath, openUrl, saveEntry } from "@site/lib/catalog/open-link";
 import { mountCards, type PlayableCard } from "./card-player";
 import { deckQuiz, type DeckPracticeCopy } from "./deck-practice";
 import { mountQuiz, type QuizLabels } from "./quiz-player";
@@ -39,38 +40,33 @@ const pageDataSchema = z.object({
   letters: z.array(z.string()),
 });
 
-const SET_CHECK_TIMEOUT_MS = 4_000;
-
-// One small request before the dialog: is the catalog set this static page was synced with
-// still there? A gone set sends the visitor to the generator instead of a dead claim screen;
-// a backend that does not answer in time is no reason to stop someone who wants to save.
-const setExists = async (url: string): Promise<boolean> => {
-  try {
-    const response = await fetch(url, { headers: tunnelHeaders(url), signal: AbortSignal.timeout(SET_CHECK_TIMEOUT_MS) });
-    return response.status !== 404;
-  } catch {
-    return true;
-  }
-};
-
-// "Save the deck to Fluxo" asks the page's sign-in dialog first, as the generator's "Save"
-// does: it signs a new visitor in here and sends one the web app already knows straight to the
-// set claim. Without the dialog the link opens the claim screen, which signs in there.
+// "Save the deck to Fluxo": the catalog puts this version of the set behind a code (one
+// invisible Turnstile check), then the page's sign-in dialog signs a new visitor in here and
+// sends one the web app already knows straight to /open/<code>. A set the catalog no longer
+// has sends the visitor to the generator; without the dialog the link opens the code itself.
 const wireDeckSave = (root: HTMLElement) => {
-  root.querySelectorAll<HTMLAnchorElement>("a[data-deck-save]").forEach((link) => {
+  root.querySelectorAll<HTMLAnchorElement>("a[data-deck-set]").forEach((link) => {
+    const { deckSet: itemId, deckVersion, deckPage: page = "/", deckFallback: fallback = "/", apiBase = "", siteKey = "", appUrl = "" } = link.dataset;
+    const version = Number(deckVersion);
+    const captcha = link.parentElement?.querySelector<HTMLElement>("[data-deck-captcha]");
+    if (!itemId || !Number.isInteger(version) || !captcha) return;
+    const turnstile = createTurnstile(siteKey, captcha);
     link.addEventListener("click", (event) => {
-      const { deckSave: next, deckCheck: check, deckFallback: fallback } = link.dataset;
-      if (!next) return;
       event.preventDefault();
       link.setAttribute("aria-busy", "true");
-      void (check ? setExists(check) : Promise.resolve(true)).then((exists) => {
-        link.removeAttribute("aria-busy");
-        if (!exists) {
-          window.location.assign(fallback ?? "/");
-          return;
+      void (async () => {
+        try {
+          const turnstileToken = await turnstile.token();
+          const code = await createCatalogDraft(apiBase, { item: { itemId, version }, sourcePage: page, turnstileToken });
+          const next = openPath(code, "deck", page);
+          if (!requestWebAppEntry(saveEntry(next, "deck-save"))) window.location.assign(openUrl(appUrl, next));
+        } catch (error) {
+          const gone = error instanceof CatalogDraftError && error.failure === "gone";
+          window.location.assign(gone ? fallback : link.href);
+        } finally {
+          link.removeAttribute("aria-busy");
         }
-        if (!requestWebAppEntry(saveEntry(next, "deck-save"))) window.location.assign(link.href);
-      });
+      })();
     });
   });
 };

@@ -315,6 +315,10 @@ html[data-theme="dark"] .tl .fs-mark {
   gap: 10px;
 }
 
+.tl-captcha:empty {
+  display: none;
+}
+
 /* ── Sheet (card surface) ── */
 .tl-sheet {
   background: var(--tl-sheet-glass);

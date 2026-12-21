@@ -10,7 +10,7 @@ import type { LocaleKey } from "@kit/config/site";
 import type { GeneratorTool as GeneratorToolData } from "@site/data/tools/types";
 import type { RelatedLink } from "@site/data/tools/shared-uk";
 import { generatorPaths } from "@site/data/tools/pages";
-import { webApplicationLd } from "@site/lib/tools/structured-data";
+import { webApplicationLd } from "@kit/lib/pages/structured-data";
 
 type Curve = { labels: [string, string, string, string, string]; withLabel: string; withoutLabel: string; ariaLabel: string };
 
@@ -40,7 +40,7 @@ interface Props {
 }
 
 const { page } = Astro.props;
-const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDescription, path: page.routePath, inLanguage: page.locale });
+const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDescription, path: page.routePath, inLanguage: page.locale, category: "EducationalApplication" });
 ---
 
 <ToolPage locale={page.locale} title={page.metaTitle} description={page.metaDescription} routePath={page.routePath} translations={generatorPaths} jsonLd={jsonLd}>

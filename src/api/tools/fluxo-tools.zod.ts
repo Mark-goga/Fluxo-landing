@@ -8,43 +8,7 @@
 import * as zod from 'zod';
 
 /**
- * For the Fluxo web app screen that saves a result made on a free tool page: the title and how many questions or cards each kind holds. The text itself is never returned. Errors carry a `code`: fluxo_tools.draft_unknown (404), fluxo_tools.draft_expired (410).
- * @summary What a saved-for-later tool result holds
- */
-export const toolDraftsControllerPreviewPathDraftIdRegExp = new RegExp('^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$');
-
-
-export const toolDraftsControllerPreviewParams = zod.object({
-  "draftId": zod.uuid().regex(toolDraftsControllerPreviewPathDraftIdRegExp)
-})
-
-export const toolDraftsControllerPreviewResponseTitleMax = 200;
-
-export const toolDraftsControllerPreviewResponsePageMax = 96;
-
-
-export const toolDraftsControllerPreviewResponsePageRegExp = new RegExp('^[a-z0-9][a-z0-9\/-]{0,95}$');
-export const toolDraftsControllerPreviewResponseDraftIdRegExp = new RegExp('^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$');
-export const toolDraftsControllerPreviewResponseExpiresAtRegExp = new RegExp('^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$');
-export const toolDraftsControllerPreviewResponseItemsItemCountMin = 0;
-export const toolDraftsControllerPreviewResponseItemsItemCountMax = 9007199254740991;
-
-
-
-export const toolDraftsControllerPreviewResponse = zod.strictObject({
-  "title": zod.string().max(toolDraftsControllerPreviewResponseTitleMax),
-  "page": zod.string().min(1).max(toolDraftsControllerPreviewResponsePageMax).regex(toolDraftsControllerPreviewResponsePageRegExp),
-  "draftId": zod.uuid().regex(toolDraftsControllerPreviewResponseDraftIdRegExp),
-  "expiresAt": zod.iso.datetime({}).regex(toolDraftsControllerPreviewResponseExpiresAtRegExp),
-  "items": zod.array(zod.strictObject({
-  "kind": zod.enum(['quiz', 'flashcards']),
-  "count": zod.number().min(toolDraftsControllerPreviewResponseItemsItemCountMin).max(toolDraftsControllerPreviewResponseItemsItemCountMax)
-}))
-})
-
-
-/**
- * The free tool on fluxo.today. The text becomes a note the way a .txt import does, and the same prompts as the app write the result. Needs a Cloudflare Turnstile token. The same text and kind from the same visitor within a day returns the earlier result without a new generation; the other kind of the same text joins the same draft. A visitor gets 3 generations in any 24 hours, and all guests share a daily budget. The result is kept for 7 days so it can be saved into an account (`draftId`). Errors carry a `code`: fluxo_tools.text_too_short (422), fluxo_tools.text_too_long (413), fluxo_tools.limit (429), fluxo_tools.busy / fluxo_tools.ai_unavailable / fluxo_tools.feature_off (503), turnstile.* (400/403).
+ * The free tool on fluxo.today. The text becomes a note the way a .txt import does, and the same prompts as the app write the result. Needs a Cloudflare Turnstile token. The same text and kind from the same visitor within a day returns the earlier result without a new generation; the other kind of the same text joins the same draft. A visitor gets 3 generations in any 24 hours, and all guests share a daily budget. The result is kept for 30 days as a hidden catalog item; `code` opens it in the app (`/open/<code>`). Errors carry a `code`: fluxo_tools.text_too_short (422), fluxo_tools.text_too_long (413), fluxo_tools.limit (429), fluxo_tools.busy / fluxo_tools.ai_unavailable / fluxo_tools.feature_off (503), turnstile.* (400/403).
  * @summary Make a quiz or flashcards from pasted text, without an account
  */
 export const toolGenerateControllerGenerateBodyTextMax = 20000;
@@ -54,8 +18,6 @@ export const toolGenerateControllerGenerateBodyLocaleMaxOne = 35;
 
 export const toolGenerateControllerGenerateBodyPageMax = 96;
 
-
-export const toolGenerateControllerGenerateBodyPageRegExp = new RegExp('^[a-z0-9][a-z0-9\/-]{0,95}$');
 export const toolGenerateControllerGenerateBodyTurnstileTokenMax = 2048;
 
 
@@ -64,15 +26,11 @@ export const toolGenerateControllerGenerateBody = zod.object({
   "text": zod.string().max(toolGenerateControllerGenerateBodyTextMax),
   "kind": zod.enum(['quiz', 'flashcards']),
   "locale": zod.union([zod.string().min(toolGenerateControllerGenerateBodyLocaleMinOne).max(toolGenerateControllerGenerateBodyLocaleMaxOne),zod.null()]),
-  "page": zod.string().min(1).max(toolGenerateControllerGenerateBodyPageMax).regex(toolGenerateControllerGenerateBodyPageRegExp),
+  "page": zod.string().min(1).max(toolGenerateControllerGenerateBodyPageMax),
   "turnstileToken": zod.string().min(1).max(toolGenerateControllerGenerateBodyTurnstileTokenMax)
 })
 
-export const toolGenerateControllerGenerateResponseTitleMax = 200;
-
-export const toolGenerateControllerGenerateResponseLanguageMax = 16;
-
-export const toolGenerateControllerGenerateResponseDraftIdRegExp = new RegExp('^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$');
+export const toolGenerateControllerGenerateResponseCodeRegExp = new RegExp('^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{6}$');
 export const toolGenerateControllerGenerateResponseExpiresAtRegExp = new RegExp('^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$');
 export const toolGenerateControllerGenerateResponseQuizQuestionsItemQuestionMax = 600;
 
@@ -103,9 +61,9 @@ export const toolGenerateControllerGenerateResponseUsageLimitMax = 9007199254740
 
 
 export const toolGenerateControllerGenerateResponse = zod.strictObject({
-  "title": zod.string().max(toolGenerateControllerGenerateResponseTitleMax),
-  "language": zod.string().max(toolGenerateControllerGenerateResponseLanguageMax),
-  "draftId": zod.uuid().regex(toolGenerateControllerGenerateResponseDraftIdRegExp),
+  "code": zod.string().regex(toolGenerateControllerGenerateResponseCodeRegExp).describe('Opens the result in the app: \/open\/<code>'),
+  "title": zod.string(),
+  "language": zod.string(),
   "expiresAt": zod.iso.datetime({}).regex(toolGenerateControllerGenerateResponseExpiresAtRegExp),
   "quiz": zod.union([zod.strictObject({
   "questions": zod.array(zod.strictObject({
