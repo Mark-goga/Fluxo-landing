@@ -16,7 +16,7 @@
     "contracts:check": "npm run contracts:generate && git diff --exit-code -- landing-kit/src/api/generated",
     "contracts:sync": "node landing-kit/src/scripts/pull-mindai-spec.mjs",
     "contracts:tools": "orval --config orval.tools.config.ts",
-    "test:tools": "tsx --test src/lib/tools/*.test.ts src/lib/catalog/*.test.ts src/lib/release/*.test.ts src/data/nmt-official/*.test.ts scripts/nmt/*.test.ts landing-kit/src/lib/*.test.ts",
+    "test:tools": "tsx --test src/lib/tools/*.test.ts src/lib/catalog/*.test.ts src/data/nmt-official/*.test.ts scripts/nmt/*.test.ts landing-kit/src/lib/*.test.ts",
     "test:e2e": "playwright test",
     "nmt:import": "tsx scripts/nmt/import.ts",
     "nmt:verify": "tsx scripts/nmt/verify.ts",

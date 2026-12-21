@@ -32,7 +32,6 @@ import { learningResourceLd } from "@site/lib/tools/structured-data";
 import { siteConfig } from "@kit/config/site";
 import { saveHref } from "@site/lib/tools/save-target";
 import { webAppAuth } from "@site/config/stores";
-import { RELEASE } from "@site/config/release";
 import { deckTiles } from "@site/data/tools/nmt-tiles-uk";
 import { SUBJECT_NAMES } from "@site/data/nmt-official/subjects";
 
@@ -51,7 +50,7 @@ const copy = deck.ask ? { ...deckCopyUk, ask: deck.ask } : deckCopyUk;
 const cards = deckCards(data, copy);
 const firstQuiz = deckQuiz(data, TEST_SIZE, seededRandom(`${data.slug}@${data.version}`), copy);
 const groups = deckGroups(data, copy);
-const published = RELEASE.deckSaves ? data.set : null;
+const published = data.set;
 const routePath = toolPaths[deck.slug];
 const subject = subjectsUk[deck.subject];
 // The other decks of the subject: a deck page otherwise links only up to its subject and the hub.
@@ -61,10 +60,8 @@ const daysLeft = Math.round((Date.parse(`${examUk.examDate}T00:00:00Z`) - Date.U
 const perDay = cardsPerDay(items.length, daysLeft) ?? 0;
 const itemsLabel = `${items.length} ${pluralUk(items.length, deck.itemsWord)}`;
 const planHtml = `<b>${itemsLabel}</b> → <b><span data-per-day="${items.length}" data-exam-date="${examUk.examDate}">${perDay}</span> на день</b>, щоб до іспиту пройти кожну двічі.`;
-const verified = data.verifiedAt
-  ? `Кожен пункт звірено з джерелом ${data.verifiedAt}.`
-  : "Перед публікацією кожен пункт звіряє людина з програмою.";
-const tableSource = `Джерело: ${data.source.label}. ${verified}`;
+const verified = data.verifiedAt ? ` Кожен пункт звірено з джерелом ${data.verifiedAt}.` : "";
+const tableSource = `Джерело: ${data.source.label}.${verified}`;
 const pageData = JSON.stringify({ deck: data, cards, copy, quizLabels: quizLabelsUk, letters: LETTERS }).replace(/</g, "\\u003c");
 const jsonLd = learningResourceLd({
   type: "LearningResource",
@@ -97,7 +94,6 @@ const breadcrumbs = [
           <p class="tl-meta">
             Оновлено {UPDATED_UK} · Джерело: <a href={data.source.url} rel="noopener" target="_blank">{SOURCE_LABEL_UK}</a>
           </p>
-          {published ? (
             <div class="tl-actions">
               <a
                 class="tl-btn tl-btn--primary"
@@ -116,12 +112,6 @@ const breadcrumbs = [
               <a class="tl-btn tl-btn--ghost" href="#test">{deck.primaryCta}</a>
               <div class="tl-captcha" data-deck-captcha></div>
             </div>
-          ) : (
-            <div class="tl-actions">
-              <a class="tl-btn tl-btn--primary" href="#test">{deck.primaryCta}</a>
-              <a class="tl-btn tl-btn--ghost" href={toolPaths.generator}>{deck.secondaryCta}</a>
-            </div>
-          )}
         </div>
         <div class="deck-stage" id="cards">
           <div class="tl-rail deck-topics" role="group" aria-label="Тема">

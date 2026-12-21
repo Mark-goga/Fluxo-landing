@@ -8,9 +8,10 @@ import { officialSetsControllerListResponse } from "@site/api/sets/fluxo-sets.zo
 // instead of drifting from a second copy of the schema.
 const officialEntrySchema = officialSetsControllerListResponse.shape.decks.element;
 
-// `set` is null while the deck is not verified yet: it has no catalog set to save into.
+// Every deck saves into its catalog set: a deck file without one fails the build, so no page
+// ever ships without its "save to Fluxo".
 export const deckSchema = officialEntrySchema.shape.deck.extend({
-  set: officialEntrySchema.shape.set.default(null),
+  set: officialEntrySchema.shape.set.options[0],
 });
 
 export type Deck = z.infer<typeof deckSchema>;

@@ -19,7 +19,6 @@ import { seededRandom } from "@site/lib/tools/random";
 import { learningResourceLd } from "@site/lib/tools/structured-data";
 import { saveHref } from "@site/lib/tools/save-target";
 import { webAppAuth } from "@site/config/stores";
-import { RELEASE } from "@site/config/release";
 import { generatorPaths } from "@site/data/tools/pages";
 import { studyDeckTranslations, studyDeckUi } from "@site/data/tools/study-decks";
 import type { StudyDeckContent, StudyDeckTarget } from "@site/data/tools/study-decks/types";
@@ -39,7 +38,7 @@ const cards = deckCards(data, copy);
 const firstQuiz = deckQuiz(data, TEST_SIZE, seededRandom(`${data.slug}@${data.version}`), copy);
 const groups = deckGroups(data, copy);
 const itemsTotal = cards.length;
-const published = RELEASE.deckSaves ? data.set : null;
+const published = data.set;
 const generatorPath = generatorPaths[page.locale];
 const targetHref: Record<StudyDeckTarget, string> = { generator: generatorPath, download: downloadPath(page.locale) };
 const fill = (text: string, value: string) => text.replace("{x}", value);
@@ -84,7 +83,6 @@ const searchEmpty = page.table.searchEmpty.split("{x}");
           <p class="tl-meta">
             {ui.updated} {ui.updatedDate} · {ui.source} <a href={data.source.url} rel="noopener" target="_blank">{data.source.label}</a>
           </p>
-          {published ? (
             <div class="tl-actions">
               <a
                 class="tl-btn tl-btn--primary"
@@ -103,12 +101,6 @@ const searchEmpty = page.table.searchEmpty.split("{x}");
               <a class="tl-btn tl-btn--ghost" href="#test">{page.primaryCta}</a>
               <div class="tl-captcha" data-deck-captcha></div>
             </div>
-          ) : (
-            <div class="tl-actions">
-              <a class="tl-btn tl-btn--primary" href="#test">{page.primaryCta}</a>
-              <a class="tl-btn tl-btn--ghost" href={generatorPath}>{page.secondaryCta}</a>
-            </div>
-          )}
         </div>
         <div class="sd-stage" id="cards">
           <div class="tl-rail sd-topics" role="group" aria-label={ui.topicsAria}>

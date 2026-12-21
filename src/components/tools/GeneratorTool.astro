@@ -7,7 +7,6 @@ import FlashcardStage from "./FlashcardStage.astro";
 import { siteConfig } from "@kit/config/site";
 import { webAppLinks } from "@site/config/stores";
 import { resultCards, resultQuestions } from "@site/lib/tools/generator-result";
-import { RELEASE } from "@site/config/release";
 import type { GeneratorTool } from "@site/data/tools/types";
 
 interface Props {
@@ -22,7 +21,6 @@ const { copy, sample } = tool;
 const firstQuestion = resultQuestions(sample, "sample")[0];
 const firstCard = resultCards(sample, "sample", copy.runtime.cardHint)[0];
 const fmt = (n: number) => n.toLocaleString(copy.numberLocale);
-const savesOn = RELEASE.toolSaves;
 ---
 
 <div
@@ -122,10 +120,10 @@ const savesOn = RELEASE.toolSaves;
     </p>
     <div class="gt-save" data-gt="save" hidden>
       <div class="gt-save-actions">
-        {savesOn && <a class="tl-btn tl-btn--primary" data-gt="save-link" href={webAppLinks.signUp}>{copy.saveCta}</a>}
+        <a class="tl-btn tl-btn--primary" data-gt="save-link" href={webAppLinks.signUp}>{copy.saveCta}</a>
         <button type="button" class="tl-btn tl-btn--quiet" data-gt="again">{copy.regenerate}</button>
       </div>
-      {savesOn && <p class="gt-save-note">{copy.saveNote}</p>}
+      <p class="gt-save-note">{copy.saveNote}</p>
       <p class="gt-quota" data-gt="quota"></p>
     </div>
   </div>

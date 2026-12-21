@@ -1,7 +1,7 @@
 // The generator widget on tool pages (plans/fluxo-feature-pages §3.2): paste text, get a quiz
 // or flashcards made by the same prompts as the app, practise them right here, then save the
-// result into Fluxo through the web app's /open/<code> screen (TOOL_SAVES in config/release.ts turns the save
-// link on or off; the widget works without it). "Save" asks the page's sign-in dialog
+// result into Fluxo through the web app's /open/<code> screen (the widget works without
+// it too). "Save" asks the page's sign-in dialog
 // (landing-kit WebAppAuthDialog) first: it signs a new visitor in here and sends one the web app
 // already knows straight to the code. Every request sends the text that is
 // in the box at that moment (generator-state.ts); "Clear" drops the result with the text. The
