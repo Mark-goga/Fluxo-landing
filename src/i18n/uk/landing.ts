@@ -1,4 +1,5 @@
 import type { LandingContent } from "@site/data/locales";
+import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { officialPath, subjectPath } from "@site/data/tools/nmt-subjects-uk";
 import { officialYears } from "@site/data/nmt-official";
@@ -18,8 +19,28 @@ const nmtFooterLinks = [
   { label: "Персоналії з історії України", href: toolPaths.persons },
   { label: "Наголоси НМТ", href: toolPaths.stress },
   { label: "Формули НМТ з математики", href: toolPaths.formulas },
-  { label: "Генератор тестів і флеш-карток", href: toolPaths.generator },
 ];
+
+const links: SiteLinkWords = {
+  columns: { product: "Продукт", company: "Компанія", tools: "Безкоштовні інструменти" },
+  product: { why: "Чому Fluxo", features: "Можливості", pricing: "Тарифи", faq: "Питання", download: "Завантажити" },
+  company: { about: "Про нас", contact: "Контакти", privacy: "Політика конфіденційності", cookies: "Політика cookie", terms: "Умови використання", refund: "Політика повернення коштів" },
+  tools: { generator: "Генератор тестів і флеш-карток" },
+  blog: {
+    label: "Блог",
+    column: "База знань",
+    articles: [
+      { label: "Як запам'ятати те, що вивчаєш?", href: "/uk/blog/how-to-remember-what-you-learn/" },
+      { label: "Як вчитися й не забувати?", href: "/uk/blog/how-to-learn-without-forgetting/" },
+      { label: "Найкращий розклад навчання", href: "/uk/blog/best-study-routine/" },
+      { label: "Другий мозок для навчання", href: "/uk/blog/the-second-brain-for-learning/" },
+      { label: "Як відстежувати прогрес навчання?", href: "/uk/blog/how-to-track-learning-progress/" },
+      { label: "Найкращий спосіб вчити нові слова", href: "/uk/blog/best-way-to-learn-new-vocabulary/" },
+      { label: "Як вчитися, працюючи на повну ставку?", href: "/uk/blog/how-to-study-while-working-full-time/" },
+    ],
+  },
+  exam: { title: "НМТ-2027", menu: "НМТ", hub: toolPaths.hub, links: nmtFooterLinks },
+};
 
 export const landing: LandingContent = {
   key: "uk",
@@ -40,13 +61,7 @@ export const landing: LandingContent = {
   },
   header: {
     homeAria: `${siteConfig.name} home`,
-    nav: [
-      { label: "Можливості", href: "#features" },
-      { label: "Тарифи", href: "#pricing" },
-      { label: "НМТ", href: toolPaths.hub },
-      { label: "Блог", href: "/uk/blog/" },
-      { label: "Про нас", href: "/uk/about/" },
-    ],
+    nav: siteNav("uk", links),
     languageAria: "Змінити мову",
     cta: { label: "Почати", href: "#cta", clarityEvent: "header_cta_click" },
     signIn: { label: "Увійти", href: webAppLinks.signIn, clarityEvent: "header_sign_in_click" },
@@ -285,45 +300,7 @@ export const landing: LandingContent = {
       { label: "Google Play", href: storeLinks.googlePlay, icon: "assets/material-icon-theme_google.svg" },
     ],
     socials: footerSocials,
-    columns: [
-      {
-        title: "Продукт",
-        links: [
-          { label: "Чому Fluxo", href: "#why" },
-          { label: "Можливості", href: "#features" },
-          { label: "Тарифи", href: "#pricing" },
-          { label: "Питання", href: "#faq" },
-          { label: "Завантажити", href: "/uk/download/" },
-          { label: "App Store", href: storeLinks.appStore },
-          { label: "Google Play", href: storeLinks.googlePlay },
-        ],
-      },
-      {
-        title: "Компанія",
-        links: [
-          { label: "Про нас", href: "/uk/about/" },
-          { label: "Блог", href: "/uk/blog/" },
-          { label: "Контакти", href: "/support/" },
-          { label: "Політика конфіденційності", href: "/privacy/" },
-          { label: "Політика cookie", href: "/cookies/" },
-          { label: "Умови використання", href: "/terms/" },
-          { label: "Політика повернення коштів", href: "/refund/" },
-        ],
-      },
-      {
-        title: "База знань",
-        links: [
-          { label: "Як запам'ятати те, що вивчаєш?", href: "/uk/blog/how-to-remember-what-you-learn/" },
-          { label: "Як вчитися й не забувати?", href: "/uk/blog/how-to-learn-without-forgetting/" },
-          { label: "Найкращий розклад навчання", href: "/uk/blog/best-study-routine/" },
-          { label: "Другий мозок для навчання", href: "/uk/blog/the-second-brain-for-learning/" },
-          { label: "Як відстежувати прогрес навчання?", href: "/uk/blog/how-to-track-learning-progress/" },
-          { label: "Найкращий спосіб вчити нові слова", href: "/uk/blog/best-way-to-learn-new-vocabulary/" },
-          { label: "Як вчитися, працюючи на повну ставку?", href: "/uk/blog/how-to-study-while-working-full-time/" },
-        ],
-      },
-      ...(nmtFooterLinks.length ? [{ title: "НМТ-2027", links: nmtFooterLinks }] : []),
-    ],
+    columns: footerColumns("uk", links),
     consentPreferences: "Налаштування cookie",
     copyright: `© 2026 ${siteConfig.name}. Усі права захищені`,
   },

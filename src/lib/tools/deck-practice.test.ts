@@ -116,6 +116,7 @@ describe("deckQuiz", () => {
       title: "t",
       version: 1,
       verifiedAt: "2026-12-14",
+      set: { setId: "01a279b5-2295-732c-839e-93d69485b7a5", version: 1 },
       source: { label: "t", url: "https://example.com/" },
       topics: [
         {

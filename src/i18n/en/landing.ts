@@ -1,8 +1,28 @@
 import type { LandingContent } from "@site/data/locales";
+import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { siteConfig } from "@kit/config/site";
 import { storeLinks, webAppLinks } from "@site/config/stores";
-import { localeConfig } from "@site/config/locales";
+
+const links: SiteLinkWords = {
+  columns: { product: "Product", company: "Company", tools: "Free tools" },
+  product: { why: "Why Fluxo", features: "Features", pricing: "Pricing", faq: "FAQs", download: "Download" },
+  company: { about: "About Us", contact: "Contact", privacy: "Privacy Policy", cookies: "Cookie Policy", terms: "Terms of Service", refund: "Refund Policy" },
+  tools: { generator: "Notes to flashcards" },
+  blog: {
+    label: "Blog",
+    column: "Knowledge Hub",
+    articles: [
+      { label: "How to remember what you learn?", href: "/blog/how-to-remember-what-you-learn/" },
+      { label: "How to learn without forgetting?", href: "/blog/how-to-learn-without-forgetting/" },
+      { label: "Best study routine", href: "/blog/best-study-routine/" },
+      { label: "The second brain for learning", href: "/blog/the-second-brain-for-learning/" },
+      { label: "How to track learning progress?", href: "/blog/how-to-track-learning-progress/" },
+      { label: "Best way to learn new vocabulary", href: "/blog/best-way-to-learn-new-vocabulary/" },
+      { label: "How to study while working full time?", href: "/blog/how-to-study-while-working-full-time/" },
+    ],
+  },
+};
 
 export const landing: LandingContent = {
   key: "en",
@@ -23,12 +43,7 @@ export const landing: LandingContent = {
   },
   header: {
     homeAria: `${siteConfig.name} home`,
-    nav: [
-      { label: "Features", href: "#features" },
-      { label: "Pricing", href: "#pricing" },
-      { label: "Blog", href: "/blog/" },
-      { label: "About us", href: "/about/" },
-    ],
+    nav: siteNav("en", links),
     languageAria: "Change language",
     cta: { label: "Get started", href: "#cta", clarityEvent: "header_cta_click" },
     signIn: { label: "Log in", href: webAppLinks.signIn, clarityEvent: "header_sign_in_click" },
@@ -268,44 +283,7 @@ export const landing: LandingContent = {
       { label: "Google Play", href: storeLinks.googlePlay, icon: "assets/material-icon-theme_google.svg" },
     ],
     socials: footerSocials,
-    columns: [
-      {
-        title: "Product",
-        links: [
-          { label: "Why Fluxo", href: "#why" },
-          { label: "Features", href: "#features" },
-          { label: "Pricing", href: "#pricing" },
-          { label: "FAQs", href: "#faq" },
-          { label: "Download", href: "/download/" },
-          { label: "Notes to flashcards", href: localeConfig.en.generator },
-          { label: "App Store", href: storeLinks.appStore },
-          { label: "Google Play", href: storeLinks.googlePlay },
-        ],
-      },
-      {
-        title: "Company",
-        links: [
-          { label: "About Us", href: "/about/" },
-          { label: "Contact", href: "/support/" },
-          { label: "Privacy Policy", href: "/privacy/" },
-          { label: "Cookie Policy", href: "/cookies/" },
-          { label: "Terms of Service", href: "/terms/" },
-          { label: "Refund Policy", href: "/refund/" },
-        ],
-      },
-      {
-        title: "Knowledge Hub",
-        links: [
-          { label: "How to remember what you learn?", href: "/blog/how-to-remember-what-you-learn/" },
-          { label: "How to learn without forgetting?", href: "/blog/how-to-learn-without-forgetting/" },
-          { label: "Best study routine", href: "/blog/best-study-routine/" },
-          { label: "The second brain for learning", href: "/blog/the-second-brain-for-learning/" },
-          { label: "How to track learning progress?", href: "/blog/how-to-track-learning-progress/" },
-          { label: "Best way to learn new vocabulary", href: "/blog/best-way-to-learn-new-vocabulary/" },
-          { label: "How to study while working full time?", href: "/blog/how-to-study-while-working-full-time/" },
-        ],
-      },
-    ],
+    columns: footerColumns("en", links),
     consentPreferences: "Cookie Preferences",
     copyright: `© 2026 ${siteConfig.name} all rights reserved`,
   },

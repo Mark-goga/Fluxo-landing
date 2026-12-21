@@ -1,8 +1,28 @@
 import type { LandingContent } from "@site/data/locales";
+import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { siteConfig } from "@kit/config/site";
-import { localeConfig } from "@site/config/locales";
 import { storeLinks, webAppLinks } from "@site/config/stores";
+
+const links: SiteLinkWords = {
+  columns: { product: "Produkt", company: "Unternehmen", tools: "Kostenlose Tools" },
+  product: { why: "Warum Fluxo", features: "Funktionen", pricing: "Preise", faq: "FAQ", download: "Download" },
+  company: { about: "Über uns", contact: "Kontakt", privacy: "Datenschutz", cookies: "Cookie-Richtlinie", terms: "Nutzungsbedingungen", refund: "Rückerstattungsrichtlinie" },
+  tools: { generator: "Karteikarten-Generator", englishVerbs: "Unregelmäßige Verben Englisch" },
+  blog: {
+    label: "Blog",
+    column: "Wissens-Hub",
+    articles: [
+      { label: "Wie behältst du, was du lernst?", href: "/de/blog/how-to-remember-what-you-learn/" },
+      { label: "Wie lernen, ohne zu vergessen?", href: "/de/blog/how-to-learn-without-forgetting/" },
+      { label: "Die beste Lernroutine", href: "/de/blog/best-study-routine/" },
+      { label: "Das zweite Gehirn fürs Lernen", href: "/de/blog/the-second-brain-for-learning/" },
+      { label: "Wie verfolgst du deinen Lernfortschritt?", href: "/de/blog/how-to-track-learning-progress/" },
+      { label: "Der beste Weg, neue Vokabeln zu lernen", href: "/de/blog/best-way-to-learn-new-vocabulary/" },
+      { label: "Wie lernen neben einem Vollzeitjob?", href: "/de/blog/how-to-study-while-working-full-time/" },
+    ],
+  },
+};
 
 export const landing: LandingContent = {
   key: "de",
@@ -23,12 +43,7 @@ export const landing: LandingContent = {
   },
   header: {
     homeAria: `${siteConfig.name} Startseite`,
-    nav: [
-      { label: "Funktionen", href: "#features" },
-      { label: "Preise", href: "#pricing" },
-      { label: "Blog", href: "/de/blog/" },
-      { label: "Über uns", href: "/de/about/" },
-    ],
+    nav: siteNav("de", links),
     languageAria: "Sprache wechseln",
     cta: { label: "Loslegen", href: "#cta", clarityEvent: "header_cta_click" },
     signIn: { label: "Anmelden", href: webAppLinks.signIn, clarityEvent: "header_sign_in_click" },
@@ -268,45 +283,7 @@ export const landing: LandingContent = {
       { label: "Google Play", href: storeLinks.googlePlay, icon: "assets/material-icon-theme_google.svg" },
     ],
     socials: footerSocials,
-    columns: [
-      {
-        title: "Produkt",
-        links: [
-          { label: "Warum Fluxo", href: "#why" },
-          { label: "Funktionen", href: "#features" },
-          { label: "Preise", href: "#pricing" },
-          { label: "FAQ", href: "#faq" },
-          { label: "Download", href: "/de/download/" },
-          { label: "Karteikarten-Generator", href: localeConfig.de.generator },
-          { label: "Unregelmäßige Verben Englisch", href: localeConfig.de.englishVerbs },
-          { label: "App Store", href: storeLinks.appStore },
-          { label: "Google Play", href: storeLinks.googlePlay },
-        ],
-      },
-      {
-        title: "Unternehmen",
-        links: [
-          { label: "Über uns", href: "/de/about/" },
-          { label: "Kontakt", href: "/support/" },
-          { label: "Datenschutz", href: "/privacy/" },
-          { label: "Cookie-Richtlinie", href: "/cookies/" },
-          { label: "Nutzungsbedingungen", href: "/terms/" },
-          { label: "Rückerstattungsrichtlinie", href: "/refund/" },
-        ],
-      },
-      {
-        title: "Wissens-Hub",
-        links: [
-          { label: "Wie behältst du, was du lernst?", href: "/de/blog/how-to-remember-what-you-learn/" },
-          { label: "Wie lernen, ohne zu vergessen?", href: "/de/blog/how-to-learn-without-forgetting/" },
-          { label: "Die beste Lernroutine", href: "/de/blog/best-study-routine/" },
-          { label: "Das zweite Gehirn fürs Lernen", href: "/de/blog/the-second-brain-for-learning/" },
-          { label: "Wie verfolgst du deinen Lernfortschritt?", href: "/de/blog/how-to-track-learning-progress/" },
-          { label: "Der beste Weg, neue Vokabeln zu lernen", href: "/de/blog/best-way-to-learn-new-vocabulary/" },
-          { label: "Wie lernen neben einem Vollzeitjob?", href: "/de/blog/how-to-study-while-working-full-time/" },
-        ],
-      },
-    ],
+    columns: footerColumns("de", links),
     consentPreferences: "Cookie-Einstellungen",
     copyright: `© 2026 ${siteConfig.name}. Alle Rechte vorbehalten`,
   },

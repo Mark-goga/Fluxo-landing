@@ -9,7 +9,6 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { officialSetsControllerListResponse } from "../../src/api/sets/fluxo-sets.zod";
 import { deckSchema } from "../../src/data/decks/deck-schema";
-import { decks } from "../../src/data/decks";
 
 const DECKS_DIR = join(import.meta.dirname, "..", "..", "src", "data", "decks");
 
@@ -38,13 +37,14 @@ const main = async () => {
     const before = current(deck.slug);
     const state = before === null ? "new" : before === next ? "same" : "changed";
     if (state !== "same" && !dryRun) writeFileSync(fileOf(deck.slug), next);
-    return { slug: deck.slug, state, set: deck.set };
+    return { slug: deck.slug, state };
   });
   changes
     .filter((change) => change.state !== "same")
-    .forEach((change) => console.log(`${change.state.padEnd(7)} ${change.slug}${change.set ? "" : " (not verified, no save button)"}`));
+    .forEach((change) => console.log(`${change.state.padEnd(7)} ${change.slug}`));
   console.log(`${changes.length} decks: ${changes.filter((change) => change.state !== "same").length} written${dryRun ? " (dry run)" : ""}.`);
 
+  const { decks } = await import("../../src/data/decks");
   const known = new Set(Object.values(decks).map((deck) => deck.slug));
   const pulledSlugs = new Set(pulled.map((deck) => deck.slug));
   pulled

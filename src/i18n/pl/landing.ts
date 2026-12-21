@@ -2,9 +2,15 @@ import { siteConfig } from "@kit/config/site";
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
-import { localeConfig } from "@site/config/locales";
+import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
 
-// The Polish home page. Its blog column links the site's own Polish tools: there is no blog in this language.
+const links: SiteLinkWords = {
+  columns: { product: "Produkt", company: "Firma", tools: "Darmowe narzędzia" },
+  product: { why: "Dlaczego Fluxo", features: "Funkcje", pricing: "Cennik", faq: "Częste pytania", download: "Pobierz" },
+  company: { about: "O nas", contact: "Kontakt", privacy: "Polityka prywatności", cookies: "Polityka cookies", terms: "Regulamin", refund: "Zasady zwrotów" },
+  tools: { generator: "Generator fiszek AI", englishVerbs: "Czasowniki nieregularne" },
+};
+
 export const landing: LandingContent = {
   key: "pl",
   lang: "pl",
@@ -21,12 +27,7 @@ export const landing: LandingContent = {
   },
   header: {
     homeAria: `${siteConfig.name} – strona główna`,
-    nav: [
-      { label: "Funkcje", href: "#features" },
-      { label: "Cennik", href: "#pricing" },
-      { label: "Generator fiszek AI", href: localeConfig.pl.generator },
-      { label: "O nas", href: "/pl/about/" },
-    ],
+    nav: siteNav("pl", links),
     languageAria: "Zmień język",
     cta: { label: "Zacznij", href: "#cta", clarityEvent: "header_cta_click" },
     signIn: { label: "Zaloguj się", href: webAppLinks.signIn, clarityEvent: "header_sign_in_click" },
@@ -264,39 +265,7 @@ export const landing: LandingContent = {
       { label: "Google Play", href: storeLinks.googlePlay, icon: "assets/material-icon-theme_google.svg" },
     ],
     socials: footerSocials,
-    columns: [
-      {
-        title: "Produkt",
-        links: [
-          { label: "Dlaczego Fluxo", href: "#why" },
-          { label: "Funkcje", href: "#features" },
-          { label: "Cennik", href: "#pricing" },
-          { label: "Częste pytania", href: "#faq" },
-          { label: "Pobierz", href: "/pl/download/" },
-          { label: "Generator fiszek AI", href: localeConfig.pl.generator },
-          { label: "App Store", href: storeLinks.appStore },
-          { label: "Google Play", href: storeLinks.googlePlay },
-        ],
-      },
-      {
-        title: "Firma",
-        links: [
-          { label: "O nas", href: "/pl/about/" },
-          { label: "Kontakt", href: "/support/" },
-          { label: "Polityka prywatności", href: "/privacy/" },
-          { label: "Polityka cookies", href: "/cookies/" },
-          { label: "Regulamin", href: "/terms/" },
-          { label: "Zasady zwrotów", href: "/refund/" },
-        ],
-      },
-      {
-        title: "Darmowe narzędzia",
-        links: [
-          { label: "Generator fiszek AI", href: localeConfig.pl.generator },
-          { label: "Czasowniki nieregularne", href: localeConfig.pl.englishVerbs },
-        ],
-      },
-    ],
+    columns: footerColumns("pl", links),
     consentPreferences: "Ustawienia cookies",
     copyright: `© 2026 ${siteConfig.name}. Wszelkie prawa zastrzeżone.`,
   },

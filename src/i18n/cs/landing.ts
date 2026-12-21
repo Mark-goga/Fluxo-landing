@@ -2,9 +2,16 @@ import { siteConfig } from "@kit/config/site";
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
-import { localeConfig } from "@site/config/locales";
+import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
 
 // The home page in this language. Its blog column links the site's own tools: there is no blog in this language.
+const links: SiteLinkWords = {
+  columns: { product: "Produkt", company: "Společnost", tools: "Bezplatné nástroje" },
+  product: { why: "Proč Fluxo", features: "Funkce", pricing: "Ceník", faq: "Časté dotazy", download: "Stáhnout" },
+  company: { about: "O nás", contact: "Kontakt", privacy: "Zásady ochrany osobních údajů", cookies: "Zásady cookies", terms: "Podmínky používání", refund: "Zásady vrácení peněz" },
+  tools: { generator: "Kartičky na učení", englishVerbs: "Nepravidelná slovesa" },
+};
+
 export const landing: LandingContent = {
   key: "cs",
   lang: "cs",
@@ -21,12 +28,7 @@ export const landing: LandingContent = {
   },
   header: {
     homeAria: `${siteConfig.name} – domů`,
-    nav: [
-      { label: "Funkce", href: "#features" },
-      { label: "Ceník", href: "#pricing" },
-      { label: "Kartičky na učení", href: localeConfig.cs.generator },
-      { label: "O nás", href: "/cs/about/" },
-    ],
+    nav: siteNav("cs", links),
     languageAria: "Změnit jazyk",
     cta: { label: "Začít", href: "#cta", clarityEvent: "header_cta_click" },
     signIn: { label: "Přihlásit se", href: webAppLinks.signIn, clarityEvent: "header_sign_in_click" },
@@ -264,39 +266,7 @@ export const landing: LandingContent = {
       { label: "Google Play", href: storeLinks.googlePlay, icon: "assets/material-icon-theme_google.svg" },
     ],
     socials: footerSocials,
-    columns: [
-      {
-        title: "Produkt",
-        links: [
-          { label: "Proč Fluxo", href: "#why" },
-          { label: "Funkce", href: "#features" },
-          { label: "Ceník", href: "#pricing" },
-          { label: "Časté dotazy", href: "#faq" },
-          { label: "Stáhnout", href: "/cs/download/" },
-          { label: "Kartičky na učení", href: localeConfig.cs.generator },
-          { label: "App Store", href: storeLinks.appStore },
-          { label: "Google Play", href: storeLinks.googlePlay },
-        ],
-      },
-      {
-        title: "Společnost",
-        links: [
-          { label: "O nás", href: "/cs/about/" },
-          { label: "Kontakt", href: "/support/" },
-          { label: "Zásady ochrany osobních údajů", href: "/privacy/" },
-          { label: "Zásady cookies", href: "/cookies/" },
-          { label: "Podmínky používání", href: "/terms/" },
-          { label: "Zásady vrácení peněz", href: "/refund/" },
-        ],
-      },
-      {
-        title: "Bezplatné nástroje",
-        links: [
-          { label: "Kartičky na učení", href: localeConfig.cs.generator },
-          { label: "Nepravidelná slovesa", href: localeConfig.cs.englishVerbs },
-        ],
-      },
-    ],
+    columns: footerColumns("cs", links),
     consentPreferences: "Nastavení cookies",
     copyright: `© 2026 ${siteConfig.name}, všechna práva vyhrazena`,
   },

@@ -1,8 +1,28 @@
 import type { LandingContent } from "@site/data/locales";
+import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { siteConfig } from "@kit/config/site";
-import { localeConfig } from "@site/config/locales";
 import { storeLinks, webAppLinks } from "@site/config/stores";
+
+const links: SiteLinkWords = {
+  columns: { product: "Producto", company: "Empresa", tools: "Herramientas gratis" },
+  product: { why: "Por qué Fluxo", features: "Funciones", pricing: "Precios", faq: "Preguntas frecuentes", download: "Descargar" },
+  company: { about: "Sobre nosotros", contact: "Contacto", privacy: "Política de privacidad", cookies: "Política de cookies", terms: "Términos del servicio", refund: "Política de reembolso" },
+  tools: { generator: "Generador de flashcards", englishVerbs: "Verbos irregulares en inglés" },
+  blog: {
+    label: "Blog",
+    column: "Centro de conocimiento",
+    articles: [
+      { label: "¿Cómo recordar lo que aprendes?", href: "/es/blog/how-to-remember-what-you-learn/" },
+      { label: "¿Cómo aprender sin olvidar?", href: "/es/blog/how-to-learn-without-forgetting/" },
+      { label: "La mejor rutina de estudio", href: "/es/blog/best-study-routine/" },
+      { label: "El segundo cerebro para aprender", href: "/es/blog/the-second-brain-for-learning/" },
+      { label: "¿Cómo medir tu progreso de aprendizaje?", href: "/es/blog/how-to-track-learning-progress/" },
+      { label: "La mejor forma de aprender vocabulario", href: "/es/blog/best-way-to-learn-new-vocabulary/" },
+      { label: "¿Cómo estudiar trabajando a tiempo completo?", href: "/es/blog/how-to-study-while-working-full-time/" },
+    ],
+  },
+};
 
 export const landing: LandingContent = {
   key: "es",
@@ -23,12 +43,7 @@ export const landing: LandingContent = {
   },
   header: {
     homeAria: `Inicio de ${siteConfig.name}`,
-    nav: [
-      { label: "Funciones", href: "#features" },
-      { label: "Precios", href: "#pricing" },
-      { label: "Blog", href: "/es/blog/" },
-      { label: "Sobre nosotros", href: "/es/about/" },
-    ],
+    nav: siteNav("es", links),
     languageAria: "Cambiar idioma",
     cta: { label: "Empieza ahora", href: "#cta", clarityEvent: "header_cta_click" },
     signIn: { label: "Iniciar sesión", href: webAppLinks.signIn, clarityEvent: "header_sign_in_click" },
@@ -268,45 +283,7 @@ export const landing: LandingContent = {
       { label: "Google Play", href: storeLinks.googlePlay, icon: "assets/material-icon-theme_google.svg" },
     ],
     socials: footerSocials,
-    columns: [
-      {
-        title: "Producto",
-        links: [
-          { label: "Por qué Fluxo", href: "#why" },
-          { label: "Funciones", href: "#features" },
-          { label: "Precios", href: "#pricing" },
-          { label: "Preguntas frecuentes", href: "#faq" },
-          { label: "Descargar", href: "/es/download/" },
-          { label: "Generador de flashcards", href: localeConfig.es.generator },
-          { label: "Verbos irregulares en inglés", href: localeConfig.es.englishVerbs },
-          { label: "App Store", href: storeLinks.appStore },
-          { label: "Google Play", href: storeLinks.googlePlay },
-        ],
-      },
-      {
-        title: "Empresa",
-        links: [
-          { label: "Sobre nosotros", href: "/es/about/" },
-          { label: "Contacto", href: "/support/" },
-          { label: "Política de privacidad", href: "/privacy/" },
-          { label: "Política de cookies", href: "/cookies/" },
-          { label: "Términos del servicio", href: "/terms/" },
-          { label: "Política de reembolso", href: "/refund/" },
-        ],
-      },
-      {
-        title: "Centro de conocimiento",
-        links: [
-          { label: "¿Cómo recordar lo que aprendes?", href: "/es/blog/how-to-remember-what-you-learn/" },
-          { label: "¿Cómo aprender sin olvidar?", href: "/es/blog/how-to-learn-without-forgetting/" },
-          { label: "La mejor rutina de estudio", href: "/es/blog/best-study-routine/" },
-          { label: "El segundo cerebro para aprender", href: "/es/blog/the-second-brain-for-learning/" },
-          { label: "¿Cómo medir tu progreso de aprendizaje?", href: "/es/blog/how-to-track-learning-progress/" },
-          { label: "La mejor forma de aprender vocabulario", href: "/es/blog/best-way-to-learn-new-vocabulary/" },
-          { label: "¿Cómo estudiar trabajando a tiempo completo?", href: "/es/blog/how-to-study-while-working-full-time/" },
-        ],
-      },
-    ],
+    columns: footerColumns("es", links),
     consentPreferences: "Preferencias de cookies",
     copyright: `© 2026 ${siteConfig.name}. Todos los derechos reservados`,
   },

@@ -1,10 +1,17 @@
 import { siteConfig } from "@kit/config/site";
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
-import { localeConfig } from "@site/config/locales";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
+import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
 
 // The home page in this language. Its blog column links the site's own tools: there is no blog in this language.
+const links: SiteLinkWords = {
+  columns: { product: "Product", company: "Bedrijf", tools: "Gratis tools" },
+  product: { why: "Waarom Fluxo", features: "Functies", pricing: "Prijzen", faq: "Veelgestelde vragen", download: "Downloaden" },
+  company: { about: "Over ons", contact: "Contact", privacy: "Privacybeleid", cookies: "Cookiebeleid", terms: "Gebruiksvoorwaarden", refund: "Terugbetalingsbeleid" },
+  tools: { generator: "Flashcards maken", englishVerbs: "Onregelmatige werkwoorden" },
+};
+
 export const landing: LandingContent = {
   key: "nl",
   lang: "nl",
@@ -21,12 +28,7 @@ export const landing: LandingContent = {
   },
   header: {
     homeAria: `${siteConfig.name} startpagina`,
-    nav: [
-      { label: "Functies", href: "#features" },
-      { label: "Prijzen", href: "#pricing" },
-      { label: "Flashcards maken", href: localeConfig.nl.generator },
-      { label: "Over ons", href: "/nl/about/" },
-    ],
+    nav: siteNav("nl", links),
     languageAria: "Taal wijzigen",
     cta: { label: "Aan de slag", href: "#cta", clarityEvent: "header_cta_click" },
     signIn: { label: "Inloggen", href: webAppLinks.signIn, clarityEvent: "header_sign_in_click" },
@@ -264,39 +266,7 @@ export const landing: LandingContent = {
       { label: "Google Play", href: storeLinks.googlePlay, icon: "assets/material-icon-theme_google.svg" },
     ],
     socials: footerSocials,
-    columns: [
-      {
-        title: "Product",
-        links: [
-          { label: "Waarom Fluxo", href: "#why" },
-          { label: "Functies", href: "#features" },
-          { label: "Prijzen", href: "#pricing" },
-          { label: "Veelgestelde vragen", href: "#faq" },
-          { label: "Downloaden", href: "/nl/download/" },
-          { label: "Flashcards maken", href: localeConfig.nl.generator },
-          { label: "App Store", href: storeLinks.appStore },
-          { label: "Google Play", href: storeLinks.googlePlay },
-        ],
-      },
-      {
-        title: "Bedrijf",
-        links: [
-          { label: "Over ons", href: "/nl/about/" },
-          { label: "Contact", href: "/support/" },
-          { label: "Privacybeleid", href: "/privacy/" },
-          { label: "Cookiebeleid", href: "/cookies/" },
-          { label: "Gebruiksvoorwaarden", href: "/terms/" },
-          { label: "Terugbetalingsbeleid", href: "/refund/" },
-        ],
-      },
-      {
-        title: "Gratis tools",
-        links: [
-          { label: "Flashcards maken", href: localeConfig.nl.generator },
-          { label: "Onregelmatige werkwoorden", href: localeConfig.nl.englishVerbs },
-        ],
-      },
-    ],
+    columns: footerColumns("nl", links),
     consentPreferences: "Cookievoorkeuren",
     copyright: `© 2026 ${siteConfig.name}. Alle rechten voorbehouden`,
   },

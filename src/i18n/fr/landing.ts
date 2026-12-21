@@ -2,9 +2,15 @@ import { siteConfig } from "@kit/config/site";
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
-import { localeConfig } from "@site/config/locales";
+import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
 
-// The French home page. Its blog column links the site's own French tools: there is no blog in this language.
+const links: SiteLinkWords = {
+  columns: { product: "Produit", company: "Entreprise", tools: "Outils gratuits" },
+  product: { why: "Pourquoi Fluxo", features: "Fonctionnalités", pricing: "Tarifs", faq: "FAQ", download: "Télécharger" },
+  company: { about: "À propos", contact: "Contact", privacy: "Politique de confidentialité", cookies: "Politique de cookies", terms: "Conditions d’utilisation", refund: "Politique de remboursement" },
+  tools: { generator: "Fiches de révision IA", englishVerbs: "Verbes irréguliers" },
+};
+
 export const landing: LandingContent = {
   key: "fr",
   lang: "fr",
@@ -21,12 +27,7 @@ export const landing: LandingContent = {
   },
   header: {
     homeAria: `Accueil ${siteConfig.name}`,
-    nav: [
-      { label: "Fonctionnalités", href: "#features" },
-      { label: "Tarifs", href: "#pricing" },
-      { label: "Fiches de révision IA", href: localeConfig.fr.generator },
-      { label: "À propos", href: "/fr/about/" },
-    ],
+    nav: siteNav("fr", links),
     languageAria: "Changer de langue",
     cta: { label: "Commencer", href: "#cta", clarityEvent: "header_cta_click" },
     signIn: { label: "Se connecter", href: webAppLinks.signIn, clarityEvent: "header_sign_in_click" },
@@ -269,39 +270,7 @@ export const landing: LandingContent = {
       { label: "Google Play", href: storeLinks.googlePlay, icon: "assets/material-icon-theme_google.svg" },
     ],
     socials: footerSocials,
-    columns: [
-      {
-        title: "Produit",
-        links: [
-          { label: "Pourquoi Fluxo", href: "#why" },
-          { label: "Fonctionnalités", href: "#features" },
-          { label: "Tarifs", href: "#pricing" },
-          { label: "FAQ", href: "#faq" },
-          { label: "Télécharger", href: "/fr/download/" },
-          { label: "Fiches de révision IA", href: localeConfig.fr.generator },
-          { label: "App Store", href: storeLinks.appStore },
-          { label: "Google Play", href: storeLinks.googlePlay },
-        ],
-      },
-      {
-        title: "Entreprise",
-        links: [
-          { label: "À propos", href: "/fr/about/" },
-          { label: "Contact", href: "/support/" },
-          { label: "Politique de confidentialité", href: "/privacy/" },
-          { label: "Politique de cookies", href: "/cookies/" },
-          { label: "Conditions d’utilisation", href: "/terms/" },
-          { label: "Politique de remboursement", href: "/refund/" },
-        ],
-      },
-      {
-        title: "Outils gratuits",
-        links: [
-          { label: "Fiches de révision IA", href: localeConfig.fr.generator },
-          { label: "Verbes irréguliers", href: localeConfig.fr.englishVerbs },
-        ],
-      },
-    ],
+    columns: footerColumns("fr", links),
     consentPreferences: "Gérer les cookies",
     copyright: `© 2026 ${siteConfig.name}, tous droits réservés`,
   },
