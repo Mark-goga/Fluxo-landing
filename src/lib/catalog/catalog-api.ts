@@ -1,5 +1,6 @@
-// A deck page's "Save to Fluxo": the public catalog puts that version of the set behind a short
-// code (POST /public/catalog/drafts), and the web app's /open/<code> saves it into the account.
+// A deck page's "Save to Fluxo": the public catalog puts the current version of the deck's set,
+// found by the deck's slug, behind a short code (POST /public/catalog/drafts), and the web app's
+// /open/<code> saves it into the account.
 // The shapes come from the MindAI contract (`npm run contracts:tools` regenerates them).
 import { tunnelHeaders } from "@kit/lib/tunnel-headers";
 import {
@@ -8,8 +9,10 @@ import {
 } from "@site/api/catalog/public-catalog.zod";
 
 export type CatalogDraftRequest = {
-  item: { itemId: string; version: number };
+  item: { slug: string };
   sourcePage: string;
+  /** The campaign of the visit (kit visitUtm), so the app knows where a new user came from. */
+  utm?: Record<string, string>;
   turnstileToken: string;
 };
 

@@ -3,6 +3,7 @@
 // draw; "repeat mistakes" asks only the items answered wrong. The test, the card round, the
 // topic and the mistakes are kept in localStorage, so a reload continues where it stopped.
 import { z } from "zod";
+import { visitUtm } from "@kit/lib/store-attribution";
 import { createTurnstile } from "@kit/lib/turnstile";
 import { requestWebAppEntry } from "@kit/lib/web-app-auth";
 import { deckSchema } from "@site/data/decks/deck-schema";
@@ -40,16 +41,15 @@ const pageDataSchema = z.object({
   letters: z.array(z.string()),
 });
 
-// "Save the deck to Fluxo": the catalog puts this version of the set behind a code (one
+// "Save the deck to Fluxo": the catalog puts the deck's set, by slug, behind a code (one
 // invisible Turnstile check), then the page's sign-in dialog signs a new visitor in here and
 // sends one the web app already knows straight to /open/<code>. A set the catalog no longer
 // has sends the visitor to the generator; without the dialog the link opens the code itself.
 const wireDeckSave = (root: HTMLElement) => {
-  root.querySelectorAll<HTMLAnchorElement>("a[data-deck-set]").forEach((link) => {
-    const { deckSet: itemId, deckVersion, deckPage: page = "/", deckFallback: fallback = "/", apiBase = "", siteKey = "", appUrl = "" } = link.dataset;
-    const version = Number(deckVersion);
+  root.querySelectorAll<HTMLAnchorElement>("a[data-deck-slug]").forEach((link) => {
+    const { deckSlug: slug, deckPage: page = "/", deckFallback: fallback = "/", apiBase = "", siteKey = "", appUrl = "" } = link.dataset;
     const captcha = link.parentElement?.querySelector<HTMLElement>("[data-deck-captcha]");
-    if (!itemId || !Number.isInteger(version) || !captcha) return;
+    if (!slug || !captcha) return;
     const turnstile = createTurnstile(siteKey, captcha);
     link.addEventListener("click", (event) => {
       event.preventDefault();
@@ -57,7 +57,7 @@ const wireDeckSave = (root: HTMLElement) => {
       void (async () => {
         try {
           const turnstileToken = await turnstile.token();
-          const code = await createCatalogDraft(apiBase, { item: { itemId, version }, sourcePage: page, turnstileToken });
+          const code = await createCatalogDraft(apiBase, { item: { slug }, sourcePage: page, utm: visitUtm(window), turnstileToken });
           const next = openPath(code, "deck", page);
           if (!requestWebAppEntry(saveEntry(next, "deck-save"))) window.location.assign(openUrl(appUrl, next));
         } catch (error) {

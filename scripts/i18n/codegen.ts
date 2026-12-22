@@ -46,6 +46,9 @@ const config = (localeConfig as Record<string, { generator: string; englishVerbs
 const generatorPath = config?.generator;
 const deckPath = config?.englishVerbs;
 
+const SITE_NAV = "\u0000siteNav";
+const FOOTER_COLUMNS = "\u0000footerColumns";
+
 const ident = /^[A-Za-z_$][A-Za-z0-9_$]*$/;
 const brandedPaths = new Set([
   "meta.title",
@@ -63,6 +66,8 @@ const refs = new Map<string, string>([
   [webAppLinks.signIn, "webAppLinks.signIn"],
   ...(generatorPath ? [[generatorPath, `localeConfig.${lang}.generator`] as [string, string]] : []),
   ...(deckPath ? [[deckPath, `localeConfig.${lang}.englishVerbs`] as [string, string]] : []),
+  [SITE_NAV, `siteNav("${lang}", links)`],
+  [FOOTER_COLUMNS, `footerColumns("${lang}", links)`],
 ]);
 
 const ts = (value: Json, path: string, indent = ""): string => {
@@ -127,34 +132,48 @@ const site = () => {
   content.path = `/${lang}/`;
   content.ogLocale = ogLocale;
   content.ogLocaleAlternate = "en_US";
-  const [features, pricing, , about] = content.header.nav;
-  about.href = `/${lang}/about/`;
-  content.header.nav = [features, pricing, { label: generatorLabel, href: generatorPath }, about];
   const [product, company] = content.footer.columns;
-  product.links = product.links.map((link: Link) =>
-    link.href === "/download/"
-      ? { ...link, href: `/${lang}/download/` }
-      : link.href === "/tools/notes-to-flashcards/"
-        ? { label: generatorLabel, href: generatorPath }
-        : link,
-  );
-  company.links = company.links.map((link: Link) => (link.href === "/about/" ? { ...link, href: `/${lang}/about/` } : link));
-  const tools: Link[] = [{ label: generatorLabel, href: generatorPath }];
-  if (deckPath) tools.push({ label: read("deck-page").page.breadcrumb, href: deckPath });
-  content.footer.columns = [product, company, { title: extras.toolsTitle, links: tools }];
+  const label = (column: { links: Link[] }, href: string): string => {
+    const link = column.links.find((entry) => entry.href === href);
+    if (!link) throw new Error(`landing.${lang}.json: no footer link to ${href}`);
+    return link.label;
+  };
+  const links = {
+    columns: { product: product.title, company: company.title, tools: extras.toolsTitle },
+    product: {
+      why: label(product, "#why"),
+      features: label(product, "#features"),
+      pricing: label(product, "#pricing"),
+      faq: label(product, "#faq"),
+      download: label(product, "/download/"),
+    },
+    company: {
+      about: label(company, "/about/"),
+      contact: label(company, "/support/"),
+      privacy: label(company, "/privacy/"),
+      cookies: label(company, "/cookies/"),
+      terms: label(company, "/terms/"),
+      refund: label(company, "/refund/"),
+    },
+    tools: deckPath ? { generator: generatorLabel, englishVerbs: read("deck-page").page.breadcrumb } : { generator: generatorLabel },
+  };
+  content.header.nav = SITE_NAV;
+  content.footer.columns = FOOTER_COLUMNS;
   const localized = localizePrices(content);
   const imports = [
     'import { siteConfig } from "@kit/config/site";',
     'import { brandProfiles, footerSocials } from "@site/config/brand-profiles";',
-    'import { localeConfig } from "@site/config/locales";',
     'import { storeLinks, webAppLinks } from "@site/config/stores";',
     'import type { LandingContent } from "@site/data/locales";',
+    'import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";',
   ];
   write(
     "landing",
     `${imports.join("\n")}
 
 // The home page in this language. Its blog column links the site's own tools: there is no blog in this language.
+const links: SiteLinkWords = ${ts(localizePrices(links), "")};
+
 export const landing: LandingContent = ${ts(localized, "")};
 `,
   );

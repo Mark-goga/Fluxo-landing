@@ -3,7 +3,7 @@ import { afterEach, describe, it, mock } from "node:test";
 import { CatalogDraftError, createCatalogDraft } from "./catalog-api";
 
 const REQUEST = {
-  item: { itemId: "0193d5a2-7c3e-7d2a-9b1f-3c4d5e6f7a8b", version: 2 },
+  item: { slug: "english-irregular-verbs-en" },
   sourcePage: "/en/decks/irregular-verbs/",
   turnstileToken: "token",
 };
@@ -43,7 +43,7 @@ describe("createCatalogDraft", () => {
 
   it("sends nothing when the page's item is not one the contract takes", async () => {
     const fetch = answer(201, {});
-    const bad = { ...REQUEST, item: { itemId: "not-a-uuid", version: 1 } };
+    const bad = { ...REQUEST, item: { slug: "" } };
     assert.equal(await failureOf(createCatalogDraft("https://api", bad)), "failed");
     assert.equal(fetch.mock.callCount(), 0);
   });

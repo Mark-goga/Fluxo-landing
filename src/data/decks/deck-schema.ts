@@ -1,18 +1,12 @@
 import type { z } from "zod";
-import { officialSetsControllerListResponse } from "@site/api/sets/fluxo-sets.zod";
+import { officialSetsControllerPutItemsBody } from "@site/api/sets/fluxo-sets.zod";
 
-// One official NMT deck as the JSON files in this folder hold it. The backend keeps the decks
-// (MindAI-backend …/sets/official) and checks them; `npm run sync:sets` pulls them here with the
-// Fluxo catalog set each one saves into. The shape is generated from the MindAI contract
-// (`npm run contracts:tools`), so a deck changed on the backend fails the site's build here
-// instead of drifting from a second copy of the schema.
-const officialEntrySchema = officialSetsControllerListResponse.shape.decks.element;
-
-// Every deck saves into its catalog set: a deck file without one fails the build, so no page
-// ever ships without its "save to Fluxo".
-export const deckSchema = officialEntrySchema.shape.deck.extend({
-  set: officialEntrySchema.shape.set.options[0],
-});
+// One official deck as the JSON files in this folder hold it. These files are the official decks
+// of the Fluxo catalog: `npm run catalog:publish` declares them to MindAI (the CI on every push
+// to main, the stand when it starts and on every save), and a deck page saves its deck by slug.
+// The shape is generated from the operation they are sent to (`npm run contracts:tools`), so a
+// deck the backend would refuse fails the site's build first.
+export const deckSchema = officialSetsControllerPutItemsBody.shape.items.element;
 
 export type Deck = z.infer<typeof deckSchema>;
 export type DeckKind = Deck["kind"];

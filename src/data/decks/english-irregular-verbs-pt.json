@@ -1,0 +1,684 @@
+{
+  "slug": "english-irregular-verbs-pt",
+  "version": 1,
+  "language": "pt",
+  "exam": null,
+  "subject": "english",
+  "kind": "verb",
+  "title": "Verbos irregulares em inglês",
+  "source": {
+    "label": "Wiktionary: Appendix:English irregular verbs",
+    "url": "https://en.wiktionary.org/wiki/Appendix%3AEnglish_irregular_verbs"
+  },
+  "verifiedAt": "2026-12-22",
+  "topics": [
+    {
+      "key": "aaa",
+      "title": "As três formas iguais",
+      "range": "cost – spread",
+      "items": [
+        {
+          "key": "cost",
+          "front": "cost",
+          "back": "cost — cost",
+          "extra": "custar"
+        },
+        {
+          "key": "cut",
+          "front": "cut",
+          "back": "cut — cut",
+          "extra": "cortar"
+        },
+        {
+          "key": "hit",
+          "front": "hit",
+          "back": "hit — hit",
+          "extra": "bater, acertar"
+        },
+        {
+          "key": "hurt",
+          "front": "hurt",
+          "back": "hurt — hurt",
+          "extra": "magoar, doer"
+        },
+        {
+          "key": "let",
+          "front": "let",
+          "back": "let — let",
+          "extra": "deixar, permitir"
+        },
+        {
+          "key": "put",
+          "front": "put",
+          "back": "put — put",
+          "extra": "pôr, colocar"
+        },
+        {
+          "key": "read",
+          "front": "read",
+          "back": "read — read",
+          "extra": "ler"
+        },
+        {
+          "key": "set",
+          "front": "set",
+          "back": "set — set",
+          "extra": "colocar, ajustar"
+        },
+        {
+          "key": "shut",
+          "front": "shut",
+          "back": "shut — shut",
+          "extra": "fechar"
+        },
+        {
+          "key": "spread",
+          "front": "spread",
+          "back": "spread — spread",
+          "extra": "espalhar, difundir"
+        }
+      ]
+    },
+    {
+      "key": "aba",
+      "title": "Infinitivo e particípio passado iguais",
+      "range": "become – run",
+      "items": [
+        {
+          "key": "become",
+          "front": "become",
+          "back": "became — become",
+          "extra": "tornar-se, ficar"
+        },
+        {
+          "key": "come",
+          "front": "come",
+          "back": "came — come",
+          "extra": "vir, chegar"
+        },
+        {
+          "key": "run",
+          "front": "run",
+          "back": "ran — run",
+          "extra": "correr, gerir"
+        }
+      ]
+    },
+    {
+      "key": "abb-1",
+      "title": "Pretérito e particípio passado iguais, parte 1",
+      "range": "bend – have",
+      "items": [
+        {
+          "key": "bend",
+          "front": "bend",
+          "back": "bent — bent",
+          "extra": "dobrar, curvar"
+        },
+        {
+          "key": "bleed",
+          "front": "bleed",
+          "back": "bled — bled",
+          "extra": "sangrar"
+        },
+        {
+          "key": "bring",
+          "front": "bring",
+          "back": "brought — brought",
+          "extra": "trazer"
+        },
+        {
+          "key": "build",
+          "front": "build",
+          "back": "built — built",
+          "extra": "construir"
+        },
+        {
+          "key": "burn",
+          "front": "burn",
+          "back": "burnt/burned — burnt/burned",
+          "extra": "queimar, arder"
+        },
+        {
+          "key": "buy",
+          "front": "buy",
+          "back": "bought — bought",
+          "extra": "comprar"
+        },
+        {
+          "key": "catch",
+          "front": "catch",
+          "back": "caught — caught",
+          "extra": "apanhar, capturar"
+        },
+        {
+          "key": "dig",
+          "front": "dig",
+          "back": "dug — dug",
+          "extra": "cavar, escavar"
+        },
+        {
+          "key": "dream",
+          "front": "dream",
+          "back": "dreamt/dreamed — dreamt/dreamed",
+          "extra": "sonhar"
+        },
+        {
+          "key": "feed",
+          "front": "feed",
+          "back": "fed — fed",
+          "extra": "alimentar"
+        },
+        {
+          "key": "feel",
+          "front": "feel",
+          "back": "felt — felt",
+          "extra": "sentir, sentir-se"
+        },
+        {
+          "key": "fight",
+          "front": "fight",
+          "back": "fought — fought",
+          "extra": "lutar, combater"
+        },
+        {
+          "key": "find",
+          "front": "find",
+          "back": "found — found",
+          "extra": "encontrar, achar"
+        },
+        {
+          "key": "get",
+          "front": "get",
+          "back": "got — got",
+          "extra": "conseguir, obter, receber"
+        },
+        {
+          "key": "hang",
+          "front": "hang",
+          "back": "hung — hung",
+          "extra": "pendurar, suspender"
+        },
+        {
+          "key": "have",
+          "front": "have",
+          "back": "had — had",
+          "extra": "ter"
+        }
+      ]
+    },
+    {
+      "key": "abb-2",
+      "title": "Pretérito e particípio passado iguais, parte 2",
+      "range": "hear – sell",
+      "items": [
+        {
+          "key": "hear",
+          "front": "hear",
+          "back": "heard — heard",
+          "extra": "ouvir"
+        },
+        {
+          "key": "hold",
+          "front": "hold",
+          "back": "held — held",
+          "extra": "segurar, conter"
+        },
+        {
+          "key": "keep",
+          "front": "keep",
+          "back": "kept — kept",
+          "extra": "manter, guardar"
+        },
+        {
+          "key": "lay",
+          "front": "lay",
+          "back": "laid — laid",
+          "extra": "colocar, pôr"
+        },
+        {
+          "key": "lead",
+          "front": "lead",
+          "back": "led — led",
+          "extra": "conduzir, liderar"
+        },
+        {
+          "key": "learn",
+          "front": "learn",
+          "back": "learnt/learned — learnt/learned",
+          "extra": "aprender"
+        },
+        {
+          "key": "leave",
+          "front": "leave",
+          "back": "left — left",
+          "extra": "deixar, partir, sair"
+        },
+        {
+          "key": "lend",
+          "front": "lend",
+          "back": "lent — lent",
+          "extra": "emprestar"
+        },
+        {
+          "key": "light",
+          "front": "light",
+          "back": "lit — lit",
+          "extra": "acender, iluminar"
+        },
+        {
+          "key": "lose",
+          "front": "lose",
+          "back": "lost — lost",
+          "extra": "perder"
+        },
+        {
+          "key": "make",
+          "front": "make",
+          "back": "made — made",
+          "extra": "fazer"
+        },
+        {
+          "key": "mean",
+          "front": "mean",
+          "back": "meant — meant",
+          "extra": "significar, querer dizer"
+        },
+        {
+          "key": "meet",
+          "front": "meet",
+          "back": "met — met",
+          "extra": "encontrar, conhecer"
+        },
+        {
+          "key": "pay",
+          "front": "pay",
+          "back": "paid — paid",
+          "extra": "pagar"
+        },
+        {
+          "key": "say",
+          "front": "say",
+          "back": "said — said",
+          "extra": "dizer"
+        },
+        {
+          "key": "sell",
+          "front": "sell",
+          "back": "sold — sold",
+          "extra": "vender"
+        }
+      ]
+    },
+    {
+      "key": "abb-3",
+      "title": "Pretérito e particípio passado iguais, parte 3",
+      "range": "send – win",
+      "items": [
+        {
+          "key": "send",
+          "front": "send",
+          "back": "sent — sent",
+          "extra": "enviar, mandar"
+        },
+        {
+          "key": "shine",
+          "front": "shine",
+          "back": "shone — shone",
+          "extra": "brilhar"
+        },
+        {
+          "key": "shoot",
+          "front": "shoot",
+          "back": "shot — shot",
+          "extra": "disparar, atirar"
+        },
+        {
+          "key": "sit",
+          "front": "sit",
+          "back": "sat — sat",
+          "extra": "sentar-se, estar sentado"
+        },
+        {
+          "key": "sleep",
+          "front": "sleep",
+          "back": "slept — slept",
+          "extra": "dormir"
+        },
+        {
+          "key": "smell",
+          "front": "smell",
+          "back": "smelt/smelled — smelt/smelled",
+          "extra": "cheirar"
+        },
+        {
+          "key": "spend",
+          "front": "spend",
+          "back": "spent — spent",
+          "extra": "gastar, passar"
+        },
+        {
+          "key": "stand",
+          "front": "stand",
+          "back": "stood — stood",
+          "extra": "estar de pé, levantar-se, suportar"
+        },
+        {
+          "key": "stick",
+          "front": "stick",
+          "back": "stuck — stuck",
+          "extra": "colar, aderir"
+        },
+        {
+          "key": "sweep",
+          "front": "sweep",
+          "back": "swept — swept",
+          "extra": "varrer"
+        },
+        {
+          "key": "teach",
+          "front": "teach",
+          "back": "taught — taught",
+          "extra": "ensinar"
+        },
+        {
+          "key": "tell",
+          "front": "tell",
+          "back": "told — told",
+          "extra": "contar, dizer"
+        },
+        {
+          "key": "think",
+          "front": "think",
+          "back": "thought — thought",
+          "extra": "pensar, achar"
+        },
+        {
+          "key": "understand",
+          "front": "understand",
+          "back": "understood — understood",
+          "extra": "compreender, entender, perceber"
+        },
+        {
+          "key": "win",
+          "front": "win",
+          "back": "won — won",
+          "extra": "ganhar, vencer"
+        }
+      ]
+    },
+    {
+      "key": "abc-1",
+      "title": "As três formas diferentes, parte 1",
+      "range": "be – fly",
+      "items": [
+        {
+          "key": "be",
+          "front": "be",
+          "back": "was/were — been",
+          "extra": "ser, estar"
+        },
+        {
+          "key": "beat",
+          "front": "beat",
+          "back": "beat — beaten",
+          "extra": "bater, vencer"
+        },
+        {
+          "key": "begin",
+          "front": "begin",
+          "back": "began — begun",
+          "extra": "começar, iniciar"
+        },
+        {
+          "key": "bite",
+          "front": "bite",
+          "back": "bit — bitten",
+          "extra": "morder"
+        },
+        {
+          "key": "blow",
+          "front": "blow",
+          "back": "blew — blown",
+          "extra": "soprar"
+        },
+        {
+          "key": "break",
+          "front": "break",
+          "back": "broke — broken",
+          "extra": "partir, quebrar"
+        },
+        {
+          "key": "choose",
+          "front": "choose",
+          "back": "chose — chosen",
+          "extra": "escolher"
+        },
+        {
+          "key": "do",
+          "front": "do",
+          "back": "did — done",
+          "extra": "fazer"
+        },
+        {
+          "key": "draw",
+          "front": "draw",
+          "back": "drew — drawn",
+          "extra": "desenhar, puxar"
+        },
+        {
+          "key": "drink",
+          "front": "drink",
+          "back": "drank — drunk",
+          "extra": "beber"
+        },
+        {
+          "key": "drive",
+          "front": "drive",
+          "back": "drove — driven",
+          "extra": "conduzir"
+        },
+        {
+          "key": "eat",
+          "front": "eat",
+          "back": "ate — eaten",
+          "extra": "comer"
+        },
+        {
+          "key": "fall",
+          "front": "fall",
+          "back": "fell — fallen",
+          "extra": "cair"
+        },
+        {
+          "key": "fly",
+          "front": "fly",
+          "back": "flew — flown",
+          "extra": "voar"
+        }
+      ]
+    },
+    {
+      "key": "abc-2",
+      "title": "As três formas diferentes, parte 2",
+      "range": "forbid – see",
+      "items": [
+        {
+          "key": "forbid",
+          "front": "forbid",
+          "back": "forbade — forbidden",
+          "extra": "proibir"
+        },
+        {
+          "key": "forget",
+          "front": "forget",
+          "back": "forgot — forgotten",
+          "extra": "esquecer"
+        },
+        {
+          "key": "forgive",
+          "front": "forgive",
+          "back": "forgave — forgiven",
+          "extra": "perdoar"
+        },
+        {
+          "key": "freeze",
+          "front": "freeze",
+          "back": "froze — frozen",
+          "extra": "congelar, gelar"
+        },
+        {
+          "key": "give",
+          "front": "give",
+          "back": "gave — given",
+          "extra": "dar"
+        },
+        {
+          "key": "go",
+          "front": "go",
+          "back": "went — gone",
+          "extra": "ir"
+        },
+        {
+          "key": "grow",
+          "front": "grow",
+          "back": "grew — grown",
+          "extra": "crescer"
+        },
+        {
+          "key": "hide",
+          "front": "hide",
+          "back": "hid — hidden",
+          "extra": "esconder"
+        },
+        {
+          "key": "know",
+          "front": "know",
+          "back": "knew — known",
+          "extra": "saber, conhecer"
+        },
+        {
+          "key": "lie",
+          "front": "lie",
+          "back": "lay — lain",
+          "extra": "estar deitado, deitar-se"
+        },
+        {
+          "key": "ride",
+          "front": "ride",
+          "back": "rode — ridden",
+          "extra": "cavalgar, andar de bicicleta"
+        },
+        {
+          "key": "ring",
+          "front": "ring",
+          "back": "rang — rung",
+          "extra": "tocar, soar"
+        },
+        {
+          "key": "rise",
+          "front": "rise",
+          "back": "rose — risen",
+          "extra": "subir, aumentar"
+        },
+        {
+          "key": "see",
+          "front": "see",
+          "back": "saw — seen",
+          "extra": "ver"
+        }
+      ]
+    },
+    {
+      "key": "abc-3",
+      "title": "As três formas diferentes, parte 3",
+      "range": "shake – write",
+      "items": [
+        {
+          "key": "shake",
+          "front": "shake",
+          "back": "shook — shaken",
+          "extra": "abanar, sacudir"
+        },
+        {
+          "key": "show",
+          "front": "show",
+          "back": "showed — shown",
+          "extra": "mostrar"
+        },
+        {
+          "key": "sing",
+          "front": "sing",
+          "back": "sang — sung",
+          "extra": "cantar"
+        },
+        {
+          "key": "sink",
+          "front": "sink",
+          "back": "sank — sunk",
+          "extra": "afundar"
+        },
+        {
+          "key": "speak",
+          "front": "speak",
+          "back": "spoke — spoken",
+          "extra": "falar"
+        },
+        {
+          "key": "steal",
+          "front": "steal",
+          "back": "stole — stolen",
+          "extra": "roubar"
+        },
+        {
+          "key": "swear",
+          "front": "swear",
+          "back": "swore — sworn",
+          "extra": "jurar, praguejar"
+        },
+        {
+          "key": "swim",
+          "front": "swim",
+          "back": "swam — swum",
+          "extra": "nadar"
+        },
+        {
+          "key": "take",
+          "front": "take",
+          "back": "took — taken",
+          "extra": "levar, tomar"
+        },
+        {
+          "key": "tear",
+          "front": "tear",
+          "back": "tore — torn",
+          "extra": "rasgar"
+        },
+        {
+          "key": "throw",
+          "front": "throw",
+          "back": "threw — thrown",
+          "extra": "atirar, lançar"
+        },
+        {
+          "key": "wake",
+          "front": "wake",
+          "back": "woke — woken",
+          "extra": "acordar"
+        },
+        {
+          "key": "wear",
+          "front": "wear",
+          "back": "wore — worn",
+          "extra": "vestir, usar"
+        },
+        {
+          "key": "write",
+          "front": "write",
+          "back": "wrote — written",
+          "extra": "escrever"
+        }
+      ]
+    }
+  ]
+}

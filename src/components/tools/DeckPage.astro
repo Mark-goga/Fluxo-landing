@@ -50,7 +50,6 @@ const copy = deck.ask ? { ...deckCopyUk, ask: deck.ask } : deckCopyUk;
 const cards = deckCards(data, copy);
 const firstQuiz = deckQuiz(data, TEST_SIZE, seededRandom(`${data.slug}@${data.version}`), copy);
 const groups = deckGroups(data, copy);
-const published = data.set;
 const routePath = toolPaths[deck.slug];
 const subject = subjectsUk[deck.subject];
 // The other decks of the subject: a deck page otherwise links only up to its subject and the hub.
@@ -97,10 +96,9 @@ const breadcrumbs = [
             <div class="tl-actions">
               <a
                 class="tl-btn tl-btn--primary"
-                href={saveHref({ kind: "set", ...published, page: routePath })}
+                href={saveHref({ kind: "set", slug: data.slug, page: routePath })}
                 data-web-app-link
-                data-deck-set={published.setId}
-                data-deck-version={published.version}
+                data-deck-slug={data.slug}
                 data-deck-page={routePath}
                 data-deck-fallback={toolPaths.generator}
                 data-api-base={siteConfig.leadsApiUrl}

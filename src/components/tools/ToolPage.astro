@@ -1,6 +1,7 @@
 ---
 // Shell for the tool and NMT deck pages: site header and footer. Every such page is indexed;
-// its OG cover comes from src/data/tools/pages.ts.
+// its OG cover comes from src/data/tools/pages.ts and the campaign of its store buttons from
+// src/data/seo-links.ts.
 import PageLayout from "@kit/layouts/PageLayout.astro";
 import Header from "@kit/components/Header.astro";
 import Footer from "@kit/components/Footer.astro";
@@ -10,6 +11,7 @@ import { storeLinks } from "@site/config/stores";
 import { absoluteUrl, siteConfig, type LocaleKey } from "@kit/config/site";
 import { withBrandSuffix } from "@kit/lib/page-title";
 import { toolPage } from "@site/data/tools/pages";
+import { seoCampaign } from "@site/data/seo-links";
 import "@site/styles/tools.css";
 
 interface Props {
@@ -42,6 +44,7 @@ const alternates = [
   description={description}
   canonicalPath={routePath}
   routePath={routePath}
+  seoCampaign={seoCampaign(routePath)}
   lang={locale}
   robots="index, follow"
   alternates={alternates}

@@ -12,5 +12,7 @@ scripts/nmt/.cache/
 
 scripts/decks/.cache/
 
+.indexnow/
+
 test-results/
 playwright-report/

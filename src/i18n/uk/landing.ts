@@ -9,6 +9,7 @@ import { toolPaths } from "@site/data/tools/shared-uk";
 
 const nmtFooterLinks = [
   { label: "Скільки днів до НМТ-2027", href: toolPaths.hub },
+  { label: "Застосунки для підготовки до НМТ", href: "/uk/nmt/zastosunky/" },
   { label: "Підготовка до НМТ з історії України", href: toolPaths.history },
   { label: "Тести НМТ з історії України", href: toolPaths.tests },
   ...officialYears("history").slice(0, 1).map((year) => ({ label: `НМТ-${year} з історії: завдання з відповідями`, href: officialPath("history", year) })),

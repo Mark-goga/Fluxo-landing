@@ -7,7 +7,7 @@ export type Visual = "weeks" | "history" | "year" | "persons" | "stress" | "gene
 export type CoverQuiz = { kicker: string; question: string; options: string[]; right: number };
 // The "cards" visual in another language: the notes card and three small cards (question, answer).
 export type CoverCards = { kicker: string; note: string; minis: [[string, string], [string, string], [string, string]] };
-export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl" | "es" | "de" | "cs" | "nl"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards };
+export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl" | "es" | "de" | "cs" | "nl" | "pt"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards };
 
 const UK_FOOT = "Безкоштовно · без реєстрації";
 
@@ -186,6 +186,40 @@ export const covers: Cover[] = [
         ["go", "went — gone · gaan"],
         ["take", "took — taken · nemen"],
         ["write", "wrote — written · schrijven"],
+      ],
+    },
+  },
+  {
+    id: "tool-generator-pt",
+    lang: "pt",
+    eyebrow: "Ferramenta grátis · IA",
+    title: "Criar flashcards a partir das suas notas com IA",
+    footnote: "Grátis · sem registo",
+    visual: "cards",
+    cards: {
+      kicker: "As suas notas",
+      note: "A fase fotoquímica decorre nas membranas dos tilacoides…",
+      minis: [
+        ["Onde decorre o ciclo de Calvin?", "No estroma"],
+        ["De onde vem o oxigénio?", "Da água"],
+        ["RuBisCO", "Fixa o CO2"],
+      ],
+    },
+  },
+  {
+    id: "tool-verbs-pt",
+    lang: "pt",
+    eyebrow: "Inglês · Flashcards grátis",
+    title: "Verbos irregulares em inglês: lista e quiz",
+    footnote: "102 verbos · com tradução",
+    visual: "cards",
+    cards: {
+      kicker: "Verbos irregulares",
+      note: "be — was/were — been · begin — began — begun · bring — brought — brought…",
+      minis: [
+        ["go", "went — gone · ir"],
+        ["take", "took — taken · levar, tomar"],
+        ["write", "wrote — written · escrever"],
       ],
     },
   },

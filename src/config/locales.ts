@@ -4,7 +4,7 @@ import type { KitLocale } from "@kit/config/site";
 // its texts are in src/i18n/<code>/, and src/i18n/index.ts registers that folder.
 // The kit builds the home, About and Download pages, the sitemap, hreflang and the language
 // switcher from `siteLocales` only.
-export const siteLocales = ["en", "uk", "es", "de", "fr", "pl", "cs", "nl"] as const satisfies readonly KitLocale[];
+export const siteLocales = ["en", "uk", "es", "de", "fr", "pl", "cs", "nl", "pt"] as const satisfies readonly KitLocale[];
 
 export type SiteLocale = (typeof siteLocales)[number];
 
@@ -59,6 +59,12 @@ export const localeConfig = {
     name: "Nederlands",
     generator: "/nl/flashcards-maken/",
     englishVerbs: "/nl/flashcards/onregelmatige-werkwoorden-engels/",
+  },
+  pt: {
+    code: "PT",
+    name: "Português",
+    generator: "/pt/criar-flashcards/",
+    englishVerbs: "/pt/flashcards/verbos-irregulares-ingles/",
   },
 } as const satisfies Record<SiteLocale, LocaleConfig>;
 

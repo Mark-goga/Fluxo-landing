@@ -9,7 +9,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { deckSchema, type Deck } from "../../src/data/decks/deck-schema";
 import { plain, translationsOfEnglish } from "./wiki";
-import { BACKEND_DECKS_DIR, writeDeck } from "./write-deck";
+import { DECKS_DIR, writeDeck } from "./write-deck";
 
 type Translation = {
   language: Exclude<Deck["language"], "uk">;
@@ -36,7 +36,7 @@ const withoutParticle = (word: string, language: Translation["language"]) => {
 };
 
 const run = async () => {
-  const base = deckSchema.parse(JSON.parse(readFileSync(join(BACKEND_DECKS_DIR, "nmt-english-verbs.json"), "utf8")));
+  const base = deckSchema.parse(JSON.parse(readFileSync(join(DECKS_DIR, "nmt-english-verbs.json"), "utf8")));
   const items = base.topics.flatMap((topic) => topic.items);
   const missingTopics = TRANSLATIONS.flatMap((translation) =>
     base.topics.filter((topic) => !translation.topics[topic.key]).map((topic) => `${translation.language} topic ${topic.key}: no title`),

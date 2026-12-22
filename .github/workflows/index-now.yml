@@ -1,0 +1,16 @@
+name: IndexNow
+
+# Tells Bing and the other IndexNow engines which pages a production deploy changed
+# (landing-kit index-now.yml). Vercel sends these events for every deployment of the repository.
+on:
+  repository_dispatch:
+    types: ["vercel.deployment.success", "vercel.deployment.promoted"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  index-now:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.client_payload.environment == 'production' }}
+    uses: Mark-goga/landing-kit/.github/workflows/index-now.yml@main

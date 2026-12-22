@@ -1,0 +1,32 @@
+name: Official catalog and SEO links
+
+# The decks in this repository are the official catalog of the app, and its SEO pages declare
+# their own /go links (src/data/seo-links.ts). A pull request shows what
+# would change in production; a push to main publishes it (landing-kit catalog.yml). Run this
+# workflow by hand with allowDestructive to apply a removal or another destructive change once
+# its plan is checked.
+on:
+  push:
+    branches: [main]
+    paths: ["src/data/**", "src/config/locales.ts"]
+  pull_request:
+    paths: ["src/data/**", "src/config/locales.ts"]
+  workflow_dispatch:
+    inputs:
+      allowDestructive:
+        description: "Also apply destructive changes (removals, a changed language)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    uses: Mark-goga/landing-kit/.github/workflows/catalog.yml@main
+    with:
+      publish: ${{ github.event_name != 'pull_request' }}
+      allowDestructive: ${{ inputs.allowDestructive || false }}
+    secrets:
+      BACKEND_URL: ${{ secrets.BACKEND_URL }}
+      CATALOG_PUBLISH_KEY: ${{ secrets.CATALOG_PUBLISH_KEY }}

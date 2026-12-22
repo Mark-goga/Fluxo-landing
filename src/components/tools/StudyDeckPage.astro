@@ -38,7 +38,6 @@ const cards = deckCards(data, copy);
 const firstQuiz = deckQuiz(data, TEST_SIZE, seededRandom(`${data.slug}@${data.version}`), copy);
 const groups = deckGroups(data, copy);
 const itemsTotal = cards.length;
-const published = data.set;
 const generatorPath = generatorPaths[page.locale];
 const targetHref: Record<StudyDeckTarget, string> = { generator: generatorPath, download: downloadPath(page.locale) };
 const fill = (text: string, value: string) => text.replace("{x}", value);
@@ -86,10 +85,9 @@ const searchEmpty = page.table.searchEmpty.split("{x}");
             <div class="tl-actions">
               <a
                 class="tl-btn tl-btn--primary"
-                href={saveHref({ kind: "set", ...published, page: page.path })}
+                href={saveHref({ kind: "set", slug: data.slug, page: page.path })}
                 data-web-app-link
-                data-deck-set={published.setId}
-                data-deck-version={published.version}
+                data-deck-slug={data.slug}
                 data-deck-page={page.path}
                 data-deck-fallback={generatorPath}
                 data-api-base={siteConfig.leadsApiUrl}

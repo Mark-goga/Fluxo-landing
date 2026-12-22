@@ -3,6 +3,8 @@ import { absoluteUrl, supportedLocales } from "@kit/config/site";
 import type { LocaleKey } from "@kit/config/site";
 import { aboutPath } from "@site/data/about";
 import { downloadSitemapUrls } from "@kit/lib/download";
+import { pageSitemapUrls } from "@kit/lib/pages/page-registry";
+import { answerPages } from "@site/data/answers/registry";
 import { toolPages } from "@site/data/tools/pages";
 
 // The kit's sitemap knows nothing about site-specific pages, so append the localized
@@ -54,6 +56,6 @@ const toolUrls = toolPages
 
 export async function GET() {
   const response = await kitSitemap();
-  const xml = (await response.text()).replace("</urlset>", `${aboutUrls}\n${downloadUrls}\n${legalUrls}\n${toolUrls}\n</urlset>`);
+  const xml = (await response.text()).replace("</urlset>", `${aboutUrls}\n${downloadUrls}\n${legalUrls}\n${toolUrls}\n${pageSitemapUrls(answerPages, absoluteUrl)}\n</urlset>`);
   return new Response(xml, { headers: response.headers });
 }

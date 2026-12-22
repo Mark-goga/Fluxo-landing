@@ -3,12 +3,12 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { keepTaggedOperations } from "./landing-kit/src/openapi/keep-tagged-operations";
 
-// The free tool pages call only the public Fluxo tools operations of the MindAI API, the deck
-// pages read the official decks from the public sets operations and ask the public catalog for
-// a deck's code.
+// The free tool pages call only the public Fluxo tools operations of the MindAI API. The deck
+// files are checked by the schema of the operation catalog:publish sends them to (the official
+// decks of the Fluxo catalog), and the deck pages ask the public catalog for a deck's code.
 // `npm run contracts:sync -- --source <mindai.json>` refreshes the spec they are generated from.
 const TOOLS_TAG = "public/fluxo/tools";
-const SETS_TAG = "public/fluxo/sets";
+const SETS_TAG = "admin/fluxo/sets/official";
 const CATALOG_TAG = "public/catalog";
 
 const configDir = path.dirname(fileURLToPath(import.meta.url));

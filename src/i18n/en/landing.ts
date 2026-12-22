@@ -8,7 +8,7 @@ const links: SiteLinkWords = {
   columns: { product: "Product", company: "Company", tools: "Free tools" },
   product: { why: "Why Fluxo", features: "Features", pricing: "Pricing", faq: "FAQs", download: "Download" },
   company: { about: "About Us", contact: "Contact", privacy: "Privacy Policy", cookies: "Cookie Policy", terms: "Terms of Service", refund: "Refund Policy" },
-  tools: { generator: "Notes to flashcards" },
+  tools: { generator: "Notes to flashcards", answers: [{ label: "Notes app with flashcards", href: "/notes-app-with-flashcards/" }] },
   blog: {
     label: "Blog",
     column: "Knowledge Hub",

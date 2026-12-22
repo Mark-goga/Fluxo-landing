@@ -8,71 +8,103 @@
 import * as zod from 'zod';
 
 /**
- * Every deck Fluxo publishes on its site, in the form the site renders it, with the catalog set it saves into. A deck not verified yet has no set. The site pulls this list while it is developed (`npm run sync:sets`), never while it builds.
- * @summary List the official Fluxo decks
+ * The site sends the decks it has, in batches; each one is created, gets a new version when its content changed, or stays as it is. Versions are only added, never changed. Every item is checked by the app’s schema and compiled every way the app opens it (each place and layout of a deck, the smallest, default and largest income of a blueprint in each currency); one failing item fails the request with catalog.official_invalid (400) and its problems, and nothing is written. A destructive change (a changed language or family, an update that drops over 30% of the parts) blocks the request unless allowDestructive is set. Needs the x-catalog-key header (CATALOG_PUBLISH_KEY), which only the sites’ publishing pipeline and the stand hold.
+ * @summary Declare a batch of official decks
  */
-export const officialSetsControllerListResponseDecksItemDeckSlugRegExp = new RegExp('^[a-z0-9-]+$');
-export const officialSetsControllerListResponseDecksItemDeckVersionMax = 9007199254740991;
+export const officialSetsControllerPutItemsHeader = zod.object({
+  "x-catalog-key": zod.string()
+})
 
-export const officialSetsControllerListResponseDecksItemDeckLanguageDefault = "uk";export const officialSetsControllerListResponseDecksItemDeckExamMaxOne = 24;
+export const officialSetsControllerPutItemsBodyItemsItemSlugRegExp = new RegExp('^[a-z0-9-]+$');
+export const officialSetsControllerPutItemsBodyItemsItemVersionMax = 9007199254740991;
 
-export const officialSetsControllerListResponseDecksItemDeckExamDefault = "НМТ";export const officialSetsControllerListResponseDecksItemDeckTitleMax = 200;
+export const officialSetsControllerPutItemsBodyItemsItemLanguageDefault = "uk";export const officialSetsControllerPutItemsBodyItemsItemExamMaxOne = 24;
 
-export const officialSetsControllerListResponseDecksItemDeckSourceLabelMax = 200;
+export const officialSetsControllerPutItemsBodyItemsItemExamDefault = "НМТ";export const officialSetsControllerPutItemsBodyItemsItemTitleMax = 200;
 
-export const officialSetsControllerListResponseDecksItemDeckTopicsItemKeyRegExp = new RegExp('^[a-z0-9-]+$');
-export const officialSetsControllerListResponseDecksItemDeckTopicsItemTitleMax = 200;
+export const officialSetsControllerPutItemsBodyItemsItemSourceLabelMax = 200;
 
-export const officialSetsControllerListResponseDecksItemDeckTopicsItemRangeMax = 200;
+export const officialSetsControllerPutItemsBodyItemsItemTopicsItemKeyRegExp = new RegExp('^[a-z0-9-]+$');
+export const officialSetsControllerPutItemsBodyItemsItemTopicsItemTitleMax = 200;
 
-export const officialSetsControllerListResponseDecksItemDeckTopicsItemItemsItemKeyRegExp = new RegExp('^[a-z0-9-]+$');
-export const officialSetsControllerListResponseDecksItemDeckTopicsItemItemsItemFrontMax = 200;
+export const officialSetsControllerPutItemsBodyItemsItemTopicsItemRangeMax = 200;
 
-export const officialSetsControllerListResponseDecksItemDeckTopicsItemItemsItemBackMax = 200;
+export const officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsItemKeyRegExp = new RegExp('^[a-z0-9-]+$');
+export const officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsItemFrontMax = 200;
 
-export const officialSetsControllerListResponseDecksItemDeckTopicsItemItemsItemExtraMax = 200;
+export const officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsItemBackMax = 200;
 
-export const officialSetsControllerListResponseDecksItemDeckTopicsItemItemsItemHintMax = 200;
+export const officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsItemExtraMax = 200;
 
-export const officialSetsControllerListResponseDecksItemDeckTopicsItemItemsMax = 20;
+export const officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsItemHintMax = 200;
 
-
-export const officialSetsControllerListResponseDecksItemSetSetIdRegExp = new RegExp('^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$');
-export const officialSetsControllerListResponseDecksItemSetVersionMax = 9007199254740991;
-
+export const officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsMax = 20;
 
 
-export const officialSetsControllerListResponse = zod.object({
-  "decks": zod.array(zod.object({
-  "deck": zod.object({
-  "slug": zod.string().regex(officialSetsControllerListResponseDecksItemDeckSlugRegExp),
-  "version": zod.number().max(officialSetsControllerListResponseDecksItemDeckVersionMax),
-  "language": zod.enum(['en', 'uk', 'pl', 'de', 'fr', 'pt', 'cs', 'sv', 'nb', 'es', 'nl']).default(officialSetsControllerListResponseDecksItemDeckLanguageDefault),
-  "exam": zod.union([zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckExamMaxOne),zod.null()]).default(officialSetsControllerListResponseDecksItemDeckExamDefault),
+export const officialSetsControllerPutItemsBodyItemsMax = 40;
+
+export const officialSetsControllerPutItemsBodyDryRunDefault = false;export const officialSetsControllerPutItemsBodyAllowDestructiveDefault = false;
+
+export const officialSetsControllerPutItemsBody = zod.object({
+  "items": zod.array(zod.object({
+  "slug": zod.string().regex(officialSetsControllerPutItemsBodyItemsItemSlugRegExp),
+  "version": zod.number().max(officialSetsControllerPutItemsBodyItemsItemVersionMax),
+  "language": zod.enum(['en', 'uk', 'pl', 'de', 'fr', 'pt', 'cs', 'sv', 'nb', 'es', 'nl']).default(officialSetsControllerPutItemsBodyItemsItemLanguageDefault),
+  "exam": zod.union([zod.string().min(1).max(officialSetsControllerPutItemsBodyItemsItemExamMaxOne),zod.null()]).default(officialSetsControllerPutItemsBodyItemsItemExamDefault),
   "subject": zod.enum(['history', 'ukrainian', 'math', 'english', 'literature', 'biology', 'geography', 'physics', 'chemistry', 'german', 'french', 'spanish', 'latin']),
   "kind": zod.enum(['date', 'person', 'stress', 'formula', 'verb', 'pair']),
-  "title": zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckTitleMax),
+  "title": zod.string().min(1).max(officialSetsControllerPutItemsBodyItemsItemTitleMax),
   "source": zod.object({
-  "label": zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckSourceLabelMax),
+  "label": zod.string().min(1).max(officialSetsControllerPutItemsBodyItemsItemSourceLabelMax),
   "url": zod.url()
 }),
   "verifiedAt": zod.union([zod.string(),zod.null()]),
   "topics": zod.array(zod.object({
-  "key": zod.string().regex(officialSetsControllerListResponseDecksItemDeckTopicsItemKeyRegExp),
-  "title": zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckTopicsItemTitleMax),
-  "range": zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckTopicsItemRangeMax),
+  "key": zod.string().regex(officialSetsControllerPutItemsBodyItemsItemTopicsItemKeyRegExp),
+  "title": zod.string().min(1).max(officialSetsControllerPutItemsBodyItemsItemTopicsItemTitleMax),
+  "range": zod.string().min(1).max(officialSetsControllerPutItemsBodyItemsItemTopicsItemRangeMax),
   "items": zod.array(zod.object({
-  "key": zod.string().regex(officialSetsControllerListResponseDecksItemDeckTopicsItemItemsItemKeyRegExp),
-  "front": zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckTopicsItemItemsItemFrontMax),
-  "back": zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckTopicsItemItemsItemBackMax),
-  "extra": zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckTopicsItemItemsItemExtraMax).optional(),
-  "hint": zod.string().min(1).max(officialSetsControllerListResponseDecksItemDeckTopicsItemItemsItemHintMax).optional()
-})).min(1).max(officialSetsControllerListResponseDecksItemDeckTopicsItemItemsMax)
+  "key": zod.string().regex(officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsItemKeyRegExp),
+  "front": zod.string().min(1).max(officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsItemFrontMax),
+  "back": zod.string().min(1).max(officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsItemBackMax),
+  "extra": zod.string().min(1).max(officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsItemExtraMax).optional(),
+  "hint": zod.string().min(1).max(officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsItemHintMax).optional()
+})).min(1).max(officialSetsControllerPutItemsBodyItemsItemTopicsItemItemsMax)
 })).min(1)
-}),
-  "set": zod.union([zod.object({
-  "setId": zod.uuid().regex(officialSetsControllerListResponseDecksItemSetSetIdRegExp),
-  "version": zod.number().max(officialSetsControllerListResponseDecksItemSetVersionMax)
-}),zod.null()])
+})).min(1).max(officialSetsControllerPutItemsBodyItemsMax).describe('The items as the site keeps them in its files'),
+  "dryRun": zod.boolean().optional().describe('Only plan: say what would change and write nothing'),
+  "allowDestructive": zod.boolean().optional().describe('Also apply removals, a changed language or family, and updates that drop over 30% of the parts; without it they block the whole request')
+})
+
+export const officialSetsControllerPutItemsResponseChangesItemItemIdRegExpOne = new RegExp('^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$');
+export const officialSetsControllerPutItemsResponseChangesItemVersionMaxOne = 9007199254740991;
+
+export const officialSetsControllerPutItemsResponseChangesItemAddedMin = 0;
+export const officialSetsControllerPutItemsResponseChangesItemAddedMax = 9007199254740991;
+
+export const officialSetsControllerPutItemsResponseChangesItemDroppedMin = 0;
+export const officialSetsControllerPutItemsResponseChangesItemDroppedMax = 9007199254740991;
+
+export const officialSetsControllerPutItemsResponseChangesItemChangedMin = 0;
+export const officialSetsControllerPutItemsResponseChangesItemChangedMax = 9007199254740991;
+
+export const officialSetsControllerPutItemsResponseChangesItemPartsMin = 0;
+export const officialSetsControllerPutItemsResponseChangesItemPartsMax = 9007199254740991;
+
+
+
+export const officialSetsControllerPutItemsResponse = zod.object({
+  "applied": zod.boolean(),
+  "blocked": zod.array(zod.string()),
+  "changes": zod.array(zod.object({
+  "slug": zod.string(),
+  "action": zod.enum(['create', 'update', 'same', 'remove']),
+  "itemId": zod.union([zod.uuid().regex(officialSetsControllerPutItemsResponseChangesItemItemIdRegExpOne),zod.null()]),
+  "version": zod.union([zod.number().max(officialSetsControllerPutItemsResponseChangesItemVersionMaxOne),zod.null()]),
+  "added": zod.number().min(officialSetsControllerPutItemsResponseChangesItemAddedMin).max(officialSetsControllerPutItemsResponseChangesItemAddedMax),
+  "dropped": zod.number().min(officialSetsControllerPutItemsResponseChangesItemDroppedMin).max(officialSetsControllerPutItemsResponseChangesItemDroppedMax),
+  "changed": zod.number().min(officialSetsControllerPutItemsResponseChangesItemChangedMin).max(officialSetsControllerPutItemsResponseChangesItemChangedMax),
+  "parts": zod.number().min(officialSetsControllerPutItemsResponseChangesItemPartsMin).max(officialSetsControllerPutItemsResponseChangesItemPartsMax),
+  "destructive": zod.union([zod.string(),zod.null()])
 }))
 })

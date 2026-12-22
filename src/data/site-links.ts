@@ -12,7 +12,8 @@ export type SiteLinkWords = {
   product: { why: string; features: string; pricing: string; faq: string; download: string };
   company: { about: string; contact: string; privacy: string; cookies: string; terms: string; refund: string };
   // Every free tool and deck page of the language; `englishVerbs` where localeConfig has that deck.
-  tools: { generator: string; englishVerbs?: string };
+  // `answers` are the labels of its answer pages (src/data/answers/registry.ts), by path.
+  tools: { generator: string; englishVerbs?: string; answers?: Link[] };
   // A language with a blog (blogLocales): its menu label, the footer column and the articles in it.
   blog?: { label: string; column: string; articles: Link[] };
   // The exam pages of a language that prepares for one (the NMT in Ukrainian): the menu leads to
@@ -37,6 +38,7 @@ export function toolLinks(locale: SiteLocale, words: SiteLinkWords): Link[] {
   return [
     { label: words.tools.generator, href: config.generator },
     ...(config.englishVerbs && words.tools.englishVerbs ? [{ label: words.tools.englishVerbs, href: config.englishVerbs }] : []),
+    ...(words.tools.answers ?? []),
   ];
 }
 

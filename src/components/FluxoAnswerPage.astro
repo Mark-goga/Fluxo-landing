@@ -1,0 +1,18 @@
+---
+// A page that answers one question about studying with Fluxo. Texts: src/data/answers; the page:
+// src/data/answers/registry.ts.
+import AnswerPage from "@kit/components/pages/AnswerPage.astro";
+import { homePath } from "@site/config/locales";
+import { answerCopy, reviewsOf } from "@site/data/answers";
+import { answerPage, answerPages } from "@site/data/answers/registry";
+
+interface Props {
+  path: string;
+}
+
+const page = answerPage(Astro.props.path);
+const copy = answerCopy[page.path];
+if (!copy) throw new Error(`${page.path} has no texts in src/data/answers`);
+---
+
+<AnswerPage page={page} pages={answerPages} copy={copy} homePath={homePath(page.locale)} reviews={reviewsOf(page.locale)} />

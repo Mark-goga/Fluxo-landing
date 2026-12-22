@@ -11,6 +11,7 @@ import * as es from "./es";
 import * as fr from "./fr";
 import * as nl from "./nl";
 import * as pl from "./pl";
+import * as pt from "./pt";
 import * as uk from "./uk";
 
 // Every text of the site, one folder per language. A language with a deck page adds its deck
@@ -26,7 +27,7 @@ type DeckTexts = { deckUi: StudyDeckUi; englishVerbs: StudyDeckContent };
 
 type SiteTexts = { [L in SiteLocale]: L extends StudyLocale ? LocaleTexts & DeckTexts : LocaleTexts };
 
-export const texts: SiteTexts = { en, uk, es, de, fr, pl, cs, nl };
+export const texts: SiteTexts = { en, uk, es, de, fr, pl, cs, nl, pt };
 
 const textsOf = <K extends keyof LocaleTexts>(part: K) =>
   Object.fromEntries(siteLocales.map((locale) => [locale, texts[locale][part]])) as Record<SiteLocale, LocaleTexts[K]>;

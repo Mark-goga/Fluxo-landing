@@ -19,6 +19,13 @@ const requiredEnv = (key, placeholder) => {
   return placeholder;
 };
 
+// On the live site vercel.json sends /go/<slug> to the backend's /l/<slug>. The dev server does the
+// same when LINKS_API_URL names a backend (the stand sets it).
+const linksApi = process.env.LINKS_API_URL;
+const goProxy = linksApi
+  ? { "/go/": { target: linksApi, changeOrigin: true, rewrite: (path) => path.replace(/^\/go\/([^/?]+)\/?/, "/l/$1") } }
+  : undefined;
+
 const projectRoot = fileURLToPath(new URL(".", import.meta.url));
 
 export default defineConfig({
@@ -43,6 +50,7 @@ export default defineConfig({
     },
   ],
   vite: {
+    server: { proxy: goProxy },
     resolve: {
       preserveSymlinks: true,
       alias: {
