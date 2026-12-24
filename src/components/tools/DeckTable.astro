@@ -188,41 +188,76 @@ const { groups, columns, keyStyle = "number", source } = Astro.props;
     color: var(--tl-ink-3);
   }
 
-  /* On a phone a row is the key above its meaning: two narrow columns squeeze both. */
+  /* A phone keeps every column: narrower type and a visible header, because the columns are
+     what tells the forms of a word from its translation. */
   @media (max-width: 640px) {
     .dt-group-head {
       flex-direction: column;
       gap: 4px;
     }
 
-    .dt-table,
-    .dt-table tbody,
-    .dt-table tr,
-    .dt-table th,
-    .dt-table td {
-      display: block;
-      width: auto;
+    .dt-table {
+      table-layout: fixed;
+      font-size: 15px;
+      line-height: 1.35;
     }
 
-    .dt-table tr {
-      padding: 12px 0;
+    .dt-table thead {
+      position: static;
+      width: auto;
+      height: auto;
+      overflow: visible;
+      clip: auto;
+    }
+
+    .dt-table thead th {
+      padding: 10px 10px 8px 0;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.25;
+      color: var(--tl-ink-3);
+      vertical-align: bottom;
     }
 
     .dt-table tbody th,
     .dt-table td {
-      padding: 0;
+      padding: 11px 10px 11px 0;
+      overflow-wrap: anywhere;
+      hyphens: auto;
+      -webkit-hyphenate-limit-before: 5;
+      -webkit-hyphenate-limit-after: 4;
+      hyphenate-limit-chars: 11 5 4;
     }
 
-    .dt-table tbody th {
-      margin-bottom: 4px;
+    .dt-table th:last-child,
+    .dt-table td:last-child {
+      padding-right: 0;
+    }
+
+    .dt-table th:first-child {
+      width: 30%;
     }
 
     .dt-table--number tbody th {
-      font-size: 19px;
+      font-size: 17px;
+    }
+
+    .dt-table--word tbody th {
+      font-size: 16px;
+      font-weight: 500;
     }
 
     .dt-extra {
-      display: none !important;
+      width: 32%;
+    }
+
+    .dt-table--number th:first-child,
+    .dt-table--number .dt-extra {
+      width: 25%;
+    }
+
+    .dt-table td.dt-extra {
+      font-size: 14px;
     }
   }
 </style>

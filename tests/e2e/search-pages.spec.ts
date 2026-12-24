@@ -82,3 +82,21 @@ HOMES.forEach((path) => {
     expect(overflow).toBeLessThanOrEqual(1);
   });
 });
+
+const TABLE_PAGES = ["/de/karteikarten/unregelmaessige-verben-englisch/", "/nb/flashcards/engelske-uregelrette-verb/", "/uk/nmt/istoriia-ukrainy/daty/"];
+
+TABLE_PAGES.forEach((path) => {
+  test(`the table on ${path} shows all its columns and fits the screen`, async ({ page }) => {
+    await page.goto(path);
+    const table = page.locator(".dt-table").first();
+    const columns = await table.locator("thead th").count();
+    expect(columns).toBe(3);
+    const cells = table.locator("tbody tr").first().locator("th, td");
+    await expect(cells).toHaveCount(columns);
+    const boxes = await cells.evaluateAll((items) => items.map((item) => item.getBoundingClientRect()).map(({ top, left, width }) => ({ top, left, width })));
+    expect(boxes.every(({ width }) => width > 40)).toBe(true);
+    expect(new Set(boxes.map(({ left }) => Math.round(left))).size).toBe(columns);
+    expect(new Set(boxes.map(({ top }) => Math.round(top))).size).toBe(1);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  });
+});
