@@ -20,6 +20,15 @@ export const answerPages: readonly FluxoAnswerPageEntry[] = [
     coverAlt: "Notes turned into flashcards in Fluxo",
   },
   {
+    path: "/remnote-vs-obsidian/",
+    group: "remnote-obsidian",
+    label: "RemNote vs Obsidian",
+    locale: "en",
+    priority: "0.7",
+    cover: "remnote-vs-obsidian-vs-fluxo-which-study-tool-fits-your-workflow",
+    coverAlt: "RemNote vs Obsidian vs Fluxo: which study tool fits you",
+  },
+  {
     path: "/uk/nmt/zastosunky/",
     group: "nmt-apps",
     label: "Застосунки для НМТ: порівняння",

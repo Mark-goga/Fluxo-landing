@@ -63,21 +63,21 @@ export const landing: LandingContent = {
         title: "Alles gespeichert, nichts behalten?",
         desc:
           "Notizen und Lesezeichen – aber ohne strukturiertes Wiederholen kehrst du selten zu ihnen zurück. Wissen braucht Wiederholung, um zu Erinnerung zu werden.",
-        image: "assets/card-1.png",
+        image: "assets/card-1.webp",
         imageAlt: "Alles gespeichert, nichts behalten?",
       },
       {
         title: "KI ist schnell. Dein Gedächtnis nicht?",
         desc:
           "Sofortiger Zugriff auf Informationen heißt nicht, sie zu verstehen. Lernen braucht Zeit, Wiederholung und kontinuierliche Auseinandersetzung.",
-        image: "assets/card-2.png",
+        image: "assets/card-2.webp",
         imageAlt: "KI ist schnell. Dein Gedächtnis nicht?",
       },
       {
         title: "Endlose Zusammenfassungen, kein Behalten?",
         desc:
           "Du fasst alles zusammen und weißt nach einer Woche nichts mehr. Echtes Lernen braucht aktives Frage-und-Antwort.",
-        image: "assets/card-3.png",
+        image: "assets/card-3.webp",
         imageAlt: "Endlose Zusammenfassungen, kein Behalten?",
       },
     ],
@@ -97,7 +97,7 @@ export const landing: LandingContent = {
         sticker: "purple",
         icon: "assets/tree-structure.svg",
         iconAlt: "Lernräume",
-        image: "assets/Learning_spaces.png",
+        image: "assets/Learning_spaces.webp",
         imageAlt: "Oberfläche der Lernräume",
       },
       {
@@ -109,7 +109,7 @@ export const landing: LandingContent = {
         sticker: "yellow",
         icon: "assets/pencil-line.svg",
         iconAlt: "Zusammenfassungen",
-        image: "assets/summaries _your_way.png",
+        image: "assets/summaries _your_way.webp",
         imageAlt: "Oberfläche für Zusammenfassungen",
       },
     ],
@@ -123,7 +123,7 @@ export const landing: LandingContent = {
         sticker: "green",
         icon: "assets/trend-up.svg",
         iconAlt: "Smartes Wiederholen",
-        image: "assets/smart_repetition.png",
+        image: "assets/smart_repetition.webp",
         imageAlt: "Oberfläche für Wiederholungen",
       },
       {
@@ -135,7 +135,7 @@ export const landing: LandingContent = {
         sticker: "blue",
         icon: "assets/arrows-clockwise.svg",
         iconAlt: "Funktioniert überall",
-        image: "assets/works_everywhere.png",
+        image: "assets/works_everywhere.webp",
         imageAlt: "Oberfläche für Synchronisierung",
       },
     ],
@@ -167,8 +167,8 @@ export const landing: LandingContent = {
         period: "/ Monat",
         description: "Schöpfe dein volles Lernpotenzial aus",
         featured: true,
-        tag: { src: "assets/boost-tag.png", alt: "Boost" },
-        mascot: { src: "assets/cat-boost.png", alt: "Fluxo-Katze mit Boost-Sternbrille" },
+        tag: { src: "assets/boost-tag.webp", alt: "Boost" },
+        mascot: { src: "assets/cat-boost.webp", alt: "Fluxo-Katze mit Boost-Sternbrille" },
         billing: {
           ariaLabel: "Abrechnungszeitraum",
           defaultPlan: "monthly",

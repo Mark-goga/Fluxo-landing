@@ -1,0 +1,684 @@
+{
+  "slug": "english-irregular-verbs-sv",
+  "version": 1,
+  "language": "sv",
+  "exam": null,
+  "subject": "english",
+  "kind": "verb",
+  "title": "Oregelbundna verb på engelska",
+  "source": {
+    "label": "Wiktionary: Appendix:English irregular verbs",
+    "url": "https://en.wiktionary.org/wiki/Appendix%3AEnglish_irregular_verbs"
+  },
+  "verifiedAt": "2026-12-23",
+  "topics": [
+    {
+      "key": "aaa",
+      "title": "Alla tre formerna lika",
+      "range": "cost – spread",
+      "items": [
+        {
+          "key": "cost",
+          "front": "cost",
+          "back": "cost — cost",
+          "extra": "kosta"
+        },
+        {
+          "key": "cut",
+          "front": "cut",
+          "back": "cut — cut",
+          "extra": "skära, klippa"
+        },
+        {
+          "key": "hit",
+          "front": "hit",
+          "back": "hit — hit",
+          "extra": "slå, träffa"
+        },
+        {
+          "key": "hurt",
+          "front": "hurt",
+          "back": "hurt — hurt",
+          "extra": "göra ont, skada, såra"
+        },
+        {
+          "key": "let",
+          "front": "let",
+          "back": "let — let",
+          "extra": "låta"
+        },
+        {
+          "key": "put",
+          "front": "put",
+          "back": "put — put",
+          "extra": "lägga, sätta, ställa"
+        },
+        {
+          "key": "read",
+          "front": "read",
+          "back": "read — read",
+          "extra": "läsa"
+        },
+        {
+          "key": "set",
+          "front": "set",
+          "back": "set — set",
+          "extra": "ställa in, sätta"
+        },
+        {
+          "key": "shut",
+          "front": "shut",
+          "back": "shut — shut",
+          "extra": "stänga"
+        },
+        {
+          "key": "spread",
+          "front": "spread",
+          "back": "spread — spread",
+          "extra": "sprida, breda"
+        }
+      ]
+    },
+    {
+      "key": "aba",
+      "title": "Infinitiv och perfekt particip lika",
+      "range": "become – run",
+      "items": [
+        {
+          "key": "become",
+          "front": "become",
+          "back": "became — become",
+          "extra": "bli"
+        },
+        {
+          "key": "come",
+          "front": "come",
+          "back": "came — come",
+          "extra": "komma"
+        },
+        {
+          "key": "run",
+          "front": "run",
+          "back": "ran — run",
+          "extra": "springa, löpa"
+        }
+      ]
+    },
+    {
+      "key": "abb-1",
+      "title": "Preteritum och perfekt particip lika, del 1",
+      "range": "bend – have",
+      "items": [
+        {
+          "key": "bend",
+          "front": "bend",
+          "back": "bent — bent",
+          "extra": "böja"
+        },
+        {
+          "key": "bleed",
+          "front": "bleed",
+          "back": "bled — bled",
+          "extra": "blöda"
+        },
+        {
+          "key": "bring",
+          "front": "bring",
+          "back": "brought — brought",
+          "extra": "ta med, medföra"
+        },
+        {
+          "key": "build",
+          "front": "build",
+          "back": "built — built",
+          "extra": "bygga"
+        },
+        {
+          "key": "burn",
+          "front": "burn",
+          "back": "burnt/burned — burnt/burned",
+          "extra": "brinna, bränna"
+        },
+        {
+          "key": "buy",
+          "front": "buy",
+          "back": "bought — bought",
+          "extra": "köpa"
+        },
+        {
+          "key": "catch",
+          "front": "catch",
+          "back": "caught — caught",
+          "extra": "fånga, hinna"
+        },
+        {
+          "key": "dig",
+          "front": "dig",
+          "back": "dug — dug",
+          "extra": "gräva"
+        },
+        {
+          "key": "dream",
+          "front": "dream",
+          "back": "dreamt/dreamed — dreamt/dreamed",
+          "extra": "drömma"
+        },
+        {
+          "key": "feed",
+          "front": "feed",
+          "back": "fed — fed",
+          "extra": "mata, utfodra"
+        },
+        {
+          "key": "feel",
+          "front": "feel",
+          "back": "felt — felt",
+          "extra": "känna, må"
+        },
+        {
+          "key": "fight",
+          "front": "fight",
+          "back": "fought — fought",
+          "extra": "slåss, kämpa, strida"
+        },
+        {
+          "key": "find",
+          "front": "find",
+          "back": "found — found",
+          "extra": "hitta, finna"
+        },
+        {
+          "key": "get",
+          "front": "get",
+          "back": "got — got",
+          "extra": "få, skaffa"
+        },
+        {
+          "key": "hang",
+          "front": "hang",
+          "back": "hung — hung",
+          "extra": "hänga"
+        },
+        {
+          "key": "have",
+          "front": "have",
+          "back": "had — had",
+          "extra": "ha"
+        }
+      ]
+    },
+    {
+      "key": "abb-2",
+      "title": "Preteritum och perfekt particip lika, del 2",
+      "range": "hear – sell",
+      "items": [
+        {
+          "key": "hear",
+          "front": "hear",
+          "back": "heard — heard",
+          "extra": "höra"
+        },
+        {
+          "key": "hold",
+          "front": "hold",
+          "back": "held — held",
+          "extra": "hålla"
+        },
+        {
+          "key": "keep",
+          "front": "keep",
+          "back": "kept — kept",
+          "extra": "behålla, bevara"
+        },
+        {
+          "key": "lay",
+          "front": "lay",
+          "back": "laid — laid",
+          "extra": "lägga"
+        },
+        {
+          "key": "lead",
+          "front": "lead",
+          "back": "led — led",
+          "extra": "leda, föra"
+        },
+        {
+          "key": "learn",
+          "front": "learn",
+          "back": "learnt/learned — learnt/learned",
+          "extra": "lära sig"
+        },
+        {
+          "key": "leave",
+          "front": "leave",
+          "back": "left — left",
+          "extra": "lämna, åka"
+        },
+        {
+          "key": "lend",
+          "front": "lend",
+          "back": "lent — lent",
+          "extra": "låna ut"
+        },
+        {
+          "key": "light",
+          "front": "light",
+          "back": "lit — lit",
+          "extra": "tända, lysa upp"
+        },
+        {
+          "key": "lose",
+          "front": "lose",
+          "back": "lost — lost",
+          "extra": "förlora, tappa bort"
+        },
+        {
+          "key": "make",
+          "front": "make",
+          "back": "made — made",
+          "extra": "göra, tillverka"
+        },
+        {
+          "key": "mean",
+          "front": "mean",
+          "back": "meant — meant",
+          "extra": "betyda, mena"
+        },
+        {
+          "key": "meet",
+          "front": "meet",
+          "back": "met — met",
+          "extra": "träffa, möta"
+        },
+        {
+          "key": "pay",
+          "front": "pay",
+          "back": "paid — paid",
+          "extra": "betala"
+        },
+        {
+          "key": "say",
+          "front": "say",
+          "back": "said — said",
+          "extra": "säga"
+        },
+        {
+          "key": "sell",
+          "front": "sell",
+          "back": "sold — sold",
+          "extra": "sälja"
+        }
+      ]
+    },
+    {
+      "key": "abb-3",
+      "title": "Preteritum och perfekt particip lika, del 3",
+      "range": "send – win",
+      "items": [
+        {
+          "key": "send",
+          "front": "send",
+          "back": "sent — sent",
+          "extra": "skicka, sända"
+        },
+        {
+          "key": "shine",
+          "front": "shine",
+          "back": "shone — shone",
+          "extra": "skina, lysa"
+        },
+        {
+          "key": "shoot",
+          "front": "shoot",
+          "back": "shot — shot",
+          "extra": "skjuta"
+        },
+        {
+          "key": "sit",
+          "front": "sit",
+          "back": "sat — sat",
+          "extra": "sitta"
+        },
+        {
+          "key": "sleep",
+          "front": "sleep",
+          "back": "slept — slept",
+          "extra": "sova"
+        },
+        {
+          "key": "smell",
+          "front": "smell",
+          "back": "smelt/smelled — smelt/smelled",
+          "extra": "lukta, dofta"
+        },
+        {
+          "key": "spend",
+          "front": "spend",
+          "back": "spent — spent",
+          "extra": "spendera, tillbringa"
+        },
+        {
+          "key": "stand",
+          "front": "stand",
+          "back": "stood — stood",
+          "extra": "stå"
+        },
+        {
+          "key": "stick",
+          "front": "stick",
+          "back": "stuck — stuck",
+          "extra": "fastna, fästa"
+        },
+        {
+          "key": "sweep",
+          "front": "sweep",
+          "back": "swept — swept",
+          "extra": "sopa"
+        },
+        {
+          "key": "teach",
+          "front": "teach",
+          "back": "taught — taught",
+          "extra": "undervisa, lära ut"
+        },
+        {
+          "key": "tell",
+          "front": "tell",
+          "back": "told — told",
+          "extra": "berätta, säga till"
+        },
+        {
+          "key": "think",
+          "front": "think",
+          "back": "thought — thought",
+          "extra": "tänka, tro"
+        },
+        {
+          "key": "understand",
+          "front": "understand",
+          "back": "understood — understood",
+          "extra": "förstå"
+        },
+        {
+          "key": "win",
+          "front": "win",
+          "back": "won — won",
+          "extra": "vinna"
+        }
+      ]
+    },
+    {
+      "key": "abc-1",
+      "title": "Alla tre formerna olika, del 1",
+      "range": "be – fly",
+      "items": [
+        {
+          "key": "be",
+          "front": "be",
+          "back": "was/were — been",
+          "extra": "vara"
+        },
+        {
+          "key": "beat",
+          "front": "beat",
+          "back": "beat — beaten",
+          "extra": "slå, besegra"
+        },
+        {
+          "key": "begin",
+          "front": "begin",
+          "back": "began — begun",
+          "extra": "börja"
+        },
+        {
+          "key": "bite",
+          "front": "bite",
+          "back": "bit — bitten",
+          "extra": "bita"
+        },
+        {
+          "key": "blow",
+          "front": "blow",
+          "back": "blew — blown",
+          "extra": "blåsa"
+        },
+        {
+          "key": "break",
+          "front": "break",
+          "back": "broke — broken",
+          "extra": "ha sönder, bryta, gå sönder"
+        },
+        {
+          "key": "choose",
+          "front": "choose",
+          "back": "chose — chosen",
+          "extra": "välja"
+        },
+        {
+          "key": "do",
+          "front": "do",
+          "back": "did — done",
+          "extra": "göra"
+        },
+        {
+          "key": "draw",
+          "front": "draw",
+          "back": "drew — drawn",
+          "extra": "rita, dra"
+        },
+        {
+          "key": "drink",
+          "front": "drink",
+          "back": "drank — drunk",
+          "extra": "dricka"
+        },
+        {
+          "key": "drive",
+          "front": "drive",
+          "back": "drove — driven",
+          "extra": "köra"
+        },
+        {
+          "key": "eat",
+          "front": "eat",
+          "back": "ate — eaten",
+          "extra": "äta"
+        },
+        {
+          "key": "fall",
+          "front": "fall",
+          "back": "fell — fallen",
+          "extra": "falla"
+        },
+        {
+          "key": "fly",
+          "front": "fly",
+          "back": "flew — flown",
+          "extra": "flyga"
+        }
+      ]
+    },
+    {
+      "key": "abc-2",
+      "title": "Alla tre formerna olika, del 2",
+      "range": "forbid – see",
+      "items": [
+        {
+          "key": "forbid",
+          "front": "forbid",
+          "back": "forbade — forbidden",
+          "extra": "förbjuda"
+        },
+        {
+          "key": "forget",
+          "front": "forget",
+          "back": "forgot — forgotten",
+          "extra": "glömma"
+        },
+        {
+          "key": "forgive",
+          "front": "forgive",
+          "back": "forgave — forgiven",
+          "extra": "förlåta"
+        },
+        {
+          "key": "freeze",
+          "front": "freeze",
+          "back": "froze — frozen",
+          "extra": "frysa"
+        },
+        {
+          "key": "give",
+          "front": "give",
+          "back": "gave — given",
+          "extra": "ge"
+        },
+        {
+          "key": "go",
+          "front": "go",
+          "back": "went — gone",
+          "extra": "gå, åka"
+        },
+        {
+          "key": "grow",
+          "front": "grow",
+          "back": "grew — grown",
+          "extra": "växa, odla"
+        },
+        {
+          "key": "hide",
+          "front": "hide",
+          "back": "hid — hidden",
+          "extra": "gömma, dölja"
+        },
+        {
+          "key": "know",
+          "front": "know",
+          "back": "knew — known",
+          "extra": "veta, känna, kunna"
+        },
+        {
+          "key": "lie",
+          "front": "lie",
+          "back": "lay — lain",
+          "extra": "ligga"
+        },
+        {
+          "key": "ride",
+          "front": "ride",
+          "back": "rode — ridden",
+          "extra": "rida, åka"
+        },
+        {
+          "key": "ring",
+          "front": "ring",
+          "back": "rang — rung",
+          "extra": "ringa"
+        },
+        {
+          "key": "rise",
+          "front": "rise",
+          "back": "rose — risen",
+          "extra": "stiga, gå upp"
+        },
+        {
+          "key": "see",
+          "front": "see",
+          "back": "saw — seen",
+          "extra": "se"
+        }
+      ]
+    },
+    {
+      "key": "abc-3",
+      "title": "Alla tre formerna olika, del 3",
+      "range": "shake – write",
+      "items": [
+        {
+          "key": "shake",
+          "front": "shake",
+          "back": "shook — shaken",
+          "extra": "skaka"
+        },
+        {
+          "key": "show",
+          "front": "show",
+          "back": "showed — shown",
+          "extra": "visa"
+        },
+        {
+          "key": "sing",
+          "front": "sing",
+          "back": "sang — sung",
+          "extra": "sjunga"
+        },
+        {
+          "key": "sink",
+          "front": "sink",
+          "back": "sank — sunk",
+          "extra": "sjunka"
+        },
+        {
+          "key": "speak",
+          "front": "speak",
+          "back": "spoke — spoken",
+          "extra": "tala, prata"
+        },
+        {
+          "key": "steal",
+          "front": "steal",
+          "back": "stole — stolen",
+          "extra": "stjäla"
+        },
+        {
+          "key": "swear",
+          "front": "swear",
+          "back": "swore — sworn",
+          "extra": "svära"
+        },
+        {
+          "key": "swim",
+          "front": "swim",
+          "back": "swam — swum",
+          "extra": "simma"
+        },
+        {
+          "key": "take",
+          "front": "take",
+          "back": "took — taken",
+          "extra": "ta"
+        },
+        {
+          "key": "tear",
+          "front": "tear",
+          "back": "tore — torn",
+          "extra": "riva"
+        },
+        {
+          "key": "throw",
+          "front": "throw",
+          "back": "threw — thrown",
+          "extra": "kasta"
+        },
+        {
+          "key": "wake",
+          "front": "wake",
+          "back": "woke — woken",
+          "extra": "vakna, väcka"
+        },
+        {
+          "key": "wear",
+          "front": "wear",
+          "back": "wore — worn",
+          "extra": "ha på sig, bära"
+        },
+        {
+          "key": "write",
+          "front": "write",
+          "back": "wrote — written",
+          "extra": "skriva"
+        }
+      ]
+    }
+  ]
+}

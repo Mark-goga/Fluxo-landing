@@ -7,7 +7,7 @@ export type Visual = "weeks" | "history" | "year" | "persons" | "stress" | "gene
 export type CoverQuiz = { kicker: string; question: string; options: string[]; right: number };
 // The "cards" visual in another language: the notes card and three small cards (question, answer).
 export type CoverCards = { kicker: string; note: string; minis: [[string, string], [string, string], [string, string]] };
-export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl" | "es" | "de" | "cs" | "nl" | "pt"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards };
+export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl" | "es" | "de" | "cs" | "nl" | "pt" | "sv" | "nb"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards };
 
 const UK_FOOT = "Безкоштовно · без реєстрації";
 
@@ -220,6 +220,74 @@ export const covers: Cover[] = [
         ["go", "went — gone · ir"],
         ["take", "took — taken · levar, tomar"],
         ["write", "wrote — written · escrever"],
+      ],
+    },
+  },
+  {
+    id: "tool-generator-sv",
+    lang: "sv",
+    eyebrow: "Gratis verktyg · AI",
+    title: "Skapa flashcards från dina anteckningar med AI",
+    footnote: "Gratis · inget konto",
+    visual: "cards",
+    cards: {
+      kicker: "Dina anteckningar",
+      note: "Ljusreaktionerna sker i tylakoidmembranen…",
+      minis: [
+        ["Var sker Calvincykeln?", "I stroma"],
+        ["Varifrån kommer syrgasen?", "Från vattnet"],
+        ["RuBisCO", "Fixerar CO2"],
+      ],
+    },
+  },
+  {
+    id: "tool-verbs-sv",
+    lang: "sv",
+    eyebrow: "Engelska · Gratis flashcards",
+    title: "Oregelbundna verb på engelska: lista och quiz",
+    footnote: "102 verb · med översättning",
+    visual: "cards",
+    cards: {
+      kicker: "Oregelbundna verb",
+      note: "be — was/were — been · begin — began — begun · bring — brought — brought…",
+      minis: [
+        ["go", "went — gone · gå, åka"],
+        ["take", "took — taken · ta"],
+        ["write", "wrote — written · skriva"],
+      ],
+    },
+  },
+  {
+    id: "tool-generator-nb",
+    lang: "nb",
+    eyebrow: "Gratis verktøy · KI",
+    title: "Lag flashcards av notatene dine med KI",
+    footnote: "Gratis · uten konto",
+    visual: "cards",
+    cards: {
+      kicker: "Notatene dine",
+      note: "Lysreaksjonene skjer i tylakoidmembranene…",
+      minis: [
+        ["Hvor går calvinsyklusen?", "I stroma"],
+        ["Kilden til oksygenet?", "Vann"],
+        ["Rubisko", "Binder CO2"],
+      ],
+    },
+  },
+  {
+    id: "tool-verbs-nb",
+    lang: "nb",
+    eyebrow: "Engelsk · Gratis flashcards",
+    title: "Uregelrette verb på engelsk: liste og quiz",
+    footnote: "102 verb · med oversettelse",
+    visual: "cards",
+    cards: {
+      kicker: "Uregelrette verb",
+      note: "be — was/were — been · begin — began — begun · bring — brought — brought…",
+      minis: [
+        ["go", "went — gone · gå, dra"],
+        ["take", "took — taken · ta"],
+        ["write", "wrote — written · skrive"],
       ],
     },
   },

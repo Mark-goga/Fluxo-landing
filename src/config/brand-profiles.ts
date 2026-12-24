@@ -2,14 +2,16 @@ import { appStoreListing, storeLinks } from "./stores";
 
 // Fluxo's own social accounts: the footer icons in every language and part of `sameAs`.
 export const socialProfiles = {
-  tiktok: "https://www.tiktok.com/@fluxo_education",
+  tiktok: "https://www.tiktok.com/@fluxo_today",
   instagram: "https://www.instagram.com/fluxo_education/",
+  youtube: "https://www.youtube.com/@fluxo_education",
 };
 
 // The footer's social links. The kit picks the icon by the label, so it stays the network's name.
 export const footerSocials = [
   { label: "TikTok", href: socialProfiles.tiktok },
   { label: "Instagram", href: socialProfiles.instagram },
+  { label: "YouTube", href: socialProfiles.youtube },
 ];
 
 // Public profiles of Fluxo elsewhere, rendered as `sameAs` on the Organization so Google
@@ -20,6 +22,7 @@ export const brandProfiles = [
   storeLinks.googlePlay,
   socialProfiles.tiktok,
   socialProfiles.instagram,
+  socialProfiles.youtube,
   "https://www.producthunt.com/products/fluxo-5",
   "https://www.indiehackers.com/product/fluxo-3",
   "https://www.uneed.best/tool/fluxo",

@@ -4,6 +4,11 @@
   "cleanUrls": false,
   "redirects": [
     {
+      "source": "/:section(blog)/remnote-vs-obsidian-vs-fluxo-which-study-tool-fits-your-workflow/",
+      "destination": "/remnote-vs-obsidian/",
+      "permanent": true
+    },
+    {
       "source": "/blog/active-recall-why-retrieval-beats-re-reading/",
       "destination": "/blog/why-rereading-notes-doesn-t-work-and-what-does/",
       "permanent": true

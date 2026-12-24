@@ -1,5 +1,6 @@
 ---
 import LandingPage from "@kit/components/LandingPage.astro";
+import HomeLinks from "@site/components/HomeLinks.astro";
 import { siteLocales, type SiteLocale } from "@site/config/locales";
 import { storeLinks } from "@site/config/stores";
 
@@ -9,4 +10,6 @@ export const getStaticPaths = () =>
 const locale = Astro.params.locale as SiteLocale;
 ---
 
-<LandingPage locale={locale} storeLinks={storeLinks} />
+<LandingPage locale={locale} storeLinks={storeLinks}>
+  <HomeLinks slot="after-features" locale={locale} />
+</LandingPage>

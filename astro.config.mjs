@@ -4,6 +4,10 @@ import { fileURLToPath } from "node:url";
 import { resolve } from "node:path";
 import mdx from "@astrojs/mdx";
 import { verifyOgCovers } from "./landing-kit/src/scripts/verify-og-covers.mjs";
+import rehypeArticleLinks from "./scripts/build/rehype-article-links.mjs";
+import { verifyHtmlSize } from "./scripts/build/verify-html-size.mjs";
+import { useWebpSiblings } from "./scripts/build/use-webp-siblings.mjs";
+import { articleTextLinks } from "./src/data/article-text-links.mjs";
 import rehypeLazyImages from "./landing-kit/src/lib/rehype-lazy-images.mjs";
 
 const env = loadEnv(process.env.NODE_ENV || "production", process.cwd(), "");
@@ -33,10 +37,18 @@ export default defineConfig({
   site: requiredEnv("SITE_URL", "http://localhost:4321"),
   base: requiredEnv("ASTRO_BASE_PATH", "/"),
   markdown: {
-    rehypePlugins: [rehypeLazyImages],
+    rehypePlugins: [rehypeLazyImages, [rehypeArticleLinks, { links: articleTextLinks }]],
   },
   integrations: [
     mdx(),
+    {
+      name: "use-webp-siblings",
+      hooks: { "astro:build:done": ({ dir }) => useWebpSiblings(fileURLToPath(dir)) },
+    },
+    {
+      name: "verify-html-size",
+      hooks: { "astro:build:done": ({ dir }) => verifyHtmlSize(fileURLToPath(dir)) },
+    },
     {
       name: "verify-og-covers",
       hooks: {

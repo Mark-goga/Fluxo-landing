@@ -1,12 +1,14 @@
 import type { LocaleKey } from "@kit/config/site";
 import type { AnswerCopy } from "@kit/lib/pages/answer-page";
 import { notesApp } from "@site/i18n/en/notes-app";
+import { remnoteVsObsidian } from "@site/i18n/en/remnote-vs-obsidian";
 import { nmtApps } from "@site/i18n/uk/nmt-apps";
 import { storeReviews } from "./reviews";
 
 // The texts of the answer pages, by the page's path.
 export const answerCopy: Readonly<Record<string, AnswerCopy>> = {
   "/notes-app-with-flashcards/": notesApp,
+  "/remnote-vs-obsidian/": remnoteVsObsidian,
   "/uk/nmt/zastosunky/": nmtApps,
 };
 

@@ -1,6 +1,9 @@
 ---
 import LandingPage from "@kit/components/LandingPage.astro";
+import HomeLinks from "@site/components/HomeLinks.astro";
 import { storeLinks } from "@site/config/stores";
 ---
 
-<LandingPage locale="en" storeLinks={storeLinks} />
+<LandingPage locale="en" storeLinks={storeLinks}>
+  <HomeLinks slot="after-features" locale="en" />
+</LandingPage>

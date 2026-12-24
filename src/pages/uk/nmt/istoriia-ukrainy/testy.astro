@@ -5,8 +5,7 @@ import SaveToFluxo from "@site/components/tools/SaveToFluxo.astro";
 import Breadcrumb from "@kit/components/Breadcrumb.astro";
 import FaqAccordion from "@kit/components/FaqAccordion.astro";
 import { decks } from "@site/data/decks";
-import { deckCopyUk } from "@site/data/tools/deck-copy-uk";
-import { nmtTaskCopyUk } from "@site/data/tools/nmt-tests-copy-uk";
+import { HISTORY_TESTS_DATA_PATH, historyTests } from "@site/data/tools/nmt-history-tests";
 import {
   SOURCE_LABEL_UK,
   UPDATED_ISO,
@@ -19,7 +18,7 @@ import {
   toolPaths,
 } from "@site/data/tools/shared-uk";
 import { officialPath } from "@site/data/tools/nmt-subjects-uk";
-import { officialTests, officialYears } from "@site/data/nmt-official";
+import { officialYears } from "@site/data/nmt-official";
 import type { OfficialTask } from "@site/data/nmt-official/schema";
 import { officialMockSet, officialPool } from "@site/lib/tools/mixed-sets";
 import { FULL_SET, TOPIC_SET } from "@site/lib/tools/nmt-tasks";
@@ -29,8 +28,7 @@ import { seededRandom } from "@site/lib/tools/random";
 import { learningResourceLd } from "@site/lib/tools/structured-data";
 
 const LETTERS = ["А", "Б", "В", "Г", "Д"];
-const TRAINING_LABEL = "Тренувальне завдання";
-const pool = officialPool(officialTests.filter((test) => test.subject === "history"));
+const pool = officialPool(historyTests);
 const years = officialYears("history");
 const yearSpan = `${years.at(-1)}–${years[0]}`;
 const firstSet = officialMockSet(pool, seededRandom(`nmt-history-mock@${pool.length}`), officialCopyUk);
@@ -109,18 +107,6 @@ const faq = [
   },
 ];
 
-const pageData = JSON.stringify({
-  dates: decks.dates,
-  persons: decks.persons,
-  pool,
-  copy: nmtTaskCopyUk,
-  officialCopy: officialCopyUk,
-  trainingLabel: TRAINING_LABEL,
-  practice: deckCopyUk,
-  quizLabels: nmtQuizLabelsUk,
-  letters: LETTERS,
-}).replace(/</g, "\\u003c");
-
 const jsonLd = learningResourceLd({
   type: "Quiz",
   name: metaTitle,
@@ -134,8 +120,7 @@ const jsonLd = learningResourceLd({
 ---
 
 <ToolPage locale="uk" title={metaTitle} description={metaDescription} routePath={toolPaths.tests} jsonLd={jsonLd}>
-  <div data-test-page>
-    <script type="application/json" data-test-json set:html={pageData} />
+  <div data-test-page data-test-src={HISTORY_TESTS_DATA_PATH}>
     <section class="tl-hero">
       <div class="tl-wrap tl-hero-grid tests-hero">
         <div class="tl-hero-copy">
@@ -190,6 +175,10 @@ const jsonLd = learningResourceLd({
             </select>
           </label>
           <p class="tl-meta tests-saved">Відповіді зберігаються в цьому браузері: тест можна закрити й продовжити пізніше.</p>
+          <div class="tests-failed" role="alert" data-test-failed hidden>
+            <p>Не вдалося завантажити завдання. Перевір інтернет і спробуй ще раз.</p>
+            <button class="tl-btn tl-btn--quiet tl-btn--sm" type="button">Спробувати ще раз</button>
+          </div>
         </div>
         <QuizPlayer title="Пробний тест" labels={nmtQuizLabelsUk} letters={firstSet[0]?.letters ?? LETTERS} first={firstSet[0]} total={fullCount} />
       </div>
@@ -337,6 +326,12 @@ const jsonLd = learningResourceLd({
 </script>
 
 <style>
+  .tests-failed:not([hidden]) {
+    display: grid;
+    justify-items: start;
+    gap: 10px;
+    margin-top: 16px;
+  }
   .tests-hero {
     align-items: center;
   }

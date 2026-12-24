@@ -10,6 +10,7 @@ export const brandTokens: BrandTokens = {
   faviconPath: "assets/favicon.png",
   faviconDarkPath: "assets/favicon-dark.png",
   ogImagePath: "/assets/Photo_herosection_NEW.png",
+  heroImagePath: "assets/Photo_herosection_NEW.webp",
   googleFontsUrl:
     "https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..900&display=swap",
   logoPath: "assets/logo-fluxo.png",

@@ -8,7 +8,7 @@ const links: SiteLinkWords = {
   columns: { product: "Product", company: "Company", tools: "Free tools" },
   product: { why: "Why Fluxo", features: "Features", pricing: "Pricing", faq: "FAQs", download: "Download" },
   company: { about: "About Us", contact: "Contact", privacy: "Privacy Policy", cookies: "Cookie Policy", terms: "Terms of Service", refund: "Refund Policy" },
-  tools: { generator: "Notes to flashcards", answers: [{ label: "Notes app with flashcards", href: "/notes-app-with-flashcards/" }] },
+  tools: { generator: "Notes to flashcards", answers: [{ label: "Notes app with flashcards", href: "/notes-app-with-flashcards/" }, { label: "RemNote vs Obsidian", href: "/remnote-vs-obsidian/" }] },
   blog: {
     label: "Blog",
     column: "Knowledge Hub",
@@ -63,21 +63,21 @@ export const landing: LandingContent = {
         title: "Save everything, remember nothing?",
         desc:
           "Notes and bookmarks, but without structured review they are rarely revisited. Knowledge needs repetition to turn into memory.",
-        image: "assets/card-1.png",
+        image: "assets/card-1.webp",
         imageAlt: "Save everything, remember nothing?",
       },
       {
         title: "AI is fast. Your memory is not?",
         desc:
           "Having instant access to information doesn't mean understanding it. Learning requires time, repetition, and consistent engagement.",
-        image: "assets/card-2.png",
+        image: "assets/card-2.webp",
         imageAlt: "AI is fast. Your memory is not?",
       },
       {
         title: "Endless summaries, no retention?",
         desc:
           "You summarize everything but remember nothing after a week. True learning requires active call-and-response.",
-        image: "assets/card-3.png",
+        image: "assets/card-3.webp",
         imageAlt: "Endless summaries, no retention?",
       },
     ],
@@ -97,7 +97,7 @@ export const landing: LandingContent = {
         sticker: "purple",
         icon: "assets/tree-structure.svg",
         iconAlt: "Learning spaces",
-        image: "assets/Learning_spaces.png",
+        image: "assets/Learning_spaces.webp",
         imageAlt: "Learning spaces interface",
       },
       {
@@ -109,7 +109,7 @@ export const landing: LandingContent = {
         sticker: "yellow",
         icon: "assets/pencil-line.svg",
         iconAlt: "Summaries",
-        image: "assets/summaries _your_way.png",
+        image: "assets/summaries _your_way.webp",
         imageAlt: "Summaries interface",
       },
     ],
@@ -123,7 +123,7 @@ export const landing: LandingContent = {
         sticker: "green",
         icon: "assets/trend-up.svg",
         iconAlt: "Smart repetition",
-        image: "assets/smart_repetition.png",
+        image: "assets/smart_repetition.webp",
         imageAlt: "Smart repetition interface",
       },
       {
@@ -135,7 +135,7 @@ export const landing: LandingContent = {
         sticker: "blue",
         icon: "assets/arrows-clockwise.svg",
         iconAlt: "Works everywhere",
-        image: "assets/works_everywhere.png",
+        image: "assets/works_everywhere.webp",
         imageAlt: "Works everywhere interface",
       },
     ],
@@ -167,8 +167,8 @@ export const landing: LandingContent = {
         period: "/ month",
         description: "Unlock your full learning potential",
         featured: true,
-        tag: { src: "assets/boost-tag.png", alt: "Boost" },
-        mascot: { src: "assets/cat-boost.png", alt: "Fluxo cat in star-shaped Boost glasses" },
+        tag: { src: "assets/boost-tag.webp", alt: "Boost" },
+        mascot: { src: "assets/cat-boost.webp", alt: "Fluxo cat in star-shaped Boost glasses" },
         billing: {
           ariaLabel: "Billing period",
           defaultPlan: "monthly",

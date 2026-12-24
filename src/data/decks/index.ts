@@ -36,6 +36,8 @@ import englishVerbsDe from "./english-irregular-verbs-de.json";
 import englishVerbsCs from "./english-irregular-verbs-cs.json";
 import englishVerbsNl from "./english-irregular-verbs-nl.json";
 import englishVerbsPt from "./english-irregular-verbs-pt.json";
+import englishVerbsSv from "./english-irregular-verbs-sv.json";
+import englishVerbsNb from "./english-irregular-verbs-nb.json";
 
 // Every deck is checked against the schema when the site builds, so a broken data file
 // fails the build instead of a page.
@@ -77,11 +79,13 @@ export const decks = {
   englishVerbsCs: deckSchema.parse(englishVerbsCs),
   englishVerbsNl: deckSchema.parse(englishVerbsNl),
   englishVerbsPt: deckSchema.parse(englishVerbsPt),
+  englishVerbsSv: deckSchema.parse(englishVerbsSv),
+  englishVerbsNb: deckSchema.parse(englishVerbsNb),
 } as const;
 
 export type DeckId = keyof typeof decks;
 
 // Decks shown outside the NMT, on a site language's own deck pages (src/data/tools/study-decks).
-export type StudyDeckId = "englishVerbsFr" | "englishVerbsPl" | "englishVerbsEs" | "englishVerbsDe" | "englishVerbsCs" | "englishVerbsNl" | "englishVerbsPt";
+export type StudyDeckId = "englishVerbsFr" | "englishVerbsPl" | "englishVerbsEs" | "englishVerbsDe" | "englishVerbsCs" | "englishVerbsNl" | "englishVerbsPt" | "englishVerbsSv" | "englishVerbsNb";
 
 export type NmtDeckId = Exclude<DeckId, StudyDeckId>;

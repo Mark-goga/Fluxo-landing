@@ -82,21 +82,21 @@ export const landing: LandingContent = {
         title: "Зберігаєш усе, не пам'ятаєш нічого?",
         desc:
           "Нотатки й закладки, але без структурованого повторення до них рідко повертаються. Знанням потрібне повторення, щоб стати пам'яттю.",
-        image: "assets/card-1.png",
+        image: "assets/card-1.webp",
         imageAlt: "Зберігаєш усе, не пам'ятаєш нічого?",
       },
       {
         title: "ШІ швидкий. Твоя пам'ять — ні?",
         desc:
           "Миттєвий доступ до інформації не означає її розуміння. Навчання потребує часу, повторення та постійної залученості.",
-        image: "assets/card-2.png",
+        image: "assets/card-2.webp",
         imageAlt: "ШІ швидкий. Твоя пам'ять — ні?",
       },
       {
         title: "Безкінечні конспекти, нуль засвоєння?",
         desc:
           "Ти конспектуєш усе, але за тиждень нічого не пам'ятаєш. Справжнє навчання потребує активного «питання-відповідь».",
-        image: "assets/card-3.png",
+        image: "assets/card-3.webp",
         imageAlt: "Безкінечні конспекти, нуль засвоєння?",
       },
     ],
@@ -116,7 +116,7 @@ export const landing: LandingContent = {
         sticker: "purple",
         icon: "assets/tree-structure.svg",
         iconAlt: "Простори знань",
-        image: "assets/Learning_spaces.png",
+        image: "assets/Learning_spaces.webp",
         imageAlt: "Інтерфейс просторів знань",
       },
       {
@@ -128,7 +128,7 @@ export const landing: LandingContent = {
         sticker: "yellow",
         icon: "assets/pencil-line.svg",
         iconAlt: "Конспекти",
-        image: "assets/summaries _your_way.png",
+        image: "assets/summaries _your_way.webp",
         imageAlt: "Інтерфейс конспектів",
       },
     ],
@@ -142,7 +142,7 @@ export const landing: LandingContent = {
         sticker: "green",
         icon: "assets/trend-up.svg",
         iconAlt: "Розумне повторення",
-        image: "assets/smart_repetition.png",
+        image: "assets/smart_repetition.webp",
         imageAlt: "Інтерфейс повторення",
       },
       {
@@ -154,7 +154,7 @@ export const landing: LandingContent = {
         icon: "assets/arrows-clockwise.svg",
         iconAlt: "Працює всюди",
         imageBg: "#F0F8FF",
-        image: "assets/works_everywhere.png",
+        image: "assets/works_everywhere.webp",
         imageAlt: "Інтерфейс синхронізації",
       },
     ],
@@ -185,8 +185,8 @@ export const landing: LandingContent = {
         period: "/ місяць",
         description: "Розкрий свій повний потенціал у навчанні",
         featured: true,
-        tag: { src: "assets/boost-tag.png", alt: "Boost" },
-        mascot: { src: "assets/cat-boost.png", alt: "Котик Fluxo в окулярах-зірочках Boost" },
+        tag: { src: "assets/boost-tag.webp", alt: "Boost" },
+        mascot: { src: "assets/cat-boost.webp", alt: "Котик Fluxo в окулярах-зірочках Boost" },
         billing: {
           ariaLabel: "Період оплати",
           defaultPlan: "monthly",

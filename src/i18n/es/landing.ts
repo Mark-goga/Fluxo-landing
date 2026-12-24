@@ -63,21 +63,21 @@ export const landing: LandingContent = {
         title: "¿Lo guardas todo y no recuerdas nada?",
         desc:
           "Notas y marcadores, pero sin un repaso estructurado rara vez vuelves a ellos. El conocimiento necesita repetición para convertirse en memoria.",
-        image: "assets/card-1.png",
+        image: "assets/card-1.webp",
         imageAlt: "¿Lo guardas todo y no recuerdas nada?",
       },
       {
         title: "La IA es rápida. ¿Tu memoria no?",
         desc:
           "Tener acceso instantáneo a la información no significa entenderla. Aprender requiere tiempo, repetición y constancia.",
-        image: "assets/card-2.png",
+        image: "assets/card-2.webp",
         imageAlt: "La IA es rápida. ¿Tu memoria no?",
       },
       {
         title: "¿Resúmenes infinitos y nada de retención?",
         desc:
           "Resumes todo pero a la semana no recuerdas nada. El aprendizaje real necesita un «pregunta y respuesta» activo.",
-        image: "assets/card-3.png",
+        image: "assets/card-3.webp",
         imageAlt: "¿Resúmenes infinitos y nada de retención?",
       },
     ],
@@ -97,7 +97,7 @@ export const landing: LandingContent = {
         sticker: "purple",
         icon: "assets/tree-structure.svg",
         iconAlt: "Espacios de aprendizaje",
-        image: "assets/Learning_spaces.png",
+        image: "assets/Learning_spaces.webp",
         imageAlt: "Interfaz de espacios de aprendizaje",
       },
       {
@@ -109,7 +109,7 @@ export const landing: LandingContent = {
         sticker: "yellow",
         icon: "assets/pencil-line.svg",
         iconAlt: "Resúmenes",
-        image: "assets/summaries _your_way.png",
+        image: "assets/summaries _your_way.webp",
         imageAlt: "Interfaz de resúmenes",
       },
     ],
@@ -123,7 +123,7 @@ export const landing: LandingContent = {
         sticker: "green",
         icon: "assets/trend-up.svg",
         iconAlt: "Repetición inteligente",
-        image: "assets/smart_repetition.png",
+        image: "assets/smart_repetition.webp",
         imageAlt: "Interfaz de repetición",
       },
       {
@@ -135,7 +135,7 @@ export const landing: LandingContent = {
         sticker: "blue",
         icon: "assets/arrows-clockwise.svg",
         iconAlt: "Funciona en todas partes",
-        image: "assets/works_everywhere.png",
+        image: "assets/works_everywhere.webp",
         imageAlt: "Interfaz de sincronización",
       },
     ],
@@ -167,8 +167,8 @@ export const landing: LandingContent = {
         period: "/ mes",
         description: "Desbloquea todo tu potencial de aprendizaje",
         featured: true,
-        tag: { src: "assets/boost-tag.png", alt: "Boost" },
-        mascot: { src: "assets/cat-boost.png", alt: "Gato de Fluxo con gafas de estrella Boost" },
+        tag: { src: "assets/boost-tag.webp", alt: "Boost" },
+        mascot: { src: "assets/cat-boost.webp", alt: "Gato de Fluxo con gafas de estrella Boost" },
         billing: {
           ariaLabel: "Periodo de facturación",
           defaultPlan: "monthly",
