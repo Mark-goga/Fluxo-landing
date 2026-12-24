@@ -223,7 +223,14 @@ export const mountGenerator = (root: HTMLElement) => {
       const token = await turnstile.token().catch(() => {
         throw new ToolRequestError("captcha");
       });
-      const response = await generateTool(apiBase, { text, kind: wanted, locale, page, turnstileToken: token });
+      const response = await generateTool(apiBase, {
+        text,
+        kind: wanted,
+        locale: navigator.language || locale,
+        appLocale: locale,
+        page,
+        turnstileToken: token,
+      });
       draft = response;
       result = response;
       resultKey = response.code;
