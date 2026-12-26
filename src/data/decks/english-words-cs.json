@@ -1,0 +1,1286 @@
+{
+  "slug": "english-words-cs",
+  "version": 1,
+  "language": "cs",
+  "exam": null,
+  "subject": "english",
+  "kind": "pair",
+  "title": "Anglická slovíčka podle témat",
+  "source": {
+    "label": "CEFR-J Vocabulary Profile 1.5 (Tono Laboratory, TUFS), Wiktionary",
+    "url": "https://github.com/openlanguageprofiles/olp-en-cefrj"
+  },
+  "verifiedAt": "2026-12-26",
+  "topics": [
+    {
+      "key": "family",
+      "title": "Rodina a lidé",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "son",
+          "front": "son",
+          "back": "syn",
+          "extra": "/sʌn/ · A1"
+        },
+        {
+          "key": "daughter",
+          "front": "daughter",
+          "back": "dcera",
+          "extra": "/ˈdɔːtə/ · A1"
+        },
+        {
+          "key": "husband",
+          "front": "husband",
+          "back": "manžel",
+          "extra": "/ˈhʌzbənd/ · A1"
+        },
+        {
+          "key": "wife",
+          "front": "wife",
+          "back": "manželka",
+          "extra": "/waɪf/ · A1"
+        },
+        {
+          "key": "uncle",
+          "front": "uncle",
+          "back": "strýc",
+          "extra": "/ˈʌŋkəl/ · A1"
+        },
+        {
+          "key": "aunt",
+          "front": "aunt",
+          "back": "teta",
+          "extra": "/ɑːnt/ · A1"
+        },
+        {
+          "key": "cousin",
+          "front": "cousin",
+          "back": "bratranec, sestřenice",
+          "extra": "/kʌzn/ · A1"
+        },
+        {
+          "key": "grandmother",
+          "front": "grandmother",
+          "back": "babička",
+          "extra": "/ˈɡrænˌmʌðə/ · A1"
+        },
+        {
+          "key": "grandfather",
+          "front": "grandfather",
+          "back": "děda",
+          "extra": "/ˈɡrændˌfɑːðə/ · A1"
+        },
+        {
+          "key": "friend",
+          "front": "friend",
+          "back": "kamarád, přítel",
+          "extra": "/frend/ · A1"
+        },
+        {
+          "key": "neighbour",
+          "front": "neighbour",
+          "back": "soused",
+          "extra": "/ˈneɪbə/ · A1"
+        },
+        {
+          "key": "wedding",
+          "front": "wedding",
+          "back": "svatba",
+          "extra": "/ˈwedɪŋ/ · A2"
+        },
+        {
+          "key": "childhood",
+          "front": "childhood",
+          "back": "dětství",
+          "extra": "/ˈtʃaɪldhʊd/ · A2"
+        },
+        {
+          "key": "adult",
+          "front": "adult",
+          "back": "dospělý",
+          "extra": "/ˈædʌlt/ · A2"
+        },
+        {
+          "key": "generation",
+          "front": "generation",
+          "back": "generace",
+          "extra": "/ˌdʒenəˈreɪʃən/ · A2"
+        },
+        {
+          "key": "nephew",
+          "front": "nephew",
+          "back": "synovec",
+          "extra": "/ˈnevju/ · B1"
+        },
+        {
+          "key": "niece",
+          "front": "niece",
+          "back": "neteř",
+          "extra": "/niːs/ · B1"
+        },
+        {
+          "key": "twin",
+          "front": "twin",
+          "back": "dvojče",
+          "extra": "/twɪn/ · B1"
+        },
+        {
+          "key": "marriage",
+          "front": "marriage",
+          "back": "manželství",
+          "extra": "/ˈmærɪdʒ/ · B1"
+        },
+        {
+          "key": "widow",
+          "front": "widow",
+          "back": "vdova",
+          "extra": "/ˈwɪdəʊ/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "body",
+      "title": "Tělo a zdraví",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "head",
+          "front": "head",
+          "back": "hlava",
+          "extra": "/hed/ · A1"
+        },
+        {
+          "key": "hand",
+          "front": "hand",
+          "back": "ruka",
+          "extra": "/hænd/ · A1"
+        },
+        {
+          "key": "nose",
+          "front": "nose",
+          "back": "nos",
+          "extra": "/nəʊz/ · A1"
+        },
+        {
+          "key": "tooth",
+          "front": "tooth",
+          "back": "zub",
+          "extra": "/tuːθ/ · A1"
+        },
+        {
+          "key": "knee",
+          "front": "knee",
+          "back": "koleno",
+          "extra": "/niː/ · A1"
+        },
+        {
+          "key": "shoulder",
+          "front": "shoulder",
+          "back": "rameno",
+          "extra": "/ˈʃəʊldə/ · A1"
+        },
+        {
+          "key": "doctor",
+          "front": "doctor",
+          "back": "lékař, doktor",
+          "extra": "/ˈdɒktə/ · A1"
+        },
+        {
+          "key": "medicine",
+          "front": "medicine",
+          "back": "lék",
+          "extra": "/ˈmedɪs(ɪ)n/ · A1"
+        },
+        {
+          "key": "headache",
+          "front": "headache",
+          "back": "bolest hlavy",
+          "extra": "/ˈhedeɪk/ · A1"
+        },
+        {
+          "key": "fever",
+          "front": "fever",
+          "back": "horečka",
+          "extra": "/ˈfiːvə/ · A1"
+        },
+        {
+          "key": "stomach",
+          "front": "stomach",
+          "back": "žaludek",
+          "extra": "/ˈstʌmək/ · A2"
+        },
+        {
+          "key": "blood",
+          "front": "blood",
+          "back": "krev",
+          "extra": "/blʌd/ · A2"
+        },
+        {
+          "key": "patient",
+          "front": "patient",
+          "back": "pacient",
+          "extra": "/ˈpeɪʃənt/ · A2"
+        },
+        {
+          "key": "skin",
+          "front": "skin",
+          "back": "kůže",
+          "extra": "/skɪn/ · B1"
+        },
+        {
+          "key": "illness",
+          "front": "illness",
+          "back": "nemoc",
+          "extra": "/ˈɪlnəs/ · B1"
+        },
+        {
+          "key": "injury",
+          "front": "injury",
+          "back": "zranění",
+          "extra": "/ˈɪndʒəri/ · B1"
+        },
+        {
+          "key": "muscle",
+          "front": "muscle",
+          "back": "sval",
+          "extra": "/ˈmʌsəl/ · B1"
+        },
+        {
+          "key": "surgery",
+          "front": "surgery",
+          "back": "operace",
+          "extra": "/ˈsɜːdʒəri/ · B1"
+        },
+        {
+          "key": "throat",
+          "front": "throat",
+          "back": "krk, hrdlo",
+          "extra": "/θrəʊt/ · B2"
+        },
+        {
+          "key": "cough",
+          "front": "cough",
+          "back": "kašel",
+          "extra": "/kɒf/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "home",
+      "title": "Domov a bydlení",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "kitchen",
+          "front": "kitchen",
+          "back": "kuchyně",
+          "extra": "/ˈkɪtʃ(ɪ)n/ · A1"
+        },
+        {
+          "key": "bathroom",
+          "front": "bathroom",
+          "back": "koupelna",
+          "extra": "/ˈbɑːθrʊm/ · A1"
+        },
+        {
+          "key": "bedroom",
+          "front": "bedroom",
+          "back": "ložnice",
+          "extra": "/ˈbedruːm/ · A1"
+        },
+        {
+          "key": "window",
+          "front": "window",
+          "back": "okno",
+          "extra": "/ˈwɪndəʊ/ · A1"
+        },
+        {
+          "key": "wall",
+          "front": "wall",
+          "back": "zeď, stěna",
+          "extra": "/wɔːl/ · A1"
+        },
+        {
+          "key": "floor",
+          "front": "floor",
+          "back": "podlaha",
+          "extra": "/flɔː/ · A1"
+        },
+        {
+          "key": "garden",
+          "front": "garden",
+          "back": "zahrada",
+          "extra": "/ˈɡɑːd(ə)n/ · A1"
+        },
+        {
+          "key": "chair",
+          "front": "chair",
+          "back": "židle",
+          "extra": "/tʃeə/ · A1"
+        },
+        {
+          "key": "bed",
+          "front": "bed",
+          "back": "postel",
+          "extra": "/bed/ · A1"
+        },
+        {
+          "key": "towel",
+          "front": "towel",
+          "back": "ručník",
+          "extra": "/taʊəl/ · A1"
+        },
+        {
+          "key": "roof",
+          "front": "roof",
+          "back": "střecha",
+          "extra": "/ruːf/ · A2"
+        },
+        {
+          "key": "furniture",
+          "front": "furniture",
+          "back": "nábytek",
+          "extra": "/ˈfɜːnɪtʃə/ · A2"
+        },
+        {
+          "key": "mirror",
+          "front": "mirror",
+          "back": "zrcadlo",
+          "extra": "/ˈmɪrə/ · A2"
+        },
+        {
+          "key": "fridge",
+          "front": "fridge",
+          "back": "lednice",
+          "extra": "/frɪdʒ/ · A2"
+        },
+        {
+          "key": "rent",
+          "front": "rent",
+          "back": "nájem",
+          "extra": "/rent/ · A2"
+        },
+        {
+          "key": "balcony",
+          "front": "balcony",
+          "back": "balkón",
+          "extra": "/ˈbælkəni/ · A2"
+        },
+        {
+          "key": "cupboard",
+          "front": "cupboard",
+          "back": "skříň",
+          "extra": "/ˈkʌbəd/ · A2"
+        },
+        {
+          "key": "pillow",
+          "front": "pillow",
+          "back": "polštář",
+          "extra": "/ˈpɪləʊ/ · B1"
+        },
+        {
+          "key": "dishwasher",
+          "front": "dishwasher",
+          "back": "myčka",
+          "extra": "/ˈdɪʃˌwɒʃə/ · B1"
+        },
+        {
+          "key": "ceiling",
+          "front": "ceiling",
+          "back": "strop",
+          "extra": "/ˈsiːlɪŋ/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "food",
+      "title": "Jídlo a pití",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "bread",
+          "front": "bread",
+          "back": "chléb",
+          "extra": "/bred/ · A1"
+        },
+        {
+          "key": "butter",
+          "front": "butter",
+          "back": "máslo",
+          "extra": "/ˈbʌtə/ · A1"
+        },
+        {
+          "key": "cheese",
+          "front": "cheese",
+          "back": "sýr",
+          "extra": "/tʃiːz/ · A1"
+        },
+        {
+          "key": "egg",
+          "front": "egg",
+          "back": "vejce",
+          "extra": "/eɡ/ · A1"
+        },
+        {
+          "key": "potato",
+          "front": "potato",
+          "back": "brambora",
+          "extra": "/pəˈteɪtəʊ/ · A1"
+        },
+        {
+          "key": "apple",
+          "front": "apple",
+          "back": "jablko",
+          "extra": "/ˈæpəl/ · A1"
+        },
+        {
+          "key": "vegetable",
+          "front": "vegetable",
+          "back": "zelenina",
+          "extra": "/ˈvedʒtəbəl/ · A1"
+        },
+        {
+          "key": "sugar",
+          "front": "sugar",
+          "back": "cukr",
+          "extra": "/ˈʃʊɡə/ · A1"
+        },
+        {
+          "key": "breakfast",
+          "front": "breakfast",
+          "back": "snídaně",
+          "extra": "/ˈbrekfəst/ · A1"
+        },
+        {
+          "key": "dinner",
+          "front": "dinner",
+          "back": "večeře",
+          "extra": "/ˈdɪnə/ · A1"
+        },
+        {
+          "key": "knife",
+          "front": "knife",
+          "back": "nůž",
+          "extra": "/naɪf/ · A1"
+        },
+        {
+          "key": "salt",
+          "front": "salt",
+          "back": "sůl",
+          "extra": "/sɔːlt/ · A2"
+        },
+        {
+          "key": "onion",
+          "front": "onion",
+          "back": "cibule",
+          "extra": "/ˈʌnjən/ · A2"
+        },
+        {
+          "key": "spoon",
+          "front": "spoon",
+          "back": "lžíce",
+          "extra": "/spuːn/ · A2"
+        },
+        {
+          "key": "plate",
+          "front": "plate",
+          "back": "talíř",
+          "extra": "/pleɪt/ · A2"
+        },
+        {
+          "key": "garlic",
+          "front": "garlic",
+          "back": "česnek",
+          "extra": "/ˈɡɑːlɪk/ · A2"
+        },
+        {
+          "key": "strawberry",
+          "front": "strawberry",
+          "back": "jahoda",
+          "extra": "/ˈstrɔːb(ə)ri/ · B1"
+        },
+        {
+          "key": "ingredient",
+          "front": "ingredient",
+          "back": "přísada",
+          "extra": "/ɪnˈɡriːdiənt/ · B1"
+        },
+        {
+          "key": "flavour",
+          "front": "flavour",
+          "back": "příchuť",
+          "extra": "/ˈfleɪvə/ · B1"
+        },
+        {
+          "key": "recipe",
+          "front": "recipe",
+          "back": "recept",
+          "extra": "/ˈresɪpi/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "clothes",
+      "title": "Oblečení",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "shirt",
+          "front": "shirt",
+          "back": "košile",
+          "extra": "/ʃɜːt/ · A1"
+        },
+        {
+          "key": "dress",
+          "front": "dress",
+          "back": "šaty",
+          "extra": "/dres/ · A1"
+        },
+        {
+          "key": "skirt",
+          "front": "skirt",
+          "back": "sukně",
+          "extra": "/skɜːt/ · A1"
+        },
+        {
+          "key": "trousers",
+          "front": "trousers",
+          "back": "kalhoty",
+          "extra": "/ˈtraʊzəz/ · A1"
+        },
+        {
+          "key": "shoe",
+          "front": "shoe",
+          "back": "bota",
+          "extra": "/ʃuː/ · A1"
+        },
+        {
+          "key": "hat",
+          "front": "hat",
+          "back": "klobouk",
+          "extra": "/hæt/ · A1"
+        },
+        {
+          "key": "coat",
+          "front": "coat",
+          "back": "kabát",
+          "extra": "/kəʊt/ · A1"
+        },
+        {
+          "key": "button",
+          "front": "button",
+          "back": "knoflík",
+          "extra": "/ˈbʌtən/ · A1"
+        },
+        {
+          "key": "umbrella",
+          "front": "umbrella",
+          "back": "deštník",
+          "extra": "/ʌmˈbrelə/ · A1"
+        },
+        {
+          "key": "size",
+          "front": "size",
+          "back": "velikost",
+          "extra": "/saɪz/ · A1"
+        },
+        {
+          "key": "sock",
+          "front": "sock",
+          "back": "ponožka",
+          "extra": "/sɒk/ · A2"
+        },
+        {
+          "key": "glove",
+          "front": "glove",
+          "back": "rukavice",
+          "extra": "/ɡlʌv/ · A2"
+        },
+        {
+          "key": "scarf",
+          "front": "scarf",
+          "back": "šála",
+          "extra": "/skɑːf/ · A2"
+        },
+        {
+          "key": "belt",
+          "front": "belt",
+          "back": "pásek",
+          "extra": "/belt/ · A2"
+        },
+        {
+          "key": "wallet",
+          "front": "wallet",
+          "back": "peněženka",
+          "extra": "/ˈwɒlɪt/ · A2"
+        },
+        {
+          "key": "boot",
+          "front": "boot",
+          "back": "kozačka",
+          "extra": "/buːt/ · B1"
+        },
+        {
+          "key": "necklace",
+          "front": "necklace",
+          "back": "náhrdelník",
+          "extra": "/ˈneklɪs/ · B1"
+        },
+        {
+          "key": "sleeve",
+          "front": "sleeve",
+          "back": "rukáv",
+          "extra": "/sliːv/ · B1"
+        },
+        {
+          "key": "underwear",
+          "front": "underwear",
+          "back": "spodní prádlo",
+          "extra": "/ˈʌndəweə/ · B2"
+        },
+        {
+          "key": "fabric",
+          "front": "fabric",
+          "back": "látka",
+          "extra": "/ˈfæbrɪk/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "title": "Škola a studium",
+      "range": "A1–B1",
+      "items": [
+        {
+          "key": "teacher",
+          "front": "teacher",
+          "back": "učitel",
+          "extra": "/ˈtiːtʃə/ · A1"
+        },
+        {
+          "key": "lesson",
+          "front": "lesson",
+          "back": "lekce",
+          "extra": "/ˈlesən/ · A1"
+        },
+        {
+          "key": "book",
+          "front": "book",
+          "back": "kniha",
+          "extra": "/bʊk/ · A1"
+        },
+        {
+          "key": "pencil",
+          "front": "pencil",
+          "back": "tužka",
+          "extra": "/ˈpensɪl/ · A1"
+        },
+        {
+          "key": "dictionary",
+          "front": "dictionary",
+          "back": "slovník",
+          "extra": "/ˈdɪkʃənri/ · A1"
+        },
+        {
+          "key": "homework",
+          "front": "homework",
+          "back": "domácí úkol",
+          "extra": "/ˈhəʊmˌwɜːk/ · A1"
+        },
+        {
+          "key": "question",
+          "front": "question",
+          "back": "otázka",
+          "extra": "/ˈkwestʃən/ · A1"
+        },
+        {
+          "key": "language",
+          "front": "language",
+          "back": "jazyk",
+          "extra": "/ˈlæŋɡwɪdʒ/ · A1"
+        },
+        {
+          "key": "library",
+          "front": "library",
+          "back": "knihovna",
+          "extra": "/ˈlaɪbrəri/ · A1"
+        },
+        {
+          "key": "ruler",
+          "front": "ruler",
+          "back": "pravítko",
+          "extra": "/ˈruːlə/ · A1"
+        },
+        {
+          "key": "exam",
+          "front": "exam",
+          "back": "zkouška",
+          "extra": "/ɪɡˈzæm/ · A2"
+        },
+        {
+          "key": "mistake",
+          "front": "mistake",
+          "back": "chyba",
+          "extra": "/mɪˈsteɪk/ · A2"
+        },
+        {
+          "key": "knowledge",
+          "front": "knowledge",
+          "back": "znalosti",
+          "extra": "/ˈnɒlɪdʒ/ · A2"
+        },
+        {
+          "key": "chapter",
+          "front": "chapter",
+          "back": "kapitola",
+          "extra": "/ˈtʃæptə/ · A2"
+        },
+        {
+          "key": "scissors",
+          "front": "scissors",
+          "back": "nůžky",
+          "extra": "/ˈsɪzəz/ · A2"
+        },
+        {
+          "key": "university",
+          "front": "university",
+          "back": "univerzita, vysoká škola",
+          "extra": "/junɪˈvɜːsəti/ · A2"
+        },
+        {
+          "key": "research",
+          "front": "research",
+          "back": "výzkum",
+          "extra": "/rɪˈsɜːtʃ/ · A2"
+        },
+        {
+          "key": "pupil",
+          "front": "pupil",
+          "back": "žák",
+          "extra": "/ˈpjuːpəl/ · B1"
+        },
+        {
+          "key": "scholarship",
+          "front": "scholarship",
+          "back": "stipendium",
+          "extra": "/ˈskɒləʃɪp/ · B1"
+        },
+        {
+          "key": "mathematics",
+          "front": "mathematics",
+          "back": "matematika",
+          "extra": "/mæθ(ə)ˈmætɪks/ · B1"
+        }
+      ]
+    },
+    {
+      "key": "travel",
+      "title": "Cestování a město",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "train",
+          "front": "train",
+          "back": "vlak",
+          "extra": "/treɪn/ · A1"
+        },
+        {
+          "key": "plane",
+          "front": "plane",
+          "back": "letadlo",
+          "extra": "/pleɪn/ · A1"
+        },
+        {
+          "key": "station",
+          "front": "station",
+          "back": "nádraží, stanice",
+          "extra": "/ˈsteɪʃən/ · A1"
+        },
+        {
+          "key": "airport",
+          "front": "airport",
+          "back": "letiště",
+          "extra": "/ˈeəpɔːt/ · A1"
+        },
+        {
+          "key": "ticket",
+          "front": "ticket",
+          "back": "jízdenka, lístek",
+          "extra": "/ˈtɪkɪt/ · A1"
+        },
+        {
+          "key": "map",
+          "front": "map",
+          "back": "mapa",
+          "extra": "/mæp/ · A1"
+        },
+        {
+          "key": "bridge",
+          "front": "bridge",
+          "back": "most",
+          "extra": "/brɪdʒ/ · A1"
+        },
+        {
+          "key": "bicycle",
+          "front": "bicycle",
+          "back": "kolo",
+          "extra": "/ˈbaɪsɪk(ə)l/ · A1"
+        },
+        {
+          "key": "beach",
+          "front": "beach",
+          "back": "pláž",
+          "extra": "/biːtʃ/ · A1"
+        },
+        {
+          "key": "street",
+          "front": "street",
+          "back": "ulice",
+          "extra": "/striːt/ · A1"
+        },
+        {
+          "key": "suitcase",
+          "front": "suitcase",
+          "back": "kufr",
+          "extra": "/ˈs(j)uːtkeɪs/ · A2"
+        },
+        {
+          "key": "passenger",
+          "front": "passenger",
+          "back": "cestující",
+          "extra": "/ˈpæsɪndʒə/ · A2"
+        },
+        {
+          "key": "flight",
+          "front": "flight",
+          "back": "let",
+          "extra": "/flaɪt/ · A2"
+        },
+        {
+          "key": "traffic",
+          "front": "traffic",
+          "back": "doprava",
+          "extra": "/ˈtræfɪk/ · A2"
+        },
+        {
+          "key": "passport",
+          "front": "passport",
+          "back": "pas",
+          "extra": "/ˈpɑːspɔːt/ · B1"
+        },
+        {
+          "key": "luggage",
+          "front": "luggage",
+          "back": "zavazadla",
+          "extra": "/ˈlʌɡɪdʒ/ · B1"
+        },
+        {
+          "key": "border",
+          "front": "border",
+          "back": "hranice",
+          "extra": "/ˈbɔːdə/ · B1"
+        },
+        {
+          "key": "departure",
+          "front": "departure",
+          "back": "odjezd, odlet",
+          "extra": "/dɪˈpɑːtjə/ · B1"
+        },
+        {
+          "key": "arrival",
+          "front": "arrival",
+          "back": "příjezd, přílet",
+          "extra": "/əˈraɪvl/ · B1"
+        },
+        {
+          "key": "accommodation",
+          "front": "accommodation",
+          "back": "ubytování",
+          "extra": "/əˌkɒməˈdeɪʃən/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "nature",
+      "title": "Příroda a počasí",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "sun",
+          "front": "sun",
+          "back": "slunce",
+          "extra": "/sʌn/ · A1"
+        },
+        {
+          "key": "moon",
+          "front": "moon",
+          "back": "měsíc",
+          "extra": "/muːn/ · A1"
+        },
+        {
+          "key": "sky",
+          "front": "sky",
+          "back": "nebe, obloha",
+          "extra": "/skaɪ/ · A1"
+        },
+        {
+          "key": "rain",
+          "front": "rain",
+          "back": "déšť",
+          "extra": "/reɪn/ · A1"
+        },
+        {
+          "key": "snow",
+          "front": "snow",
+          "back": "sníh",
+          "extra": "/snəʊ/ · A1"
+        },
+        {
+          "key": "river",
+          "front": "river",
+          "back": "řeka",
+          "extra": "/ˈrɪvə/ · A1"
+        },
+        {
+          "key": "mountain",
+          "front": "mountain",
+          "back": "hora",
+          "extra": "/ˈmaʊntɪn/ · A1"
+        },
+        {
+          "key": "tree",
+          "front": "tree",
+          "back": "strom",
+          "extra": "/triː/ · A1"
+        },
+        {
+          "key": "flower",
+          "front": "flower",
+          "back": "květina",
+          "extra": "/flaʊə/ · A1"
+        },
+        {
+          "key": "island",
+          "front": "island",
+          "back": "ostrov",
+          "extra": "/ˈaɪlənd/ · A1"
+        },
+        {
+          "key": "weather",
+          "front": "weather",
+          "back": "počasí",
+          "extra": "/ˈweðə/ · A1"
+        },
+        {
+          "key": "forest",
+          "front": "forest",
+          "back": "les",
+          "extra": "/ˈfɒrɪst/ · A2"
+        },
+        {
+          "key": "desert",
+          "front": "desert",
+          "back": "poušť",
+          "extra": "/ˈdezət/ · A2"
+        },
+        {
+          "key": "storm",
+          "front": "storm",
+          "back": "bouřka",
+          "extra": "/stɔːm/ · A2"
+        },
+        {
+          "key": "flood",
+          "front": "flood",
+          "back": "povodeň",
+          "extra": "/flʌd/ · A2"
+        },
+        {
+          "key": "earthquake",
+          "front": "earthquake",
+          "back": "zemětřesení",
+          "extra": "/ˈɜːθkweɪk/ · A2"
+        },
+        {
+          "key": "lightning",
+          "front": "lightning",
+          "back": "blesk",
+          "extra": "/ˈlaɪtnɪŋ/ · B1"
+        },
+        {
+          "key": "climate",
+          "front": "climate",
+          "back": "podnebí",
+          "extra": "/ˈklaɪmɪt/ · B1"
+        },
+        {
+          "key": "environment",
+          "front": "environment",
+          "back": "životní prostředí",
+          "extra": "/ɪnˈvaɪrəmənt/ · B2"
+        },
+        {
+          "key": "drought",
+          "front": "drought",
+          "back": "sucho",
+          "extra": "/draʊt/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "title": "Práce a peníze",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "job",
+          "front": "job",
+          "back": "práce",
+          "extra": "/dʒɒb/ · A1"
+        },
+        {
+          "key": "office",
+          "front": "office",
+          "back": "kancelář",
+          "extra": "/ˈɒfɪs/ · A1"
+        },
+        {
+          "key": "factory",
+          "front": "factory",
+          "back": "továrna",
+          "extra": "/ˈfæktəri/ · A1"
+        },
+        {
+          "key": "price",
+          "front": "price",
+          "back": "cena",
+          "extra": "/praɪs/ · A1"
+        },
+        {
+          "key": "engineer",
+          "front": "engineer",
+          "back": "inženýr",
+          "extra": "/ˌen(d)ʒɪˈnɪə/ · A1"
+        },
+        {
+          "key": "meeting",
+          "front": "meeting",
+          "back": "schůze",
+          "extra": "/ˈmiːtɪŋ/ · A1"
+        },
+        {
+          "key": "money",
+          "front": "money",
+          "back": "peníze",
+          "extra": "/ˈmʌni/ · A1"
+        },
+        {
+          "key": "customer",
+          "front": "customer",
+          "back": "zákazník",
+          "extra": "/ˈkʌstəmə/ · A2"
+        },
+        {
+          "key": "boss",
+          "front": "boss",
+          "back": "šéf",
+          "extra": "/bɒs/ · A2"
+        },
+        {
+          "key": "company",
+          "front": "company",
+          "back": "společnost",
+          "extra": "/ˈkʌmp(ə)ni/ · A2"
+        },
+        {
+          "key": "coin",
+          "front": "coin",
+          "back": "mince",
+          "extra": "/koɪn/ · A2"
+        },
+        {
+          "key": "lawyer",
+          "front": "lawyer",
+          "back": "právník",
+          "extra": "/ˈlɔːjə/ · A2"
+        },
+        {
+          "key": "experience",
+          "front": "experience",
+          "back": "zkušenost",
+          "extra": "/ɪkˈspɪəriən(t)s/ · A2"
+        },
+        {
+          "key": "tax",
+          "front": "tax",
+          "back": "daň",
+          "extra": "/tæks/ · B1"
+        },
+        {
+          "key": "debt",
+          "front": "debt",
+          "back": "dluh",
+          "extra": "/det/ · B1"
+        },
+        {
+          "key": "unemployment",
+          "front": "unemployment",
+          "back": "nezaměstnanost",
+          "extra": "/ʌnɪmˈplɔɪmənt/ · B1"
+        },
+        {
+          "key": "salary",
+          "front": "salary",
+          "back": "plat",
+          "extra": "/ˈsæləri/ · B2"
+        },
+        {
+          "key": "employer",
+          "front": "employer",
+          "back": "zaměstnavatel",
+          "extra": "/ɪmˈplɔɪə/ · B2"
+        },
+        {
+          "key": "colleague",
+          "front": "colleague",
+          "back": "kolega",
+          "extra": "/ˈkɒliːɡ/ · B2"
+        },
+        {
+          "key": "contract",
+          "front": "contract",
+          "back": "smlouva",
+          "extra": "/ˈkɒntrækt/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "character",
+      "title": "Povaha a nálada",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "happy",
+          "front": "happy",
+          "back": "šťastný",
+          "extra": "/ˈhæpi/ · A1"
+        },
+        {
+          "key": "sad",
+          "front": "sad",
+          "back": "smutný",
+          "extra": "/sæd/ · A1"
+        },
+        {
+          "key": "angry",
+          "front": "angry",
+          "back": "naštvaný",
+          "extra": "/ˈæŋɡri/ · A1"
+        },
+        {
+          "key": "tired",
+          "front": "tired",
+          "back": "unavený",
+          "extra": "/taɪəd/ · A1"
+        },
+        {
+          "key": "shy",
+          "front": "shy",
+          "back": "stydlivý",
+          "extra": "/ʃaɪ/ · A1"
+        },
+        {
+          "key": "lazy",
+          "front": "lazy",
+          "back": "líný",
+          "extra": "/ˈleɪzi/ · A1"
+        },
+        {
+          "key": "rude",
+          "front": "rude",
+          "back": "drzý, hrubý",
+          "extra": "/ruːd/ · A1"
+        },
+        {
+          "key": "clever",
+          "front": "clever",
+          "back": "chytrý",
+          "extra": "/ˈklevə/ · A1"
+        },
+        {
+          "key": "brave",
+          "front": "brave",
+          "back": "odvážný",
+          "extra": "/breɪv/ · A2"
+        },
+        {
+          "key": "polite",
+          "front": "polite",
+          "back": "zdvořilý",
+          "extra": "/pəˈlaɪt/ · A2"
+        },
+        {
+          "key": "nervous",
+          "front": "nervous",
+          "back": "nervózní",
+          "extra": "/ˈnɜːvəs/ · A2"
+        },
+        {
+          "key": "grateful",
+          "front": "grateful",
+          "back": "vděčný",
+          "extra": "/ˈɡreɪtf(ʊ)l/ · A2"
+        },
+        {
+          "key": "proud",
+          "front": "proud",
+          "back": "hrdý",
+          "extra": "/praʊd/ · B1"
+        },
+        {
+          "key": "jealous",
+          "front": "jealous",
+          "back": "žárlivý",
+          "extra": "/ˈdʒeləs/ · B1"
+        },
+        {
+          "key": "honest",
+          "front": "honest",
+          "back": "poctivý",
+          "extra": "/ˈɒnɪst/ · B1"
+        },
+        {
+          "key": "curious",
+          "front": "curious",
+          "back": "zvědavý",
+          "extra": "/ˈkjʊəriəs/ · B1"
+        },
+        {
+          "key": "generous",
+          "front": "generous",
+          "back": "štědrý",
+          "extra": "/ˈdʒen(ə)rəs/ · B1"
+        },
+        {
+          "key": "reliable",
+          "front": "reliable",
+          "back": "spolehlivý",
+          "extra": "/rɪˈlaɪəbl/ · B1"
+        },
+        {
+          "key": "stubborn",
+          "front": "stubborn",
+          "back": "tvrdohlavý",
+          "extra": "/ˈstʌbən/ · B1"
+        },
+        {
+          "key": "modest",
+          "front": "modest",
+          "back": "skromný",
+          "extra": "/ˈmɒdɪst/ · B2"
+        }
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@ const links: SiteLinkWords = {
   columns: { product: "Product", company: "Bedrijf", tools: "Gratis tools" },
   product: { why: "Waarom Fluxo", features: "Functies", pricing: "Prijzen", faq: "Veelgestelde vragen", download: "Downloaden" },
   company: { about: "Over ons", contact: "Contact", privacy: "Privacybeleid", cookies: "Cookiebeleid", terms: "Gebruiksvoorwaarden", refund: "Terugbetalingsbeleid" },
-  tools: { generator: "Flashcards maken", englishVerbs: "Onregelmatige werkwoorden" },
+  tools: { generator: "Flashcards maken", englishVerbs: "Onregelmatige werkwoorden", englishWords: "Engelse woordjes" },
 };
 
 export const landing: LandingContent = {

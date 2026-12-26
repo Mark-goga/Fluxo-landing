@@ -393,6 +393,40 @@ export const covers: Cover[] = [
       ],
     },
   },
+  {
+    id: "tool-words-cs",
+    lang: "cs",
+    eyebrow: "Angličtina · Kartičky zdarma",
+    title: "Anglická slovíčka: 200\u00a0slov podle témat",
+    footnote: "A1–B2 · s\u00a0překladem",
+    visual: "cards",
+    cards: {
+      kicker: "Anglická slovíčka",
+      note: "kitchen — kuchyně · bread — chléb · suitcase — kufr…",
+      minis: [
+        ["island", "ostrov"],
+        ["umbrella", "deštník"],
+        ["knowledge", "znalosti"],
+      ],
+    },
+  },
+  {
+    id: "tool-words-nl",
+    lang: "nl",
+    eyebrow: "Engels · Gratis flashcards",
+    title: "Engelse woordjes: 200 woorden per onderwerp",
+    footnote: "A1–B2 · met vertaling",
+    visual: "cards",
+    cards: {
+      kicker: "Engelse woordjes",
+      note: "kitchen — keuken · bread — brood · suitcase — koffer…",
+      minis: [
+        ["island", "eiland"],
+        ["umbrella", "paraplu"],
+        ["knowledge", "kennis"],
+      ],
+    },
+  },
   ...NMT_SUBJECTS.filter((subject) => subject !== "history").map((subject): Cover => {
     const years = officialYears(subject);
     const test = officialTests.find((candidate) => candidate.subject === subject && candidate.year === years[0] && candidate.variant !== "demo");

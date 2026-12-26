@@ -59,12 +59,14 @@ export const localeConfig = {
     name: "Čeština",
     generator: "/cs/karticky-na-uceni/",
     englishVerbs: "/cs/karticky/nepravidelna-slovesa-anglictina/",
+    englishWords: "/cs/karticky/anglicka-slovicka/",
   },
   nl: {
     code: "NL",
     name: "Nederlands",
     generator: "/nl/flashcards-maken/",
     englishVerbs: "/nl/flashcards/onregelmatige-werkwoorden-engels/",
+    englishWords: "/nl/flashcards/engelse-woordjes/",
   },
   pt: {
     code: "PT",

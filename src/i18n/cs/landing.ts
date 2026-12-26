@@ -9,7 +9,7 @@ const links: SiteLinkWords = {
   columns: { product: "Produkt", company: "Společnost", tools: "Bezplatné nástroje" },
   product: { why: "Proč Fluxo", features: "Funkce", pricing: "Ceník", faq: "Časté dotazy", download: "Stáhnout" },
   company: { about: "O nás", contact: "Kontakt", privacy: "Zásady ochrany osobních údajů", cookies: "Zásady cookies", terms: "Podmínky používání", refund: "Zásady vrácení peněz" },
-  tools: { generator: "Kartičky na učení", englishVerbs: "Nepravidelná slovesa" },
+  tools: { generator: "Kartičky na učení", englishVerbs: "Nepravidelná slovesa", englishWords: "Anglická slovíčka" },
 };
 
 export const landing: LandingContent = {
