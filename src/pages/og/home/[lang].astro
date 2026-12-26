@@ -1,0 +1,112 @@
+---
+// The picture a link to the site shows in chats and social networks, one per language: the home
+// page's own headline and hero. Dev only: open /og/home/<lang>/ and screenshot #og at 1200x630
+// into public/assets/og/<lang>.jpg: a chat app drops a picture that is too heavy.
+import { brandTokens } from "@site/config/brand";
+import { siteLocales, type SiteLocale } from "@site/config/locales";
+import { landingContent } from "@site/data/locales";
+
+export function getStaticPaths() {
+  if (import.meta.env.PROD) return [];
+  return siteLocales.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props as { lang: SiteLocale };
+const { titleHtml } = landingContent[lang].hero;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href={brandTokens.googleFontsUrl} />
+    <title>{lang}</title>
+  </head>
+  <body>
+    <div id="og">
+      <div class="copy">
+        <img class="logo" src="/assets/logo-fluxo.png" alt="" />
+        <h1 set:html={titleHtml} />
+        <p class="foot"><span>fluxo.today</span>iPhone · Android · Web</p>
+      </div>
+      <div class="hero" />
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  #og {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    color: #0e0e0e;
+    background: #f3f3f3;
+    font-family: "Roboto Flex", system-ui, sans-serif;
+  }
+
+  .copy {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 616px;
+    padding: 58px 0 58px 64px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logo {
+    align-self: flex-start;
+    height: 78px;
+    margin: -14px 0 0 -18px;
+  }
+
+  h1 {
+    margin-block: auto;
+    font-size: 68px;
+    font-weight: 460;
+    line-height: 1.03;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+
+  .hero-keyword {
+    color: #4c27e3;
+    background: linear-gradient(90deg, #8a63f5, #4c27e3 55%, #6d47ec);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .foot {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 25px;
+    font-weight: 450;
+    color: rgba(14, 14, 14, 0.6);
+  }
+
+  .foot span {
+    padding: 11px 20px;
+    border-radius: 16px;
+    background: #4c27e3;
+    color: #fff;
+    font-weight: 560;
+  }
+
+  .hero {
+    position: absolute;
+    top: 28px;
+    right: 28px;
+    bottom: 28px;
+    width: 520px;
+    border-radius: 44px;
+    background: url("/assets/Photo_herosection_NEW.png") 52% 14% / 610px auto;
+  }
+</style>
