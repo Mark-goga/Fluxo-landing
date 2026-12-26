@@ -11,9 +11,9 @@ import { subjectPath } from "@site/data/tools/nmt-subjects-uk";
 // (import.meta), because the publishing script reads this file too.
 type Group = SeoLink & { readonly prefix?: string };
 
-const deckOf = (locale: SiteLocale): string | undefined => {
-  const config = localeConfig[locale];
-  return "englishVerbs" in config ? config.englishVerbs : undefined;
+const deckOf = (locale: SiteLocale, deck: "englishVerbs" | "englishWords"): string | undefined => {
+  const config: { generator: string; englishVerbs?: string; englishWords?: string } = localeConfig[locale];
+  return config[deck];
 };
 
 const groups: readonly Group[] = [
@@ -30,8 +30,12 @@ const groups: readonly Group[] = [
     note: `Notes to flashcards · ${locale}`,
   })),
   ...siteLocales.flatMap((locale) => {
-    const path = deckOf(locale);
+    const path = deckOf(locale, "englishVerbs");
     return path ? [{ slug: `s-fx-verbs-${locale}`, landingPath: path, note: `English irregular verbs · ${locale}` }] : [];
+  }),
+  ...siteLocales.flatMap((locale) => {
+    const path = deckOf(locale, "englishWords");
+    return path ? [{ slug: `s-fx-words-${locale}`, landingPath: path, note: `English words by topic · ${locale}` }] : [];
   }),
   ...answerPages.map((page) => ({
     slug: `s-fx-${page.group}-${page.locale}`,

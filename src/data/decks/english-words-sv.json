@@ -1,0 +1,1286 @@
+{
+  "slug": "english-words-sv",
+  "version": 1,
+  "language": "sv",
+  "exam": null,
+  "subject": "english",
+  "kind": "pair",
+  "title": "Engelska glosor efter tema",
+  "source": {
+    "label": "CEFR-J Vocabulary Profile 1.5 (Tono Laboratory, TUFS), Wiktionary",
+    "url": "https://github.com/openlanguageprofiles/olp-en-cefrj"
+  },
+  "verifiedAt": "2026-12-26",
+  "topics": [
+    {
+      "key": "family",
+      "title": "Familj och människor",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "son",
+          "front": "son",
+          "back": "son",
+          "extra": "/sʌn/ · A1"
+        },
+        {
+          "key": "daughter",
+          "front": "daughter",
+          "back": "dotter",
+          "extra": "/ˈdɔːtə/ · A1"
+        },
+        {
+          "key": "husband",
+          "front": "husband",
+          "back": "man",
+          "extra": "/ˈhʌzbənd/ · A1"
+        },
+        {
+          "key": "wife",
+          "front": "wife",
+          "back": "fru",
+          "extra": "/waɪf/ · A1"
+        },
+        {
+          "key": "uncle",
+          "front": "uncle",
+          "back": "farbror, morbror",
+          "extra": "/ˈʌŋkəl/ · A1"
+        },
+        {
+          "key": "aunt",
+          "front": "aunt",
+          "back": "faster, moster",
+          "extra": "/ɑːnt/ · A1"
+        },
+        {
+          "key": "cousin",
+          "front": "cousin",
+          "back": "kusin",
+          "extra": "/kʌzn/ · A1"
+        },
+        {
+          "key": "grandmother",
+          "front": "grandmother",
+          "back": "farmor, mormor",
+          "extra": "/ˈɡrænˌmʌðə/ · A1"
+        },
+        {
+          "key": "grandfather",
+          "front": "grandfather",
+          "back": "farfar, morfar",
+          "extra": "/ˈɡrændˌfɑːðə/ · A1"
+        },
+        {
+          "key": "friend",
+          "front": "friend",
+          "back": "vän",
+          "extra": "/frend/ · A1"
+        },
+        {
+          "key": "neighbour",
+          "front": "neighbour",
+          "back": "granne",
+          "extra": "/ˈneɪbə/ · A1"
+        },
+        {
+          "key": "wedding",
+          "front": "wedding",
+          "back": "bröllop",
+          "extra": "/ˈwedɪŋ/ · A2"
+        },
+        {
+          "key": "childhood",
+          "front": "childhood",
+          "back": "barndom",
+          "extra": "/ˈtʃaɪldhʊd/ · A2"
+        },
+        {
+          "key": "adult",
+          "front": "adult",
+          "back": "vuxen",
+          "extra": "/ˈædʌlt/ · A2"
+        },
+        {
+          "key": "generation",
+          "front": "generation",
+          "back": "generation",
+          "extra": "/ˌdʒenəˈreɪʃən/ · A2"
+        },
+        {
+          "key": "nephew",
+          "front": "nephew",
+          "back": "brorson, systerson",
+          "extra": "/ˈnevju/ · B1"
+        },
+        {
+          "key": "niece",
+          "front": "niece",
+          "back": "brorsdotter, systerdotter",
+          "extra": "/niːs/ · B1"
+        },
+        {
+          "key": "twin",
+          "front": "twin",
+          "back": "tvilling",
+          "extra": "/twɪn/ · B1"
+        },
+        {
+          "key": "marriage",
+          "front": "marriage",
+          "back": "äktenskap",
+          "extra": "/ˈmærɪdʒ/ · B1"
+        },
+        {
+          "key": "widow",
+          "front": "widow",
+          "back": "änka",
+          "extra": "/ˈwɪdəʊ/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "body",
+      "title": "Kropp och hälsa",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "head",
+          "front": "head",
+          "back": "huvud",
+          "extra": "/hed/ · A1"
+        },
+        {
+          "key": "hand",
+          "front": "hand",
+          "back": "hand",
+          "extra": "/hænd/ · A1"
+        },
+        {
+          "key": "nose",
+          "front": "nose",
+          "back": "näsa",
+          "extra": "/nəʊz/ · A1"
+        },
+        {
+          "key": "tooth",
+          "front": "tooth",
+          "back": "tand",
+          "extra": "/tuːθ/ · A1"
+        },
+        {
+          "key": "knee",
+          "front": "knee",
+          "back": "knä",
+          "extra": "/niː/ · A1"
+        },
+        {
+          "key": "shoulder",
+          "front": "shoulder",
+          "back": "axel",
+          "extra": "/ˈʃəʊldə/ · A1"
+        },
+        {
+          "key": "doctor",
+          "front": "doctor",
+          "back": "läkare",
+          "extra": "/ˈdɒktə/ · A1"
+        },
+        {
+          "key": "medicine",
+          "front": "medicine",
+          "back": "medicin",
+          "extra": "/ˈmedɪs(ɪ)n/ · A1"
+        },
+        {
+          "key": "headache",
+          "front": "headache",
+          "back": "huvudvärk",
+          "extra": "/ˈhedeɪk/ · A1"
+        },
+        {
+          "key": "fever",
+          "front": "fever",
+          "back": "feber",
+          "extra": "/ˈfiːvə/ · A1"
+        },
+        {
+          "key": "stomach",
+          "front": "stomach",
+          "back": "mage",
+          "extra": "/ˈstʌmək/ · A2"
+        },
+        {
+          "key": "blood",
+          "front": "blood",
+          "back": "blod",
+          "extra": "/blʌd/ · A2"
+        },
+        {
+          "key": "patient",
+          "front": "patient",
+          "back": "patient",
+          "extra": "/ˈpeɪʃənt/ · A2"
+        },
+        {
+          "key": "skin",
+          "front": "skin",
+          "back": "hud",
+          "extra": "/skɪn/ · B1"
+        },
+        {
+          "key": "illness",
+          "front": "illness",
+          "back": "sjukdom",
+          "extra": "/ˈɪlnəs/ · B1"
+        },
+        {
+          "key": "injury",
+          "front": "injury",
+          "back": "skada",
+          "extra": "/ˈɪndʒəri/ · B1"
+        },
+        {
+          "key": "muscle",
+          "front": "muscle",
+          "back": "muskel",
+          "extra": "/ˈmʌsəl/ · B1"
+        },
+        {
+          "key": "surgery",
+          "front": "surgery",
+          "back": "operation",
+          "extra": "/ˈsɜːdʒəri/ · B1"
+        },
+        {
+          "key": "throat",
+          "front": "throat",
+          "back": "hals",
+          "extra": "/θrəʊt/ · B2"
+        },
+        {
+          "key": "cough",
+          "front": "cough",
+          "back": "hosta",
+          "extra": "/kɒf/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "home",
+      "title": "Hemmet",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "kitchen",
+          "front": "kitchen",
+          "back": "kök",
+          "extra": "/ˈkɪtʃ(ɪ)n/ · A1"
+        },
+        {
+          "key": "bathroom",
+          "front": "bathroom",
+          "back": "badrum",
+          "extra": "/ˈbɑːθrʊm/ · A1"
+        },
+        {
+          "key": "bedroom",
+          "front": "bedroom",
+          "back": "sovrum",
+          "extra": "/ˈbedruːm/ · A1"
+        },
+        {
+          "key": "window",
+          "front": "window",
+          "back": "fönster",
+          "extra": "/ˈwɪndəʊ/ · A1"
+        },
+        {
+          "key": "wall",
+          "front": "wall",
+          "back": "vägg",
+          "extra": "/wɔːl/ · A1"
+        },
+        {
+          "key": "floor",
+          "front": "floor",
+          "back": "golv",
+          "extra": "/flɔː/ · A1"
+        },
+        {
+          "key": "garden",
+          "front": "garden",
+          "back": "trädgård",
+          "extra": "/ˈɡɑːd(ə)n/ · A1"
+        },
+        {
+          "key": "chair",
+          "front": "chair",
+          "back": "stol",
+          "extra": "/tʃeə/ · A1"
+        },
+        {
+          "key": "bed",
+          "front": "bed",
+          "back": "säng",
+          "extra": "/bed/ · A1"
+        },
+        {
+          "key": "towel",
+          "front": "towel",
+          "back": "handduk",
+          "extra": "/taʊəl/ · A1"
+        },
+        {
+          "key": "roof",
+          "front": "roof",
+          "back": "tak",
+          "extra": "/ruːf/ · A2"
+        },
+        {
+          "key": "furniture",
+          "front": "furniture",
+          "back": "möbler",
+          "extra": "/ˈfɜːnɪtʃə/ · A2"
+        },
+        {
+          "key": "mirror",
+          "front": "mirror",
+          "back": "spegel",
+          "extra": "/ˈmɪrə/ · A2"
+        },
+        {
+          "key": "fridge",
+          "front": "fridge",
+          "back": "kylskåp",
+          "extra": "/frɪdʒ/ · A2"
+        },
+        {
+          "key": "rent",
+          "front": "rent",
+          "back": "hyra",
+          "extra": "/rent/ · A2"
+        },
+        {
+          "key": "balcony",
+          "front": "balcony",
+          "back": "balkong",
+          "extra": "/ˈbælkəni/ · A2"
+        },
+        {
+          "key": "cupboard",
+          "front": "cupboard",
+          "back": "skåp",
+          "extra": "/ˈkʌbəd/ · A2"
+        },
+        {
+          "key": "pillow",
+          "front": "pillow",
+          "back": "kudde",
+          "extra": "/ˈpɪləʊ/ · B1"
+        },
+        {
+          "key": "dishwasher",
+          "front": "dishwasher",
+          "back": "diskmaskin",
+          "extra": "/ˈdɪʃˌwɒʃə/ · B1"
+        },
+        {
+          "key": "ceiling",
+          "front": "ceiling",
+          "back": "innertak",
+          "extra": "/ˈsiːlɪŋ/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "food",
+      "title": "Mat och dryck",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "bread",
+          "front": "bread",
+          "back": "bröd",
+          "extra": "/bred/ · A1"
+        },
+        {
+          "key": "butter",
+          "front": "butter",
+          "back": "smör",
+          "extra": "/ˈbʌtə/ · A1"
+        },
+        {
+          "key": "cheese",
+          "front": "cheese",
+          "back": "ost",
+          "extra": "/tʃiːz/ · A1"
+        },
+        {
+          "key": "egg",
+          "front": "egg",
+          "back": "ägg",
+          "extra": "/eɡ/ · A1"
+        },
+        {
+          "key": "potato",
+          "front": "potato",
+          "back": "potatis",
+          "extra": "/pəˈteɪtəʊ/ · A1"
+        },
+        {
+          "key": "apple",
+          "front": "apple",
+          "back": "äpple",
+          "extra": "/ˈæpəl/ · A1"
+        },
+        {
+          "key": "vegetable",
+          "front": "vegetable",
+          "back": "grönsak",
+          "extra": "/ˈvedʒtəbəl/ · A1"
+        },
+        {
+          "key": "sugar",
+          "front": "sugar",
+          "back": "socker",
+          "extra": "/ˈʃʊɡə/ · A1"
+        },
+        {
+          "key": "breakfast",
+          "front": "breakfast",
+          "back": "frukost",
+          "extra": "/ˈbrekfəst/ · A1"
+        },
+        {
+          "key": "dinner",
+          "front": "dinner",
+          "back": "middag",
+          "extra": "/ˈdɪnə/ · A1"
+        },
+        {
+          "key": "knife",
+          "front": "knife",
+          "back": "kniv",
+          "extra": "/naɪf/ · A1"
+        },
+        {
+          "key": "salt",
+          "front": "salt",
+          "back": "salt",
+          "extra": "/sɔːlt/ · A2"
+        },
+        {
+          "key": "onion",
+          "front": "onion",
+          "back": "lök",
+          "extra": "/ˈʌnjən/ · A2"
+        },
+        {
+          "key": "spoon",
+          "front": "spoon",
+          "back": "sked",
+          "extra": "/spuːn/ · A2"
+        },
+        {
+          "key": "plate",
+          "front": "plate",
+          "back": "tallrik",
+          "extra": "/pleɪt/ · A2"
+        },
+        {
+          "key": "garlic",
+          "front": "garlic",
+          "back": "vitlök",
+          "extra": "/ˈɡɑːlɪk/ · A2"
+        },
+        {
+          "key": "strawberry",
+          "front": "strawberry",
+          "back": "jordgubbe",
+          "extra": "/ˈstrɔːb(ə)ri/ · B1"
+        },
+        {
+          "key": "ingredient",
+          "front": "ingredient",
+          "back": "ingrediens",
+          "extra": "/ɪnˈɡriːdiənt/ · B1"
+        },
+        {
+          "key": "flavour",
+          "front": "flavour",
+          "back": "smak",
+          "extra": "/ˈfleɪvə/ · B1"
+        },
+        {
+          "key": "recipe",
+          "front": "recipe",
+          "back": "recept",
+          "extra": "/ˈresɪpi/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "clothes",
+      "title": "Kläder",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "shirt",
+          "front": "shirt",
+          "back": "skjorta",
+          "extra": "/ʃɜːt/ · A1"
+        },
+        {
+          "key": "dress",
+          "front": "dress",
+          "back": "klänning",
+          "extra": "/dres/ · A1"
+        },
+        {
+          "key": "skirt",
+          "front": "skirt",
+          "back": "kjol",
+          "extra": "/skɜːt/ · A1"
+        },
+        {
+          "key": "trousers",
+          "front": "trousers",
+          "back": "byxor",
+          "extra": "/ˈtraʊzəz/ · A1"
+        },
+        {
+          "key": "shoe",
+          "front": "shoe",
+          "back": "sko",
+          "extra": "/ʃuː/ · A1"
+        },
+        {
+          "key": "hat",
+          "front": "hat",
+          "back": "hatt",
+          "extra": "/hæt/ · A1"
+        },
+        {
+          "key": "coat",
+          "front": "coat",
+          "back": "rock",
+          "extra": "/kəʊt/ · A1"
+        },
+        {
+          "key": "button",
+          "front": "button",
+          "back": "knapp",
+          "extra": "/ˈbʌtən/ · A1"
+        },
+        {
+          "key": "umbrella",
+          "front": "umbrella",
+          "back": "paraply",
+          "extra": "/ʌmˈbrelə/ · A1"
+        },
+        {
+          "key": "size",
+          "front": "size",
+          "back": "storlek",
+          "extra": "/saɪz/ · A1"
+        },
+        {
+          "key": "sock",
+          "front": "sock",
+          "back": "strumpa",
+          "extra": "/sɒk/ · A2"
+        },
+        {
+          "key": "glove",
+          "front": "glove",
+          "back": "handske",
+          "extra": "/ɡlʌv/ · A2"
+        },
+        {
+          "key": "scarf",
+          "front": "scarf",
+          "back": "halsduk",
+          "extra": "/skɑːf/ · A2"
+        },
+        {
+          "key": "belt",
+          "front": "belt",
+          "back": "bälte",
+          "extra": "/belt/ · A2"
+        },
+        {
+          "key": "wallet",
+          "front": "wallet",
+          "back": "plånbok",
+          "extra": "/ˈwɒlɪt/ · A2"
+        },
+        {
+          "key": "boot",
+          "front": "boot",
+          "back": "stövel, känga",
+          "extra": "/buːt/ · B1"
+        },
+        {
+          "key": "necklace",
+          "front": "necklace",
+          "back": "halsband",
+          "extra": "/ˈneklɪs/ · B1"
+        },
+        {
+          "key": "sleeve",
+          "front": "sleeve",
+          "back": "ärm",
+          "extra": "/sliːv/ · B1"
+        },
+        {
+          "key": "underwear",
+          "front": "underwear",
+          "back": "underkläder",
+          "extra": "/ˈʌndəweə/ · B2"
+        },
+        {
+          "key": "fabric",
+          "front": "fabric",
+          "back": "tyg",
+          "extra": "/ˈfæbrɪk/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "title": "Skola och studier",
+      "range": "A1–B1",
+      "items": [
+        {
+          "key": "teacher",
+          "front": "teacher",
+          "back": "lärare",
+          "extra": "/ˈtiːtʃə/ · A1"
+        },
+        {
+          "key": "lesson",
+          "front": "lesson",
+          "back": "lektion",
+          "extra": "/ˈlesən/ · A1"
+        },
+        {
+          "key": "book",
+          "front": "book",
+          "back": "bok",
+          "extra": "/bʊk/ · A1"
+        },
+        {
+          "key": "pencil",
+          "front": "pencil",
+          "back": "blyertspenna",
+          "extra": "/ˈpensɪl/ · A1"
+        },
+        {
+          "key": "dictionary",
+          "front": "dictionary",
+          "back": "ordbok",
+          "extra": "/ˈdɪkʃənri/ · A1"
+        },
+        {
+          "key": "homework",
+          "front": "homework",
+          "back": "läxa",
+          "extra": "/ˈhəʊmˌwɜːk/ · A1"
+        },
+        {
+          "key": "question",
+          "front": "question",
+          "back": "fråga",
+          "extra": "/ˈkwestʃən/ · A1"
+        },
+        {
+          "key": "language",
+          "front": "language",
+          "back": "språk",
+          "extra": "/ˈlæŋɡwɪdʒ/ · A1"
+        },
+        {
+          "key": "library",
+          "front": "library",
+          "back": "bibliotek",
+          "extra": "/ˈlaɪbrəri/ · A1"
+        },
+        {
+          "key": "ruler",
+          "front": "ruler",
+          "back": "linjal",
+          "extra": "/ˈruːlə/ · A1"
+        },
+        {
+          "key": "exam",
+          "front": "exam",
+          "back": "prov, tenta",
+          "extra": "/ɪɡˈzæm/ · A2"
+        },
+        {
+          "key": "mistake",
+          "front": "mistake",
+          "back": "misstag",
+          "extra": "/mɪˈsteɪk/ · A2"
+        },
+        {
+          "key": "knowledge",
+          "front": "knowledge",
+          "back": "kunskap",
+          "extra": "/ˈnɒlɪdʒ/ · A2"
+        },
+        {
+          "key": "chapter",
+          "front": "chapter",
+          "back": "kapitel",
+          "extra": "/ˈtʃæptə/ · A2"
+        },
+        {
+          "key": "scissors",
+          "front": "scissors",
+          "back": "sax",
+          "extra": "/ˈsɪzəz/ · A2"
+        },
+        {
+          "key": "university",
+          "front": "university",
+          "back": "universitet",
+          "extra": "/junɪˈvɜːsəti/ · A2"
+        },
+        {
+          "key": "research",
+          "front": "research",
+          "back": "forskning",
+          "extra": "/rɪˈsɜːtʃ/ · A2"
+        },
+        {
+          "key": "pupil",
+          "front": "pupil",
+          "back": "elev",
+          "extra": "/ˈpjuːpəl/ · B1"
+        },
+        {
+          "key": "scholarship",
+          "front": "scholarship",
+          "back": "stipendium",
+          "extra": "/ˈskɒləʃɪp/ · B1"
+        },
+        {
+          "key": "mathematics",
+          "front": "mathematics",
+          "back": "matematik",
+          "extra": "/mæθ(ə)ˈmætɪks/ · B1"
+        }
+      ]
+    },
+    {
+      "key": "travel",
+      "title": "Resor och stad",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "train",
+          "front": "train",
+          "back": "tåg",
+          "extra": "/treɪn/ · A1"
+        },
+        {
+          "key": "plane",
+          "front": "plane",
+          "back": "flygplan",
+          "extra": "/pleɪn/ · A1"
+        },
+        {
+          "key": "station",
+          "front": "station",
+          "back": "station",
+          "extra": "/ˈsteɪʃən/ · A1"
+        },
+        {
+          "key": "airport",
+          "front": "airport",
+          "back": "flygplats",
+          "extra": "/ˈeəpɔːt/ · A1"
+        },
+        {
+          "key": "ticket",
+          "front": "ticket",
+          "back": "biljett",
+          "extra": "/ˈtɪkɪt/ · A1"
+        },
+        {
+          "key": "map",
+          "front": "map",
+          "back": "karta",
+          "extra": "/mæp/ · A1"
+        },
+        {
+          "key": "bridge",
+          "front": "bridge",
+          "back": "bro",
+          "extra": "/brɪdʒ/ · A1"
+        },
+        {
+          "key": "bicycle",
+          "front": "bicycle",
+          "back": "cykel",
+          "extra": "/ˈbaɪsɪk(ə)l/ · A1"
+        },
+        {
+          "key": "beach",
+          "front": "beach",
+          "back": "strand",
+          "extra": "/biːtʃ/ · A1"
+        },
+        {
+          "key": "street",
+          "front": "street",
+          "back": "gata",
+          "extra": "/striːt/ · A1"
+        },
+        {
+          "key": "suitcase",
+          "front": "suitcase",
+          "back": "resväska",
+          "extra": "/ˈs(j)uːtkeɪs/ · A2"
+        },
+        {
+          "key": "passenger",
+          "front": "passenger",
+          "back": "passagerare",
+          "extra": "/ˈpæsɪndʒə/ · A2"
+        },
+        {
+          "key": "flight",
+          "front": "flight",
+          "back": "flyg",
+          "extra": "/flaɪt/ · A2"
+        },
+        {
+          "key": "traffic",
+          "front": "traffic",
+          "back": "trafik",
+          "extra": "/ˈtræfɪk/ · A2"
+        },
+        {
+          "key": "passport",
+          "front": "passport",
+          "back": "pass",
+          "extra": "/ˈpɑːspɔːt/ · B1"
+        },
+        {
+          "key": "luggage",
+          "front": "luggage",
+          "back": "bagage",
+          "extra": "/ˈlʌɡɪdʒ/ · B1"
+        },
+        {
+          "key": "border",
+          "front": "border",
+          "back": "gräns",
+          "extra": "/ˈbɔːdə/ · B1"
+        },
+        {
+          "key": "departure",
+          "front": "departure",
+          "back": "avgång",
+          "extra": "/dɪˈpɑːtjə/ · B1"
+        },
+        {
+          "key": "arrival",
+          "front": "arrival",
+          "back": "ankomst",
+          "extra": "/əˈraɪvl/ · B1"
+        },
+        {
+          "key": "accommodation",
+          "front": "accommodation",
+          "back": "tillfälligt boende",
+          "extra": "/əˌkɒməˈdeɪʃən/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "nature",
+      "title": "Natur och väder",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "sun",
+          "front": "sun",
+          "back": "sol",
+          "extra": "/sʌn/ · A1"
+        },
+        {
+          "key": "moon",
+          "front": "moon",
+          "back": "måne",
+          "extra": "/muːn/ · A1"
+        },
+        {
+          "key": "sky",
+          "front": "sky",
+          "back": "himmel",
+          "extra": "/skaɪ/ · A1"
+        },
+        {
+          "key": "rain",
+          "front": "rain",
+          "back": "regn",
+          "extra": "/reɪn/ · A1"
+        },
+        {
+          "key": "snow",
+          "front": "snow",
+          "back": "snö",
+          "extra": "/snəʊ/ · A1"
+        },
+        {
+          "key": "river",
+          "front": "river",
+          "back": "flod",
+          "extra": "/ˈrɪvə/ · A1"
+        },
+        {
+          "key": "mountain",
+          "front": "mountain",
+          "back": "berg",
+          "extra": "/ˈmaʊntɪn/ · A1"
+        },
+        {
+          "key": "tree",
+          "front": "tree",
+          "back": "träd",
+          "extra": "/triː/ · A1"
+        },
+        {
+          "key": "flower",
+          "front": "flower",
+          "back": "blomma",
+          "extra": "/flaʊə/ · A1"
+        },
+        {
+          "key": "island",
+          "front": "island",
+          "back": "ö",
+          "extra": "/ˈaɪlənd/ · A1"
+        },
+        {
+          "key": "weather",
+          "front": "weather",
+          "back": "väder",
+          "extra": "/ˈweðə/ · A1"
+        },
+        {
+          "key": "forest",
+          "front": "forest",
+          "back": "skog",
+          "extra": "/ˈfɒrɪst/ · A2"
+        },
+        {
+          "key": "desert",
+          "front": "desert",
+          "back": "öken",
+          "extra": "/ˈdezət/ · A2"
+        },
+        {
+          "key": "storm",
+          "front": "storm",
+          "back": "storm",
+          "extra": "/stɔːm/ · A2"
+        },
+        {
+          "key": "flood",
+          "front": "flood",
+          "back": "översvämning",
+          "extra": "/flʌd/ · A2"
+        },
+        {
+          "key": "earthquake",
+          "front": "earthquake",
+          "back": "jordbävning",
+          "extra": "/ˈɜːθkweɪk/ · A2"
+        },
+        {
+          "key": "lightning",
+          "front": "lightning",
+          "back": "blixt",
+          "extra": "/ˈlaɪtnɪŋ/ · B1"
+        },
+        {
+          "key": "climate",
+          "front": "climate",
+          "back": "klimat",
+          "extra": "/ˈklaɪmɪt/ · B1"
+        },
+        {
+          "key": "environment",
+          "front": "environment",
+          "back": "miljö",
+          "extra": "/ɪnˈvaɪrəmənt/ · B2"
+        },
+        {
+          "key": "drought",
+          "front": "drought",
+          "back": "torka",
+          "extra": "/draʊt/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "title": "Jobb och pengar",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "job",
+          "front": "job",
+          "back": "jobb",
+          "extra": "/dʒɒb/ · A1"
+        },
+        {
+          "key": "office",
+          "front": "office",
+          "back": "kontor",
+          "extra": "/ˈɒfɪs/ · A1"
+        },
+        {
+          "key": "factory",
+          "front": "factory",
+          "back": "fabrik",
+          "extra": "/ˈfæktəri/ · A1"
+        },
+        {
+          "key": "price",
+          "front": "price",
+          "back": "pris",
+          "extra": "/praɪs/ · A1"
+        },
+        {
+          "key": "engineer",
+          "front": "engineer",
+          "back": "ingenjör",
+          "extra": "/ˌen(d)ʒɪˈnɪə/ · A1"
+        },
+        {
+          "key": "meeting",
+          "front": "meeting",
+          "back": "möte",
+          "extra": "/ˈmiːtɪŋ/ · A1"
+        },
+        {
+          "key": "money",
+          "front": "money",
+          "back": "pengar",
+          "extra": "/ˈmʌni/ · A1"
+        },
+        {
+          "key": "customer",
+          "front": "customer",
+          "back": "kund",
+          "extra": "/ˈkʌstəmə/ · A2"
+        },
+        {
+          "key": "boss",
+          "front": "boss",
+          "back": "chef",
+          "extra": "/bɒs/ · A2"
+        },
+        {
+          "key": "company",
+          "front": "company",
+          "back": "företag",
+          "extra": "/ˈkʌmp(ə)ni/ · A2"
+        },
+        {
+          "key": "coin",
+          "front": "coin",
+          "back": "mynt",
+          "extra": "/koɪn/ · A2"
+        },
+        {
+          "key": "lawyer",
+          "front": "lawyer",
+          "back": "advokat",
+          "extra": "/ˈlɔːjə/ · A2"
+        },
+        {
+          "key": "experience",
+          "front": "experience",
+          "back": "erfarenhet",
+          "extra": "/ɪkˈspɪəriən(t)s/ · A2"
+        },
+        {
+          "key": "tax",
+          "front": "tax",
+          "back": "skatt",
+          "extra": "/tæks/ · B1"
+        },
+        {
+          "key": "debt",
+          "front": "debt",
+          "back": "skuld",
+          "extra": "/det/ · B1"
+        },
+        {
+          "key": "unemployment",
+          "front": "unemployment",
+          "back": "arbetslöshet",
+          "extra": "/ʌnɪmˈplɔɪmənt/ · B1"
+        },
+        {
+          "key": "salary",
+          "front": "salary",
+          "back": "lön",
+          "extra": "/ˈsæləri/ · B2"
+        },
+        {
+          "key": "employer",
+          "front": "employer",
+          "back": "arbetsgivare",
+          "extra": "/ɪmˈplɔɪə/ · B2"
+        },
+        {
+          "key": "colleague",
+          "front": "colleague",
+          "back": "kollega",
+          "extra": "/ˈkɒliːɡ/ · B2"
+        },
+        {
+          "key": "contract",
+          "front": "contract",
+          "back": "kontrakt, avtal",
+          "extra": "/ˈkɒntrækt/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "character",
+      "title": "Personlighet och humör",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "happy",
+          "front": "happy",
+          "back": "glad, lycklig",
+          "extra": "/ˈhæpi/ · A1"
+        },
+        {
+          "key": "sad",
+          "front": "sad",
+          "back": "ledsen",
+          "extra": "/sæd/ · A1"
+        },
+        {
+          "key": "angry",
+          "front": "angry",
+          "back": "arg",
+          "extra": "/ˈæŋɡri/ · A1"
+        },
+        {
+          "key": "tired",
+          "front": "tired",
+          "back": "trött",
+          "extra": "/taɪəd/ · A1"
+        },
+        {
+          "key": "shy",
+          "front": "shy",
+          "back": "blyg",
+          "extra": "/ʃaɪ/ · A1"
+        },
+        {
+          "key": "lazy",
+          "front": "lazy",
+          "back": "lat",
+          "extra": "/ˈleɪzi/ · A1"
+        },
+        {
+          "key": "rude",
+          "front": "rude",
+          "back": "oförskämd",
+          "extra": "/ruːd/ · A1"
+        },
+        {
+          "key": "clever",
+          "front": "clever",
+          "back": "smart",
+          "extra": "/ˈklevə/ · A1"
+        },
+        {
+          "key": "brave",
+          "front": "brave",
+          "back": "modig",
+          "extra": "/breɪv/ · A2"
+        },
+        {
+          "key": "polite",
+          "front": "polite",
+          "back": "artig",
+          "extra": "/pəˈlaɪt/ · A2"
+        },
+        {
+          "key": "nervous",
+          "front": "nervous",
+          "back": "nervös",
+          "extra": "/ˈnɜːvəs/ · A2"
+        },
+        {
+          "key": "grateful",
+          "front": "grateful",
+          "back": "tacksam",
+          "extra": "/ˈɡreɪtf(ʊ)l/ · A2"
+        },
+        {
+          "key": "proud",
+          "front": "proud",
+          "back": "stolt",
+          "extra": "/praʊd/ · B1"
+        },
+        {
+          "key": "jealous",
+          "front": "jealous",
+          "back": "avundsjuk, svartsjuk",
+          "extra": "/ˈdʒeləs/ · B1"
+        },
+        {
+          "key": "honest",
+          "front": "honest",
+          "back": "ärlig",
+          "extra": "/ˈɒnɪst/ · B1"
+        },
+        {
+          "key": "curious",
+          "front": "curious",
+          "back": "nyfiken",
+          "extra": "/ˈkjʊəriəs/ · B1"
+        },
+        {
+          "key": "generous",
+          "front": "generous",
+          "back": "generös",
+          "extra": "/ˈdʒen(ə)rəs/ · B1"
+        },
+        {
+          "key": "reliable",
+          "front": "reliable",
+          "back": "pålitlig",
+          "extra": "/rɪˈlaɪəbl/ · B1"
+        },
+        {
+          "key": "stubborn",
+          "front": "stubborn",
+          "back": "envis",
+          "extra": "/ˈstʌbən/ · B1"
+        },
+        {
+          "key": "modest",
+          "front": "modest",
+          "back": "blygsam",
+          "extra": "/ˈmɒdɪst/ · B2"
+        }
+      ]
+    }
+  ]
+}

@@ -11,9 +11,9 @@ export type SiteLinkWords = {
   columns: { product: string; company: string; tools: string };
   product: { why: string; features: string; pricing: string; faq: string; download: string };
   company: { about: string; contact: string; privacy: string; cookies: string; terms: string; refund: string };
-  // Every free tool and deck page of the language; `englishVerbs` where localeConfig has that deck.
+  // Every free tool and deck page of the language; `englishVerbs` and `englishWords` where localeConfig has that deck.
   // `answers` are the labels of its answer pages (src/data/answers/registry.ts), by path.
-  tools: { generator: string; englishVerbs?: string; answers?: Link[] };
+  tools: { generator: string; englishVerbs?: string; englishWords?: string; answers?: Link[] };
   // A language with a blog (blogLocales): its menu label, the footer column and the articles in it.
   blog?: { label: string; column: string; articles: Link[] };
   // The exam pages of a language that prepares for one (the NMT in Ukrainian): the menu leads to
@@ -32,12 +32,15 @@ function blogOf(locale: SiteLocale, words: SiteLinkWords): SiteLinkWords["blog"]
 const blogPath = (locale: SiteLocale) => `${homePath(locale)}blog/`;
 
 export function toolLinks(locale: SiteLocale, words: SiteLinkWords): Link[] {
-  const config: { generator: string; englishVerbs?: string } = localeConfig[locale];
+  const config: { generator: string; englishVerbs?: string; englishWords?: string } = localeConfig[locale];
   if (Boolean(config.englishVerbs) !== Boolean(words.tools.englishVerbs))
     throw new Error(`${locale}: the English verbs deck and its footer label must come together`);
+  if (Boolean(config.englishWords) !== Boolean(words.tools.englishWords))
+    throw new Error(`${locale}: the English words deck and its footer label must come together`);
   return [
     { label: words.tools.generator, href: config.generator },
     ...(config.englishVerbs && words.tools.englishVerbs ? [{ label: words.tools.englishVerbs, href: config.englishVerbs }] : []),
+    ...(config.englishWords && words.tools.englishWords ? [{ label: words.tools.englishWords, href: config.englishWords }] : []),
     ...(words.tools.answers ?? []),
   ];
 }

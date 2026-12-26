@@ -14,6 +14,7 @@ describe("fluxo /go links", () => {
     assert.equal(seoCampaign("/uk/nmt/khimiia/nmt-2024/"), "s-fx-nmt-khimiia");
     assert.equal(seoCampaign("/uk/nmt/zastosunky/"), "s-fx-nmt-apps-uk");
     assert.equal(seoCampaign("/pl/fiszki/czasowniki-nieregularne-angielski/"), "s-fx-verbs-pl");
+    assert.equal(seoCampaign("/pl/fiszki/slowka-angielskie/"), "s-fx-words-pl");
     assert.equal(seoCampaign("/tools/notes-to-flashcards/"), "s-fx-cards-en");
     assert.throws(() => seoCampaign("/uk/nmt/new-page/"));
   });

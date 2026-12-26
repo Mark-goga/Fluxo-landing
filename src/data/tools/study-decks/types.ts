@@ -36,17 +36,19 @@ export type StudyDeckUi = {
   };
 };
 
-// Where a related card leads: the language's generator or download page.
-export type StudyDeckTarget = "generator" | "download";
+// Where a related card leads: the language's generator, download page or irregular verbs deck.
+export type StudyDeckTarget = "generator" | "download" | "englishVerbs";
 
 // One deck page outside the NMT: a deck from src/data/decks shown to the search of one
 // language, with no exam countdown. The table comes first, because that is what the search wants.
 export type StudyDeckContent = {
   locale: StudyLocale;
   // Pages of one group show the same subject in different languages: hreflang alternates.
-  group: "englishVerbs";
+  group: "englishVerbs" | "englishWords";
   deck: StudyDeckId;
   path: string;
+  // The day the page came out (ISO); without it the page shows the language's common date (StudyDeckUi).
+  updated?: string;
   // What the deck is about, for search engines: "Anglais", "Język angielski".
   subjectName: string;
   metaTitle: string;

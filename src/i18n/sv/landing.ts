@@ -22,7 +22,7 @@ const links: SiteLinkWords = {
     terms: "Användarvillkor",
     refund: "Återbetalningspolicy",
   },
-  tools: { generator: "Skapa flashcards", englishVerbs: "Oregelbundna verb" },
+  tools: { generator: "Skapa flashcards", englishVerbs: "Oregelbundna verb", englishWords: "Engelska glosor" },
 };
 
 export const landing: LandingContent = {
