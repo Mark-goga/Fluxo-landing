@@ -83,7 +83,7 @@ HOMES.forEach((path) => {
   });
 });
 
-const TABLE_PAGES = ["/de/karteikarten/unregelmaessige-verben-englisch/", "/de/karteikarten/englisch-vokabeln/", "/pl/fiszki/slowka-angielskie/", "/es/flashcards/vocabulario-ingles/", "/sv/flashcards/engelska-glosor/", "/fr/fiches/vocabulaire-anglais/", "/pt/flashcards/vocabulario-ingles/", "/nb/flashcards/engelske-uregelrette-verb/", "/uk/nmt/istoriia-ukrainy/daty/"];
+const TABLE_PAGES = ["/de/karteikarten/unregelmaessige-verben-englisch/", "/de/karteikarten/englisch-vokabeln/", "/pl/fiszki/slowka-angielskie/", "/es/flashcards/vocabulario-ingles/", "/sv/flashcards/engelska-glosor/", "/fr/fiches/vocabulaire-anglais/", "/pt/flashcards/vocabulario-ingles/", "/cs/karticky/anglicka-slovicka/", "/nl/flashcards/engelse-woordjes/", "/nb/flashcards/engelske-uregelrette-verb/", "/uk/nmt/istoriia-ukrainy/daty/"];
 
 TABLE_PAGES.forEach((path) => {
   test(`the table on ${path} shows all its columns and fits the screen`, async ({ page }) => {
