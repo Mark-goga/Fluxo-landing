@@ -22,7 +22,7 @@ const links: SiteLinkWords = {
     terms: "Termos de Serviço",
     refund: "Política de Reembolso",
   },
-  tools: { generator: "Criar flashcards", englishVerbs: "Verbos irregulares" },
+  tools: { generator: "Criar flashcards", englishVerbs: "Verbos irregulares", englishWords: "Vocabulário inglês" },
 };
 
 export const landing: LandingContent = {

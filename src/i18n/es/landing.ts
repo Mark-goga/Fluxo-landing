@@ -8,7 +8,7 @@ const links: SiteLinkWords = {
   columns: { product: "Producto", company: "Empresa", tools: "Herramientas gratis" },
   product: { why: "Por qué Fluxo", features: "Funciones", pricing: "Precios", faq: "Preguntas frecuentes", download: "Descargar" },
   company: { about: "Sobre nosotros", contact: "Contacto", privacy: "Política de privacidad", cookies: "Política de cookies", terms: "Términos del servicio", refund: "Política de reembolso" },
-  tools: { generator: "Generador de flashcards", englishVerbs: "Verbos irregulares en inglés" },
+  tools: { generator: "Generador de flashcards", englishVerbs: "Verbos irregulares en inglés", englishWords: "Vocabulario inglés" },
   blog: {
     label: "Blog",
     column: "Centro de conocimiento",

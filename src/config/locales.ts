@@ -19,6 +19,8 @@ type LocaleConfig = {
   generator: string;
   // The English irregular verbs deck, in the languages that have one.
   englishVerbs?: string;
+  // The deck of English words by topic, in the languages that have one.
+  englishWords?: string;
 };
 
 export const localeConfig = {
@@ -29,24 +31,28 @@ export const localeConfig = {
     name: "Español",
     generator: "/es/generador-de-flashcards/",
     englishVerbs: "/es/flashcards/verbos-irregulares-ingles/",
+    englishWords: "/es/flashcards/vocabulario-ingles/",
   },
   de: {
     code: "DE",
     name: "Deutsch",
     generator: "/de/ki-karteikarten-generator/",
     englishVerbs: "/de/karteikarten/unregelmaessige-verben-englisch/",
+    englishWords: "/de/karteikarten/englisch-vokabeln/",
   },
   fr: {
     code: "FR",
     name: "Français",
     generator: "/fr/fiches-de-revision-ia/",
     englishVerbs: "/fr/fiches/verbes-irreguliers-anglais/",
+    englishWords: "/fr/fiches/vocabulaire-anglais/",
   },
   pl: {
     code: "PL",
     name: "Polski",
     generator: "/pl/generator-fiszek/",
     englishVerbs: "/pl/fiszki/czasowniki-nieregularne-angielski/",
+    englishWords: "/pl/fiszki/slowka-angielskie/",
   },
   cs: {
     code: "CS",
@@ -65,12 +71,14 @@ export const localeConfig = {
     name: "Português",
     generator: "/pt/criar-flashcards/",
     englishVerbs: "/pt/flashcards/verbos-irregulares-ingles/",
+    englishWords: "/pt/flashcards/vocabulario-ingles/",
   },
   sv: {
     code: "SV",
     name: "Svenska",
     generator: "/sv/skapa-flashcards/",
     englishVerbs: "/sv/flashcards/oregelbundna-verb-engelska/",
+    englishWords: "/sv/flashcards/engelska-glosor/",
   },
   nb: {
     code: "NB",
@@ -83,6 +91,10 @@ export const localeConfig = {
 // The languages with deck pages outside the NMT.
 export type StudyLocale = {
   [L in SiteLocale]: (typeof localeConfig)[L] extends { englishVerbs: string } ? L : never;
+}[SiteLocale];
+
+export type WordsLocale = {
+  [L in SiteLocale]: (typeof localeConfig)[L] extends { englishWords: string } ? L : never;
 }[SiteLocale];
 
 export const homePath = (locale: SiteLocale) => (locale === "en" ? "/" : `/${locale}/`);

@@ -291,6 +291,108 @@ export const covers: Cover[] = [
       ],
     },
   },
+  {
+    id: "tool-words-de",
+    lang: "de",
+    eyebrow: "Englisch · Kostenlose Karteikarten",
+    title: "Englisch-Vokabeln: 200 Wörter nach Themen",
+    footnote: "A1–B2 · mit Übersetzung",
+    visual: "cards",
+    cards: {
+      kicker: "Englisch-Vokabeln",
+      note: "kitchen — Küche · bread — Brot · suitcase — Koffer…",
+      minis: [
+        ["island", "Insel"],
+        ["umbrella", "Regenschirm"],
+        ["knowledge", "Wissen"],
+      ],
+    },
+  },
+  {
+    id: "tool-words-pl",
+    lang: "pl",
+    eyebrow: "Angielski · Darmowe fiszki",
+    title: "Słówka angielskie: 200\u00a0słów według tematów",
+    footnote: "A1–B2 · z tłumaczeniem",
+    visual: "cards",
+    cards: {
+      kicker: "Słówka angielskie",
+      note: "kitchen — kuchnia · bread — chleb · suitcase — walizka…",
+      minis: [
+        ["island", "wyspa"],
+        ["umbrella", "parasol"],
+        ["knowledge", "wiedza"],
+      ],
+    },
+  },
+  {
+    id: "tool-words-es",
+    lang: "es",
+    eyebrow: "Inglés · Fichas gratis",
+    title: "Vocabulario inglés: 200 palabras por temas",
+    footnote: "A1–B2 · con traducción",
+    visual: "cards",
+    cards: {
+      kicker: "Vocabulario inglés",
+      note: "kitchen — cocina · bread — pan · suitcase — maleta…",
+      minis: [
+        ["island", "isla"],
+        ["umbrella", "paraguas"],
+        ["knowledge", "conocimiento"],
+      ],
+    },
+  },
+  {
+    id: "tool-words-sv",
+    lang: "sv",
+    eyebrow: "Engelska · Gratis flashcards",
+    title: "Engelska glosor: 200 ord efter tema",
+    footnote: "A1–B2 · med översättning",
+    visual: "cards",
+    cards: {
+      kicker: "Engelska glosor",
+      note: "kitchen — kök · bread — bröd · suitcase — resväska…",
+      minis: [
+        ["island", "ö"],
+        ["umbrella", "paraply"],
+        ["knowledge", "kunskap"],
+      ],
+    },
+  },
+  {
+    id: "tool-words-fr",
+    lang: "fr",
+    eyebrow: "Anglais · Flashcards gratuites",
+    title: "Vocabulaire anglais\u00a0: 200 mots par thème",
+    footnote: "A1–B2 · avec traduction",
+    visual: "cards",
+    cards: {
+      kicker: "Vocabulaire anglais",
+      note: "kitchen — cuisine · bread — pain · suitcase — valise…",
+      minis: [
+        ["island", "île"],
+        ["umbrella", "parapluie"],
+        ["knowledge", "connaissances"],
+      ],
+    },
+  },
+  {
+    id: "tool-words-pt",
+    lang: "pt",
+    eyebrow: "Inglês · Flashcards grátis",
+    title: "Vocabulário inglês: 200 palavras por temas",
+    footnote: "A1–B2 · com tradução",
+    visual: "cards",
+    cards: {
+      kicker: "Vocabulário inglês",
+      note: "kitchen — cozinha · bread — pão · suitcase — mala…",
+      minis: [
+        ["island", "ilha"],
+        ["umbrella", "guarda-chuva"],
+        ["knowledge", "conhecimento"],
+      ],
+    },
+  },
   ...NMT_SUBJECTS.filter((subject) => subject !== "history").map((subject): Cover => {
     const years = officialYears(subject);
     const test = officialTests.find((candidate) => candidate.subject === subject && candidate.year === years[0] && candidate.variant !== "demo");

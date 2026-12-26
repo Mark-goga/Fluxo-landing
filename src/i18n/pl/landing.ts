@@ -8,7 +8,7 @@ const links: SiteLinkWords = {
   columns: { product: "Produkt", company: "Firma", tools: "Darmowe narzędzia" },
   product: { why: "Dlaczego Fluxo", features: "Funkcje", pricing: "Cennik", faq: "Częste pytania", download: "Pobierz" },
   company: { about: "O nas", contact: "Kontakt", privacy: "Polityka prywatności", cookies: "Polityka cookies", terms: "Regulamin", refund: "Zasady zwrotów" },
-  tools: { generator: "Generator fiszek AI", englishVerbs: "Czasowniki nieregularne" },
+  tools: { generator: "Generator fiszek AI", englishVerbs: "Czasowniki nieregularne", englishWords: "Słówka angielskie" },
 };
 
 export const landing: LandingContent = {

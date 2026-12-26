@@ -1,0 +1,117 @@
+{
+  "_about": "English master copy of the 'English words by topic' deck page. NOT published in English: it is the brief the pages in the other site languages are written from. Adapt to the local search (see keywords file), do not translate word for word. Strings ending in Html may hold <em>…</em> (accent); keep tags balanced. {x} is where the word goes. The page's other words (buttons, labels) are the language's deck-ui.ts.",
+  "page": {
+    "metaTitle": "English vocabulary: 200 words by topic, flashcards and quiz",
+    "metaDescription": "200 English words from A1 to B2 by topic, with translation and pronunciation: table, flashcards and a 20-question quiz. Free, no sign-up.",
+    "breadcrumb": "English vocabulary",
+    "eyebrow": "English · Free flashcards",
+    "titleHtml": "English vocabulary: <em>200 words with flashcards and a quiz</em>",
+    "lead": "Words from ten everyday topics, from A1 to B2, each with its translation, pronunciation and level. Learn them with flashcards, check yourself with a quiz and find any word in the table.",
+    "facts": ["200 words, 10 topics", "Levels A1–B2", "Free, no sign-up"],
+    "primaryCta": "Take the 20-word quiz",
+    "secondaryCta": "Flashcards from your own notes",
+    "ask": {
+      "card": "What does it mean?",
+      "which": "{x}: what does this word mean?",
+      "what": "{x}: what is it in English?"
+    },
+    "table": {
+      "title": "English words by topic with translation",
+      "text": "Each topic starts with the easy words (A1) and ends with the harder ones. The last column gives the British pronunciation and the level. Type a level, such as B1, into the search to see only its words.",
+      "columns": ["English", "Translation", "Pronunciation and level"],
+      "searchLabel": "Find a word",
+      "searchPlaceholder": "Type a word or a level: kitchen, B1…",
+      "searchEmpty": "No word matches “{x}”."
+    },
+    "test": {
+      "title": "English vocabulary quiz",
+      "text": "A new set of 20 questions every time, in both directions: from English and into English. The wrong options come from the same topic, so guessing does not help.",
+      "quizTitle": "Quiz · English vocabulary"
+    },
+    "save": {
+      "eyebrow": "Your own word list works too",
+      "title": "The words you keep forgetting <em>come back more often</em>",
+      "text": "Paste the word list of your current unit and get a quiz and flashcards in half a minute. Save them to Fluxo: it reminds you to review just before you would forget.",
+      "cta": "Make flashcards from my notes"
+    },
+    "tips": {
+      "title": "How to learn English words so they stay",
+      "text": "Four habits that work with or without Fluxo.",
+      "items": [
+        {
+          "title": "Take one topic at a time",
+          "text": "Twenty words about the kitchen or the airport hang together better than twenty random ones. Pick a topic above the card and stay with it for a day or two."
+        },
+        {
+          "title": "Go from your language into English",
+          "text": "Recognising a word is the easy half. Look at the translation and say the English word before you check: that is the direction you need when you speak and write."
+        },
+        {
+          "title": "Say the word out loud",
+          "text": "Words like cupboard, knife or island do not sound the way they are spelled. Say them once with the pronunciation in front of you, and you will not learn them wrong."
+        },
+        {
+          "title": "Come back after a few days",
+          "text": "A quiz right after reading tests your short-term memory. The same quiz three to six days later shows which words are really yours."
+        }
+      ]
+    },
+    "faqTitle": "Questions about English vocabulary",
+    "faq": [
+      {
+        "question": "How many English words belong to A1, A2, B1 and B2?",
+        "answer": "There is no single official list. The CEFR-J Vocabulary Profile, which this page uses, puts about 1,160 words at A1, 1,410 at A2, 2,450 at B1 and 2,780 at B2. The 200 words here are a selection from ten everyday topics, not the whole list."
+      },
+      {
+        "question": "Where do the levels, translations and pronunciation come from?",
+        "answer": "The level is the one the CEFR-J Vocabulary Profile of the Tokyo University of Foreign Studies gives the word. Every translation is proven by English Wiktionary: it stands among the translations of the English word, or its own entry there explains it by that word. The pronunciation comes from the same place, written in one notation for the whole table."
+      },
+      {
+        "question": "How do I read the pronunciation?",
+        "answer": "It is the international phonetic alphabet for British English. The mark ˈ stands before the stressed syllable, ː makes a vowel long, and a sound in brackets may be left out: garden /ˈɡɑːd(ə)n/."
+      },
+      {
+        "question": "Can I study without signing up?",
+        "answer": "Yes. The flashcards, the quiz and the table work in the browser with no account and no limits. You sign in only to save the deck to Fluxo."
+      }
+    ],
+    "relatedTitle": "Keep learning",
+    "related": [
+      {
+        "kind": "Free flashcards",
+        "title": "English irregular verbs",
+        "text": "102 verbs with their three forms and translation, flashcards and a quiz.",
+        "go": "Open the verbs",
+        "target": "englishVerbs"
+      },
+      {
+        "kind": "Free tool",
+        "title": "Flashcards from your notes",
+        "text": "Paste any text and get flashcards or a quiz with AI.",
+        "go": "Open the tool",
+        "target": "generator"
+      },
+      {
+        "kind": "App",
+        "title": "Fluxo on your phone",
+        "text": "Your decks with spaced repetition reminders on iPhone and Android.",
+        "go": "Download",
+        "target": "download"
+      }
+    ]
+  },
+  "extras": {
+    "footerLabel": "English vocabulary",
+    "coverAlt": "Flashcards with English words, translation and pronunciation in Fluxo",
+    "cover": {
+      "eyebrow": "English · Free flashcards",
+      "title": "English vocabulary: 200 words by topic",
+      "footnote": "A1–B2 · with translation",
+      "cards": {
+        "kicker": "English vocabulary",
+        "note": "kitchen — translation · bread — translation · suitcase — translation…",
+        "minis": [["island", "translation"], ["umbrella", "translation"], ["knowledge", "translation"]]
+      }
+    }
+  }
+}

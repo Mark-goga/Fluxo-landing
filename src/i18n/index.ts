@@ -1,6 +1,6 @@
 import type { DownloadContent } from "@kit/lib/download";
 import type { GeneratorPageContent } from "@site/components/tools/GeneratorPage.astro";
-import { siteLocales, type SiteLocale, type StudyLocale } from "@site/config/locales";
+import { siteLocales, type SiteLocale, type StudyLocale, type WordsLocale } from "@site/config/locales";
 import type { AboutContent } from "@site/data/about";
 import type { LandingContent } from "@site/data/locales";
 import type { StudyDeckContent, StudyDeckUi } from "@site/data/tools/study-decks/types";
@@ -27,7 +27,11 @@ type LocaleTexts = {
 
 type DeckTexts = { deckUi: StudyDeckUi; englishVerbs: StudyDeckContent };
 
-type SiteTexts = { [L in SiteLocale]: L extends StudyLocale ? LocaleTexts & DeckTexts : LocaleTexts };
+type WordsTexts = { englishWords: StudyDeckContent };
+
+type SiteTexts = {
+  [L in SiteLocale]: LocaleTexts & (L extends StudyLocale ? DeckTexts : unknown) & (L extends WordsLocale ? WordsTexts : unknown);
+};
 
 export const texts: SiteTexts = { en, uk, es, de, fr, pl, cs, nl, pt, sv, nb };
 
@@ -48,4 +52,9 @@ export const deckUiTexts = Object.fromEntries(studyLocales.map((locale) => [loca
   StudyDeckUi
 >;
 
-export const studyDeckTexts: StudyDeckContent[] = studyLocales.map((locale) => texts[locale].englishVerbs);
+const hasWords = (locale: SiteLocale): locale is WordsLocale => "englishWords" in texts[locale];
+
+export const studyDeckTexts: StudyDeckContent[] = [
+  ...studyLocales.map((locale) => texts[locale].englishVerbs),
+  ...siteLocales.filter(hasWords).map((locale) => texts[locale].englishWords),
+];
