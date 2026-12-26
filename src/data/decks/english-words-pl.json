@@ -1,0 +1,1286 @@
+{
+  "slug": "english-words-pl",
+  "version": 1,
+  "language": "pl",
+  "exam": null,
+  "subject": "english",
+  "kind": "pair",
+  "title": "Słówka angielskie według tematów",
+  "source": {
+    "label": "CEFR-J Vocabulary Profile 1.5 (Tono Laboratory, TUFS), Wiktionary",
+    "url": "https://github.com/openlanguageprofiles/olp-en-cefrj"
+  },
+  "verifiedAt": "2026-12-25",
+  "topics": [
+    {
+      "key": "family",
+      "title": "Rodzina i ludzie",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "son",
+          "front": "son",
+          "back": "syn",
+          "extra": "/sʌn/ · A1"
+        },
+        {
+          "key": "daughter",
+          "front": "daughter",
+          "back": "córka",
+          "extra": "/ˈdɔːtə/ · A1"
+        },
+        {
+          "key": "husband",
+          "front": "husband",
+          "back": "mąż",
+          "extra": "/ˈhʌzbənd/ · A1"
+        },
+        {
+          "key": "wife",
+          "front": "wife",
+          "back": "żona",
+          "extra": "/waɪf/ · A1"
+        },
+        {
+          "key": "uncle",
+          "front": "uncle",
+          "back": "wujek",
+          "extra": "/ˈʌŋkəl/ · A1"
+        },
+        {
+          "key": "aunt",
+          "front": "aunt",
+          "back": "ciocia",
+          "extra": "/ɑːnt/ · A1"
+        },
+        {
+          "key": "cousin",
+          "front": "cousin",
+          "back": "kuzyn, kuzynka",
+          "extra": "/kʌzn/ · A1"
+        },
+        {
+          "key": "grandmother",
+          "front": "grandmother",
+          "back": "babcia",
+          "extra": "/ˈɡrænˌmʌðə/ · A1"
+        },
+        {
+          "key": "grandfather",
+          "front": "grandfather",
+          "back": "dziadek",
+          "extra": "/ˈɡrændˌfɑːðə/ · A1"
+        },
+        {
+          "key": "friend",
+          "front": "friend",
+          "back": "przyjaciel",
+          "extra": "/frend/ · A1"
+        },
+        {
+          "key": "neighbour",
+          "front": "neighbour",
+          "back": "sąsiad",
+          "extra": "/ˈneɪbə/ · A1"
+        },
+        {
+          "key": "wedding",
+          "front": "wedding",
+          "back": "ślub, wesele",
+          "extra": "/ˈwedɪŋ/ · A2"
+        },
+        {
+          "key": "childhood",
+          "front": "childhood",
+          "back": "dzieciństwo",
+          "extra": "/ˈtʃaɪldhʊd/ · A2"
+        },
+        {
+          "key": "adult",
+          "front": "adult",
+          "back": "dorosły",
+          "extra": "/ˈædʌlt/ · A2"
+        },
+        {
+          "key": "generation",
+          "front": "generation",
+          "back": "pokolenie",
+          "extra": "/ˌdʒenəˈreɪʃən/ · A2"
+        },
+        {
+          "key": "nephew",
+          "front": "nephew",
+          "back": "bratanek, siostrzeniec",
+          "extra": "/ˈnevju/ · B1"
+        },
+        {
+          "key": "niece",
+          "front": "niece",
+          "back": "bratanica, siostrzenica",
+          "extra": "/niːs/ · B1"
+        },
+        {
+          "key": "twin",
+          "front": "twin",
+          "back": "bliźniak",
+          "extra": "/twɪn/ · B1"
+        },
+        {
+          "key": "marriage",
+          "front": "marriage",
+          "back": "małżeństwo",
+          "extra": "/ˈmærɪdʒ/ · B1"
+        },
+        {
+          "key": "widow",
+          "front": "widow",
+          "back": "wdowa",
+          "extra": "/ˈwɪdəʊ/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "body",
+      "title": "Ciało i zdrowie",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "head",
+          "front": "head",
+          "back": "głowa",
+          "extra": "/hed/ · A1"
+        },
+        {
+          "key": "hand",
+          "front": "hand",
+          "back": "dłoń, ręka",
+          "extra": "/hænd/ · A1"
+        },
+        {
+          "key": "nose",
+          "front": "nose",
+          "back": "nos",
+          "extra": "/nəʊz/ · A1"
+        },
+        {
+          "key": "tooth",
+          "front": "tooth",
+          "back": "ząb",
+          "extra": "/tuːθ/ · A1"
+        },
+        {
+          "key": "knee",
+          "front": "knee",
+          "back": "kolano",
+          "extra": "/niː/ · A1"
+        },
+        {
+          "key": "shoulder",
+          "front": "shoulder",
+          "back": "ramię, bark",
+          "extra": "/ˈʃəʊldə/ · A1"
+        },
+        {
+          "key": "doctor",
+          "front": "doctor",
+          "back": "lekarz",
+          "extra": "/ˈdɒktə/ · A1"
+        },
+        {
+          "key": "medicine",
+          "front": "medicine",
+          "back": "lekarstwo",
+          "extra": "/ˈmedɪs(ɪ)n/ · A1"
+        },
+        {
+          "key": "headache",
+          "front": "headache",
+          "back": "ból głowy",
+          "extra": "/ˈhedeɪk/ · A1"
+        },
+        {
+          "key": "fever",
+          "front": "fever",
+          "back": "gorączka",
+          "extra": "/ˈfiːvə/ · A1"
+        },
+        {
+          "key": "stomach",
+          "front": "stomach",
+          "back": "żołądek, brzuch",
+          "extra": "/ˈstʌmək/ · A2"
+        },
+        {
+          "key": "blood",
+          "front": "blood",
+          "back": "krew",
+          "extra": "/blʌd/ · A2"
+        },
+        {
+          "key": "patient",
+          "front": "patient",
+          "back": "pacjent",
+          "extra": "/ˈpeɪʃənt/ · A2"
+        },
+        {
+          "key": "skin",
+          "front": "skin",
+          "back": "skóra",
+          "extra": "/skɪn/ · B1"
+        },
+        {
+          "key": "illness",
+          "front": "illness",
+          "back": "choroba",
+          "extra": "/ˈɪlnəs/ · B1"
+        },
+        {
+          "key": "injury",
+          "front": "injury",
+          "back": "uraz, kontuzja",
+          "extra": "/ˈɪndʒəri/ · B1"
+        },
+        {
+          "key": "muscle",
+          "front": "muscle",
+          "back": "mięsień",
+          "extra": "/ˈmʌsəl/ · B1"
+        },
+        {
+          "key": "surgery",
+          "front": "surgery",
+          "back": "operacja",
+          "extra": "/ˈsɜːdʒəri/ · B1"
+        },
+        {
+          "key": "throat",
+          "front": "throat",
+          "back": "gardło",
+          "extra": "/θrəʊt/ · B2"
+        },
+        {
+          "key": "cough",
+          "front": "cough",
+          "back": "kaszel",
+          "extra": "/kɒf/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "home",
+      "title": "Dom",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "kitchen",
+          "front": "kitchen",
+          "back": "kuchnia",
+          "extra": "/ˈkɪtʃ(ɪ)n/ · A1"
+        },
+        {
+          "key": "bathroom",
+          "front": "bathroom",
+          "back": "łazienka",
+          "extra": "/ˈbɑːθrʊm/ · A1"
+        },
+        {
+          "key": "bedroom",
+          "front": "bedroom",
+          "back": "sypialnia",
+          "extra": "/ˈbedruːm/ · A1"
+        },
+        {
+          "key": "window",
+          "front": "window",
+          "back": "okno",
+          "extra": "/ˈwɪndəʊ/ · A1"
+        },
+        {
+          "key": "wall",
+          "front": "wall",
+          "back": "ściana",
+          "extra": "/wɔːl/ · A1"
+        },
+        {
+          "key": "floor",
+          "front": "floor",
+          "back": "podłoga, piętro",
+          "extra": "/flɔː/ · A1"
+        },
+        {
+          "key": "garden",
+          "front": "garden",
+          "back": "ogród",
+          "extra": "/ˈɡɑːd(ə)n/ · A1"
+        },
+        {
+          "key": "chair",
+          "front": "chair",
+          "back": "krzesło",
+          "extra": "/tʃeə/ · A1"
+        },
+        {
+          "key": "bed",
+          "front": "bed",
+          "back": "łóżko",
+          "extra": "/bed/ · A1"
+        },
+        {
+          "key": "towel",
+          "front": "towel",
+          "back": "ręcznik",
+          "extra": "/taʊəl/ · A1"
+        },
+        {
+          "key": "roof",
+          "front": "roof",
+          "back": "dach",
+          "extra": "/ruːf/ · A2"
+        },
+        {
+          "key": "furniture",
+          "front": "furniture",
+          "back": "meble",
+          "extra": "/ˈfɜːnɪtʃə/ · A2"
+        },
+        {
+          "key": "mirror",
+          "front": "mirror",
+          "back": "lustro",
+          "extra": "/ˈmɪrə/ · A2"
+        },
+        {
+          "key": "fridge",
+          "front": "fridge",
+          "back": "lodówka",
+          "extra": "/frɪdʒ/ · A2"
+        },
+        {
+          "key": "rent",
+          "front": "rent",
+          "back": "czynsz",
+          "extra": "/rent/ · A2"
+        },
+        {
+          "key": "balcony",
+          "front": "balcony",
+          "back": "balkon",
+          "extra": "/ˈbælkəni/ · A2"
+        },
+        {
+          "key": "cupboard",
+          "front": "cupboard",
+          "back": "szafka kuchenna",
+          "extra": "/ˈkʌbəd/ · A2"
+        },
+        {
+          "key": "pillow",
+          "front": "pillow",
+          "back": "poduszka",
+          "extra": "/ˈpɪləʊ/ · B1"
+        },
+        {
+          "key": "dishwasher",
+          "front": "dishwasher",
+          "back": "zmywarka",
+          "extra": "/ˈdɪʃˌwɒʃə/ · B1"
+        },
+        {
+          "key": "ceiling",
+          "front": "ceiling",
+          "back": "sufit",
+          "extra": "/ˈsiːlɪŋ/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "food",
+      "title": "Jedzenie i picie",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "bread",
+          "front": "bread",
+          "back": "chleb",
+          "extra": "/bred/ · A1"
+        },
+        {
+          "key": "butter",
+          "front": "butter",
+          "back": "masło",
+          "extra": "/ˈbʌtə/ · A1"
+        },
+        {
+          "key": "cheese",
+          "front": "cheese",
+          "back": "ser",
+          "extra": "/tʃiːz/ · A1"
+        },
+        {
+          "key": "egg",
+          "front": "egg",
+          "back": "jajko",
+          "extra": "/eɡ/ · A1"
+        },
+        {
+          "key": "potato",
+          "front": "potato",
+          "back": "ziemniak",
+          "extra": "/pəˈteɪtəʊ/ · A1"
+        },
+        {
+          "key": "apple",
+          "front": "apple",
+          "back": "jabłko",
+          "extra": "/ˈæpəl/ · A1"
+        },
+        {
+          "key": "vegetable",
+          "front": "vegetable",
+          "back": "warzywo",
+          "extra": "/ˈvedʒtəbəl/ · A1"
+        },
+        {
+          "key": "sugar",
+          "front": "sugar",
+          "back": "cukier",
+          "extra": "/ˈʃʊɡə/ · A1"
+        },
+        {
+          "key": "breakfast",
+          "front": "breakfast",
+          "back": "śniadanie",
+          "extra": "/ˈbrekfəst/ · A1"
+        },
+        {
+          "key": "dinner",
+          "front": "dinner",
+          "back": "obiad, kolacja",
+          "extra": "/ˈdɪnə/ · A1"
+        },
+        {
+          "key": "knife",
+          "front": "knife",
+          "back": "nóż",
+          "extra": "/naɪf/ · A1"
+        },
+        {
+          "key": "salt",
+          "front": "salt",
+          "back": "sól",
+          "extra": "/sɔːlt/ · A2"
+        },
+        {
+          "key": "onion",
+          "front": "onion",
+          "back": "cebula",
+          "extra": "/ˈʌnjən/ · A2"
+        },
+        {
+          "key": "spoon",
+          "front": "spoon",
+          "back": "łyżka",
+          "extra": "/spuːn/ · A2"
+        },
+        {
+          "key": "plate",
+          "front": "plate",
+          "back": "talerz",
+          "extra": "/pleɪt/ · A2"
+        },
+        {
+          "key": "garlic",
+          "front": "garlic",
+          "back": "czosnek",
+          "extra": "/ˈɡɑːlɪk/ · A2"
+        },
+        {
+          "key": "strawberry",
+          "front": "strawberry",
+          "back": "truskawka",
+          "extra": "/ˈstrɔːb(ə)ri/ · B1"
+        },
+        {
+          "key": "ingredient",
+          "front": "ingredient",
+          "back": "składnik",
+          "extra": "/ɪnˈɡriːdiənt/ · B1"
+        },
+        {
+          "key": "flavour",
+          "front": "flavour",
+          "back": "smak",
+          "extra": "/ˈfleɪvə/ · B1"
+        },
+        {
+          "key": "recipe",
+          "front": "recipe",
+          "back": "przepis",
+          "extra": "/ˈresɪpi/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "clothes",
+      "title": "Ubrania",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "shirt",
+          "front": "shirt",
+          "back": "koszula",
+          "extra": "/ʃɜːt/ · A1"
+        },
+        {
+          "key": "dress",
+          "front": "dress",
+          "back": "sukienka",
+          "extra": "/dres/ · A1"
+        },
+        {
+          "key": "skirt",
+          "front": "skirt",
+          "back": "spódnica",
+          "extra": "/skɜːt/ · A1"
+        },
+        {
+          "key": "trousers",
+          "front": "trousers",
+          "back": "spodnie",
+          "extra": "/ˈtraʊzəz/ · A1"
+        },
+        {
+          "key": "shoe",
+          "front": "shoe",
+          "back": "but",
+          "extra": "/ʃuː/ · A1"
+        },
+        {
+          "key": "hat",
+          "front": "hat",
+          "back": "kapelusz, czapka",
+          "extra": "/hæt/ · A1"
+        },
+        {
+          "key": "coat",
+          "front": "coat",
+          "back": "płaszcz",
+          "extra": "/kəʊt/ · A1"
+        },
+        {
+          "key": "button",
+          "front": "button",
+          "back": "guzik",
+          "extra": "/ˈbʌtən/ · A1"
+        },
+        {
+          "key": "umbrella",
+          "front": "umbrella",
+          "back": "parasol",
+          "extra": "/ʌmˈbrelə/ · A1"
+        },
+        {
+          "key": "size",
+          "front": "size",
+          "back": "rozmiar",
+          "extra": "/saɪz/ · A1"
+        },
+        {
+          "key": "sock",
+          "front": "sock",
+          "back": "skarpetka",
+          "extra": "/sɒk/ · A2"
+        },
+        {
+          "key": "glove",
+          "front": "glove",
+          "back": "rękawiczka",
+          "extra": "/ɡlʌv/ · A2"
+        },
+        {
+          "key": "scarf",
+          "front": "scarf",
+          "back": "szalik",
+          "extra": "/skɑːf/ · A2"
+        },
+        {
+          "key": "belt",
+          "front": "belt",
+          "back": "pasek",
+          "extra": "/belt/ · A2"
+        },
+        {
+          "key": "wallet",
+          "front": "wallet",
+          "back": "portfel",
+          "extra": "/ˈwɒlɪt/ · A2"
+        },
+        {
+          "key": "boot",
+          "front": "boot",
+          "back": "kozak",
+          "extra": "/buːt/ · B1"
+        },
+        {
+          "key": "necklace",
+          "front": "necklace",
+          "back": "naszyjnik",
+          "extra": "/ˈneklɪs/ · B1"
+        },
+        {
+          "key": "sleeve",
+          "front": "sleeve",
+          "back": "rękaw",
+          "extra": "/sliːv/ · B1"
+        },
+        {
+          "key": "underwear",
+          "front": "underwear",
+          "back": "bielizna",
+          "extra": "/ˈʌndəweə/ · B2"
+        },
+        {
+          "key": "fabric",
+          "front": "fabric",
+          "back": "materiał, tkanina",
+          "extra": "/ˈfæbrɪk/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "title": "Szkoła i nauka",
+      "range": "A1–B1",
+      "items": [
+        {
+          "key": "teacher",
+          "front": "teacher",
+          "back": "nauczyciel",
+          "extra": "/ˈtiːtʃə/ · A1"
+        },
+        {
+          "key": "lesson",
+          "front": "lesson",
+          "back": "lekcja",
+          "extra": "/ˈlesən/ · A1"
+        },
+        {
+          "key": "book",
+          "front": "book",
+          "back": "książka",
+          "extra": "/bʊk/ · A1"
+        },
+        {
+          "key": "pencil",
+          "front": "pencil",
+          "back": "ołówek",
+          "extra": "/ˈpensɪl/ · A1"
+        },
+        {
+          "key": "dictionary",
+          "front": "dictionary",
+          "back": "słownik",
+          "extra": "/ˈdɪkʃənri/ · A1"
+        },
+        {
+          "key": "homework",
+          "front": "homework",
+          "back": "zadanie domowe",
+          "extra": "/ˈhəʊmˌwɜːk/ · A1"
+        },
+        {
+          "key": "question",
+          "front": "question",
+          "back": "pytanie",
+          "extra": "/ˈkwestʃən/ · A1"
+        },
+        {
+          "key": "language",
+          "front": "language",
+          "back": "język",
+          "extra": "/ˈlæŋɡwɪdʒ/ · A1"
+        },
+        {
+          "key": "library",
+          "front": "library",
+          "back": "biblioteka",
+          "extra": "/ˈlaɪbrəri/ · A1"
+        },
+        {
+          "key": "ruler",
+          "front": "ruler",
+          "back": "linijka",
+          "extra": "/ˈruːlə/ · A1"
+        },
+        {
+          "key": "exam",
+          "front": "exam",
+          "back": "egzamin",
+          "extra": "/ɪɡˈzæm/ · A2"
+        },
+        {
+          "key": "mistake",
+          "front": "mistake",
+          "back": "błąd",
+          "extra": "/mɪˈsteɪk/ · A2"
+        },
+        {
+          "key": "knowledge",
+          "front": "knowledge",
+          "back": "wiedza",
+          "extra": "/ˈnɒlɪdʒ/ · A2"
+        },
+        {
+          "key": "chapter",
+          "front": "chapter",
+          "back": "rozdział",
+          "extra": "/ˈtʃæptə/ · A2"
+        },
+        {
+          "key": "scissors",
+          "front": "scissors",
+          "back": "nożyczki",
+          "extra": "/ˈsɪzəz/ · A2"
+        },
+        {
+          "key": "university",
+          "front": "university",
+          "back": "uniwersytet",
+          "extra": "/junɪˈvɜːsəti/ · A2"
+        },
+        {
+          "key": "research",
+          "front": "research",
+          "back": "badania",
+          "extra": "/rɪˈsɜːtʃ/ · A2"
+        },
+        {
+          "key": "pupil",
+          "front": "pupil",
+          "back": "uczeń",
+          "extra": "/ˈpjuːpəl/ · B1"
+        },
+        {
+          "key": "scholarship",
+          "front": "scholarship",
+          "back": "stypendium",
+          "extra": "/ˈskɒləʃɪp/ · B1"
+        },
+        {
+          "key": "mathematics",
+          "front": "mathematics",
+          "back": "matematyka",
+          "extra": "/mæθ(ə)ˈmætɪks/ · B1"
+        }
+      ]
+    },
+    {
+      "key": "travel",
+      "title": "Podróże i miasto",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "train",
+          "front": "train",
+          "back": "pociąg",
+          "extra": "/treɪn/ · A1"
+        },
+        {
+          "key": "plane",
+          "front": "plane",
+          "back": "samolot",
+          "extra": "/pleɪn/ · A1"
+        },
+        {
+          "key": "station",
+          "front": "station",
+          "back": "dworzec, stacja",
+          "extra": "/ˈsteɪʃən/ · A1"
+        },
+        {
+          "key": "airport",
+          "front": "airport",
+          "back": "lotnisko",
+          "extra": "/ˈeəpɔːt/ · A1"
+        },
+        {
+          "key": "ticket",
+          "front": "ticket",
+          "back": "bilet",
+          "extra": "/ˈtɪkɪt/ · A1"
+        },
+        {
+          "key": "map",
+          "front": "map",
+          "back": "mapa",
+          "extra": "/mæp/ · A1"
+        },
+        {
+          "key": "bridge",
+          "front": "bridge",
+          "back": "most",
+          "extra": "/brɪdʒ/ · A1"
+        },
+        {
+          "key": "bicycle",
+          "front": "bicycle",
+          "back": "rower",
+          "extra": "/ˈbaɪsɪk(ə)l/ · A1"
+        },
+        {
+          "key": "beach",
+          "front": "beach",
+          "back": "plaża",
+          "extra": "/biːtʃ/ · A1"
+        },
+        {
+          "key": "street",
+          "front": "street",
+          "back": "ulica",
+          "extra": "/striːt/ · A1"
+        },
+        {
+          "key": "suitcase",
+          "front": "suitcase",
+          "back": "walizka",
+          "extra": "/ˈs(j)uːtkeɪs/ · A2"
+        },
+        {
+          "key": "passenger",
+          "front": "passenger",
+          "back": "pasażer",
+          "extra": "/ˈpæsɪndʒə/ · A2"
+        },
+        {
+          "key": "flight",
+          "front": "flight",
+          "back": "lot",
+          "extra": "/flaɪt/ · A2"
+        },
+        {
+          "key": "traffic",
+          "front": "traffic",
+          "back": "ruch uliczny",
+          "extra": "/ˈtræfɪk/ · A2"
+        },
+        {
+          "key": "passport",
+          "front": "passport",
+          "back": "paszport",
+          "extra": "/ˈpɑːspɔːt/ · B1"
+        },
+        {
+          "key": "luggage",
+          "front": "luggage",
+          "back": "bagaż",
+          "extra": "/ˈlʌɡɪdʒ/ · B1"
+        },
+        {
+          "key": "border",
+          "front": "border",
+          "back": "granica",
+          "extra": "/ˈbɔːdə/ · B1"
+        },
+        {
+          "key": "departure",
+          "front": "departure",
+          "back": "odjazd, odlot",
+          "extra": "/dɪˈpɑːtjə/ · B1"
+        },
+        {
+          "key": "arrival",
+          "front": "arrival",
+          "back": "przyjazd, przylot",
+          "extra": "/əˈraɪvl/ · B1"
+        },
+        {
+          "key": "accommodation",
+          "front": "accommodation",
+          "back": "zakwaterowanie",
+          "extra": "/əˌkɒməˈdeɪʃən/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "nature",
+      "title": "Przyroda i pogoda",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "sun",
+          "front": "sun",
+          "back": "słońce",
+          "extra": "/sʌn/ · A1"
+        },
+        {
+          "key": "moon",
+          "front": "moon",
+          "back": "księżyc",
+          "extra": "/muːn/ · A1"
+        },
+        {
+          "key": "sky",
+          "front": "sky",
+          "back": "niebo",
+          "extra": "/skaɪ/ · A1"
+        },
+        {
+          "key": "rain",
+          "front": "rain",
+          "back": "deszcz",
+          "extra": "/reɪn/ · A1"
+        },
+        {
+          "key": "snow",
+          "front": "snow",
+          "back": "śnieg",
+          "extra": "/snəʊ/ · A1"
+        },
+        {
+          "key": "river",
+          "front": "river",
+          "back": "rzeka",
+          "extra": "/ˈrɪvə/ · A1"
+        },
+        {
+          "key": "mountain",
+          "front": "mountain",
+          "back": "góra",
+          "extra": "/ˈmaʊntɪn/ · A1"
+        },
+        {
+          "key": "tree",
+          "front": "tree",
+          "back": "drzewo",
+          "extra": "/triː/ · A1"
+        },
+        {
+          "key": "flower",
+          "front": "flower",
+          "back": "kwiat",
+          "extra": "/flaʊə/ · A1"
+        },
+        {
+          "key": "island",
+          "front": "island",
+          "back": "wyspa",
+          "extra": "/ˈaɪlənd/ · A1"
+        },
+        {
+          "key": "weather",
+          "front": "weather",
+          "back": "pogoda",
+          "extra": "/ˈweðə/ · A1"
+        },
+        {
+          "key": "forest",
+          "front": "forest",
+          "back": "las",
+          "extra": "/ˈfɒrɪst/ · A2"
+        },
+        {
+          "key": "desert",
+          "front": "desert",
+          "back": "pustynia",
+          "extra": "/ˈdezət/ · A2"
+        },
+        {
+          "key": "storm",
+          "front": "storm",
+          "back": "burza",
+          "extra": "/stɔːm/ · A2"
+        },
+        {
+          "key": "flood",
+          "front": "flood",
+          "back": "powódź",
+          "extra": "/flʌd/ · A2"
+        },
+        {
+          "key": "earthquake",
+          "front": "earthquake",
+          "back": "trzęsienie ziemi",
+          "extra": "/ˈɜːθkweɪk/ · A2"
+        },
+        {
+          "key": "lightning",
+          "front": "lightning",
+          "back": "błyskawica",
+          "extra": "/ˈlaɪtnɪŋ/ · B1"
+        },
+        {
+          "key": "climate",
+          "front": "climate",
+          "back": "klimat",
+          "extra": "/ˈklaɪmɪt/ · B1"
+        },
+        {
+          "key": "environment",
+          "front": "environment",
+          "back": "środowisko",
+          "extra": "/ɪnˈvaɪrəmənt/ · B2"
+        },
+        {
+          "key": "drought",
+          "front": "drought",
+          "back": "susza",
+          "extra": "/draʊt/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "title": "Praca i pieniądze",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "job",
+          "front": "job",
+          "back": "praca",
+          "extra": "/dʒɒb/ · A1"
+        },
+        {
+          "key": "office",
+          "front": "office",
+          "back": "biuro",
+          "extra": "/ˈɒfɪs/ · A1"
+        },
+        {
+          "key": "factory",
+          "front": "factory",
+          "back": "fabryka",
+          "extra": "/ˈfæktəri/ · A1"
+        },
+        {
+          "key": "price",
+          "front": "price",
+          "back": "cena",
+          "extra": "/praɪs/ · A1"
+        },
+        {
+          "key": "engineer",
+          "front": "engineer",
+          "back": "inżynier",
+          "extra": "/ˌen(d)ʒɪˈnɪə/ · A1"
+        },
+        {
+          "key": "meeting",
+          "front": "meeting",
+          "back": "spotkanie",
+          "extra": "/ˈmiːtɪŋ/ · A1"
+        },
+        {
+          "key": "money",
+          "front": "money",
+          "back": "pieniądze",
+          "extra": "/ˈmʌni/ · A1"
+        },
+        {
+          "key": "customer",
+          "front": "customer",
+          "back": "klient",
+          "extra": "/ˈkʌstəmə/ · A2"
+        },
+        {
+          "key": "boss",
+          "front": "boss",
+          "back": "szef",
+          "extra": "/bɒs/ · A2"
+        },
+        {
+          "key": "company",
+          "front": "company",
+          "back": "firma",
+          "extra": "/ˈkʌmp(ə)ni/ · A2"
+        },
+        {
+          "key": "coin",
+          "front": "coin",
+          "back": "moneta",
+          "extra": "/koɪn/ · A2"
+        },
+        {
+          "key": "lawyer",
+          "front": "lawyer",
+          "back": "prawnik, adwokat",
+          "extra": "/ˈlɔːjə/ · A2"
+        },
+        {
+          "key": "experience",
+          "front": "experience",
+          "back": "doświadczenie",
+          "extra": "/ɪkˈspɪəriən(t)s/ · A2"
+        },
+        {
+          "key": "tax",
+          "front": "tax",
+          "back": "podatek",
+          "extra": "/tæks/ · B1"
+        },
+        {
+          "key": "debt",
+          "front": "debt",
+          "back": "dług",
+          "extra": "/det/ · B1"
+        },
+        {
+          "key": "unemployment",
+          "front": "unemployment",
+          "back": "bezrobocie",
+          "extra": "/ʌnɪmˈplɔɪmənt/ · B1"
+        },
+        {
+          "key": "salary",
+          "front": "salary",
+          "back": "pensja",
+          "extra": "/ˈsæləri/ · B2"
+        },
+        {
+          "key": "employer",
+          "front": "employer",
+          "back": "pracodawca",
+          "extra": "/ɪmˈplɔɪə/ · B2"
+        },
+        {
+          "key": "colleague",
+          "front": "colleague",
+          "back": "kolega",
+          "extra": "/ˈkɒliːɡ/ · B2"
+        },
+        {
+          "key": "contract",
+          "front": "contract",
+          "back": "umowa",
+          "extra": "/ˈkɒntrækt/ · B2"
+        }
+      ]
+    },
+    {
+      "key": "character",
+      "title": "Charakter i nastrój",
+      "range": "A1–B2",
+      "items": [
+        {
+          "key": "happy",
+          "front": "happy",
+          "back": "szczęśliwy",
+          "extra": "/ˈhæpi/ · A1"
+        },
+        {
+          "key": "sad",
+          "front": "sad",
+          "back": "smutny",
+          "extra": "/sæd/ · A1"
+        },
+        {
+          "key": "angry",
+          "front": "angry",
+          "back": "zły",
+          "extra": "/ˈæŋɡri/ · A1"
+        },
+        {
+          "key": "tired",
+          "front": "tired",
+          "back": "zmęczony",
+          "extra": "/taɪəd/ · A1"
+        },
+        {
+          "key": "shy",
+          "front": "shy",
+          "back": "nieśmiały",
+          "extra": "/ʃaɪ/ · A1"
+        },
+        {
+          "key": "lazy",
+          "front": "lazy",
+          "back": "leniwy",
+          "extra": "/ˈleɪzi/ · A1"
+        },
+        {
+          "key": "rude",
+          "front": "rude",
+          "back": "nieuprzejmy",
+          "extra": "/ruːd/ · A1"
+        },
+        {
+          "key": "clever",
+          "front": "clever",
+          "back": "bystry, sprytny",
+          "extra": "/ˈklevə/ · A1"
+        },
+        {
+          "key": "brave",
+          "front": "brave",
+          "back": "odważny",
+          "extra": "/breɪv/ · A2"
+        },
+        {
+          "key": "polite",
+          "front": "polite",
+          "back": "uprzejmy",
+          "extra": "/pəˈlaɪt/ · A2"
+        },
+        {
+          "key": "nervous",
+          "front": "nervous",
+          "back": "nerwowy",
+          "extra": "/ˈnɜːvəs/ · A2"
+        },
+        {
+          "key": "grateful",
+          "front": "grateful",
+          "back": "wdzięczny",
+          "extra": "/ˈɡreɪtf(ʊ)l/ · A2"
+        },
+        {
+          "key": "proud",
+          "front": "proud",
+          "back": "dumny",
+          "extra": "/praʊd/ · B1"
+        },
+        {
+          "key": "jealous",
+          "front": "jealous",
+          "back": "zazdrosny",
+          "extra": "/ˈdʒeləs/ · B1"
+        },
+        {
+          "key": "honest",
+          "front": "honest",
+          "back": "uczciwy",
+          "extra": "/ˈɒnɪst/ · B1"
+        },
+        {
+          "key": "curious",
+          "front": "curious",
+          "back": "ciekawy",
+          "extra": "/ˈkjʊəriəs/ · B1"
+        },
+        {
+          "key": "generous",
+          "front": "generous",
+          "back": "hojny",
+          "extra": "/ˈdʒen(ə)rəs/ · B1"
+        },
+        {
+          "key": "reliable",
+          "front": "reliable",
+          "back": "niezawodny",
+          "extra": "/rɪˈlaɪəbl/ · B1"
+        },
+        {
+          "key": "stubborn",
+          "front": "stubborn",
+          "back": "uparty",
+          "extra": "/ˈstʌbən/ · B1"
+        },
+        {
+          "key": "modest",
+          "front": "modest",
+          "back": "skromny",
+          "extra": "/ˈmɒdɪst/ · B2"
+        }
+      ]
+    }
+  ]
+}

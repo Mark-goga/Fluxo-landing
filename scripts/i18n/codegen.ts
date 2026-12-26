@@ -2,7 +2,7 @@
 // site's TypeScript data for one language:
 // node scripts/i18n/run-vite.mjs scripts/i18n/codegen.ts <lang> <in-dir> <part…>
 // Parts: `site` (landing.ts, about.ts, download.ts), `generator` (generator.ts), `deck` (english-verbs.ts and
-// deck-ui.ts), all in src/i18n/<lang>/, plus that folder's index.ts. The language must be in
+// deck-ui.ts), `words` (english-words.ts, from words-page.<lang>.json shaped like words-page.en.json), all in src/i18n/<lang>/, plus that folder's index.ts. The language must be in
 // src/config/locales.ts first (its generator address, and its deck address for `deck`); then add
 // `import * as <lang> from "./<lang>"` to src/i18n/index.ts.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -18,7 +18,7 @@ type Card = { kind: string; title: string; text: string; go: string };
 
 const [lang, inDir, ...parts] = process.argv.slice(3);
 if (!lang || !inDir || parts.length === 0) {
-  throw new Error("Usage: node scripts/i18n/run-vite.mjs scripts/i18n/codegen.ts <lang> <in-dir> <site|generator|deck…>");
+  throw new Error("Usage: node scripts/i18n/run-vite.mjs scripts/i18n/codegen.ts <lang> <in-dir> <site|generator|deck|words…>");
 }
 
 const ROOT = process.cwd();
@@ -42,9 +42,10 @@ const write = (file: string, source: string) => {
 };
 
 const read = (name: string): any => JSON.parse(readFileSync(join(inDir, `${name}.${lang}.json`), "utf8"));
-const config = (localeConfig as Record<string, { generator: string; englishVerbs?: string } | undefined>)[lang];
+const config = (localeConfig as Record<string, { generator: string; englishVerbs?: string; englishWords?: string } | undefined>)[lang];
 const generatorPath = config?.generator;
 const deckPath = config?.englishVerbs;
+const wordsPath = config?.englishWords;
 
 const SITE_NAV = "\u0000siteNav";
 const FOOTER_COLUMNS = "\u0000footerColumns";
@@ -66,6 +67,7 @@ const refs = new Map<string, string>([
   [webAppLinks.signIn, "webAppLinks.signIn"],
   ...(generatorPath ? [[generatorPath, `localeConfig.${lang}.generator`] as [string, string]] : []),
   ...(deckPath ? [[deckPath, `localeConfig.${lang}.englishVerbs`] as [string, string]] : []),
+  ...(wordsPath ? [[wordsPath, `localeConfig.${lang}.englishWords`] as [string, string]] : []),
   [SITE_NAV, `siteNav("${lang}", links)`],
   [FOOTER_COLUMNS, `footerColumns("${lang}", links)`],
 ]);
@@ -247,6 +249,32 @@ export const deckUi: StudyDeckUi = ${ts(ui, "")};
   );
 };
 
+// The subject's name is the one the language's verbs page already gives it.
+const words = async () => {
+  if (!wordsPath) throw new Error(`localeConfig.${lang}.englishWords is missing in src/config/locales.ts`);
+  const { page } = withoutNotes(read("words-page"));
+  const { englishVerbs } = (await import(join(DIR, "english-verbs.ts"))) as { englishVerbs: { subjectName: string } };
+  const content = {
+    locale: lang,
+    group: "englishWords",
+    deck: `englishWords${Cap}`,
+    path: wordsPath,
+    updated: new Date().toISOString().slice(0, 10),
+    subjectName: englishVerbs.subjectName,
+    cardKind: "word",
+    ...page,
+  };
+  content.table = { ...content.table, keyStyle: "word" };
+  write(
+    "english-words",
+    `import { localeConfig } from "@site/config/locales";
+import type { StudyDeckContent } from "@site/data/tools/study-decks/types";
+
+export const englishWords: StudyDeckContent = ${ts(content as Json, "")};
+`,
+  );
+};
+
 // The folder's index.ts exports every part the folder has, so src/i18n/index.ts can import it whole.
 const writeIndex = () => {
   const exports = [
@@ -256,15 +284,17 @@ const writeIndex = () => {
     ["generator", "generator"],
     ["deckUi", "deck-ui"],
     ["englishVerbs", "english-verbs"],
+    ["englishWords", "english-words"],
   ].filter(([, file]) => existsSync(join(DIR, `${file}.ts`)));
   writeFileSync(join(DIR, "index.ts"), exports.map(([name, file]) => `export { ${name} } from "./${file}";\n`).join(""));
 };
 
-const PARTS: Record<string, () => void> = { site, generator, deck };
-parts.forEach((part) => {
+const PARTS: Record<string, () => void | Promise<void>> = { site, generator, deck, words };
+const runs = parts.map((part) => {
   const run = PARTS[part];
-  if (!run) throw new Error(`Unknown part ${part}; use site, generator or deck`);
-  run();
+  if (!run) throw new Error(`Unknown part ${part}; use site, generator, deck or words`);
+  return run;
 });
+await Promise.all(runs.map((run) => run()));
 writeIndex();
 console.log(`codegen ${lang}: ${parts.join(", ")} -> src/i18n/${lang}/`);

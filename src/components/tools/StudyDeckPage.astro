@@ -18,6 +18,7 @@ import { deckCards, deckGroups, deckQuiz, type DeckPracticeCopy } from "@site/li
 import { seededRandom } from "@site/lib/tools/random";
 import { learningResourceLd } from "@site/lib/tools/structured-data";
 import { saveHref } from "@site/lib/tools/save-target";
+import { localeConfig } from "@site/config/locales";
 import { webAppAuth } from "@site/config/stores";
 import { generatorPaths } from "@site/data/tools/pages";
 import { studyDeckTranslations, studyDeckUi } from "@site/data/tools/study-decks";
@@ -39,9 +40,10 @@ const firstQuiz = deckQuiz(data, TEST_SIZE, seededRandom(`${data.slug}@${data.ve
 const groups = deckGroups(data, copy);
 const itemsTotal = cards.length;
 const generatorPath = generatorPaths[page.locale];
-const targetHref: Record<StudyDeckTarget, string> = { generator: generatorPath, download: downloadPath(page.locale) };
+const targetHref: Record<StudyDeckTarget, string> = { generator: generatorPath, download: downloadPath(page.locale), englishVerbs: localeConfig[page.locale].englishVerbs };
 const fill = (text: string, value: string) => text.replace("{x}", value);
 const checkedOn = (day: string) => new Intl.DateTimeFormat(page.locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${day}T00:00:00Z`));
+const updatedDate = page.updated ? checkedOn(page.updated) : ui.updatedDate;
 const verified = data.verifiedAt ? ` ${fill(ui.verified, checkedOn(data.verifiedAt))}` : "";
 const tableSource = `${fill(ui.tableSource, data.source.label)}${verified}`;
 const pageData = JSON.stringify({ deck: data, cards, copy, quizLabels: ui.quiz, letters: ui.letters }).replace(/</g, "\\u003c");
@@ -53,7 +55,7 @@ const jsonLd = learningResourceLd({
   subject: page.subjectName,
   resourceTypes: ["Flashcards", "Quiz"],
   basedOn: data.source.url,
-  dateModified: UPDATED_ISO,
+  dateModified: page.updated ?? UPDATED_ISO,
   inLanguage: page.locale,
   educationalLevel: null,
 });
@@ -80,7 +82,7 @@ const searchEmpty = page.table.searchEmpty.split("{x}");
             ))}
           </ul>
           <p class="tl-meta">
-            {ui.updated} {ui.updatedDate} · {ui.source} <a href={data.source.url} rel="noopener" target="_blank">{data.source.label}</a>
+            {ui.updated} {updatedDate} · {ui.source} <a href={data.source.url} rel="noopener" target="_blank">{data.source.label}</a>
           </p>
             <div class="tl-actions">
               <a
