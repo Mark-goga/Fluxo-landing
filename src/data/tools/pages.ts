@@ -54,6 +54,8 @@ export const toolPages: ToolPageEntry[] = [
   { path: localeConfig.sv.englishWords, priority: "0.8", cover: "tool-words-sv", coverAlt: "Flashcards med engelska ord, översättning och uttal i Fluxo" },
   { path: localeConfig.fr.englishWords, priority: "0.8", cover: "tool-words-fr", coverAlt: "Flashcards de mots anglais avec traduction et prononciation dans Fluxo" },
   { path: localeConfig.pt.englishWords, priority: "0.8", cover: "tool-words-pt", coverAlt: "Flashcards com palavras em inglês, tradução e pronúncia no Fluxo" },
+  { path: localeConfig.cs.englishWords, priority: "0.8", cover: "tool-words-cs", coverAlt: "Kartičky s\u00a0anglickými slovíčky, překladem a výslovností ve Fluxo" },
+  { path: localeConfig.nl.englishWords, priority: "0.8", cover: "tool-words-nl", coverAlt: "Flashcards met Engelse woordjes, vertaling en uitspraak in Fluxo" },
   { path: toolPaths.englishVerbs, priority: "0.8", cover: "tool-nmt-english", coverAlt: officialCoverAlt("english") },
   { path: toolPaths.germanVerbs, priority: "0.7", cover: "tool-nmt-german", coverAlt: officialCoverAlt("german") },
   { path: toolPaths.frenchVerbs, priority: "0.7", cover: "tool-nmt-french", coverAlt: officialCoverAlt("french") },

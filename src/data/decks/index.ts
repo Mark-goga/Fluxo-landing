@@ -38,9 +38,11 @@ import englishVerbsNl from "./english-irregular-verbs-nl.json";
 import englishVerbsPt from "./english-irregular-verbs-pt.json";
 import englishVerbsSv from "./english-irregular-verbs-sv.json";
 import englishVerbsNb from "./english-irregular-verbs-nb.json";
+import englishWordsCs from "./english-words-cs.json";
 import englishWordsDe from "./english-words-de.json";
 import englishWordsEs from "./english-words-es.json";
 import englishWordsFr from "./english-words-fr.json";
+import englishWordsNl from "./english-words-nl.json";
 import englishWordsPl from "./english-words-pl.json";
 import englishWordsPt from "./english-words-pt.json";
 import englishWordsSv from "./english-words-sv.json";
@@ -87,9 +89,11 @@ export const decks = {
   englishVerbsPt: deckSchema.parse(englishVerbsPt),
   englishVerbsSv: deckSchema.parse(englishVerbsSv),
   englishVerbsNb: deckSchema.parse(englishVerbsNb),
+  englishWordsCs: deckSchema.parse(englishWordsCs),
   englishWordsDe: deckSchema.parse(englishWordsDe),
   englishWordsEs: deckSchema.parse(englishWordsEs),
   englishWordsFr: deckSchema.parse(englishWordsFr),
+  englishWordsNl: deckSchema.parse(englishWordsNl),
   englishWordsPl: deckSchema.parse(englishWordsPl),
   englishWordsPt: deckSchema.parse(englishWordsPt),
   englishWordsSv: deckSchema.parse(englishWordsSv),
@@ -98,6 +102,6 @@ export const decks = {
 export type DeckId = keyof typeof decks;
 
 // Decks shown outside the NMT, on a site language's own deck pages (src/data/tools/study-decks).
-export type StudyDeckId = "englishWordsDe" | "englishWordsEs" | "englishWordsFr" | "englishWordsPl" | "englishWordsPt" | "englishWordsSv" | "englishVerbsFr" | "englishVerbsPl" | "englishVerbsEs" | "englishVerbsDe" | "englishVerbsCs" | "englishVerbsNl" | "englishVerbsPt" | "englishVerbsSv" | "englishVerbsNb";
+export type StudyDeckId = "englishWordsCs" | "englishWordsDe" | "englishWordsEs" | "englishWordsFr" | "englishWordsNl" | "englishWordsPl" | "englishWordsPt" | "englishWordsSv" | "englishVerbsFr" | "englishVerbsPl" | "englishVerbsEs" | "englishVerbsDe" | "englishVerbsCs" | "englishVerbsNl" | "englishVerbsPt" | "englishVerbsSv" | "englishVerbsNb";
 
 export type NmtDeckId = Exclude<DeckId, StudyDeckId>;
