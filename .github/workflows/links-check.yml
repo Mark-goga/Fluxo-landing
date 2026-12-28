@@ -4,7 +4,7 @@ name: SEO links check
 # every link after a production deploy or by hand, one link every morning. Never counted as clicks.
 on:
   repository_dispatch:
-    types: ["vercel.deployment.success", "vercel.deployment.promoted"]
+    types: ["vercel.deployment.promoted"]
   schedule:
     - cron: "15 6 * * *"
   workflow_dispatch:
