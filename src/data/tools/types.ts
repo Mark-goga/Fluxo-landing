@@ -81,6 +81,8 @@ export type DeckContent = {
   ask?: { card: string; which: string; what: string };
   itemsWord: { one: string; few: string; many: string };
   test: { title: string; text: string; quizTitle: string };
+  // "Весь список" after the first screen; `file` is its PDF in public/assets/lists/.
+  list?: { title: string; text: string; file: string };
   table: {
     title: string;
     text: string;

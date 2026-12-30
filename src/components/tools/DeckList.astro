@@ -1,0 +1,272 @@
+---
+// "Весь список": every item of the deck in one compact block right after the first screen, for a
+// visitor who came for the list itself. The print button prints this block alone; the PDF is the
+// same printed sheet, saved by scripts/pdf/deck-lists.ts.
+import type { DeckListGroup } from "@site/lib/tools/deck-list";
+import { deckListDigest } from "@site/lib/tools/deck-list";
+import files from "@site/data/tools/deck-list-files.json";
+import { deckListCopyUk } from "@site/data/tools/shared-uk";
+import { absoluteUrl, siteConfig } from "@kit/config/site";
+
+interface Props {
+  title: string;
+  text: string;
+  file: string;
+  eyebrow: string;
+  source: string;
+  routePath: string;
+  layout: "letters" | "periods";
+  groups: DeckListGroup[];
+}
+
+const { title, text, file, eyebrow, source, routePath, layout, groups } = Astro.props;
+const digest = deckListDigest({ title, eyebrow, source, routePath, groups });
+const href = `/assets/lists/${file}`;
+if (import.meta.env.PROD && (files as Record<string, string>)[file] !== digest) {
+  throw new Error(`public${href} is missing or older than its list. Start "npm run dev", then: npm run lists:pdf -- ${routePath}`);
+}
+const pageUrl = absoluteUrl(routePath);
+const pageLabel = pageUrl.replace(/^https?:\/\//, "");
+---
+
+<section class="tl-section dl" id="list" data-deck-list={file} data-digest={digest}>
+  <div class="tl-wrap">
+    <p class="dl-print dl-eyebrow">{siteConfig.name} · {eyebrow}</p>
+    <div class="dl-head">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">{title}</h2>
+        <p>{text}</p>
+      </div>
+      <div class="tl-actions dl-actions">
+        <button class="tl-btn tl-btn--quiet tl-btn--sm" type="button" data-deck-list-print>{deckListCopyUk.print}</button>
+        <a class="tl-btn tl-btn--quiet tl-btn--sm" href={href} download={file}>{deckListCopyUk.pdf}</a>
+      </div>
+    </div>
+    <div class:list={["dl-groups", `dl-groups--${layout}`]}>
+      {groups.map((group) => (
+        <div class="dl-group">
+          {layout === "periods" ? <h3 class="dl-title">{group.title}</h3> : <p class="dl-letter">{group.title}</p>}
+          <ul role="list">
+            {group.entries.map((entry) =>
+              layout === "periods" ? (
+                <li><b set:html={entry.main} /> — <span set:html={entry.note} /></li>
+              ) : (
+                <li><span class="dl-word" set:html={entry.main} />{entry.note && <small set:html={` ${entry.note}`} />}</li>
+              ),
+            )}
+          </ul>
+        </div>
+      ))}
+    </div>
+    <p class="dl-print dl-foot">{source}<br />{deckListCopyUk.printedFrom} <a href={pageUrl}>{pageLabel}</a></p>
+  </div>
+</section>
+
+<script>
+  // The mark on <html> keeps everything else off the sheet; an ordinary Ctrl+P prints the page.
+  const root = document.documentElement;
+  window.addEventListener("afterprint", () => delete root.dataset.print);
+  document.querySelectorAll<HTMLButtonElement>("[data-deck-list-print]").forEach((button) => {
+    button.addEventListener("click", () => {
+      root.dataset.print = "list";
+      window.print();
+    });
+  });
+</script>
+
+<style>
+  .dl-print {
+    display: none;
+  }
+
+  .dl-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 18px 40px;
+    margin-bottom: clamp(24px, 3vw, 36px);
+  }
+
+  .dl-head .tl-section-head {
+    flex: 1 1 420px;
+    margin-bottom: 0;
+  }
+
+  .dl-groups ul {
+    list-style: none;
+    min-width: 0;
+  }
+
+  .dl-groups small {
+    font-size: 0.82em;
+    color: var(--tl-ink-3);
+  }
+
+  .dl-groups--letters {
+    columns: 2 420px;
+    column-gap: clamp(32px, 5vw, 64px);
+  }
+
+  .dl-groups--letters .dl-group {
+    display: grid;
+    grid-template-columns: 26px minmax(0, 1fr);
+    gap: 14px;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--tl-line);
+    break-inside: avoid;
+  }
+
+  .dl-letter {
+    font: 600 20px/28px var(--tl-display);
+    color: var(--tl-violet);
+  }
+
+  .dl-groups--letters ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 18px;
+  }
+
+  .dl-groups--letters li {
+    line-height: 28px;
+    color: var(--tl-ink);
+  }
+
+  .dl-word {
+    white-space: nowrap;
+  }
+
+  .dl-groups--periods {
+    columns: 2 360px;
+    column-gap: clamp(32px, 5vw, 64px);
+  }
+
+  .dl-groups--periods .dl-group {
+    padding-bottom: 26px;
+  }
+
+  .dl-title {
+    padding-bottom: 8px;
+    margin-bottom: 6px;
+    border-bottom: 2px solid var(--tl-ink);
+    font-size: 17px;
+    font-weight: 560;
+    line-height: 1.3;
+    break-after: avoid;
+  }
+
+  .dl-groups--periods li {
+    padding: 4px 0;
+    font-size: 16px;
+    line-height: 1.4;
+    text-wrap: pretty;
+    break-inside: avoid;
+  }
+
+  .dl-groups--periods b {
+    font-weight: 500;
+    color: var(--tl-ink);
+  }
+
+  @media print {
+    :global(html[data-print="list"] body :not(:has([data-deck-list]), [data-deck-list], [data-deck-list] *)) {
+      display: none !important;
+    }
+
+    :global(html[data-print="list"]),
+    :global(html[data-print="list"] body),
+    :global(html[data-print="list"] body :has([data-deck-list])) {
+      margin: 0 !important;
+      padding: 0 !important;
+      background: none !important;
+    }
+
+    :global(html[data-print="list"]) .dl {
+      --tl-ink: #0e0e0e;
+      --tl-ink-2: #333;
+      --tl-ink-3: #5c5c5c;
+      --tl-line: #ddd;
+      --tl-violet: #4c27e3;
+      padding: 0;
+      color: var(--tl-ink-2);
+    }
+
+    :global(html[data-print="list"]) .dl .tl-wrap {
+      width: 100%;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-print {
+      display: block;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-eyebrow {
+      margin-bottom: 4px;
+      font-size: 11px;
+      color: var(--tl-ink-3);
+    }
+
+    :global(html[data-print="list"]) .dl .dl-foot {
+      margin-top: 14px;
+      font-size: 10px;
+      line-height: 1.5;
+      color: var(--tl-ink-3);
+    }
+
+    :global(html[data-print="list"]) .dl .dl-foot a {
+      color: var(--tl-violet);
+    }
+
+    :global(html[data-print="list"]) .dl .dl-actions,
+    :global(html[data-print="list"]) .dl .tl-section-head p {
+      display: none;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-head {
+      margin-bottom: 12px;
+    }
+
+    :global(html[data-print="list"]) .dl .tl-h2 {
+      font-size: 22px;
+      font-weight: 560;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-groups {
+      columns: 2;
+      column-gap: 28px;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-groups--letters .dl-group {
+      grid-template-columns: 16px minmax(0, 1fr);
+      gap: 8px;
+      padding: 4px 0;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-letter {
+      font-size: 14px;
+      line-height: 19px;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-groups--letters ul {
+      gap: 0 12px;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-groups--letters li {
+      font-size: 13px;
+      line-height: 19px;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-groups--periods .dl-group {
+      padding-bottom: 14px;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-title {
+      font-size: 13px;
+    }
+
+    :global(html[data-print="list"]) .dl .dl-groups--periods li {
+      padding: 2px 0;
+      font-size: 12px;
+    }
+  }
+</style>

@@ -84,6 +84,28 @@ for (const path of deckPages) {
   });
 }
 
+for (const path of pagesWith("data-deck-list=")) {
+  test(`whole list ${path}`, async ({ page, request }) => {
+    const errors = await openClean(page, path);
+    const list = page.locator("[data-deck-list]");
+    await page.evaluate(() => {
+      window.print = () => undefined;
+    });
+    await list.locator("[data-deck-list-print]").click();
+    await page.emulateMedia({ media: "print" });
+    await expect(list.locator("li").last()).toBeVisible();
+    await expect(page.locator("h1")).toBeHidden();
+    await expect(page.locator("[data-quiz-player]")).toBeHidden();
+    await page.evaluate(() => window.dispatchEvent(new Event("afterprint")));
+    await expect(page.locator("h1")).toBeVisible();
+
+    const pdf = await request.get(await list.locator("a[download]").evaluate((link: HTMLAnchorElement) => link.href));
+    expect(pdf.status()).toBe(200);
+    expect(pdf.headers()["content-type"]).toBe("application/pdf");
+    expect(errors, errors.join("\n")).toEqual([]);
+  });
+}
+
 for (const path of generatorPages) {
   test(`generator ${path}`, async ({ page }) => {
     const errors = await openClean(page, path);

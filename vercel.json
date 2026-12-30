@@ -136,6 +136,15 @@
   ],
   "headers": [
     {
+      "source": "/assets/lists/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
       "source": "/nmt/(.*)",
       "headers": [
         {

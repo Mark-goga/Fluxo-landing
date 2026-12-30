@@ -652,14 +652,18 @@ html[data-theme="dark"] .tl-sheet {
   color: var(--tl-ink-2);
 }
 
-.tl-siblings a {
+.tl-siblings a,
+.tl-tips p a,
+.month p a {
   color: var(--tl-ink);
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.tl-siblings a:hover {
+.tl-siblings a:hover,
+.tl-tips p a:hover,
+.month p a:hover {
   color: var(--tl-violet);
 }
 

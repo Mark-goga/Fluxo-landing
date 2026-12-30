@@ -69,6 +69,9 @@ export const UPDATED_ISO = "2026-12-04";
 
 export const SOURCE_LABEL_UK = "програма і характеристика тесту на сайті УЦОЯО";
 
+// The buttons of "Весь список" and the last line of its printed sheet.
+export const deckListCopyUk = { print: "Роздрукувати", pdf: "Завантажити PDF", printedFrom: "Картки і тест за цим списком:" };
+
 export const curveUk = {
   labels: ["сьогодні", "+2 дні", "+6 днів", "+2 тижні", "+місяць"] as [string, string, string, string, string],
   withLabel: "з повтореннями у Fluxo",

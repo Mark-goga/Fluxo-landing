@@ -104,7 +104,7 @@ const jsonLd = learningResourceLd({
           <li class="month tl-sheet">
             <span class="month-when">{step.when}</span>
             <h3 class="tl-h3">{step.title}</h3>
-            <p>{step.text}</p>
+            <p>{step.text}{step.link && <> <a href={step.link.href}>{step.link.label}</a></>}</p>
           </li>
         ))}
       </ol>
