@@ -4,6 +4,7 @@
 // characteristics of NMT-2026 name as the test's content; it is transcribed below from the scan
 // УЦОЯО publishes (PROGRAM). Every authored card is then checked against the author's article on
 // the Ukrainian Wikipedia: the article must name the work (see Check for the exceptions). Run: npx tsx scripts/decks/literature-works.ts
+import { pluralUk } from "../../src/lib/tools/deck-practice";
 import { wikitext } from "./wiki";
 import { writeDeck, type BuiltTopic } from "./write-deck";
 
@@ -149,7 +150,7 @@ const run = async () => {
   const topics: BuiltTopic[] = SECTIONS.map((section) => ({
     key: section.key,
     title: section.title,
-    range: `${section.works.length} творів`,
+    range: `${section.works.length} ${pluralUk(section.works.length, { one: "твір", few: "твори", many: "творів" })}`,
     items: section.works.map(([work, author], index) => ({ key: `${section.key}-${index + 1}`, front: work, back: author })),
   }));
   writeDeck({

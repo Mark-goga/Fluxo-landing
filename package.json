@@ -29,6 +29,7 @@
     "links:plan": "npm run --silent links:publish -- --dry-run",
     "links:check": "tsx landing-kit/src/scripts/seo-links-check.ts --site https://fluxo.today --app-store 6825772359 --google-play today.fluxo.app",
     "indexnow": "tsx landing-kit/src/scripts/index-now.ts --site https://fluxo.today",
+    "lists:pdf": "tsx scripts/pdf/deck-lists.ts",
     "decks:build": "tsx scripts/decks/build-all.ts"
   },
   "dependencies": {

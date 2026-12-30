@@ -6,6 +6,7 @@ import ToolPage from "./ToolPage.astro";
 import FlashcardStage from "./FlashcardStage.astro";
 import ExamCountdown from "./ExamCountdown.astro";
 import QuizPlayer from "./QuizPlayer.astro";
+import DeckList from "./DeckList.astro";
 import DeckTable from "./DeckTable.astro";
 import SaveToFluxo from "./SaveToFluxo.astro";
 import Breadcrumb from "@kit/components/Breadcrumb.astro";
@@ -26,6 +27,7 @@ import {
   toolPaths,
 } from "@site/data/tools/shared-uk";
 import { cardsPerDay, deckCards, deckGroups, deckQuiz, pluralUk } from "@site/lib/tools/deck-practice";
+import { deckList } from "@site/lib/tools/deck-list";
 import { seededRandom } from "@site/lib/tools/random";
 import type { DeckContent } from "@site/data/tools/types";
 import { learningResourceLd } from "@site/lib/tools/structured-data";
@@ -127,6 +129,19 @@ const breadcrumbs = [
         <ExamCountdown {...examUk} planHtml={planHtml} planLink={{ label: "Порахувати свій план", href: `${toolPaths.hub}#plan` }} />
       </div>
     </section>
+
+    {
+      deck.list && (
+        <DeckList
+          {...deck.list}
+          eyebrow={deck.eyebrow}
+          source={tableSource}
+          routePath={routePath}
+          layout={data.kind === "stress" ? "letters" : "periods"}
+          groups={deckList(data, copy.both)}
+        />
+      )
+    }
 
     <section class="tl-section" id="test">
       <div class="tl-wrap tl-play">
