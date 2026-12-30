@@ -185,7 +185,7 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
     return question.options
       .map(
         (option, position) =>
-          `<li><button class="qp-option" type="button" data-index="${position}" aria-pressed="false"><span class="qp-letter">${marks[position] ?? position + 1}</span><span class="qp-text">${option}</span><span class="qp-verdict" aria-hidden="true"></span></button></li>`,
+          `<li><button class="tl-option qp-option" type="button" data-index="${position}" aria-pressed="false"><span class="qp-letter">${marks[position] ?? position + 1}</span><span class="qp-text">${option}</span><span class="qp-verdict" aria-hidden="true"></span></button></li>`,
       )
       .join("");
   };

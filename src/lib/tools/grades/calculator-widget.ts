@@ -38,7 +38,10 @@ export const mountCalculator = (root: HTMLElement) => {
     const percents = sharePercents(own.shares);
     all(panel, "[data-gc-percent]").forEach((label) => (label.textContent = `${percents[Number(label.dataset.gcPercent)]} %`));
     all(panel, "[data-gc-share]").forEach((button) => press(button, sameRatio(task.shares[Number(button.dataset.gcShare)], own.shares)));
-    all<HTMLInputElement>(panel, "[data-gc-range]").forEach((range) => (range.value = String(percents[0])));
+    all<HTMLInputElement>(panel, "[data-gc-range]").forEach((range) => {
+      range.value = String(percents[0]);
+      range.style.setProperty("--at", `${percents[0]}%`);
+    });
     all<HTMLSelectElement>(panel, "[data-gc-tendency]").forEach((select) => (select.value = String(own.tendency)));
     all<HTMLSelectElement>(panel, "[data-gc-half]").forEach((select) => (select.value = own.halfTo));
     all(panel, "[data-gc-goal]").forEach((button) => press(button, Number(button.dataset.gcGoal) === reading?.next.goal));

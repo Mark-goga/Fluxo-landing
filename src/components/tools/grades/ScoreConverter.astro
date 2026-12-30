@@ -27,9 +27,9 @@ const embed = (value: unknown) => JSON.stringify(value).replace(/</g, "\\u003c")
 <div class="gc gs" data-gs data-rules={id} data-clarity-mask="true">
   <script type="application/json" data-gs-copy is:inline set:html={embed(copy)} />
   <script type="application/json" data-gs-start is:inline set:html={embed(state)} />
-  <div class="gc-tabs" role="group" aria-label={copy.tabsLabel}>
+  <div class="tl-segment gc-tabs" role="group" aria-label={copy.tabsLabel}>
     {tabs.map((tab, index) => (
-      <button type="button" class="gc-tab" data-gs-tab={tab.id} aria-pressed={index === 0 ? "true" : "false"}>{tab.label}</button>
+      <button type="button" data-gs-tab={tab.id} aria-pressed={index === 0 ? "true" : "false"}>{tab.label}</button>
     ))}
   </div>
 
@@ -39,19 +39,19 @@ const embed = (value: unknown) => JSON.stringify(value).replace(/</g, "\\u003c")
         <h2 class="tl-h3">{copy.points.title}</h2>
         <div class="gs-grid" role="group" aria-label={copy.points.gridLabel}>
           {rules.points.rows.map((row) => (
-            <button type="button" class="gs-cell" data-gs-points={row.points} aria-pressed={String(row.points) === state.points ? "true" : "false"}>
+            <button type="button" class="tl-option gs-cell" data-gs-points={row.points} aria-pressed={String(row.points) === state.points ? "true" : "false"}>
               <b class="tl-num">{row.points}</b><span>{row.grade}</span>
             </button>
           ))}
         </div>
-        <label class="tl-field gs-field">
-          <span class="gc-label">{copy.points.label}</span>
-          <input class="gs-input" type="text" inputmode="decimal" autocomplete="off" maxlength="5" value={state.points} placeholder={copy.points.placeholder} data-gs-field="points" />
+        <label class="tl-field">
+          <span class="tl-field-label">{copy.points.label}</span>
+          <input class="tl-input" type="text" inputmode="decimal" autocomplete="off" maxlength="5" value={state.points} placeholder={copy.points.placeholder} data-gs-field="points" />
         </label>
       </div>
       <div class="gc-output">
         <div class="gc-result tl-sheet" data-gs-points-result aria-live="polite" set:html={pointsHtml(context)} />
-        <a class="gc-onward" href={onwardHref} data-clarity-event="grade_points_onward"><span>{copy.onward}</span><b>{copy.onwardCta} →</b></a>
+        <div class="gc-onward tl-sheet"><p>{copy.onward}</p><a class="tl-btn tl-btn--primary" href={onwardHref} data-clarity-event="grade_points_onward">{copy.onwardCta}</a></div>
       </div>
     </div>
   )}
@@ -61,27 +61,27 @@ const embed = (value: unknown) => JSON.stringify(value).replace(/</g, "\\u003c")
       <div class="gc-input tl-sheet">
         <h2 class="tl-h3">{copy[tab].title}</h2>
         {tab === "percent" ? (
-          <label class="tl-field gs-field">
-            <span class="gc-label">{copy.percent.label}</span>
-            <input class="gs-input" type="text" inputmode="decimal" autocomplete="off" maxlength="6" value={state.percent} placeholder={copy.percent.placeholder} data-gs-field="percent" />
+          <label class="tl-field">
+            <span class="tl-field-label">{copy.percent.label}</span>
+            <input class="tl-input" type="text" inputmode="decimal" autocomplete="off" maxlength="6" value={state.percent} placeholder={copy.percent.placeholder} data-gs-field="percent" />
           </label>
         ) : (
           <div class="gs-pair">
-            <label class="tl-field"><span class="gc-label">{copy.test.got}</span><input class="gs-input" type="text" inputmode="decimal" autocomplete="off" maxlength="6" value={state.got} data-gs-field="got" /></label>
-            <label class="tl-field"><span class="gc-label">{copy.test.max}</span><input class="gs-input" type="text" inputmode="decimal" autocomplete="off" maxlength="6" value={state.max} data-gs-field="max" /></label>
+            <label class="tl-field"><span class="tl-field-label">{copy.test.got}</span><input class="tl-input" type="text" inputmode="decimal" autocomplete="off" maxlength="6" value={state.got} data-gs-field="got" /></label>
+            <label class="tl-field"><span class="tl-field-label">{copy.test.max}</span><input class="tl-input" type="text" inputmode="decimal" autocomplete="off" maxlength="6" value={state.max} data-gs-field="max" /></label>
           </div>
         )}
         {rules.ownKey && (
-          <details class="gc-settings">
+          <details class="tl-more">
             <summary>{copy.ownTitle}</summary>
             <div class="gc-settings-body gs-own">
               <p class="gc-hint">{copy.ownText}</p>
               <div class="gs-own-grid">
                 {rules.ownKey.from.map((from, index) => (
-                  <label><span>{copy.ownFrom.replace("{grade}", rules.ownKey?.grades[index] ?? "")}</span><input class="gs-input gs-input--sm" type="text" inputmode="decimal" autocomplete="off" maxlength="5" value={from} data-gs-own={index} /></label>
+                  <label><span>{copy.ownFrom.replace("{grade}", rules.ownKey?.grades[index] ?? "")}</span><input class="tl-input tl-input--sm" type="text" inputmode="decimal" autocomplete="off" maxlength="5" value={from} data-gs-own={index} /></label>
                 ))}
               </div>
-              <p class="gc-problem" data-gs-own-problem role="alert" hidden>{copy.ownInvalid}</p>
+              <p class="tl-error" data-gs-own-problem role="alert" hidden>{copy.ownInvalid}</p>
             </div>
           </details>
         )}
@@ -97,7 +97,7 @@ const embed = (value: unknown) => JSON.stringify(value).replace(/</g, "\\u003c")
             <div data-gs-rows set:html={rowsHtml(context)} />
           </div>
         )}
-        <a class="gc-onward" href={onwardHref} data-clarity-event="grade_points_onward"><span>{copy.onward}</span><b>{copy.onwardCta} →</b></a>
+        <div class="gc-onward tl-sheet"><p>{copy.onward}</p><a class="tl-btn tl-btn--primary" href={onwardHref} data-clarity-event="grade_points_onward">{copy.onwardCta}</a></div>
       </div>
     </div>
   ))}

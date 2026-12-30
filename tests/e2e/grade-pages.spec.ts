@@ -68,7 +68,7 @@ test("the goal says what is needed, what is safe and what is out of reach", asyn
   await panel.locator('[data-gc-goal="2"]').click();
   await panel.locator("[data-gc-next-group]").selectOption("1");
   await expect(answer).toContainText("Für eine 2 brauchst du mindestens eine 2+.");
-  await expect(answer.locator(".gc-outcome.is-reached")).toHaveCount(1);
+  await expect(answer.locator(".gc-outcome.is-right")).toHaveCount(1);
   expect(errors).toEqual([]);
 });
 
@@ -157,5 +157,5 @@ test("the school's own limits join the others and stay after a reload", async ({
 
 test("the way on leads to the German generator", async ({ page }) => {
   await openAverage(page);
-  await expect(page.locator('[data-gc-panel="subject"] .gc-onward')).toHaveAttribute("href", /ki-karteikarten-generator\/$/);
+  await expect(page.locator('[data-gc-panel="subject"] .gc-onward a')).toHaveAttribute("href", /ki-karteikarten-generator\/$/);
 });

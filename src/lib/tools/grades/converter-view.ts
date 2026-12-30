@@ -28,7 +28,7 @@ export const keysOf = (rules: GradeRules, own: readonly string[] | null): ScoreK
   return [...(mine ? [mine] : []), ...(rules.scoreKeys ?? [])];
 };
 
-const problem = (message: string) => `<p class="gc-problem">${escapeHtml(message)}</p>`;
+const problem = (message: string) => `<p class="tl-error">${escapeHtml(message)}</p>`;
 
 export const pointsHtml = ({ rules, copy, state }: ConverterContext): string => {
   const words = copy.points;
@@ -85,7 +85,7 @@ export const rowsHtml = (context: ConverterContext): string => {
   const got = parseNumber(state.got);
   const current = got !== null && got <= max ? scoreGrade(key, got, max).grade : null;
   const rows = scoreRows(key, max)
-    .map(({ grade, points }) => `<li class="gc-limit${grade === current ? " is-current" : ""}"><b class="tl-num">${grade}</b><span>${text(copy.rowsTitlePercent, { n: numberLabel(points, rules.locale) })}</span></li>`)
+    .map(({ grade, points }) => `<li class="tl-option gc-limit${grade === current ? " is-picked" : ""}"><b class="tl-num">${grade}</b><span>${text(copy.rowsTitlePercent, { n: numberLabel(points, rules.locale) })}</span></li>`)
     .join("");
   return `<p class="gc-outcomes-title">${text(copy.rowsTitle, { max: numberLabel(max, rules.locale) })}</p><ul class="gc-limits" role="list">${rows}</ul>`;
 };

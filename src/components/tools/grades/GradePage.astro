@@ -50,7 +50,7 @@ const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDe
           <p>{table.text}</p>
         </div>
         <div class="gp-table-scroll">
-          <table class="gp-table">
+          <table class="tl-table gp-table">
             <thead><tr>{table.columns.map((column) => <th scope="col">{column}</th>)}</tr></thead>
             <tbody>
               {table.rows.map(([first, ...cells]) => (
@@ -148,21 +148,6 @@ const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDe
     overflow-x: auto;
   }
 
-  .gp-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 16px;
-    line-height: 1.45;
-  }
-
-  .gp-table th,
-  .gp-table td {
-    padding: 12px 20px 12px 0;
-    text-align: left;
-    vertical-align: baseline;
-    border-bottom: 1px solid var(--tl-line-strong);
-  }
-
   .gp-table thead th {
     font: var(--tl-kicker);
     letter-spacing: 0.08em;
@@ -179,11 +164,6 @@ const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDe
   @media (max-width: 640px) {
     .gp-table {
       font-size: 15px;
-    }
-
-    .gp-table th,
-    .gp-table td {
-      padding-right: 12px;
     }
 
     .gp-table thead th {

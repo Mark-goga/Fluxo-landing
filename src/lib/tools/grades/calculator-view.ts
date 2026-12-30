@@ -7,6 +7,8 @@ import { averageLabel, fill, gradeLabel, numberLabel, plural } from "./format";
 import { gradesOf, readingOf, type TaskState } from "./state";
 
 export type ViewContext = { task: CalcTask; state: TaskState; copy: AverageCopy; locale: string };
+const NOTICE = { need: "", safe: " tl-notice--ok", impossible: " tl-notice--bad" } as const;
+
 export type Picked = { group: number; at: number } | null;
 
 const text = (template: string, values: Record<string, string>) => escapeHtml(fill(template, values));
@@ -16,7 +18,7 @@ const chip = ({ copy, locale }: ViewContext, grade: Grade, group: number, at: nu
   const label = gradeLabel(grade, locale);
   const pressed = picked?.group === group && picked.at === at;
   const weight = grade.weight === 1 ? "" : `<small>${weightLabel(grade.weight, locale)}</small>`;
-  return `<li><button type="button" class="gc-chip" data-gc-chip="${group}:${at}" aria-pressed="${pressed}" aria-label="${text(copy.chipLabel, { grade: label, weight: numberLabel(grade.weight, locale) })}">${label}${weight}</button></li>`;
+  return `<li><button type="button" class="tl-chip gc-chip tl-num" data-gc-chip="${group}:${at}" aria-pressed="${pressed}" aria-label="${text(copy.chipLabel, { grade: label, weight: numberLabel(grade.weight, locale) })}">${label}${weight}</button></li>`;
 };
 
 export const chipsHtml = (context: ViewContext, group: number, picked: Picked): string => {
@@ -26,23 +28,23 @@ export const chipsHtml = (context: ViewContext, group: number, picked: Picked): 
 };
 
 const choice = (attributes: string, label: string, pressed: boolean) =>
-  `<button type="button" class="gc-choice" ${attributes} aria-pressed="${pressed}">${escapeHtml(label)}</button>`;
+  `<button type="button" class="tl-chip" ${attributes} aria-pressed="${pressed}">${escapeHtml(label)}</button>`;
 
 export const editorHtml = ({ task, state, copy, locale }: ViewContext, group: number, picked: Picked): string => {
   const grade = picked?.group === group ? gradesOf(task, state)[group]?.[picked.at] : undefined;
   if (!grade) return "";
   const { scale } = task;
   const marks = canMark(scale, grade.value, "+")
-    ? `<div class="gc-choices" role="group" aria-label="${escapeHtml(copy.tendencyLabel)}">${[
+    ? `<div class="tl-chips" role="group" aria-label="${escapeHtml(copy.tendencyLabel)}">${[
         canMark(scale, grade.value, "-") ? choice('data-gc-mark="-"', copy.minus, grade.mark === "-") : "",
         choice('data-gc-mark=""', copy.plain, !grade.mark),
         choice('data-gc-mark="+"', copy.plus, grade.mark === "+"),
       ].join("")}</div>`
     : "";
-  const weights = `<div class="gc-choices" role="group" aria-label="${escapeHtml(copy.weightLabel)}"><span>${escapeHtml(copy.weightLabel)}</span>${task.weights
+  const weights = `<div class="tl-chips" role="group" aria-label="${escapeHtml(copy.weightLabel)}"><span>${escapeHtml(copy.weightLabel)}</span>${task.weights
     .map((weight) => choice(`data-gc-weight="${weight}"`, weightLabel(weight, locale), grade.weight === weight))
     .join("")}</div>`;
-  return `<div class="gc-editor"><b>${text(copy.editorLabel, { grade: gradeLabel(grade, locale) })}</b>${marks}${weights}<button type="button" class="gc-remove" data-gc-remove>${escapeHtml(copy.remove)}</button></div>`;
+  return `<div class="gc-editor"><b>${text(copy.editorLabel, { grade: gradeLabel(grade, locale) })}</b>${marks}${weights}<button type="button" class="tl-btn tl-btn--quiet tl-btn--sm" data-gc-remove>${escapeHtml(copy.remove)}</button></div>`;
 };
 
 export const sharePercents = (shares: readonly number[]): number[] => {
@@ -53,7 +55,7 @@ export const sharePercents = (shares: readonly number[]): number[] => {
 export const resultHtml = ({ task, state, copy, locale }: ViewContext): string => {
   const words = copy.tasks[task.id];
   const reading = readingOf(task, state);
-  const badge = state.grades === null ? `<span class="gc-badge">${escapeHtml(copy.sampleBadge)}</span>` : "";
+  const badge = state.grades === null ? `<span class="tl-tag gc-badge">${escapeHtml(copy.sampleBadge)}</span>` : "";
   if (!reading) {
     return `<div class="gc-figures"><p class="gc-figure"><span>${escapeHtml(words.average)}</span><b class="tl-num">–</b></p></div><p class="gc-note">${escapeHtml(words.empty)}</p>`;
   }
@@ -97,8 +99,8 @@ export const answerHtml = ({ task, state, copy, locale }: ViewContext): string =
     .map(({ grade, average, final, reached }) => {
       const result = task.rounds === null ? averageLabel(average, locale) : numberLabel(final, locale);
       const small = task.rounds === null ? "" : `<small>${averageLabel(average, locale)}</small>`;
-      return `<li class="gc-outcome${reached ? " is-reached" : ""}"><span class="gc-outcome-grade">${gradeLabel(grade, locale)}</span><b class="tl-num">${result}</b>${small}${reached ? `<span class="gc-sr">${escapeHtml(copy.outcomeReached)}</span>` : ""}</li>`;
+      return `<li class="tl-option gc-outcome${reached ? " is-right" : ""}"><span class="gc-outcome-grade">${gradeLabel(grade, locale)}</span><b class="tl-num">${result}</b>${small}${reached ? `<span class="gc-sr">${escapeHtml(copy.outcomeReached)}</span>` : ""}</li>`;
     })
     .join("");
-  return `<p class="gc-answer gc-answer--${need.kind}">${sentence}</p><p class="gc-outcomes-title">${escapeHtml(copy.outcomesTitle)}</p><ul class="gc-outcomes" role="list">${cells}</ul>`;
+  return `<p class="tl-notice${NOTICE[need.kind]} gc-answer">${sentence}</p><p class="gc-outcomes-title">${escapeHtml(copy.outcomesTitle)}</p><ul class="gc-outcomes" role="list">${cells}</ul>`;
 };
