@@ -1,0 +1,151 @@
+---
+// The grade average: tap grades, read the average and the final grade, see what the next test needs.
+import { gradeRules, type RulesId } from "@site/data/tools/grades/rules";
+import type { AverageCopy } from "@site/lib/tools/grades/copy";
+import { answerHtml, chipsHtml, peekHtml, resultHtml, sharePercents, type ViewContext } from "@site/lib/tools/grades/calculator-view";
+import { numberLabel } from "@site/lib/tools/grades/format";
+import { initialTask, readingOf } from "@site/lib/tools/grades/state";
+import { siteConfig, absoluteUrl } from "@kit/config/site";
+import "@site/styles/grades.css";
+
+interface Props {
+  rules: RulesId;
+  copy: AverageCopy;
+  onwardHref: string;
+  routePath: string;
+}
+
+const { rules, copy, onwardHref, routePath } = Astro.props;
+const { tasks, locale } = gradeRules[rules];
+const panels = tasks.map((task, index) => {
+  const context: ViewContext = { task, state: initialTask(task), copy, locale };
+  return { task, index, context, words: copy.tasks[task.id], goal: readingOf(task, context.state)?.next.goal };
+});
+const json = JSON.stringify(copy).replace(/</g, "\\u003c");
+const pageUrl = absoluteUrl(routePath);
+const weight = (value: number) => `×${numberLabel(value, locale)}`;
+const pair = (plus: number, minus: number) =>
+  plus === 0 && minus === 0 ? copy.tendencyNone : plus === minus ? `± ${numberLabel(plus, locale)}` : `+ ${numberLabel(plus, locale)} / − ${numberLabel(minus, locale)}`;
+---
+
+<div class="gc" data-gc data-rules={rules} data-clarity-mask="true">
+  <script type="application/json" data-gc-copy is:inline set:html={json} />
+  {tasks.length > 1 && (
+    <div class="gc-tabs" role="group" aria-label={copy.tabsLabel}>
+      {panels.map(({ task, index, words }) => (
+        <button type="button" class="gc-tab" data-gc-tab={task.id} aria-pressed={index === 0 ? "true" : "false"}>{words.tab}</button>
+      ))}
+    </div>
+  )}
+
+  {panels.map(({ task, index, context, words, goal }) => (
+    <div class="gc-panel" data-gc-panel={task.id} hidden={index > 0}>
+      <div class="gc-input tl-sheet">
+        {words.groups.map((group, at) => (
+          <section class="gc-group" data-gc-group={at} aria-label={group.title}>
+            <div class="gc-group-head">
+              <h2 class="gc-group-title">{group.title}</h2>
+              {task.groups.length > 1 && <span class="tl-num" data-gc-percent={at}>{sharePercents(task.shares[0])[at]} %</span>}
+            </div>
+            <p class="gc-hint">{group.hint}</p>
+            <div class:list={["gc-keys", task.scale.keys.length > 8 && "gc-keys--many"]} role="group" aria-label={`${group.title}: ${copy.keysLabel}`}>
+              {task.scale.keys.map((key) => <button type="button" class="gc-key tl-num" data-gc-key={key}>{key}</button>)}
+            </div>
+            {task.scale.typedStep !== undefined && (
+              <form class="gc-typed" data-gc-typed novalidate>
+                <input type="text" inputmode="decimal" autocomplete="off" maxlength="6" aria-label={copy.typedLabel} placeholder={copy.typedPlaceholder} />
+                <button type="submit" class="gc-choice">{copy.typedAdd}</button>
+                <p class="gc-problem" data-gc-problem role="alert" hidden>{copy.typedInvalid}</p>
+              </form>
+            )}
+            <ul class="gc-chips" role="list" data-gc-chips={at} set:html={chipsHtml(context, at, null)} />
+            <div data-gc-editor={at} />
+          </section>
+        ))}
+
+        {task.shares.length > 1 && (
+          <div class="gc-shares">
+            <span class="gc-label">{words.sharesLabel}</span>
+            <div class="gc-choices">
+              {task.shares.map((shares, at) => (
+                <button type="button" class="gc-choice" data-gc-share={at} aria-pressed={at === 0 ? "true" : "false"}>{sharePercents(shares).join(" : ")}</button>
+              ))}
+            </div>
+            {task.groups.length === 2 && <input class="gc-range" type="range" min="0" max="100" step="5" value={sharePercents(task.shares[0])[0]} data-gc-range aria-label={words.shareRange} />}
+          </div>
+        )}
+
+        {(task.scale.tendencies.length > 1 || task.rounds !== null) && (
+          <details class="gc-settings">
+            <summary>{words.settings}</summary>
+            <div class="gc-settings-body">
+              {task.scale.tendencies.length > 1 && (
+                <label class="tl-field">
+                  <span class="gc-label">{copy.tendencyLabel}</span>
+                  <select class="tl-select" data-gc-tendency>
+                    {task.scale.tendencies.map(({ plus, minus }, at) => <option value={at}>{pair(plus, minus)}</option>)}
+                  </select>
+                </label>
+              )}
+              {task.rounds !== null && words.half && (
+                <label class="tl-field">
+                  <span class="gc-label">{words.half.label}</span>
+                  <select class="tl-select" data-gc-half>
+                    <option value="worse" selected={task.rounds === "worse"}>{words.half.worse}</option>
+                    <option value="better" selected={task.rounds === "better"}>{words.half.better}</option>
+                  </select>
+                </label>
+              )}
+            </div>
+          </details>
+        )}
+        <div class="gc-tools">
+          <button type="button" class="gc-link" data-gc-clear>{copy.clear}</button>
+          <button type="button" class="gc-link" data-gc-print>{copy.print}</button>
+          <span class="gc-saved">{copy.savedNote}</span>
+        </div>
+        <p class="gc-peek" data-gc-peek aria-hidden="true" set:html={peekHtml(context)} />
+      </div>
+
+      <div class="gc-output">
+        <div class="gc-result tl-sheet" data-gc-result aria-live="polite" set:html={resultHtml(context)} />
+        {words.answer && (
+          <div class="gc-goal tl-sheet" data-gc-goal-block>
+            <h2 class="tl-h3">{words.goalTitle}</h2>
+            <div class="gc-field-row">
+              <span class="gc-label">{copy.goalLabel}</span>
+              <div class:list={["gc-choices", task.goals.length > 8 && "gc-choices--many"]}>
+                {task.goals.map((value) => (
+                  <button type="button" class="gc-choice gc-choice--grade tl-num" data-gc-goal={value} aria-pressed={value === goal ? "true" : "false"}>{numberLabel(value, locale)}</button>
+                ))}
+              </div>
+            </div>
+            <div class="gc-next">
+              {task.groups.length > 1 && (
+                <label class="tl-field">
+                  <span class="gc-label">{copy.nextGroupLabel}</span>
+                  <select class="tl-select" data-gc-next-group>{words.groups.map((group, at) => <option value={at}>{group.title}</option>)}</select>
+                </label>
+              )}
+              <label class="tl-field gc-next-weight">
+                <span class="gc-label">{copy.nextWeightLabel}</span>
+                <select class="tl-select" data-gc-next-weight>{task.weights.map((value) => <option value={value} selected={value === 1}>{weight(value)}</option>)}</select>
+              </label>
+            </div>
+            <div data-gc-answer aria-live="polite" set:html={answerHtml(context)} />
+          </div>
+        )}
+        <a class="gc-onward" href={onwardHref} data-clarity-event="grade_calculator_onward">
+          <span>{words.onward}</span>
+          <b>{copy.onwardCta} →</b>
+        </a>
+      </div>
+    </div>
+  ))}
+  <p class="gc-print-foot">{siteConfig.name} · {copy.printedFrom} {pageUrl.replace(/^https?:\/\//, "")}</p>
+</div>
+
+<script>
+  import { mountCalculator } from "@site/lib/tools/grades/calculator-widget";
+  document.querySelectorAll<HTMLElement>("[data-gc]").forEach(mountCalculator);
+</script>

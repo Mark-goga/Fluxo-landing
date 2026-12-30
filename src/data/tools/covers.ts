@@ -2,12 +2,14 @@
 import { officialTests, officialYears } from "@site/data/nmt-official";
 import { NMT_SUBJECTS, SUBJECT_NAMES } from "@site/data/nmt-official/subjects";
 
-export type Visual = "weeks" | "history" | "year" | "persons" | "stress" | "generator" | "cards" | "official";
+export type Visual = "weeks" | "history" | "year" | "persons" | "stress" | "generator" | "cards" | "official" | "grades";
 // "official" draws the first task of the subject's latest test with УЦОЯО's real key.
 export type CoverQuiz = { kicker: string; question: string; options: string[]; right: number };
 // The "cards" visual in another language: the notes card and three small cards (question, answer).
 export type CoverCards = { kicker: string; note: string; minis: [[string, string], [string, string], [string, string]] };
-export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl" | "es" | "de" | "cs" | "nl" | "pt" | "sv" | "nb"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards };
+// The "grades" visual: the grades in, one big result, and a line about what comes next.
+export type CoverGrades = { kicker: string; chips: string[]; label: string; result: string; next: string };
+export type Cover = { id: string; lang: "uk" | "en" | "fr" | "pl" | "es" | "de" | "cs" | "nl" | "pt" | "sv" | "nb"; eyebrow: string; title: string; footnote: string; visual: Visual; quiz?: CoverQuiz; cards?: CoverCards; grades?: CoverGrades };
 
 const UK_FOOT = "Безкоштовно · без реєстрації";
 
@@ -426,6 +428,24 @@ export const covers: Cover[] = [
         ["knowledge", "kennis"],
       ],
     },
+  },
+  {
+    id: "tool-calc-de",
+    lang: "de",
+    eyebrow: "Schule · Kostenloser Rechner",
+    title: "Notenrechner: Schnitt und Wunschnote",
+    footnote: "Kostenlos · ohne Anmeldung",
+    visual: "grades",
+    grades: { kicker: "Deine Noten", chips: ["3", "2\u2212", "3+"], label: "Schnitt", result: "2,68", next: "Für eine 2 brauchst du eine 1\u2212" },
+  },
+  {
+    id: "tool-points-de",
+    lang: "de",
+    eyebrow: "Oberstufe · Kostenloser Rechner",
+    title: "Notenpunkte in Noten umrechnen",
+    footnote: "0–15 Punkte · Prozent · Tabelle",
+    visual: "grades",
+    grades: { kicker: "Notenpunkte", chips: ["12", "11", "10"], label: "11 Punkte sind eine", result: "2", next: "Im Abitur ab 75 %" },
   },
   ...NMT_SUBJECTS.filter((subject) => subject !== "history").map((subject): Cover => {
     const years = officialYears(subject);

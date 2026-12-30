@@ -117,6 +117,17 @@ const months = ["гру", "січ", "лют", "бер", "кві", "тра"];
           </>
         )}
 
+        {cover.visual === "grades" && cover.grades && (
+          <>
+            <div class="card card--back"><p class="kicker">{cover.grades.kicker}</p><p class="grade-chips">{cover.grades.chips.map((chip) => <b>{chip}</b>)}</p></div>
+            <div class="card card--front card--result">
+              <p class="kicker kicker--v">{cover.grades.label}</p>
+              <span class="result">{cover.grades.result}</span>
+              <p class="next">{cover.grades.next}</p>
+            </div>
+          </>
+        )}
+
         {cover.visual === "cards" && (
           <>
             <div class="card card--notes card--back">
@@ -527,6 +538,53 @@ const months = ["гру", "січ", "лют", "бер", "кві", "тра"];
     height: 370px;
     transform: rotate(3deg);
     gap: 12px;
+  }
+
+  .grade-chips {
+    display: flex;
+    gap: 14px;
+    margin-top: 20px;
+  }
+
+  .grade-chips b {
+    display: grid;
+    place-items: center;
+    min-width: 92px;
+    height: 74px;
+    padding: 0 18px;
+    border-radius: 18px;
+    background: #ece7ff;
+    color: #3a1fb0;
+    font: 600 44px/1 "Asap Condensed", sans-serif;
+  }
+
+  .og--grades .card--back {
+    left: 90px;
+    top: 56px;
+    width: 440px;
+    height: 260px;
+  }
+
+  .og--grades .card--front {
+    left: 44px;
+    top: 226px;
+    width: 470px;
+    height: 330px;
+  }
+
+  .result {
+    margin-top: auto;
+    font: 600 150px/0.9 "Asap Condensed", sans-serif;
+    letter-spacing: -0.02em;
+    color: var(--violet);
+  }
+
+  .next {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1.5px dashed rgba(14, 14, 14, 0.18);
+    font-size: 25px;
+    font-weight: 500;
   }
 
   .q {

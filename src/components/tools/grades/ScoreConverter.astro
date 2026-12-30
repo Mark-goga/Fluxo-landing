@@ -1,0 +1,109 @@
+---
+// Points of the upper school, percent or a test's points → the grade, under every key at once.
+import { gradeRules, type RulesId } from "@site/data/tools/grades/rules";
+import type { ScoreCopy } from "@site/lib/tools/grades/copy";
+import { OWN, pointsHtml, rowsHtml, scoreHtml, type ConverterState } from "@site/lib/tools/grades/converter-view";
+import type { GradeRules } from "@site/data/tools/grades/rules/types";
+import "@site/styles/grades.css";
+
+interface Props {
+  rules: RulesId;
+  copy: ScoreCopy;
+  onwardHref: string;
+}
+
+const { rules: id, copy, onwardHref } = Astro.props;
+const rules: GradeRules = gradeRules[id];
+const tabs = [
+  ...(copy.tabs.points ? [{ id: "points", label: copy.tabs.points }] : []),
+  { id: "percent", label: copy.tabs.percent },
+  { id: "test", label: copy.tabs.test },
+];
+const state: ConverterState = { tab: tabs[0].id, points: "11", percent: "75", got: "34", max: "50", key: rules.scoreKeys?.[0]?.id ?? "", own: null };
+const context = { rules, copy, state };
+const embed = (value: unknown) => JSON.stringify(value).replace(/</g, "\\u003c");
+---
+
+<div class="gc gs" data-gs data-rules={id} data-clarity-mask="true">
+  <script type="application/json" data-gs-copy is:inline set:html={embed(copy)} />
+  <script type="application/json" data-gs-start is:inline set:html={embed(state)} />
+  <div class="gc-tabs" role="group" aria-label={copy.tabsLabel}>
+    {tabs.map((tab, index) => (
+      <button type="button" class="gc-tab" data-gs-tab={tab.id} aria-pressed={index === 0 ? "true" : "false"}>{tab.label}</button>
+    ))}
+  </div>
+
+  {copy.points && rules.points && (
+    <div class="gc-panel" data-gs-panel="points">
+      <div class="gc-input tl-sheet">
+        <h2 class="tl-h3">{copy.points.title}</h2>
+        <div class="gs-grid" role="group" aria-label={copy.points.gridLabel}>
+          {rules.points.rows.map((row) => (
+            <button type="button" class="gs-cell" data-gs-points={row.points} aria-pressed={String(row.points) === state.points ? "true" : "false"}>
+              <b class="tl-num">{row.points}</b><span>{row.grade}</span>
+            </button>
+          ))}
+        </div>
+        <label class="tl-field gs-field">
+          <span class="gc-label">{copy.points.label}</span>
+          <input class="gs-input" type="text" inputmode="decimal" autocomplete="off" maxlength="5" value={state.points} placeholder={copy.points.placeholder} data-gs-field="points" />
+        </label>
+      </div>
+      <div class="gc-output">
+        <div class="gc-result tl-sheet" data-gs-points-result aria-live="polite" set:html={pointsHtml(context)} />
+        <a class="gc-onward" href={onwardHref} data-clarity-event="grade_points_onward"><span>{copy.onward}</span><b>{copy.onwardCta} →</b></a>
+      </div>
+    </div>
+  )}
+
+  {(["percent", "test"] as const).map((tab) => (
+    <div class="gc-panel" data-gs-panel={tab} hidden={tabs[0].id !== tab}>
+      <div class="gc-input tl-sheet">
+        <h2 class="tl-h3">{copy[tab].title}</h2>
+        {tab === "percent" ? (
+          <label class="tl-field gs-field">
+            <span class="gc-label">{copy.percent.label}</span>
+            <input class="gs-input" type="text" inputmode="decimal" autocomplete="off" maxlength="6" value={state.percent} placeholder={copy.percent.placeholder} data-gs-field="percent" />
+          </label>
+        ) : (
+          <div class="gs-pair">
+            <label class="tl-field"><span class="gc-label">{copy.test.got}</span><input class="gs-input" type="text" inputmode="decimal" autocomplete="off" maxlength="6" value={state.got} data-gs-field="got" /></label>
+            <label class="tl-field"><span class="gc-label">{copy.test.max}</span><input class="gs-input" type="text" inputmode="decimal" autocomplete="off" maxlength="6" value={state.max} data-gs-field="max" /></label>
+          </div>
+        )}
+        {rules.ownKey && (
+          <details class="gc-settings">
+            <summary>{copy.ownTitle}</summary>
+            <div class="gc-settings-body gs-own">
+              <p class="gc-hint">{copy.ownText}</p>
+              <div class="gs-own-grid">
+                {rules.ownKey.from.map((from, index) => (
+                  <label><span>{copy.ownFrom.replace("{grade}", rules.ownKey?.grades[index] ?? "")}</span><input class="gs-input gs-input--sm" type="text" inputmode="decimal" autocomplete="off" maxlength="5" value={from} data-gs-own={index} /></label>
+                ))}
+              </div>
+              <p class="gc-problem" data-gs-own-problem role="alert" hidden>{copy.ownInvalid}</p>
+            </div>
+          </details>
+        )}
+      </div>
+      <div class="gc-output">
+        <div class="gc-result tl-sheet" data-gs-score={tab} aria-live="polite" set:html={scoreHtml(context, tab)} />
+        {tab === "test" && (
+          <div class="gc-goal tl-sheet">
+            <select class="tl-select" data-gs-key aria-label={copy.tabsLabel}>
+              {rules.scoreKeys?.map((key) => <option value={key.id}>{copy.keys[key.id].name}</option>)}
+              <option value={OWN} hidden disabled>{copy.keys[OWN].name}</option>
+            </select>
+            <div data-gs-rows set:html={rowsHtml(context)} />
+          </div>
+        )}
+        <a class="gc-onward" href={onwardHref} data-clarity-event="grade_points_onward"><span>{copy.onward}</span><b>{copy.onwardCta} →</b></a>
+      </div>
+    </div>
+  ))}
+</div>
+
+<script>
+  import { mountConverter } from "@site/lib/tools/grades/converter-widget";
+  document.querySelectorAll<HTMLElement>("[data-gs]").forEach(mountConverter);
+</script>
