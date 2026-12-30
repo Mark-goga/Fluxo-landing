@@ -1,0 +1,59 @@
+---
+// The design system's Tag/Default (Figma 949:10501), size SM.
+interface Props {
+  color?: "info" | "success" | "gray" | "brand";
+  [attribute: `data-${string}`]: string | undefined;
+}
+
+const { color = "info", ...attributes } = Astro.props;
+---
+
+<span class="tag" data-color={color} {...attributes}><slot /></span>
+
+<style>
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font: 600 12px/16px "Roboto Flex", system-ui, sans-serif;
+    background: #c9deff;
+    color: #124386;
+  }
+
+  .tag[data-color="success"] {
+    background: #c9eed8;
+    color: #04672a;
+  }
+
+  .tag[data-color="gray"] {
+    background: #e8e8e8;
+    color: #383838;
+  }
+
+  .tag[data-color="brand"] {
+    background: #dbd4f9;
+    color: #2e1788;
+  }
+
+  :global(html[data-theme="dark"]) .tag {
+    background: #0c2c5a;
+    color: #c9deff;
+  }
+
+  :global(html[data-theme="dark"]) .tag[data-color="success"] {
+    background: #02441c;
+    color: #c9eed8;
+  }
+
+  :global(html[data-theme="dark"]) .tag[data-color="gray"] {
+    background: #464646;
+    color: #dddddd;
+  }
+
+  :global(html[data-theme="dark"]) .tag[data-color="brand"] {
+    background: #1e105b;
+    color: #dbd4f9;
+  }
+</style>

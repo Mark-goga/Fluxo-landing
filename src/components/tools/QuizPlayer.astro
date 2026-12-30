@@ -6,23 +6,26 @@ import type { PracticeQuestion } from "@site/lib/tools/deck-practice";
 import { hasMedia, mediaHtml, type QuizMedia } from "@site/lib/tools/media";
 
 interface Props {
-  title: string;
+  title?: string;
   labels: QuizLabels;
   letters: string[];
   first?: PracticeQuestion & { media?: QuizMedia[]; context?: { title: string; html: string; open: boolean }; scanned?: boolean; letters?: string[]; open?: string[]; rows?: string[] };
   total: number;
+  // The look of the app's own test (Figma 1628:62627, 1383:22099); mount it with `confirm`.
+  app?: boolean;
 }
 
-const { title, labels, letters, first, total } = Astro.props;
+const { title, labels, letters, first, total, app = false } = Astro.props;
 const firstMedia = (first?.media ?? []).map((media) => mediaHtml(media, first?.scanned ? "scan" : "task")).join("");
 const firstLetters = Boolean(first?.options.length) && (first?.options.every((option) => !option) ?? false);
 const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
 ---
 
-<div class="qp tl-sheet" data-quiz-player>
+<div class:list={["qp tl-sheet", app && "qp--app"]} data-quiz-player>
   <div class="qp-head">
-    <span class="qp-title">{title}</span>
-    <span class="qp-score">{labels.score} <span class="tl-num" data-qp="score-ok">0</span> {labels.of} <span class="tl-num" data-qp="score-all">0</span></span>
+    {title && <span class="qp-title">{title}</span>}
+    {app && <p class="qp-step">{labels.question} <span class="tl-num" data-qp="pos">1</span> / <span class="tl-num" data-qp="total">{total}</span></p>}
+    <span class="qp-score" hidden={app}>{labels.score} <span class="tl-num" data-qp="score-ok">0</span> {labels.of} <span class="tl-num" data-qp="score-all">0</span></span>
   </div>
 
   <ol class="qp-progress" aria-hidden="true" data-qp="progress">
@@ -30,37 +33,60 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
   </ol>
 
   <div class="qp-body" data-qp="body">
-    <p class="qp-step">{labels.question} <span class="tl-num" data-qp="pos">1</span> {labels.of} <span class="tl-num" data-qp="total">{total}</span></p>
-    <div class="qp-context-wrap" data-qp="context" hidden={!first?.context} set:html={first?.context ? `<details class="qp-context"${first.context.open ? " open" : ""}><summary>${first.context.title}</summary>${first.context.html}</details>` : ""} />
-    <div class="qp-question" data-qp="question" set:html={first?.prompt ?? ""} />
-    <div class="qp-media-list" data-qp="media" hidden={!firstMedia} set:html={firstMedia} />
-    <p class="qp-note" data-qp="note" hidden>{labels.multiple}</p>
+    {!app && <p class="qp-step">{labels.question} <span class="tl-num" data-qp="pos">1</span> {labels.of} <span class="tl-num" data-qp="total">{total}</span></p>}
+    <div class="qp-panel">
+      <div class="qp-context-wrap" data-qp="context" hidden={!first?.context} set:html={first?.context ? `<details class="qp-context"${first.context.open ? " open" : ""}><summary>${first.context.title}</summary>${first.context.html}</details>` : ""} />
+      <div class="qp-question" data-qp="question" set:html={first?.prompt ?? ""} />
+      <div class="qp-media-list" data-qp="media" hidden={!firstMedia} set:html={firstMedia} />
+      <p class="qp-note" data-qp="note" hidden>{labels.multiple}</p>
 
-    <ul class:list={["qp-options", firstHasMediaOptions && "qp-options--media", firstLetters && "qp-options--letters"]} role="list" data-qp="options">
-      {!first?.open && !first?.rows && first?.options.map((option, index) => (
-        <li>
-          <button class="qp-option" type="button" data-index={index} aria-pressed="false">
-            <span class="qp-letter">{(first?.letters ?? letters)[index]}</span>
-            <span class="qp-text" set:html={option} />
-            <span class="qp-verdict" aria-hidden="true"></span>
-          </button>
-        </li>
-      ))}
-    </ul>
+      <ul class:list={["qp-options", firstHasMediaOptions && "qp-options--media", firstLetters && "qp-options--letters"]} role="list" data-qp="options">
+        {!first?.open && !first?.rows && first?.options.map((option, index) => (
+          <li>
+            <button class="qp-option" type="button" data-index={index} aria-pressed="false">
+              <span class="qp-letter">{(first?.letters ?? letters)[index]}</span>
+              <span class="qp-text" set:html={option} />
+              <span class="qp-verdict" aria-hidden="true"></span>
+            </button>
+          </li>
+        ))}
+      </ul>
 
-    <div class="qp-explain" data-qp="explain" hidden>
-      <strong data-qp="verdict"></strong>
-      <p data-qp="explanation"></p>
+      <div class="qp-explain" data-qp="explain" hidden>
+        <strong data-qp="verdict"></strong>
+        <p data-qp="explanation"></p>
+      </div>
     </div>
 
     <div class="qp-foot">
-      <button class="tl-btn tl-btn--primary tl-btn--sm" type="button" data-qp="check" hidden disabled>{labels.check}</button>
+      <button class="tl-btn tl-btn--primary tl-btn--sm" type="button" data-qp="check" hidden={!app} disabled>{labels.check}</button>
       <button class="tl-btn tl-btn--quiet tl-btn--sm" type="button" data-qp="next" hidden>{labels.next}</button>
     </div>
   </div>
 
   <div class="qp-result" data-qp="result" hidden>
+    {app && (
+      <span class="qp-trophy" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor"><path d="M232,64H208V48a8,8,0,0,0-8-8H56a8,8,0,0,0-8,8V64H24A16,16,0,0,0,8,80V96a40,40,0,0,0,40,40h3.65A80.13,80.13,0,0,0,120,191.61V216H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16H136V191.58c31.94-3.23,58.44-25.64,68.08-55.58H208a40,40,0,0,0,40-40V80A16,16,0,0,0,232,64ZM48,120A24,24,0,0,1,24,96V80H48v32q0,4,.39,8ZM232,96a24,24,0,0,1-24,24h-.5a81.81,81.81,0,0,0,.5-8.9V80h24Z" /></svg>
+      </span>
+    )}
     <p class="qp-result-score" data-qp="result-score"></p>
+    {app && (
+      <dl class="qp-stats">
+        <div class="qp-stat qp-stat--info">
+          <dd><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM117.66,149.66l-32,32a8,8,0,0,1-11.32,0l-16-16a8,8,0,0,1,11.32-11.32L80,164.69l26.34-26.35a8,8,0,0,1,11.32,11.32Zm0-64-32,32a8,8,0,0,1-11.32,0l-16-16A8,8,0,0,1,69.66,90.34L80,100.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM192,168H144a8,8,0,0,1,0-16h48a8,8,0,0,1,0,16Zm0-64H144a8,8,0,0,1,0-16h48a8,8,0,0,1,0,16Z" /></svg><span data-qp="stat-questions"></span></dd>
+          <dt>{labels.statQuestions}</dt>
+        </div>
+        <div class="qp-stat qp-stat--ok">
+          <dd><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M176,207.24a119,119,0,0,0,16-7.73V240a8,8,0,0,1-16,0Zm11.76-88.43-56-29.87a8,8,0,0,0-7.52,14.12L171,128l17-9.06Zm64-29.87-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V130.67L171,128l-43,22.93L43.83,106l0,0L25,96,128,41.07,231,96l-18.78,10-.06,0L188,118.94a8,8,0,0,1,4,6.93v73.64a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12Z" /></svg><span data-qp="stat-accuracy"></span></dd>
+          <dt>{labels.statAccuracy}</dt>
+        </div>
+        <div class="qp-stat qp-stat--time">
+          <dd><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm56,112H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48a8,8,0,0,1,0,16Z" /></svg><span data-qp="stat-time"></span></dd>
+          <dt>{labels.statTime}</dt>
+        </div>
+      </dl>
+    )}
     <div class="qp-mistakes" data-qp="mistakes"></div>
     <div class="qp-result-actions">
       <button class="tl-btn tl-btn--primary tl-btn--sm" type="button" data-qp="mistakes-again" hidden>{labels.mistakesAgain}</button>
@@ -75,6 +101,11 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
 </div>
 
 <style is:global>
+  /* Opaque whatever the order of the stylesheets: .tl-sheet alone is half transparent. */
+  .qp.tl-sheet {
+    background: var(--tl-sheet);
+  }
+
   .qp {
     padding: var(--tl-pad);
     display: grid;
@@ -96,8 +127,6 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
   .qp-title {
     min-width: 0;
     font: var(--tl-kicker);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: var(--tl-violet);
   }
 
@@ -192,7 +221,7 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
     border-radius: var(--tl-radius-xs);
     display: grid;
     place-items: center;
-    font: 600 16px/1 var(--tl-display);
+    font: 600 16px/1 var(--tl-body);
     background: var(--tl-paper);
     color: var(--tl-ink-2);
   }
@@ -316,8 +345,6 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
 
   .qp-mistakes-title {
     font: var(--tl-kicker);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: var(--tl-bad);
     margin-bottom: 10px;
   }
@@ -433,7 +460,7 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
   }
 
   .qp-open-part {
-    font: 600 var(--tl-text-sm)/1 var(--tl-display);
+    font: 600 var(--tl-text-sm)/1 var(--tl-body);
     color: var(--tl-ink-3);
   }
 
@@ -601,7 +628,7 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
     border-radius: 50%;
     background: var(--tl-violet);
     color: #fff;
-    font: 600 13px/1 var(--tl-display);
+    font: 600 13px/1 var(--tl-body);
   }
 
   .qp-static {
@@ -632,7 +659,7 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
   }
 
   .qp-match-num {
-    font: 600 16px/1 var(--tl-display);
+    font: 600 16px/1 var(--tl-body);
     color: var(--tl-violet);
   }
 
@@ -654,7 +681,7 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
     border: 1px solid var(--tl-line-strong);
     background: transparent;
     color: var(--tl-ink-2);
-    font: 600 15px/1 var(--tl-display);
+    font: 600 15px/1 var(--tl-body);
     cursor: pointer;
   }
 
@@ -705,5 +732,379 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
     .qp-cell {
       flex: 1;
     }
+  }
+
+  .qp-panel {
+    display: contents;
+  }
+
+  /* ── The app's test: white answers on a gray panel, a circle for one right answer and a
+     checkbox for several, one dark progress bar. ── */
+  .qp--app {
+    --qa-option: #ffffff;
+    --qa-line: #e8e8e8;
+    --qa-control: #f4f4f4;
+    --qa-control-line: #dddddd;
+    --qa-bar: #2a2a2a;
+    --qa-pick: #ede9fc;
+    --qa-pick-line: #4c27e3;
+    --qa-pick-fill: #7052e9;
+    --qa-ok: #e2f7ea;
+    --qa-ok-line: #37bd6a;
+    --qa-ok-ink: #058a38;
+    --qa-bad: #feecec;
+    --qa-bad-line: #e02b2b;
+    --qa-bad-ink: #b32222;
+    --qa-info: #1859b3;
+    --qa-time: #c07000;
+    /* One height for every question, answer and the result: the page below never jumps. */
+    display: flex;
+    flex-direction: column;
+    height: 640px;
+    padding: 16px;
+    gap: 12px;
+  }
+
+  html[data-theme="dark"] .qp--app {
+    --qa-option: rgba(255, 255, 255, 0.07);
+    --qa-line: rgba(255, 255, 255, 0.1);
+    --qa-control: rgba(255, 255, 255, 0.1);
+    --qa-control-line: rgba(255, 255, 255, 0.28);
+    --qa-bar: #e8e8e8;
+    --qa-pick: rgba(143, 114, 255, 0.22);
+    --qa-pick-line: #9777ff;
+    --qa-pick-fill: #9777ff;
+    --qa-ok: rgba(55, 189, 106, 0.18);
+    --qa-ok-ink: #68cd8f;
+    --qa-bad: rgba(230, 85, 85, 0.18);
+    --qa-bad-line: #e65555;
+    --qa-bad-ink: #f17878;
+    --qa-info: #78a9ec;
+    --qa-time: #ffb454;
+  }
+
+  .qp--app .qp-head {
+    justify-content: center;
+    padding: 4px 8px 0;
+  }
+
+  .qp--app .qp-step {
+    margin: 0;
+    font: 600 14px/20px var(--tl-body);
+    color: var(--tl-ink);
+  }
+
+  .qp--app .qp-step .tl-num {
+    font: inherit;
+    color: inherit;
+  }
+
+  .qp--app .qp-progress {
+    gap: 0;
+    margin: 0 8px 4px;
+    border-radius: 3px;
+    background: var(--tl-paper);
+    overflow: hidden;
+  }
+
+  .qp--app .qp-progress li {
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .qp--app .qp-progress li:is(.is-ok, .is-bad, .is-current) {
+    background: var(--qa-bar);
+  }
+
+  .qp--app .qp-body,
+  .qp--app .qp-result {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 0;
+  }
+
+  .qp--app .qp-panel {
+    display: grid;
+    flex: 1;
+    align-content: start;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--tl-line-strong) transparent;
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--tl-paper);
+  }
+
+  .qp--app .qp-question {
+    padding: 4px 4px 0;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+
+  .qp--app .qp-note {
+    padding: 0 4px;
+    margin-top: -4px;
+    font-size: 14px;
+    color: var(--tl-ink-2);
+  }
+
+  .qp--app .qp-letter {
+    display: none;
+  }
+
+  .qp--app .qp-option {
+    grid-template-columns: minmax(0, 1fr) 20px;
+    min-height: 56px;
+    padding: 15px 19px;
+    border-color: transparent;
+    border-radius: 16px;
+    background: var(--qa-option);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+  }
+
+  .qp--app .qp-option:hover:not(:disabled) {
+    border-color: var(--qa-control-line);
+    background: var(--qa-option);
+  }
+
+  .qp--app .qp-option.is-picked,
+  .qp--app .qp-option.is-picked:hover:not(:disabled) {
+    border-color: var(--qa-pick-line);
+    background: var(--qa-pick);
+  }
+
+  .qp--app .qp-option.is-right {
+    border-color: var(--qa-ok-line);
+    background: var(--qa-ok);
+  }
+
+  .qp--app .qp-option.is-wrong {
+    border-color: var(--qa-bad-line);
+    background: var(--qa-bad);
+  }
+
+  .qp--app .qp-option.is-dim {
+    opacity: 1;
+  }
+
+  .qp--app .qp-verdict {
+    display: grid;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--qa-control-line);
+    border-radius: 50%;
+    background: var(--qa-control);
+  }
+
+  .qp--app .qp-options--multiple .qp-verdict {
+    border-radius: 6px;
+  }
+
+  .qp--app .is-picked .qp-verdict {
+    border-color: var(--qa-pick-fill);
+    background: var(--qa-pick-fill);
+  }
+
+  .qp--app .is-picked .qp-verdict::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #fff;
+  }
+
+  .qp--app .qp-options--multiple .is-picked .qp-verdict::before {
+    width: 14px;
+    height: 14px;
+    border-radius: 0;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Cpath d='M232.49%2C80.49l-128%2C128a12%2C12%2C0%2C0%2C1-17%2C0l-56-56a12%2C12%2C0%2C1%2C1%2C17-17L96%2C183%2C215.51%2C63.51a12%2C12%2C0%2C0%2C1%2C17%2C17Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+
+  .qp--app .qp-option:is(.is-right, .is-wrong) .qp-verdict {
+    border: 0;
+    background: none;
+  }
+
+  .qp--app .qp-options .qp-option:is(.is-right, .is-wrong) .qp-verdict::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    border-radius: 0;
+    background: var(--qa-ok-ink);
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Cpath d='M128%2C24A104%2C104%2C0%2C1%2C0%2C232%2C128%2C104.11%2C104.11%2C0%2C0%2C0%2C128%2C24Zm45.66%2C85.66-56%2C56a8%2C8%2C0%2C0%2C1-11.32%2C0l-24-24a8%2C8%2C0%2C0%2C1%2C11.32-11.32L112%2C148.69l50.34-50.35a8%2C8%2C0%2C0%2C1%2C11.32%2C11.32Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+
+  .qp--app .qp-options .qp-option.is-wrong .qp-verdict::before {
+    background: var(--qa-bad-line);
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Cpath d='M128%2C24A104%2C104%2C0%2C1%2C0%2C232%2C128%2C104.11%2C104.11%2C0%2C0%2C0%2C128%2C24Zm37.66%2C130.34a8%2C8%2C0%2C0%2C1-11.32%2C11.32L128%2C139.31l-26.34%2C26.35a8%2C8%2C0%2C0%2C1-11.32-11.32L116.69%2C128%2C90.34%2C101.66a8%2C8%2C0%2C0%2C1%2C11.32-11.32L128%2C116.69l26.34-26.35a8%2C8%2C0%2C0%2C1%2C11.32%2C11.32L139.31%2C128Z'/%3E%3C/svg%3E");
+  }
+
+  .qp--app .qp-explain {
+    display: grid;
+    gap: 4px;
+    margin-top: 4px;
+    padding: 15px;
+    border: 1px solid var(--qa-line);
+    border-radius: 16px;
+    background: var(--qa-option);
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .qp--app .qp-explain strong {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color: var(--qa-ok-ink);
+  }
+
+  .qp--app .qp-explain strong::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    background: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Cpath d='M128%2C24A104%2C104%2C0%2C1%2C0%2C232%2C128%2C104.11%2C104.11%2C0%2C0%2C0%2C128%2C24Zm45.66%2C85.66-56%2C56a8%2C8%2C0%2C0%2C1-11.32%2C0l-24-24a8%2C8%2C0%2C0%2C1%2C11.32-11.32L112%2C148.69l50.34-50.35a8%2C8%2C0%2C0%2C1%2C11.32%2C11.32Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+
+  .qp--app .qp-explain[data-state="bad"] strong {
+    color: var(--qa-bad-ink);
+  }
+
+  .qp--app .qp-explain[data-state="bad"] strong::before {
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Cpath d='M128%2C24A104%2C104%2C0%2C1%2C0%2C232%2C128%2C104.11%2C104.11%2C0%2C0%2C0%2C128%2C24Zm37.66%2C130.34a8%2C8%2C0%2C0%2C1-11.32%2C11.32L128%2C139.31l-26.34%2C26.35a8%2C8%2C0%2C0%2C1-11.32-11.32L116.69%2C128%2C90.34%2C101.66a8%2C8%2C0%2C0%2C1%2C11.32-11.32L128%2C116.69l26.34-26.35a8%2C8%2C0%2C0%2C1%2C11.32%2C11.32L139.31%2C128Z'/%3E%3C/svg%3E");
+  }
+
+  .qp--app .qp-foot .tl-btn,
+  .qp--app .qp-result-actions .tl-btn {
+    flex: 1;
+    min-height: 48px;
+    border-radius: 16px;
+    font-size: 16px;
+  }
+
+  .qp--app .qp-foot .tl-btn {
+    border: 1px solid #947dee;
+    background: #4c27e3;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(8, 3, 27, 0.08);
+  }
+
+  .qp--app .qp-foot .tl-btn:hover:not(:disabled) {
+    background: #7052e9;
+  }
+
+  .qp--app .qp-foot .tl-btn:disabled {
+    border-color: transparent;
+    background: var(--tl-primary-disabled);
+    color: var(--tl-primary-disabled-ink);
+    box-shadow: none;
+  }
+
+  .qp--app .qp-result {
+    align-items: center;
+    padding-top: 20px;
+    text-align: center;
+  }
+
+  .qp--app .qp-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    margin: 0;
+  }
+
+  .qp--app .qp-stat {
+    display: grid;
+    gap: 4px;
+    justify-items: center;
+    padding: 12px 8px;
+    border-radius: 16px;
+    background: var(--tl-paper);
+  }
+
+  .qp--app .qp-stat dd {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font: 500 18px/28px var(--tl-body);
+    color: var(--qa-stat);
+  }
+
+  .qp--app .qp-stat dt {
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--tl-ink-2);
+  }
+
+  .qp--app .qp-stat--info {
+    --qa-stat: var(--qa-info);
+  }
+
+  .qp--app .qp-stat--ok {
+    --qa-stat: var(--qa-ok-ink);
+  }
+
+  .qp--app .qp-stat--time {
+    --qa-stat: var(--qa-time);
+  }
+
+  .qp--app .qp-trophy {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    outline: 1px solid var(--qa-line);
+    outline-offset: 4px;
+    background: linear-gradient(135deg, #886cf7 0%, #4b2ad1 50%, #4f24fc 100%);
+    color: #fff;
+  }
+
+  .qp--app .qp-result-score {
+    font: 600 28px/32px var(--tl-body);
+    letter-spacing: -0.01em;
+  }
+
+  .qp--app .qp-mistakes,
+  .qp--app .qp-result-actions {
+    width: 100%;
+  }
+
+  .qp--app .qp-mistakes {
+    flex: 1;
+    min-height: 0;
+    margin-top: 4px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--tl-line-strong) transparent;
+  }
+
+  .qp--app .qp-mistakes ul {
+    text-align: left;
+  }
+
+  .qp--app .qp-mistakes-title {
+    font: 600 14px/20px var(--tl-body);
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--tl-ink-2);
+  }
+
+  .qp--app .qp-mistakes li b {
+    color: var(--qa-ok-ink);
   }
 </style>

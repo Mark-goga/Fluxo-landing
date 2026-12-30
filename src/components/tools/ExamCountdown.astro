@@ -25,7 +25,7 @@ const days = Math.round((exam - start) / DAY);
   </div>
   <div class="ec-plan">
     <p set:html={planHtml} />
-    {planLink && <a href={planLink.href}>{planLink.label} →</a>}
+    {planLink && <a href={planLink.href}>{planLink.label}</a>}
   </div>
   <ol class="ec-months" aria-hidden="true">
     {months.map((month, index) => (
@@ -73,7 +73,7 @@ const days = Math.round((exam - start) / DAY);
     display: grid;
     gap: 6px;
     padding-left: 24px;
-    border-left: 1px solid var(--tl-line-strong);
+    border-left: 1px solid var(--tl-divider);
     font-size: 15.5px;
     color: var(--tl-ink-2);
   }
@@ -88,6 +88,7 @@ const days = Math.round((exam - start) / DAY);
     font-weight: 500;
     text-decoration: none;
     font-size: 15px;
+    justify-self: start;
   }
 
   .ec-plan a:hover {
@@ -107,9 +108,8 @@ const days = Math.round((exam - start) / DAY);
   .ec-months li {
     position: relative;
     padding-top: 12px;
-    font: 600 12px/1 var(--tl-display);
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font: 500 13px/1 var(--tl-body);
+    font-variant-numeric: tabular-nums;
     color: var(--tl-ink-3);
   }
 
@@ -149,7 +149,7 @@ const days = Math.round((exam - start) / DAY);
       padding-left: 0;
       border-left: 0;
       padding-top: 14px;
-      border-top: 1px solid var(--tl-line-strong);
+      border-top: 1px solid var(--tl-divider);
     }
   }
 </style>

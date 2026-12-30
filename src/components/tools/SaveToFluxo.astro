@@ -3,10 +3,9 @@ import ReturnCurve from "./ReturnCurve.astro";
 import { saveHref, type SaveTarget } from "@site/lib/tools/save-target";
 
 // The one "save to Fluxo" block of the tool and NMT pages. Where it leads comes from
-// save-target.ts (`target`); only the generator page, which is the tool itself, passes its own
-// `ctaHref`.
+// save-target.ts (`target`); only the generator page passes its own `ctaHref`, the web app: there
+// generator-widget.ts makes the button save the visitor's result once there is one.
 interface Props {
-  eyebrow: string;
   title: string;
   text: string;
   cta: string;
@@ -22,17 +21,16 @@ interface Props {
   };
 }
 
-const { eyebrow, title, text, cta, target = { kind: "generator" }, secondary, fineprint, curve } = Astro.props;
+const { title, text, cta, target = { kind: "generator" }, secondary, fineprint, curve } = Astro.props;
 const ctaHref = Astro.props.ctaHref ?? saveHref(target);
 ---
 
 <section class="stf" aria-labelledby="stf-title">
   <div class="stf-copy">
-    <span class="stf-eyebrow">{eyebrow}</span>
     <h2 id="stf-title" class="stf-title" set:html={title} />
     <p class="stf-text">{text}</p>
     <div class="stf-actions">
-      <a class="stf-cta" href={ctaHref} data-web-app-link={ctaHref.startsWith("http") ? "" : undefined}>
+      <a class="stf-cta" href={ctaHref} data-save-result={Astro.props.ctaHref ? "" : undefined} data-web-app-link={ctaHref.startsWith("http") ? "" : undefined}>
         {cta}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
       </a>
@@ -59,19 +57,19 @@ const ctaHref = Astro.props.ctaHref ?? saveHref(target);
       linear-gradient(150deg, #5a36f0 0%, #4c27e3 45%, #2f15a8 100%);
     color: rgba(255, 255, 255, 0.8);
     overflow: hidden;
-    box-shadow: 0 30px 70px rgba(76, 39, 227, 0.28);
+    box-shadow: 0 8px 20px rgba(14, 14, 14, 0.08);
   }
 
-  .stf-eyebrow {
-    font: 600 14px/1 var(--tl-display);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--tl-marker);
+  /* On violet everything is white: the key word at full strength, the rest steps back. macOS
+     draws light text on dark heavier than it is, so the copy is smoothed to its real weight. */
+  .stf-copy {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   .stf-title {
-    margin: 14px 0 14px;
-    color: #fff;
+    margin: 0 0 12px;
+    color: rgba(255, 255, 255, 0.8);
     font-size: clamp(28px, 3vw, 40px);
     font-weight: 450;
     line-height: 1.08;
@@ -81,11 +79,13 @@ const ctaHref = Astro.props.ctaHref ?? saveHref(target);
 
   .stf-title :global(em) {
     font-style: normal;
-    color: var(--tl-marker);
+    color: #fff;
   }
 
   .stf-text {
     max-width: 30em;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.8);
     text-wrap: pretty;
   }
 
@@ -94,7 +94,7 @@ const ctaHref = Astro.props.ctaHref ?? saveHref(target);
     flex-wrap: wrap;
     align-items: center;
     gap: 10px;
-    margin-top: 26px;
+    margin-top: 24px;
   }
 
   .stf-cta {
@@ -108,12 +108,12 @@ const ctaHref = Astro.props.ctaHref ?? saveHref(target);
     color: #2a1395;
     font: 560 17px/1 "Roboto Flex", system-ui, sans-serif;
     text-decoration: none;
-    box-shadow: 0 10px 26px rgba(10, 4, 50, 0.25);
+    box-shadow: 0 4px 10px rgba(14, 14, 14, 0.12);
   }
 
   .stf-cta:hover {
     transform: translateY(-1px);
-    box-shadow: 0 14px 30px rgba(10, 4, 50, 0.32);
+    box-shadow: 0 6px 14px rgba(14, 14, 14, 0.16);
   }
 
   .stf-cta:focus-visible,
@@ -138,9 +138,10 @@ const ctaHref = Astro.props.ctaHref ?? saveHref(target);
   }
 
   .stf-fine {
-    margin-top: 16px;
+    margin-top: 12px;
     font-size: 14px;
-    color: rgba(255, 255, 255, 0.62);
+    color: rgba(255, 255, 255, 0.64);
+    text-wrap: pretty;
   }
 
   .stf-curve {
@@ -153,6 +154,52 @@ const ctaHref = Astro.props.ctaHref ?? saveHref(target);
   @media (max-width: 900px) {
     .stf {
       grid-template-columns: 1fr;
+    }
+  }
+
+  @media (min-width: 901px) {
+    .stf {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      padding: 32px;
+    }
+
+    /* The chart fills the height of the text beside it. */
+    .stf-curve {
+      align-self: stretch;
+    }
+
+    .stf-curve :global(.rc) {
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      height: 100%;
+    }
+
+    .stf-curve :global(.rc-plot) {
+      aspect-ratio: auto;
+      min-height: 160px;
+    }
+  }
+
+  /* The mobile text styles of the design system. */
+  @media (max-width: 600px) {
+    .stf-title {
+      font-size: 24px;
+      line-height: 28px;
+    }
+
+    .stf-text {
+      font-size: 16px;
+      line-height: 24px;
+    }
+
+    .stf-cta {
+      min-height: 48px;
+      font-size: 16px;
+    }
+
+    .stf-fine,
+    .stf-curve :global(.rc-key) {
+      font-size: 12px;
+      line-height: 16px;
     }
   }
 </style>

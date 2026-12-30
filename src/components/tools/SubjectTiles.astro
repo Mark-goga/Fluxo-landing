@@ -1,5 +1,6 @@
 ---
 // A subject's decks and tests as tiles (data/tools/nmt-tiles-uk.ts): one look on every page.
+import Tag from "./Tag.astro";
 import type { Tile } from "@site/data/tools/nmt-tiles-uk";
 
 interface Props {
@@ -7,28 +8,25 @@ interface Props {
 }
 
 const { tiles } = Astro.props;
+
+// Decks are gray, topic tests violet, official tasks blue.
+const tagColor = (kind: string) => (kind === "Тести" ? "brand" : kind === "Офіційні завдання" ? "info" : "gray");
 ---
 
 <div class="decks">
   {tiles.map((tile) =>
     tile.type === "soon" ? (
       <div class="deck deck--soon">
-        <span class="deck-kind">{tile.kind}</span>
+        <svg class="deck-dash" aria-hidden="true"><rect /></svg>
+        <Tag color="gray">{tile.kind}</Tag>
         <span class="deck-title">{tile.title}</span>
         <span class="deck-meta">{tile.meta}</span>
       </div>
-    ) : tile.type === "generator" ? (
-      <a class="deck deck--generator" href={tile.href}>
-        <span class="deck-kind">{tile.kind}</span>
-        <span class="deck-title">{tile.title}</span>
-        <span class="deck-meta">{tile.meta}</span>
-        <span class="deck-go">{tile.go}</span>
-      </a>
     ) : (
       <a class="deck tl-sheet" href={tile.href}>
-        <span class="deck-kind">{tile.kind}</span>
+        <Tag color={tagColor(tile.kind)}>{tile.kind}</Tag>
         {tile.sample && "mark" in tile.sample && (
-          <span class="deck-sample tl-num">
+          <span class="deck-sample">
             <span class="tl-mark">{tile.sample.mark}</span>
           </span>
         )}
@@ -42,9 +40,7 @@ const { tiles } = Astro.props;
         )}
         {tile.sample && "stressed" in tile.sample && (
           <span class="deck-sample deck-sample--word">
-            {tile.sample.stressed[0]}
-            <span class="deck-stress">{tile.sample.stressed[1]}</span>
-            {tile.sample.stressed[2]}
+            {tile.sample.stressed[0]}<span class="deck-stress">{tile.sample.stressed[1]}</span>{tile.sample.stressed[2]}
           </span>
         )}
         <span class="deck-title">{tile.title}</span>

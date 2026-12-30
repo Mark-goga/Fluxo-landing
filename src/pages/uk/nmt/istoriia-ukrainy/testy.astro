@@ -1,6 +1,7 @@
 ---
 import ToolPage from "@site/components/tools/ToolPage.astro";
 import QuizPlayer from "@site/components/tools/QuizPlayer.astro";
+import RelatedCards from "@site/components/tools/RelatedCards.astro";
 import SaveToFluxo from "@site/components/tools/SaveToFluxo.astro";
 import Breadcrumb from "@kit/components/Breadcrumb.astro";
 import FaqAccordion from "@kit/components/FaqAccordion.astro";
@@ -81,16 +82,16 @@ const metaDescription = `Тести НМТ з історії України он
 const faq = [
   {
     question: "Це справжні завдання НМТ?",
-    answer: `Пробний тест — так: його складено з ${pool.length} офіційних завдань НМТ ${yearSpan} років із ключами з відкритих звітів і демоваріантів УЦОЯО. У тестах з тем спершу йдуть офіційні завдання цього періоду, а решту добирають тренувальні завдання на дати й персоналії, і вони так і позначені.`,
+    answer: `Пробний тест – так: його складено з ${pool.length} офіційних завдань НМТ ${yearSpan} років із ключами з відкритих звітів і демоваріантів УЦОЯО. У тестах з тем спершу йдуть офіційні завдання цього періоду, а решту добирають тренувальні завдання на дати й персоналії, і вони так і позначені.`,
   },
   {
     question: "Скільки завдань у тесті НМТ з історії України?",
     answer:
-      "За моделлю НМТ-2026 — 30: 20 з однією правильною відповіддю, 4 на відповідність, 3 на послідовність і 3 з вибором трьох відповідей із семи. Пробний тест на цій сторінці має ту саму будову.",
+      "За моделлю НМТ-2026 – 30: 20 з однією правильною відповіддю, 4 на відповідність, 3 на послідовність і 3 з вибором трьох відповідей із семи. Пробний тест на цій сторінці має ту саму будову.",
   },
   {
     question: "Де пройти пробний тест НМТ з історії України?",
-    answer: `Онлайн, на цій сторінці: ${fullCount} реальних завдань НМТ у форматі тестування, щоразу новий набір, без реєстрації. Офіційне пробне тестування організовує УЦОЯО, умови й дати — на його сайті.`,
+    answer: `Онлайн, на цій сторінці: ${fullCount} реальних завдань НМТ у форматі тестування, щоразу новий набір, без реєстрації. Офіційне пробне тестування організовує УЦОЯО, умови й дати – на його сайті.`,
   },
   {
     question: "Які теми з історії України будуть на НМТ?",
@@ -125,10 +126,9 @@ const jsonLd = learningResourceLd({
       <div class="tl-wrap tl-hero-grid tests-hero">
         <div class="tl-hero-copy">
           <Breadcrumb items={[{ label: "Fluxo", href: "/uk/" }, { label: "НМТ", href: toolPaths.hub }, { label: "Історія України", href: toolPaths.history }, { label: "Тести" }]} />
-          <span class="tl-eyebrow">НМТ-2027 · Історія України</span>
           <h1 class="tl-h1">Тести НМТ з історії України <em>по темах</em></h1>
           <p class="tl-lead">
-            Пробний тест у форматі НМТ зі справжніх завдань {yearSpan} років і тести з кожної з {topics.length} тем програми. Ключі — з офіційних
+            Пробний тест у форматі НМТ зі справжніх завдань {yearSpan} років і тести з кожної з {topics.length} тем програми. Ключі – з офіційних
             звітів і демоваріантів УЦОЯО, а після відповіді видно, як відповідали учасники НМТ. Онлайн, безкоштовно і без реєстрації.
           </p>
           <p class="tl-meta">
@@ -141,7 +141,7 @@ const jsonLd = learningResourceLd({
         </div>
 
         <div class="tl-facts tl-sheet">
-          <p class="tl-kicker">Пробний тест · реальні завдання НМТ</p>
+          <p class="tl-kicker">Пробний тест з реальних завдань НМТ</p>
           <ul class="tl-facts-list" role="list">
             {taskKinds.map((kind) => (
               <li>
@@ -150,7 +150,7 @@ const jsonLd = learningResourceLd({
               </li>
             ))}
           </ul>
-          <p class="tl-facts-note">Будова — за моделлю НМТ-2026. Модель 2027 ще не затверджена: оновимо, щойно УЦОЯО її опублікує.</p>
+          <p class="tl-facts-note">Будова – за моделлю НМТ-2026. Модель 2027 ще не затверджена: оновимо, щойно УЦОЯО її опублікує.</p>
         </div>
       </div>
     </section>
@@ -217,7 +217,7 @@ const jsonLd = learningResourceLd({
       <div class="tl-wrap">
         <div class="tl-section-head">
           <h2 class="tl-h2">Які завдання є в тесті НМТ з історії</h2>
-          <p>Чотири типи завдань і як підходити до кожного. Під кожним — справжнє завдання НМТ з ключем і відповідями учасників.</p>
+          <p>Чотири типи завдань і як підходити до кожного. Під кожним – справжнє завдання НМТ з ключем і відповідями учасників.</p>
         </div>
         <div class="tests-kinds">
           {taskKinds.map((kind) => {
@@ -263,24 +263,22 @@ const jsonLd = learningResourceLd({
           <h2 class="tl-h2">Офіційні тести НМТ з історії за роками</h2>
           <p>Усі опубліковані варіанти й демоваріанти НМТ {yearSpan} років з ключами УЦОЯО: пройти онлайн або переглянути всі завдання з відповідями.</p>
         </div>
-        <div class="tl-related">
-          {years.map((year) => (
-            <a class="tl-sheet" href={officialPath("history", year)}>
-              <span class="tl-related-kind">Офіційні завдання</span>
-              <h3>НМТ-{year} з історії України</h3>
-              <p>{pool.filter((entry) => entry.test.slug.startsWith(`history-${year}-`)).length} завдань з відповідями.</p>
-              <span class="tl-related-go">Пройти →</span>
-            </a>
-          ))}
-        </div>
+        <RelatedCards
+          links={years.map((year) => ({
+            kind: "Офіційні завдання",
+            title: `НМТ-${year} з історії України`,
+            text: `${pool.filter((entry) => entry.test.slug.startsWith(`history-${year}-`)).length} завдань з відповідями.`,
+            href: officialPath("history", year),
+            go: "Пройти",
+          }))}
+        />
       </div>
     </section>
 
     <section class="tl-section">
       <div class="tl-wrap">
         <SaveToFluxo
-          eyebrow="Після тесту"
-          title="Тест показує, що плутаєш. <em>Картки — щоб запам'ятати</em>"
+          title="Тест показує, що плутаєш. <em>Картки – щоб запам'ятати</em>"
           text="Вивчи дати й персоналії потрібного періоду картками. Збережи свої конспекти у Fluxo, і він нагадає повторити саме тоді, коли почнеш забувати."
           cta="Вчити дати картками"
           ctaHref={toolPaths.dates}
@@ -304,16 +302,7 @@ const jsonLd = learningResourceLd({
         <div class="tl-section-head">
           <h2 class="tl-h2">Ще до НМТ</h2>
         </div>
-        <div class="tl-related">
-          {[relatedUk.history, relatedUk.dates, relatedUk.persons, relatedUk.hub].map((link) => (
-            <a class="tl-sheet" href={link.href}>
-              <span class="tl-related-kind">{link.kind}</span>
-              <h3>{link.title}</h3>
-              <p>{link.text}</p>
-              <span class="tl-related-go">{link.go} →</span>
-            </a>
-          ))}
-        </div>
+        <RelatedCards links={[relatedUk.history, relatedUk.dates, relatedUk.persons, relatedUk.hub]} />
       </div>
     </section>
   </div>

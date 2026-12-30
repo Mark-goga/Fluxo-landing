@@ -16,16 +16,22 @@ import { saveEntry } from "@site/lib/catalog/open-link";
 import { checkInput, requestFor, resultPath, resultUrl } from "./generator-state";
 import { resultCards, resultQuestions, type GeneratorResult } from "./generator-result";
 import { mountQuiz, type QuizLabels } from "./quiz-player";
+import { ownWheel } from "./own-wheel";
 import { savedState } from "./saved";
+import { usedLabel } from "./tag-label";
 import { generateTool, ToolRequestError, type GeneratedTool, type ToolFailure, type ToolKind } from "./tools-api";
 import { createTurnstile } from "@kit/lib/turnstile";
 
 const copySchema = z.object({
+  placeholder: z.object({ quiz: z.string(), flashcards: z.string() }),
   submit: z.object({ quiz: z.string(), flashcards: z.string() }),
   generating: z.string(),
   sample: z.string(),
+  sampleText: z.string(),
   ready: z.string(),
+  readyText: z.string(),
   cardHint: z.string(),
+  used: z.string(),
   quota: z.string(),
   quotaLeft: z.string(),
   quotaEmpty: z.string(),
@@ -62,6 +68,14 @@ const savedWorkSchema = z.object({
   response: toolGenerateControllerGenerateResponse.nullable(),
 });
 
+// The free generations are counted per day by the server; the page remembers the last count it
+// was told and drops it the next day.
+const usageSchema = z.object({ day: z.string(), used: z.number(), limit: z.number() });
+
+const TOAST_MS = 7000;
+
+const today = () => new Date().toDateString();
+
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void;
@@ -83,6 +97,7 @@ export const mountGenerator = (root: HTMLElement) => {
   const copy: WidgetCopy = copySchema.parse(JSON.parse(data.copy ?? "{}"));
   const sample = sampleSchema.parse(JSON.parse(data.sample ?? "{}"));
   const maxChars = Number(data.limit);
+  const freeLimit = Number(data.freeLimit);
   const apiBase = data.api ?? "";
   const page = data.page ?? "";
   const locale = data.locale ?? "en";
@@ -92,8 +107,6 @@ export const mountGenerator = (root: HTMLElement) => {
   const parts = {
     text: part<HTMLTextAreaElement>(root, "text"),
     count: part(root, "count"),
-    meter: part(root, "meter"),
-    paste: part<HTMLButtonElement>(root, "paste"),
     clear: part<HTMLButtonElement>(root, "clear"),
     submit: part<HTMLButtonElement>(root, "submit"),
     submitLabel: part(root, "submit-label"),
@@ -101,9 +114,16 @@ export const mountGenerator = (root: HTMLElement) => {
     failure: part(root, "failure"),
     failureText: part(root, "failure-text"),
     failureCta: part<HTMLAnchorElement>(root, "failure-cta"),
+    failureClose: part<HTMLButtonElement>(root, "failure-close"),
     resultLabel: part(root, "result-label"),
+    resultText: part(root, "result-text"),
     save: part(root, "save"),
-    saveLink: root.querySelector<HTMLAnchorElement>('[data-gt="save-link"]'),
+    // The button under the result and the one in the page's banner save the same thing.
+    saveLinks: [
+      ...root.querySelectorAll<HTMLAnchorElement>('[data-gt="save-link"]'),
+      ...document.querySelectorAll<HTMLAnchorElement>("[data-save-result]"),
+    ],
+    used: part(root, "used"),
     quota: part(root, "quota"),
     again: part<HTMLButtonElement>(root, "again"),
     captcha: part(root, "captcha"),
@@ -125,11 +145,13 @@ export const mountGenerator = (root: HTMLElement) => {
   let busy = false;
 
   const savedWork = savedState(`generator:${page}`, savedWorkSchema);
+  const savedUsage = savedState("generator-usage", usageSchema);
   const quizSlot = () => `generator:${page}:${resultKey}`;
   const persist = () => savedWork.write({ text: parts.text.value, kind, tab, response: draft });
 
 
   const quiz = mountQuiz(quizRoot, {
+    confirm: true,
     labels: copy.quizLabels as QuizLabels,
     letters: Array.from(data.letters ?? "ABCDE"),
     onAgain: () => quiz.load(resultQuestions(result, resultKey), { key: quizSlot() }),
@@ -141,6 +163,12 @@ export const mountGenerator = (root: HTMLElement) => {
   });
   const cards = mountCards(cardsRoot, { save: `generator:${page}` });
 
+  const setSaveHref = (href: string) => {
+    parts.saveLinks.forEach((link) => {
+      link.href = href;
+    });
+  };
+
   const showTab = (next: ToolKind) => {
     tab = next;
     tabs.forEach((button) => button.setAttribute("aria-selected", String(button.dataset.gtTab === next)));
@@ -149,7 +177,7 @@ export const mountGenerator = (root: HTMLElement) => {
       const filled = next === "quiz" ? Boolean(result.quiz) : Boolean(result.flashcards);
       panel.dataset.filled = String(filled);
     });
-    if (draft && parts.saveLink) parts.saveLink.href = resultUrl(appUrl, draft.code, page);
+    if (draft) setSaveHref(resultUrl(appUrl, draft.code, page));
     persist();
   };
 
@@ -174,17 +202,24 @@ export const mountGenerator = (root: HTMLElement) => {
     kind = next;
     kindButtons.forEach((button) => button.setAttribute("aria-checked", String(button.dataset.gtKind === next)));
     parts.submitLabel.textContent = copy.submit[next];
+    parts.text.placeholder = copy.placeholder[next];
     persist();
   };
 
   const refreshInput = (pointAtBox = false) => {
     const length = parts.text.value.length;
     parts.count.textContent = numberFormat.format(length);
-    parts.meter.style.width = `${Math.min(100, (length / maxChars) * 100)}%`;
     const input = checkInput(parts.text.value, maxChars);
     root.dataset.over = String(input.tooLong);
     parts.submit.disabled = busy || !input.ready;
+    parts.clear.hidden = length === 0 && !draft;
+    ownWheel(parts.text);
     parts.hint.hidden = !input.tooShort || (length === 0 && !pointAtBox);
+  };
+
+  const showHeading = (state: "sample" | "ready") => {
+    parts.resultLabel.textContent = copy[state];
+    parts.resultText.textContent = state === "ready" ? copy.readyText : copy.sampleText;
   };
 
   const showSample = () => {
@@ -192,17 +227,40 @@ export const mountGenerator = (root: HTMLElement) => {
     result = sample;
     resultKey = "sample";
     root.dataset.state = "idle";
-    parts.resultLabel.textContent = copy.sample;
+    showHeading("sample");
     parts.save.hidden = true;
-    if (parts.saveLink) parts.saveLink.href = appUrl;
+    setSaveHref(appUrl);
     showFailure(null);
   };
 
+  // A toast with a button to press stays until it is closed; the rest leave on their own, but
+  // not while the pointer or the focus is on them.
+  let toastTimer: ReturnType<typeof setTimeout> | undefined;
+  const hideToastLater = () => {
+    clearTimeout(toastTimer);
+    if (!parts.failureCta.hidden) return;
+    toastTimer = setTimeout(() => {
+      if (parts.failure.matches(":hover, :focus-within")) hideToastLater();
+      else parts.failure.hidden = true;
+    }, TOAST_MS);
+  };
+
   const showFailure = (failure: ToolFailure | null) => {
+    clearTimeout(toastTimer);
     parts.failure.hidden = failure === null;
     if (failure === null) return;
     parts.failureText.textContent = copy.failures[failure] ?? copy.failures.generic ?? "";
     parts.failureCta.hidden = failure !== "limit" && failure !== "busy";
+    hideToastLater();
+  };
+
+  const showUsed = (used: number, limit: number) => {
+    parts.used.textContent = usedLabel(copy.used, used, limit);
+  };
+
+  const rememberUsed = (used: number, limit: number) => {
+    savedUsage.write({ day: today(), used, limit });
+    showUsed(used, limit);
   };
 
   const showQuota = (used: number, limit: number) => {
@@ -228,8 +286,9 @@ export const mountGenerator = (root: HTMLElement) => {
       result = response;
       resultKey = response.code;
       root.dataset.state = "result";
-      parts.resultLabel.textContent = copy.ready;
+      showHeading("ready");
       parts.save.hidden = false;
+      rememberUsed(response.usage.used, response.usage.limit);
       showQuota(response.usage.used, response.usage.limit);
       renderResult();
       showTab(response.kind);
@@ -238,6 +297,7 @@ export const mountGenerator = (root: HTMLElement) => {
     } catch (error) {
       const failure = error instanceof ToolRequestError ? error.failure : "generic";
       root.dataset.state = draft ? "result" : "idle";
+      if (failure === "limit") rememberUsed(freeLimit, freeLimit);
       showFailure(failure);
       track("tool_error", { page, kind: wanted, code: failure });
     } finally {
@@ -251,12 +311,6 @@ export const mountGenerator = (root: HTMLElement) => {
   parts.text.addEventListener("input", () => {
     refreshInput();
     persist();
-  });
-  parts.paste.addEventListener("click", () => {
-    parts.text.value = sample.text;
-    refreshInput();
-    persist();
-    parts.text.focus();
   });
   parts.clear.addEventListener("click", () => {
     parts.text.value = "";
@@ -289,11 +343,14 @@ export const mountGenerator = (root: HTMLElement) => {
     parts.text.select();
     parts.text.scrollIntoView({ behavior: "smooth", block: "center" });
   });
-  parts.saveLink?.addEventListener("click", (event) => {
-    track("tool_save_click", { page, kind: tab });
-    if (!draft) return;
-    if (requestWebAppEntry(saveEntry(resultPath(draft.code, page), "tool-save"))) event.preventDefault();
-  });
+  parts.saveLinks.forEach((link) =>
+    link.addEventListener("click", (event) => {
+      track("tool_save_click", { page, kind: tab });
+      if (!draft) return;
+      if (requestWebAppEntry(saveEntry(resultPath(draft.code, page), "tool-save"))) event.preventDefault();
+    }),
+  );
+  parts.failureClose.addEventListener("click", () => showFailure(null));
   parts.failureCta.addEventListener("click", (event) => {
     const entry = { mode: "signIn", next: appPathOf(parts.failureCta.href), from: "tool-limit" } as const;
     if (requestWebAppEntry(entry)) event.preventDefault();
@@ -301,7 +358,7 @@ export const mountGenerator = (root: HTMLElement) => {
 
   parts.failureCta.href = new URL("/", appUrl).href;
   parts.failureCta.textContent = copy.signInCta;
-  parts.resultLabel.textContent = copy.sample;
+  showHeading("sample");
   root.dataset.state = "idle";
   const saved = savedWork.read();
   if (saved) {
@@ -313,11 +370,13 @@ export const mountGenerator = (root: HTMLElement) => {
       result = saved.response;
       resultKey = saved.response.code;
       root.dataset.state = "result";
-      parts.resultLabel.textContent = copy.ready;
+      showHeading("ready");
       parts.save.hidden = false;
       showQuota(saved.response.usage.used, saved.response.usage.limit);
     }
   }
+  const usage = savedUsage.read();
+  if (usage?.day === today()) showUsed(usage.used, usage.limit);
   setKind(kind);
   renderResult();
   showTab(saved ? tab : kind);

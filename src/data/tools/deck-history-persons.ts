@@ -1,3 +1,4 @@
+import { historyPeriods } from "./history-periods";
 import type { DeckContent } from "./types";
 
 export const historyPersonsDeck: DeckContent = {
@@ -14,6 +15,7 @@ export const historyPersonsDeck: DeckContent = {
   primaryCta: "Пройти тест на 20 постатей",
   secondaryCta: "Тест зі свого конспекту",
   cardKind: "text",
+  periods: historyPeriods,
   itemsWord: { one: "постать", few: "постаті", many: "постатей" },
   test: {
     title: "Тест на персоналії з історії України",
@@ -30,7 +32,7 @@ export const historyPersonsDeck: DeckContent = {
     eyebrow: "Свій конспект — теж колода",
     title: "Кого плутаєш — <em>побачиш частіше</em>",
     text: "Встав конспект про період чи постать у генератор і отримаєш тест і картки. Збережи їх у Fluxo: знайомих він повертатиме рідко, а тих, кого плутаєш, — частіше.",
-    cta: "Створити тест з конспекту",
+    cta: "Згенерувати тест",
   },
   tips: {
     title: "Як запам'ятати персоналії з історії",

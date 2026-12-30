@@ -4,6 +4,7 @@
 // every task with its key for readers and search engines. Tasks and shared texts are text, with
 // the marks that carry meaning (rich-text.ts); only what text cannot hold (a drawing, a stacked
 // formula) is shown as УЦОЯО printed it, a scan.
+import RelatedCards from "@site/components/tools/RelatedCards.astro";
 import ToolPage from "@site/components/tools/ToolPage.astro";
 import QuizPlayer from "@site/components/tools/QuizPlayer.astro";
 import Breadcrumb from "@kit/components/Breadcrumb.astro";
@@ -94,7 +95,7 @@ const primaryPages = [...new Set(tests.map((test) => test.source.page))];
 const faq = [
   {
     question: `Де знайти завдання НМТ-${year} ${names.of} з відповідями?`,
-    answer: `На цій сторінці: ${total} офіційних завдань НМТ-${year} (${variantsWord}) з ключами ${sourceWords}. Їх можна пройти онлайн або переглянути списком нижче. Оригінали в PDF — за посиланнями внизу сторінки.`,
+    answer: `На цій сторінці: ${total} офіційних завдань НМТ-${year} (${variantsWord}) з ключами ${sourceWords}. Їх можна пройти онлайн або переглянути списком нижче. Оригінали в PDF – за посиланнями внизу сторінки.`,
   },
   ...(hardestOne && fullShare(hardestOne) !== undefined
     ? [
@@ -138,7 +139,6 @@ const related = subject === "history" ? [relatedUk.tests, relatedUk.dates] : [re
       <div class="tl-wrap tl-hero-grid">
         <div class="tl-hero-copy">
           <Breadcrumb items={[{ label: "Fluxo", href: "/uk/" }, { label: "НМТ", href: toolPaths.hub }, { label: names.name, href: subjectPath(subject) }, { label: `НМТ-${year}` }]} />
-          <span class="tl-eyebrow">Офіційні завдання · НМТ-{year}</span>
           <h1 class="tl-h1">НМТ-{year} {names.of}: <em>завдання з відповідями</em></h1>
           <p class="tl-lead">
             {total} офіційних завдань НМТ-{year} {names.of} {sourceWords}: {variantsWord}. Розв'язуй онлайн, перевіряй себе за ключем{withStats ? " і дивись, скільки учасників НМТ відповіли правильно" : ""}.
@@ -153,7 +153,7 @@ const related = subject === "history" ? [relatedUk.tests, relatedUk.dates] : [re
         </div>
 
         <div class="tl-facts tl-sheet">
-          <p class="tl-kicker">НМТ-{year} · {variantsWord}</p>
+          <p class="tl-kicker">НМТ-{year}: {variantsWord}</p>
           <ul class="tl-facts-list" role="list">
             {tests.map((test) => (
               <li>
@@ -172,7 +172,7 @@ const related = subject === "history" ? [relatedUk.tests, relatedUk.dates] : [re
         <div class="tl-play-aside">
           <div class="tl-section-head">
             <h2 class="tl-h2">Пройти НМТ-{year} {names.of} онлайн</h2>
-            <p>Завдання йдуть у тому порядку, що й на тестуванні. Після кожної відповіді — ключ УЦОЯО{withStats ? " і відповіді учасників" : ""}.</p>
+            <p>Завдання йдуть у тому порядку, що й на тестуванні. Після кожної відповіді – ключ УЦОЯО{withStats ? " і відповіді учасників" : ""}.</p>
           </div>
           {parts.length > 1 && (
             <div class="tl-field">
@@ -224,7 +224,7 @@ const related = subject === "history" ? [relatedUk.tests, relatedUk.dates] : [re
       <div class="tl-wrap">
         <div class="tl-section-head">
           <h2 class="tl-h2">Усі завдання НМТ-{year} {names.of} з відповідями</h2>
-          <p>Текст завдань і ключі — {sourceWords}{scanned ? "; малюнки й формули — так, як їх надрукував УЦОЯО" : ""}. Відповідь відкривається під кожним завданням.</p>
+          <p>Текст завдань і ключі – {sourceWords}{scanned ? "; малюнки й формули – так, як їх надрукував УЦОЯО" : ""}. Відповідь відкривається під кожним завданням.</p>
         </div>
         <div class="of-list">
           <nav class="of-nav tl-sheet" aria-label="Завдання за номерами">
@@ -364,30 +364,25 @@ const related = subject === "history" ? [relatedUk.tests, relatedUk.dates] : [re
         <div class="tl-section-head">
           <h2 class="tl-h2">Ще до НМТ {names.of}</h2>
         </div>
-        <div class="tl-related">
-          <a class="tl-sheet" href={subjectPath(subject)}>
-            <span class="tl-related-kind">Предмет</span>
-            <h3>Підготовка до НМТ {names.of}</h3>
-            <p>Як виглядає тест, план по місяцях і всі тести минулих років.</p>
-            <span class="tl-related-go">До предмета →</span>
-          </a>
-          {otherYears.map((other) => (
-            <a class="tl-sheet" href={officialPath(subject, other)}>
-              <span class="tl-related-kind">Офіційні завдання</span>
-              <h3>НМТ-{other} {names.of}</h3>
-              <p>Завдання з відповідями УЦОЯО.</p>
-              <span class="tl-related-go">Пройти →</span>
-            </a>
-          ))}
-          {related.map((link) => (
-            <a class="tl-sheet" href={link.href}>
-              <span class="tl-related-kind">{link.kind}</span>
-              <h3>{link.title}</h3>
-              <p>{link.text}</p>
-              <span class="tl-related-go">{link.go} →</span>
-            </a>
-          ))}
-        </div>
+        <RelatedCards
+          links={[
+            {
+              kind: "Предмет",
+              title: `Підготовка до НМТ ${names.of}`,
+              text: "Як виглядає тест, план по місяцях і всі тести минулих років.",
+              href: subjectPath(subject),
+              go: "До предмета",
+            },
+            ...otherYears.map((other) => ({
+              kind: "Офіційні завдання",
+              title: `НМТ-${other} ${names.of}`,
+              text: "Завдання з відповідями УЦОЯО.",
+              href: officialPath(subject, other),
+              go: "Пройти",
+            })),
+            ...related,
+          ]}
+        />
       </div>
     </section>
   </div>
@@ -448,7 +443,7 @@ const related = subject === "history" ? [relatedUk.tests, relatedUk.dates] : [re
     place-items: center;
     height: 32px;
     border-radius: 8px;
-    font: 600 14px/1 var(--tl-display);
+    font: 600 14px/1 var(--tl-body);
     font-variant-numeric: tabular-nums;
     color: var(--tl-ink-2);
     text-decoration: none;

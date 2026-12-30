@@ -14,11 +14,15 @@ export type GeneratorSample = GeneratorResult & {
 
 // What the widget script reads at run time (lib/tools/generator-widget.ts).
 export type GeneratorRuntimeCopy = {
+  placeholder: { quiz: string; flashcards: string };
   submit: { quiz: string; flashcards: string };
   generating: string;
   sample: string;
+  sampleText: string;
   ready: string;
+  readyText: string;
   cardHint: string;
+  used: string;
   quota: string;
   quotaLeft: string;
   quotaEmpty: string;
@@ -30,8 +34,6 @@ export type GeneratorRuntimeCopy = {
 
 export type GeneratorToolCopy = {
   notesLabel: string;
-  placeholder: string;
-  pasteExample: string;
   clear: string;
   counter: string;
   numberLocale: string;
@@ -39,9 +41,7 @@ export type GeneratorToolCopy = {
   modeQuiz: string;
   modeCards: string;
   privacy: string;
-  tabQuiz: string;
-  tabCards: string;
-  quizTitle: string;
+  cardLabel: string;
   emptyQuiz: string;
   emptyCards: string;
   makeQuiz: string;
@@ -79,6 +79,8 @@ export type DeckContent = {
   cardKind: "year" | "word" | "formula" | "text";
   // The test's own question for a verb or pair deck; `{x}` is where the card goes.
   ask?: { card: string; which: string; what: string };
+  // Short filter names over the deck's own topics, by topic key. Without them each topic is a filter.
+  periods?: { label: string; topics: string[] }[];
   itemsWord: { one: string; few: string; many: string };
   test: { title: string; text: string; quizTitle: string };
   table: {

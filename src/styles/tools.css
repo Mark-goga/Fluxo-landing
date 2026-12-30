@@ -22,6 +22,8 @@
   --tl-violet-hover: #3d1fb6;
   --tl-violet-soft: #ece7ff;
   --tl-violet-ink: #3a1fb0;
+  --tl-primary-disabled: #bababa;
+  --tl-primary-disabled-ink: #ffffff;
   --tl-marker: #ffe45c;
   --tl-marker-ink: #0e0e0e;
   --tl-ok: #138a55;
@@ -29,7 +31,9 @@
   --tl-bad: #c93636;
   --tl-bad-soft: #fbe8e8;
   --tl-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 6px 18px rgba(8, 3, 27, 0.06);
-  --tl-shadow-lift: 0 24px 60px rgba(32, 12, 110, 0.16), 0 4px 12px rgba(8, 3, 27, 0.06);
+  --tl-shadow-lift: 0 8px 20px rgba(14, 14, 14, 0.07);
+  --tl-divider: #e8e8e8; /* border/bd-secondary */
+  --tl-dash: #bababa;
   --tl-radius: 24px;
   --tl-radius-sm: 14px;
   --tl-radius-xs: 10px;
@@ -39,6 +43,7 @@
   --tl-pad: clamp(20px, 2.4vw, 28px);
   --tl-gap: 14px;
   --tl-control: 52px;
+  --tl-section-gap: 160px;
   --tl-control-sm: 44px;
   --tl-display: "Asap Condensed", "Roboto Flex", system-ui, sans-serif;
   --tl-body: "Roboto Flex", system-ui, sans-serif;
@@ -46,12 +51,18 @@
   --tl-text-sm: 15px;
   --tl-text-md: 17px;
   --tl-text-lg: 20px;
-  --tl-kicker: 600 13px/1.2 var(--tl-display);
+  --tl-kicker: 600 14px/1.3 var(--tl-body);
 
   color: var(--tl-ink-2);
   font-size: 17px;
   line-height: 1.55;
-  padding-bottom: 40px;
+  padding-bottom: var(--tl-section-gap);
+}
+
+@media (max-width: 760px) {
+  .tl {
+    --tl-section-gap: 120px;
+  }
 }
 
 html[data-theme="dark"] .tl {
@@ -67,13 +78,17 @@ html[data-theme="dark"] .tl {
   --tl-violet-hover: #a58dff;
   --tl-violet-soft: rgba(143, 114, 255, 0.16);
   --tl-violet-ink: #c9bbff;
+  --tl-primary-disabled: #383838;
+  --tl-primary-disabled-ink: #8c8c8c;
   --tl-marker: #e8cd3a;
   --tl-ok: #4cc98d;
   --tl-ok-soft: rgba(76, 201, 141, 0.14);
   --tl-bad: #f07272;
   --tl-bad-soft: rgba(240, 114, 114, 0.14);
   --tl-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
-  --tl-shadow-lift: 0 24px 60px rgba(0, 0, 0, 0.5);
+  --tl-shadow-lift: 0 8px 20px rgba(0, 0, 0, 0.35);
+  --tl-divider: #383838;
+  --tl-dash: #545454;
 }
 
 /* The site sets overflow-x: hidden on html and body, which turns body into a scroll
@@ -100,29 +115,11 @@ html:has(.tl) body {
 }
 
 /* ── Type ── */
-.tl-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font: 600 14px/1 var(--tl-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--tl-violet);
-}
-
-.tl-eyebrow::before {
-  content: "";
-  width: 18px;
-  height: 2px;
-  border-radius: 2px;
-  background: currentColor;
-}
-
 .tl-h1 {
   font-size: clamp(40px, 5vw, 68px);
-  font-weight: 420;
+  font-weight: 500;
   line-height: 1.02;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.02em;
   margin: 18px 0 20px;
   text-wrap: balance;
 }
@@ -161,12 +158,10 @@ html:has(.tl) body {
   max-width: var(--tl-measure);
 }
 
-/* The small uppercase label above a card title or a block: one look on every page. */
+/* The small label at the top of a card: sentence case, never capitals. */
 .tl-kicker {
   font: var(--tl-kicker);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--tl-violet);
+  color: var(--tl-ink);
 }
 
 .tl-measure {
@@ -184,12 +179,19 @@ html:has(.tl) body {
   color: var(--tl-violet);
 }
 
+/* Digits: Roboto Flex like the text around them. The condensed logo font is only for numbers
+   big enough to be a visual on their own. */
 .tl-num {
-  font-family: var(--tl-display);
+  font-family: var(--tl-body);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.01em;
   color: var(--tl-ink);
+}
+
+.tl-num:is(.hub-days, .of-hard-value),
+:is(.ec-days, .exam-stats, .plan-big) .tl-num {
+  font-family: var(--tl-display);
 }
 
 .tl-mark {
@@ -228,13 +230,13 @@ html[data-theme="dark"] .tl .fs-mark {
 
 /* ── Sections ── */
 .tl-section {
-  padding-block: clamp(56px, 8vw, 104px) 0;
+  padding-block: var(--tl-section-gap) 0;
 }
 
 .tl-section-head {
   display: grid;
   gap: 14px;
-  margin-bottom: clamp(24px, 3vw, 40px);
+  margin-bottom: clamp(32px, 3vw, 40px);
   max-width: 46em;
 }
 
@@ -261,7 +263,7 @@ html[data-theme="dark"] .tl .fs-mark {
 .tl-btn--primary {
   background: var(--tl-violet);
   color: #fff;
-  box-shadow: 0 8px 22px rgba(76, 39, 227, 0.28);
+  box-shadow: 0 4px 10px rgba(14, 14, 14, 0.12);
 }
 
 .tl-btn--primary:hover {
@@ -301,6 +303,13 @@ html[data-theme="dark"] .tl .fs-mark {
   cursor: default;
   transform: none;
   box-shadow: none;
+}
+
+/* The design system's Primary / Disabled (Figma 638:5211): solid grey, never a faded violet. */
+.tl-btn--primary:disabled {
+  background: var(--tl-primary-disabled);
+  color: var(--tl-primary-disabled-ink);
+  opacity: 1;
 }
 
 @media (max-width: 520px) {
@@ -357,6 +366,140 @@ html[data-theme="dark"] .tl-sheet {
   }
 }
 
+/* A centered hero: the size of the home page's section titles (H2) in Medium, the intro no wider
+   than 600px, the breadcrumbs still on the left. */
+.tl-hero-center {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.tl-hero-center .crumb {
+  justify-self: start;
+}
+
+.tl-hero-center .tl-h1 {
+  margin: 0 0 16px;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+/* The same violet as the key word of the home page's title. */
+.tl-hero-center .tl-h1 em {
+  background: radial-gradient(ellipse at 50% 50%, #4c27e3 0%, #7b5fe8 50%, #4c27e3 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+html[data-theme="dark"] .tl-hero-center .tl-h1 em {
+  background-image: radial-gradient(ellipse at 50% 50%, #886cf7 0%, #b7a9f4 50%, #886cf7 100%);
+}
+
+/* A hyphenated word in a title stays on one line. */
+.tl-hero-center .tl-h1 span {
+  white-space: nowrap;
+}
+
+.tl-hero-center .tl-lead {
+  max-width: 600px;
+  font-size: 17px;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+/* Heading/h2 and Body/lg of the design system. */
+@media (max-width: 600px) {
+  .tl-hero-center .tl-h1 {
+    margin-bottom: 12px;
+    font-size: 28px;
+    line-height: 32px;
+  }
+
+  .tl-hero-center .tl-lead {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+/* ── Filters: the design system's Chip/Filter (Figma 1295:22099), one chosen at a time ── */
+.tl-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tl-filter {
+  flex-shrink: 0;
+  min-height: 36px;
+  padding: 7px 12px;
+  border: 1px solid #d1d1d1;
+  border-radius: 12px;
+  background: transparent;
+  color: #383838;
+  font: 500 14px/20px var(--tl-body);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tl-filter:hover {
+  background: var(--tl-sheet);
+  color: #1c1c1c;
+}
+
+.tl-filter[aria-pressed="true"] {
+  border-color: transparent;
+  background: #dddddd;
+  color: #000;
+}
+
+.tl-filter:disabled {
+  border-color: #e8e8e8;
+  background: transparent;
+  color: #8c8c8c;
+  cursor: default;
+}
+
+html[data-theme="dark"] .tl-filter {
+  border-color: #545454;
+  color: #dddddd;
+}
+
+html[data-theme="dark"] .tl-filter:hover {
+  background: #232323;
+  color: #f4f4f4;
+}
+
+html[data-theme="dark"] .tl-filter[aria-pressed="true"] {
+  border-color: transparent;
+  background: #464646;
+  color: #fff;
+}
+
+html[data-theme="dark"] .tl-filter:disabled {
+  border-color: #383838;
+  background: transparent;
+  color: #8c8c8c;
+}
+
+/* On a phone the chips stay on one line and scroll sideways. */
+@media (max-width: 760px) {
+  .tl-filters {
+    flex-wrap: nowrap;
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  .tl-filters::-webkit-scrollbar {
+    display: none;
+  }
+}
+
 /* ── Chips ── */
 .tl-chips {
   display: flex;
@@ -393,7 +536,7 @@ html[data-theme="dark"] .tl-sheet {
 }
 
 .tl-chip small {
-  font: 600 13px/1 var(--tl-display);
+  font: 600 13px/1 var(--tl-body);
   opacity: 0.6;
 }
 
@@ -476,8 +619,6 @@ html[data-theme="dark"] .tl-sheet {
 
 .tl-field-label {
   font: var(--tl-kicker);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--tl-ink-3);
 }
 
@@ -523,11 +664,11 @@ html[data-theme="dark"] .tl-sheet {
   display: grid;
   gap: 6px;
   padding: 22px 0;
-  border-top: 1px solid var(--tl-line-strong);
+  border-top: 1px solid var(--tl-divider);
 }
 
 .tl-tips li:last-child {
-  border-bottom: 1px solid var(--tl-line-strong);
+  border-bottom: 1px solid var(--tl-divider);
 }
 
 .tl-tips h3 {
@@ -551,28 +692,114 @@ html[data-theme="dark"] .tl-sheet {
   }
 }
 
-/* ── Honest limits ── */
+/* ── Honest limits ──
+   Small sticky notes held by a strip of tape, as on the About page (.about-note: same
+   shadow, tape and hover). All notes share one height and one yellow paper. Like on the home page, they keep their
+   light colours in the dark theme. */
 .tl-limits {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
+  grid-auto-rows: 1fr;
+  gap: 32px;
+  width: min(960px, 100%);
+  margin-inline: auto;
+  padding-top: 12px;
 }
 
 .tl-limit {
-  padding: 22px;
+  --tilt: -3deg;
+  position: relative;
   display: grid;
-  gap: 8px;
   align-content: start;
+  gap: 8px;
+  min-height: 160px;
+  padding: 32px 24px 24px;
+  background: #fae399; /* Yellow/100 */
+  box-shadow: 0 4px 6px rgba(31, 17, 77, 0.12);
+  color: rgba(14, 14, 14, 0.64);
+  rotate: var(--tilt);
+  transition: rotate 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-.tl-limit .tl-num {
-  font-size: 34px;
-  line-height: 1;
+/* The note straightens up under the pointer, as on the About page. */
+.tl-limit:hover {
+  rotate: 0deg;
 }
 
-@media (max-width: 860px) {
+.tl-limit:nth-child(2) {
+  --tilt: 2deg;
+}
+
+.tl-limit:nth-child(3) {
+  --tilt: -2deg;
+}
+
+/* The strip of tape */
+.tl-limit::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  width: 64px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 1px 2px rgba(31, 17, 77, 0.08);
+  transform: translateX(-50%) rotate(-3deg);
+}
+
+.tl-limit:nth-child(2)::before {
+  transform: translateX(-50%) rotate(4deg);
+}
+
+/* One size and weight: only the colour picks out the key words. */
+.tl-limit h3 {
+  color: inherit;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.tl-limit strong {
+  font-weight: inherit;
+  color: #0e0e0e;
+}
+
+.tl-limit p {
+  font-size: 14px;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+/* The notes are stuck on one after another. */
+.tl-limits.is-waiting .tl-limit {
+  opacity: 0;
+}
+
+.tl-limits.is-drawing .tl-limit {
+  animation: tl-limit-stick 560ms cubic-bezier(0.3, 1.25, 0.5, 1) backwards;
+  animation-delay: calc(var(--limit) * 220ms);
+}
+
+@keyframes tl-limit-stick {
+  from {
+    opacity: 0;
+    transform: translateY(-48px) rotate(calc(var(--tilt) * -4)) scale(1.08);
+  }
+  40% {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 760px) {
   .tl-limits {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 340px);
+    justify-content: center;
+    gap: 36px;
+  }
+
+  .tl-limit {
+    min-height: 136px;
   }
 }
 
@@ -603,26 +830,28 @@ html[data-theme="dark"] .tl-sheet {
 }
 
 .tl-related a {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 10px;
-  align-content: start;
   padding: var(--tl-pad);
   text-decoration: none;
   color: var(--tl-ink-2);
   font-size: var(--tl-text-sm);
   min-height: 170px;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+/* Quiet: the card turns solid and rises a little on a soft gray shadow. */
 .tl-related a:hover {
   transform: translateY(-2px);
+  background: var(--tl-sheet);
   box-shadow: var(--tl-shadow-lift);
 }
 
-.tl-related .tl-related-kind {
-  font: var(--tl-kicker);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--tl-violet);
+.tl-related-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .tl-related h3 {
@@ -632,15 +861,44 @@ html[data-theme="dark"] .tl-sheet {
   letter-spacing: -0.015em;
 }
 
+/* The text fills the card, so the links of one row stand on one line. */
+.tl-related a > p {
+  flex: 1;
+}
+
 .tl-related .tl-related-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   margin-top: auto;
   color: var(--tl-ink);
   font-weight: 500;
   font-size: var(--tl-text-sm);
 }
 
-.tl-related a:hover .tl-related-go {
+/* The design system's CaretRight (Figma 629:82985) */
+.tl-related .tl-related-go::after,
+.tl-more::after {
+  content: "";
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M22.7071 16.7076L12.7071 26.7076C12.6142 26.8005 12.5039 26.8742 12.3825 26.9245C12.2611 26.9747 12.131 27.0006 11.9996 27.0006C11.8682 27.0006 11.7381 26.9747 11.6167 26.9245C11.4953 26.8742 11.385 26.8005 11.2921 26.7076C11.1992 26.6147 11.1255 26.5044 11.0752 26.383C11.0249 26.2616 10.999 26.1315 10.999 26.0001C10.999 25.8687 11.0249 25.7386 11.0752 25.6172C11.1255 25.4958 11.1992 25.3855 11.2921 25.2926L20.5858 16.0001L11.2921 6.70757C11.1044 6.51993 10.999 6.26543 10.999 6.00007C10.999 5.7347 11.1044 5.48021 11.2921 5.29257C11.4797 5.10493 11.7342 4.99951 11.9996 4.99951C12.2649 4.99951 12.5194 5.10493 12.7071 5.29257L22.7071 15.2926C22.8001 15.3854 22.8738 15.4957 22.9241 15.6171C22.9745 15.7385 23.0004 15.8687 23.0004 16.0001C23.0004 16.1315 22.9745 16.2616 22.9241 16.383C22.8738 16.5044 22.8001 16.6147 22.7071 16.7076Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* A text link that leads on ("Усе з історії України") with the same caret. */
+.tl-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   color: var(--tl-violet);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.tl-more:hover {
+  color: var(--tl-violet-hover);
 }
 
 .tl-siblings {
@@ -664,182 +922,420 @@ html[data-theme="dark"] .tl-sheet {
 }
 
 /* ── Steps (a real sequence) ── */
+.tl-section-head--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+/* Numbered boxes joined by one dashed line (Figma 1383:20735: round 8/8 dashes, here 1.6px thick) that ends in an arrow at the last step.
+   Even steps sit lower, so the line runs as a wave above the text. */
 .tl-steps {
+  --step-box: 72px;
+  --step-drop: 48px;
+  --step-gap: 32px;
+  --step-line: #dddddd;
+  /* The 8/8 dash, nudged so a whole number of dashes closes the 72px frame without a seam. */
+  --step-frame-dash: 7.73px;
+  --step-draw: 800ms;
   list-style: none;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-  counter-reset: step;
+  gap: var(--step-gap);
+}
+
+html[data-theme="dark"] .tl-steps {
+  --step-line: rgba(245, 242, 255, 0.28);
 }
 
 .tl-step {
-  padding: 24px;
+  position: relative;
   display: grid;
-  gap: 10px;
+  justify-items: center;
   align-content: start;
-  counter-increment: step;
+  gap: 24px;
+  text-align: center;
 }
 
-.tl-step::before {
-  content: counter(step);
-  font: 600 44px/1 var(--tl-display);
-  color: var(--tl-violet);
+.tl-step:nth-child(even) {
+  margin-top: var(--step-drop);
 }
 
-.tl-step--fluxo {
+.tl-step-copy {
+  display: grid;
+  gap: 12px;
+  max-width: 320px;
+}
+
+.tl-step-copy p {
+  text-wrap: pretty;
+}
+
+.tl-step-box {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--step-box);
+  height: var(--step-box);
+  border-radius: 20px;
+  color: var(--tl-ink);
+}
+
+.tl-step-num {
+  position: relative;
+  font: 600 40px/1 var(--tl-display);
+}
+
+.tl-step-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tl-step-frame rect {
+  width: calc(100% - 2px);
+  height: calc(100% - 2px);
+}
+
+.tl-step :is(.tl-step-frame rect, .tl-step-link path) {
+  fill: none;
+  stroke: var(--step-line);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.tl-step-frame rect {
+  stroke-dasharray: var(--step-frame-dash);
+}
+
+.tl-step :is(.tl-step-wave, .tl-step-down) path {
+  stroke-dasharray: 8 8;
+}
+
+.tl-step--last .tl-step-box {
   background: var(--tl-violet);
-  border-color: var(--tl-violet);
-  color: rgba(255, 255, 255, 0.82);
-}
-
-.tl-step--fluxo h3 {
   color: #fff;
 }
 
-.tl-step--fluxo::before {
-  color: var(--tl-marker);
+.tl-step--last .tl-step-frame {
+  opacity: 0;
+}
+
+.tl-step-link {
+  position: absolute;
+  top: 0;
+  left: calc(50% + var(--step-box) / 2 + 12px);
+  width: calc(100% + var(--step-gap) - var(--step-box) - 24px);
+  height: calc(var(--step-box) + var(--step-drop));
+}
+
+.tl-step:nth-child(even) .tl-step-link {
+  top: calc(-1 * var(--step-drop));
+}
+
+.tl-step-wave {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.tl-step-down {
+  display: none;
+}
+
+.tl-step-tip {
+  position: absolute;
+  top: calc(var(--step-box) / 2 - 8px);
+  right: -2px;
+  overflow: visible;
+}
+
+/* Scroll-in: box, line, box, line, arrow, then the last box fills with violet. */
+.tl-steps.is-waiting :is(.tl-step-box, .tl-step-copy, .tl-step-link) {
+  opacity: 0;
+}
+
+.tl-steps.is-drawing .tl-step-box {
+  animation: tl-step-pop 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.tl-steps.is-drawing .tl-step-copy {
+  animation: tl-step-rise 420ms ease-out both;
+}
+
+.tl-steps.is-drawing :is(.tl-step-box, .tl-step-copy) {
+  animation-delay: calc(var(--step) * (var(--step-draw) + 100ms));
+}
+
+.tl-steps.is-drawing :is(.tl-step-wave, .tl-step-down) {
+  animation: tl-step-draw var(--step-draw) ease-in-out both;
+  animation-delay: calc(var(--step) * (var(--step-draw) + 100ms) + 200ms);
+}
+
+.tl-steps.is-drawing .tl-step-down {
+  animation-name: tl-step-draw-down;
+}
+
+/* The dashes keep running towards the last step; one 16px period per loop, so it never jumps. */
+.tl-steps.is-drawing :is(.tl-step-wave, .tl-step-down) path {
+  animation: tl-step-flow 900ms linear infinite;
+}
+
+.tl-steps.is-offscreen :is(.tl-step-wave, .tl-step-down) path {
+  animation-play-state: paused;
+}
+
+.tl-steps.is-drawing .tl-step-tip {
+  animation: tl-step-fade 200ms ease-out both;
+  animation-delay: calc(var(--step) * (var(--step-draw) + 100ms) + var(--step-draw) + 100ms);
+}
+
+@keyframes tl-step-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+
+@keyframes tl-step-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@keyframes tl-step-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes tl-step-flow {
+  to {
+    stroke-dashoffset: -16;
+  }
+}
+
+@keyframes tl-step-draw {
+  from {
+    clip-path: inset(-20px 100% -20px 0);
+  }
+  to {
+    clip-path: inset(-20px -4px -20px -4px);
+  }
+}
+
+@keyframes tl-step-draw-down {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
 }
 
 @media (max-width: 860px) {
   .tl-steps {
+    --step-box: 48px;
+    --step-gap: 40px;
+    --step-frame-dash: 7.35px;
     grid-template-columns: 1fr;
+  }
+
+  .tl-step {
+    grid-template-columns: var(--step-box) minmax(0, 1fr);
+    gap: 20px;
+    justify-items: start;
+    min-height: 120px;
+    text-align: left;
+  }
+
+  .tl-step:nth-child(even) {
+    margin-top: 0;
+  }
+
+  .tl-step--last {
+    min-height: 0;
+  }
+
+  .tl-step-num {
+    font-size: 24px;
+  }
+
+  .tl-step-box {
+    border-radius: 14px;
+  }
+
+  .tl-step-frame rect {
+    rx: 13px;
+  }
+
+  .tl-step-copy {
+    gap: 8px;
+    max-width: none;
+  }
+
+  .tl-step .tl-step-link,
+  .tl-step:nth-child(even) .tl-step-link {
+    top: calc(var(--step-box) + 8px);
+    bottom: calc(8px - var(--step-gap));
+    left: calc(var(--step-box) / 2 - 8px);
+    width: 16px;
+    height: auto;
+  }
+
+  .tl-step-wave {
+    display: none;
+  }
+
+  .tl-step-down {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .tl-step-tip {
+    top: auto;
+    right: 3px;
+    bottom: -4px;
+    transform: rotate(90deg);
   }
 }
 
-/* ── Deck cards (NMT hub and subject pages) ── */
+/* ── Deck cards (NMT hub and subject pages): four in a row ── */
 .decks {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
 }
 
 .deck {
-  display: grid;
-  align-content: start;
-  gap: 8px;
-  padding: var(--tl-pad);
-  min-height: 260px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 20px;
+  min-height: 212px;
   text-decoration: none;
   color: var(--tl-ink-2);
   border-radius: var(--tl-radius);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+/* The same quiet hover as the "read next" cards. */
 a.deck:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
+  background: var(--tl-sheet);
   box-shadow: var(--tl-shadow-lift);
 }
 
-.deck-kind {
-  font: var(--tl-kicker);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--tl-violet);
-}
-
+/* A number, a word or a pair from the deck: Roboto Flex SemiBold, line height 100%. */
 .deck-sample {
-  margin: 18px 0 auto;
-  font-size: 84px;
-  line-height: 1;
-  min-height: 110px;
+  margin: 16px 0;
+  font: 600 48px/1 var(--tl-body);
+  letter-spacing: -0.03em;
+  color: var(--tl-ink);
 }
 
 .deck-sample--word {
-  font: 420 56px/1.4 "Roboto Flex", system-ui, sans-serif;
-  letter-spacing: -0.035em;
-  color: var(--tl-ink);
+  font-size: 26px;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
 }
 
 .deck-stress {
   background: var(--tl-marker);
-  border-radius: 8px;
+  color: var(--tl-marker-ink);
+  border-radius: 6px;
   padding: 0 2px;
 }
 
 .deck-faces {
   display: flex;
-  margin: 26px 0 auto;
-  min-height: 102px;
+  margin: 16px 0;
 }
 
 .deck-faces span {
-  width: 72px;
-  height: 88px;
-  margin-right: -14px;
-  border-radius: 14px;
-  border: 3px solid var(--tl-sheet);
+  width: 48px;
+  height: 58px;
+  margin-right: -10px;
+  border-radius: 12px;
+  border: 2px solid var(--tl-sheet);
   display: grid;
   place-items: center;
-  font: 600 24px/1 var(--tl-display);
+  font: 600 16px/1 var(--tl-body);
   color: var(--tl-violet-ink);
-  background:
-    repeating-linear-gradient(135deg, transparent 0 7px, var(--tl-line) 7px 8px),
-    var(--tl-violet-soft);
+  background: linear-gradient(var(--tl-violet-soft), var(--tl-violet-soft)), var(--tl-sheet);
 }
 
 .deck-faces span:nth-child(2) {
-  transform: rotate(-4deg) translateY(4px);
+  transform: rotate(-4deg) translateY(3px);
 }
 
 .deck-faces span:nth-child(3) {
   transform: rotate(3deg);
 }
 
+/* The title and its line stand at the bottom, level across a row. */
 .deck-title {
+  margin-top: auto;
   color: var(--tl-ink);
-  font-size: 26px;
-  font-weight: 480;
-  letter-spacing: -0.02em;
-  line-height: 1.15;
+  font-size: var(--tl-text-lg);
+  font-weight: 540;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
 }
 
 .deck-meta {
-  font-size: var(--tl-text-sm);
+  font-size: 14px;
+  line-height: 20px;
 }
 
-.deck--soon {
-  min-height: 0;
-  border: 1.5px dashed var(--tl-line-strong);
-  align-content: end;
+/* A planned deck: the design system's dashed outline, 2px with 8/8 dashes. CSS borders cannot
+   set the dash length, so SubjectTiles.astro draws it as an SVG. */
+.deck-dash {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 
-.deck--soon .deck-kind {
-  color: var(--tl-ink-3);
+.deck-dash rect {
+  x: 1px;
+  y: 1px;
+  width: calc(100% - 2px);
+  height: calc(100% - 2px);
+  rx: calc(var(--tl-radius) - 1px);
+  fill: none;
+  stroke: var(--tl-dash);
+  stroke-width: 2;
+  stroke-dasharray: 8 8;
 }
 
-.deck--generator {
-  background: var(--tl-ink);
-  color: rgba(255, 255, 255, 0.7);
-  align-content: end;
-  min-height: 0;
+@media (max-width: 1100px) {
+  .decks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
-html[data-theme="dark"] .deck--generator {
-  background: var(--tl-violet);
-}
-
-.deck--generator .deck-kind {
-  color: var(--tl-marker);
-}
-
-.deck--generator .deck-title {
-  color: #fff;
-}
-
-.deck-go {
-  margin-top: 10px;
-  color: #fff;
-  font-weight: 500;
-}
-
-@media (max-width: 960px) {
+@media (max-width: 860px) {
   .decks {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 560px) {
   .decks {
     grid-template-columns: 1fr;
+  }
+
+  .deck {
+    min-height: 0;
   }
 }
 
@@ -870,7 +1366,7 @@ html[data-theme="dark"] .deck--generator {
 }
 
 .tl-facts-list .tl-num {
-  font-size: 26px;
+  font-size: 22px;
   line-height: 1;
   color: var(--tl-violet);
 }
@@ -1133,4 +1629,34 @@ html[data-theme="dark"] .deck--generator {
 
 .of-group-option b {
   margin-right: 6px;
+}
+
+/* ── Type on a phone ──
+   The mobile text styles of the design system (Figma): Heading/h3 24, h5 18, h6 16, Body/lg 16/24
+   for intros, Body/md 14/20 for everything under a small heading, Body/sm 12. */
+@media (max-width: 600px) {
+  .tl {
+    --tl-text-xs: 12px;
+    --tl-text-sm: 14px;
+    --tl-text-md: 16px;
+    --tl-text-lg: 18px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .tl-h2 {
+    font-size: 24px;
+    line-height: 28px;
+  }
+
+  .tl :is(.tl-step-copy, .tl-tips li, .tl-limit, .tl-related a, .faq-answer-inner) p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .tl-limit h3 {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
 }

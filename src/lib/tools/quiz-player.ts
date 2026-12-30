@@ -13,6 +13,7 @@
 // identical instead of being stored whole.
 import { z } from "zod";
 import { hasMedia, mediaHtml, type QuizMedia } from "./media";
+import { ownWheel } from "./own-wheel";
 import { savedState } from "./saved";
 
 export type PlayableQuestion = {
@@ -48,6 +49,9 @@ export type QuizLabels = {
   result: string;
   again: string;
   mistakesAgain: string;
+  statQuestions?: string;
+  statAccuracy?: string;
+  statTime?: string;
   mistakesTitle: string;
   perfect: string;
   zoomClose?: string;
@@ -66,11 +70,15 @@ const savedQuizSchema = z.object({
   picks: z.array(z.array(z.union([z.number().int(), z.string()]).nullable())),
   pending: z.array(z.union([z.number().int(), z.string()]).nullable()),
   done: z.boolean(),
+  seconds: z.number().min(0).optional(),
 });
 
 const savedQuiz = (key: string) => savedState(`quiz:${key}`, savedQuizSchema);
 
 type Options = {
+  // Every answer is chosen first and then checked, as in the app; without it a single answer is
+  // checked by the click itself.
+  confirm?: boolean;
   labels: QuizLabels;
   letters: string[];
   onAnswer?: (answer: QuizAnswer) => void;
@@ -148,7 +156,16 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
   let done = false;
   let slot: QuizSlot | null = null;
 
+  // Time spent on the test: the clock starts with the first answer, not with the page.
+  let spent = 0;
+  let since: number | null = null;
+  const seconds = () => Math.round((spent + (since === null ? 0 : Date.now() - since)) / 1000);
+
+  const panel = parts.question.closest<HTMLElement>(".qp-panel");
+  const stat = (name: string) => root.querySelector<HTMLElement>(`[data-qp="stat-${name}"]`);
+
   const current = () => questions[index];
+  const confirms = (question: PlayableQuestion) => Boolean(options.confirm) || needsCheck(question);
 
   const optionButtons = () => Array.from(parts.list.querySelectorAll<HTMLButtonElement>(".qp-option"));
   const lettersOf = (question: PlayableQuestion) => question.letters ?? letters;
@@ -216,6 +233,7 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
       picks: answeredPicks,
       pending: question && !answered && !done ? chosenOf(question) : [],
       done,
+      seconds: seconds(),
     });
   };
 
@@ -267,9 +285,14 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
     parts.list.classList.toggle("qp-options--open", isOpen(question));
     parts.list.innerHTML = optionsHtml(question);
     parts.explain.hidden = true;
-    parts.check.hidden = !needsCheck(question);
+    parts.list.classList.toggle("qp-options--multiple", Boolean(question.multiple));
+    parts.check.hidden = !confirms(question);
     parts.check.disabled = true;
     parts.next.hidden = true;
+    if (panel) {
+      panel.scrollTop = 0;
+      ownWheel(panel);
+    }
     renderProgress();
     persist();
   };
@@ -329,6 +352,10 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
     parts.check.hidden = true;
     parts.next.hidden = false;
     parts.next.textContent = index === questions.length - 1 ? labels.finish : labels.next;
+    if (panel) {
+      ownWheel(panel);
+      panel.scrollTo({ top: panel.scrollHeight, behavior: "smooth" });
+    }
   };
 
   const reveal = () => {
@@ -374,8 +401,19 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
     parts.check.disabled = !ready(question);
   };
 
+  const showStats = (ok: number) => {
+    const total = seconds();
+    const values = { questions: String(answers.length), accuracy: `${Math.round((ok / Math.max(1, answers.length)) * 100)}%`, time: `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}` };
+    Object.entries(values).forEach(([name, value]) => {
+      const element = stat(name);
+      if (element) element.textContent = value;
+    });
+  };
+
   const showResult = () => {
     done = true;
+    spent = seconds() * 1000;
+    since = null;
     const ok = answers.filter((answer) => answer.ok).length;
     const wrong = answers.filter((answer) => !answer.ok);
     parts.body.hidden = true;
@@ -388,6 +426,9 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
       : `<p class="qp-perfect">${labels.perfect}</p>`;
     parts.mistakesAgain.hidden = wrong.length === 0 || !options.onMistakesAgain;
     parts.again.hidden = !options.onAgain;
+    showStats(ok);
+    parts.mistakes.scrollTop = 0;
+    ownWheel(parts.mistakes);
     renderProgress();
     persist();
   };
@@ -411,6 +452,7 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
   parts.list.addEventListener("click", (event) => {
     const question = current();
     if (!question) return;
+    since ??= Date.now();
     const cell = (event.target as HTMLElement).closest<HTMLButtonElement>(".qp-cell");
     if (cell && !cell.disabled && isMatch(question)) {
       const row = Number(cell.dataset.row);
@@ -427,17 +469,20 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
     const button = (event.target as HTMLElement).closest<HTMLButtonElement>(".qp-option");
     if (!button || button.disabled) return;
     const position = Number(button.dataset.index);
-    if (!needsCheck(question)) {
+    if (!confirms(question)) {
       picked = [position];
       reveal();
       return;
     }
+    if (!needsCheck(question)) picked = [];
     picked = picked.includes(position) ? picked.filter((value) => value !== position) : [...picked, position];
     if (question.order) markOrder();
-    else {
-      button.classList.toggle("is-picked", picked.includes(position));
-      button.setAttribute("aria-pressed", String(picked.includes(position)));
-    }
+    else
+      optionButtons().forEach((other) => {
+        const on = picked.includes(Number(other.dataset.index));
+        other.classList.toggle("is-picked", on);
+        other.setAttribute("aria-pressed", String(on));
+      });
     parts.check.disabled = !ready(question);
     persist();
   });
@@ -479,6 +524,8 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
     answers = [];
     answeredPicks = [];
     done = false;
+    spent = 0;
+    since = null;
   };
 
   return {
@@ -500,6 +547,7 @@ export const mountQuiz = (root: HTMLElement, options: Options) => {
         return false;
       }
       start(rebuilt, { key, set: saved.set });
+      spent = (saved.seconds ?? 0) * 1000;
       answeredPicks = saved.picks;
       answers = saved.picks.map((chosen, position) => {
         const question = rebuilt[position] as PlayableQuestion;

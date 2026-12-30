@@ -4,11 +4,14 @@
 import ToolPage from "./ToolPage.astro";
 import GeneratorTool from "./GeneratorTool.astro";
 import SaveToFluxo from "./SaveToFluxo.astro";
+import RelatedCards from "./RelatedCards.astro";
 import Breadcrumb from "@kit/components/Breadcrumb.astro";
 import FaqAccordion from "@kit/components/FaqAccordion.astro";
 import type { LocaleKey } from "@kit/config/site";
 import type { GeneratorTool as GeneratorToolData } from "@site/data/tools/types";
 import type { RelatedLink } from "@site/data/tools/shared-uk";
+import { webAppLinks } from "@site/config/stores";
+import { landingContent } from "@site/data/locales";
 import { generatorPaths } from "@site/data/tools/pages";
 import { webApplicationLd } from "@kit/lib/pages/structured-data";
 
@@ -40,26 +43,32 @@ interface Props {
 }
 
 const { page } = Astro.props;
+const { eyebrow: _eyebrow, ...save } = page.save;
 const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDescription, path: page.routePath, inLanguage: page.locale, category: "EducationalApplication" });
 ---
 
 <ToolPage locale={page.locale} title={page.metaTitle} description={page.metaDescription} routePath={page.routePath} translations={generatorPaths} jsonLd={jsonLd}>
   <section class="tl-hero gp-hero">
-    <div class="tl-wrap gp-hero-grid">
-      <div class="tl-hero-copy">
-        <Breadcrumb items={page.breadcrumbs} />
-        <span class="tl-eyebrow">{page.eyebrow}</span>
+    <div class="tl-wrap tl-hero-center gp-hero-copy">
+      <Breadcrumb items={page.breadcrumbs} />
+      <div class="gp-title">
+        <div class="gp-floating" aria-hidden="true">
+          <span class="feat-sticker feat-sticker--green gp-float-quiz">
+            <svg width="24" height="24" viewBox="0 0 256 256" fill="#fff"><path d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM117.66,149.66l-32,32a8,8,0,0,1-11.32,0l-16-16a8,8,0,0,1,11.32-11.32L80,164.69l26.34-26.35a8,8,0,0,1,11.32,11.32Zm0-64-32,32a8,8,0,0,1-11.32,0l-16-16A8,8,0,0,1,69.66,90.34L80,100.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM192,168H144a8,8,0,0,1,0-16h48a8,8,0,0,1,0,16Zm0-64H144a8,8,0,0,1,0-16h48a8,8,0,0,1,0,16Z" /></svg>
+          </span>
+          <span class="feat-sticker feat-sticker--blue gp-float-cards">
+            <svg width="24" height="24" viewBox="0 0 256 256" fill="#fff"><path d="M200,88V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V88A16,16,0,0,1,40,72H184A16,16,0,0,1,200,88Zm16-48H64a8,8,0,0,0,0,16H216V176a8,8,0,0,0,16,0V56A16,16,0,0,0,216,40Z" /></svg>
+          </span>
+          <span class="feat-cat-mini gp-float-cat"><img src="/assets/Cat_box.png" alt="" width="64" height="64" /></span>
+          <span class="feat-ai-badge gp-float-free">
+            <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M230.93,220a8,8,0,0,1-6.93,4H32a8,8,0,0,1-6.92-12c15.23-26.33,38.7-45.21,66.09-54.16a72,72,0,1,1,73.66,0c27.39,8.95,50.86,27.83,66.09,54.16A8,8,0,0,1,230.93,220Z" /></svg>
+            {page.facts[0]}
+          </span>
+          <span class="feat-ai-badge gp-float-ai"><img class="feat-ai-icon" src="/assets/sparkle.svg" alt="" /> {landingContent[page.locale].features.aiBadge}</span>
+        </div>
         <h1 class="tl-h1" set:html={page.titleHtml} />
         <p class="tl-lead">{page.lead}</p>
       </div>
-      <ul class="gp-facts" role="list">
-        {page.facts.map((fact) => (
-          <li>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10" /></svg>
-            {fact}
-          </li>
-        ))}
-      </ul>
     </div>
     <div class="tl-wrap gp-tool" id="tool">
       <GeneratorTool tool={page.tool} locale={page.locale} />
@@ -68,22 +77,41 @@ const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDe
 
   <section class="tl-section">
     <div class="tl-wrap">
-      <SaveToFluxo {...page.save} ctaHref="#tool" />
+      <SaveToFluxo {...save} ctaHref={webAppLinks.signUp} />
     </div>
   </section>
 
   <section class="tl-section">
     <div class="tl-wrap">
-      <div class="tl-section-head">
+      <div class="tl-section-head tl-section-head--center">
         <h2 class="tl-h2">{page.steps.title}</h2>
       </div>
-      <ol class="tl-steps">
-        {page.steps.items.map((step, index) => (
-          <li class:list={["tl-step tl-sheet", index === page.steps.items.length - 1 && "tl-step--fluxo"]}>
-            <h3 class="tl-h3">{step.title}</h3>
-            <p>{step.text}</p>
-          </li>
-        ))}
+      <ol class="tl-steps" data-reveal>
+        {page.steps.items.map((step, index) => {
+          const last = index === page.steps.items.length - 1;
+          const beforeLast = index === page.steps.items.length - 2;
+          return (
+            <li class:list={["tl-step", last && "tl-step--last"]} style={`--step: ${index}`}>
+              <span class="tl-step-box" aria-hidden="true">
+                <svg class="tl-step-frame"><rect x="1" y="1" rx="19" /></svg>
+                <span class="tl-step-num">{index + 1}</span>
+              </span>
+              {!last && (
+                <span class="tl-step-link" aria-hidden="true">
+                  <svg class="tl-step-wave" viewBox="0 0 100 120" preserveAspectRatio="none">
+                    <path d={index % 2 === 0 ? "M0 36C38 14 56 84 100 84" : "M0 84C44 106 62 36 100 36"} />
+                  </svg>
+                  <svg class="tl-step-down" viewBox="0 0 2 100" preserveAspectRatio="none"><path d="M1 0V100" /></svg>
+                  {beforeLast && <svg class="tl-step-tip" width="10" height="16" viewBox="0 0 10 16"><path d="M1.5 1.5 8.5 8l-7 6.5" /></svg>}
+                </span>
+              )}
+              <div class="tl-step-copy">
+                <h3 class="tl-h3">{step.title}</h3>
+                <p>{step.text}</p>
+              </div>
+            </li>
+          );
+        })}
       </ol>
     </div>
   </section>
@@ -107,14 +135,13 @@ const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDe
 
   <section class="tl-section">
     <div class="tl-wrap">
-      <div class="tl-section-head">
+      <div class="tl-section-head tl-section-head--center">
         <h2 class="tl-h2">{page.limits.title}</h2>
       </div>
-      <div class="tl-limits">
-        {page.limits.items.map((limit) => (
-          <div class="tl-limit tl-sheet">
-            <span class="tl-num">{limit.value}</span>
-            <h3 class="tl-h3">{limit.title}</h3>
+      <div class="tl-limits" data-reveal>
+        {page.limits.items.map((limit, index) => (
+          <div class="tl-limit" style={`--limit: ${index}`}>
+            <h3><strong>{limit.value}</strong> {limit.title}</h3>
             <p>{limit.text}</p>
           </div>
         ))}
@@ -136,64 +163,210 @@ const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDe
       <div class="tl-section-head">
         <h2 class="tl-h2">{page.relatedTitle}</h2>
       </div>
-      <div class="tl-related">
-        {page.related.map((link) => (
-          <a class="tl-sheet" href={link.href}>
-            <span class="tl-related-kind">{link.kind}</span>
-            <h3>{link.title}</h3>
-            <p>{link.text}</p>
-            <span class="tl-related-go">{link.go} →</span>
-          </a>
-        ))}
-      </div>
+      <RelatedCards links={page.related} />
     </div>
   </section>
 </ToolPage>
 
+<script>
+  // The steps and the limits play once when scrolled to. Without JS or with reduced motion they
+  // simply stay in their finished state.
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const { target, intersectionRatio, isIntersecting } of entries) {
+          if (intersectionRatio >= 0.35) target.classList.replace("is-waiting", "is-drawing");
+          // The steps' line flows forever, so it rests while nobody can see it.
+          target.classList.toggle("is-offscreen", !isIntersecting);
+        }
+      },
+      { threshold: [0, 0.35] },
+    );
+    document.querySelectorAll("[data-reveal]").forEach((block) => {
+      block.classList.add("is-waiting");
+      observer.observe(block);
+    });
+  }
+</script>
+
 <style>
-  .gp-hero-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 32px;
-    align-items: end;
+  /* Title, notes box and its button fit one 750px-high screen. */
+  .gp-hero {
+    padding-top: 12px;
   }
 
-  .gp-hero-grid .tl-h1 {
-    margin-bottom: 14px;
+  .gp-title {
+    position: relative;
+    width: min(540px, 100%);
+    margin-block: 72px 64px;
   }
 
-  .gp-facts {
-    list-style: none;
-    display: grid;
-    gap: 10px;
-    padding-bottom: 6px;
-    font-size: 15px;
-    color: var(--tl-ink);
+  /* The stickers of the home page's features block (styles.css: .feat-*) around the title. */
+  .gp-floating {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
   }
 
-  .gp-facts li {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+  .gp-floating .feat-sticker,
+  .gp-floating .feat-cat-mini {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
   }
 
-  .gp-facts svg {
-    color: var(--tl-ok);
+  .gp-floating .feat-sticker,
+  .gp-floating .feat-cat-mini {
+    outline: 3px solid #fff;
+  }
+
+  :global(html[data-theme="dark"]) .gp-floating .feat-sticker,
+  :global(html[data-theme="dark"]) .gp-floating .feat-cat-mini {
+    outline-color: #0a0716;
+  }
+
+  .gp-floating .feat-ai-badge {
+    width: max-content;
+    font-size: 14px;
+  }
+
+  /* An arc on each side of the title; the right side leans the other way. */
+  .gp-float-quiz {
+    inset: -12px calc(100% + 28px) auto auto;
+    transform: rotate(12deg);
+  }
+
+  .gp-float-cat {
+    inset: auto calc(100% + 36px) -12px auto;
+    transform: rotate(-10deg);
+  }
+
+  .gp-float-free {
+    inset: calc(50% - 16px) calc(100% + 44px) auto auto;
+    transform: rotate(-4deg);
+  }
+
+  .gp-float-cards {
+    inset: 8px auto auto calc(100% + 40px);
+    transform: rotate(-12deg);
+  }
+
+  .gp-float-ai {
+    inset: auto auto 16px calc(100% + 28px);
+    transform: rotate(4deg);
+  }
+
+  @media (max-height: 800px) {
+    .gp-title {
+      margin-block: 44px 36px;
+    }
+  }
+
+  /* No room for the arc outside the title: the title keeps free bands of its own and the
+     stickers sit in them, close to the text. The badges are above on both sides, the green
+     sticker between them, the cat and the cards beside the last lines. */
+  @media (max-width: 1100px) {
+    .gp-title {
+      width: min(640px, 100%);
+      margin-block: 40px 56px;
+      padding-top: 80px;
+    }
+
+    .gp-hero-copy .gp-title > .tl-h1 {
+      max-width: 540px;
+      margin-inline: auto;
+    }
+
+    .gp-hero-copy .gp-title > .tl-lead {
+      max-width: 430px;
+      margin-inline: auto;
+    }
+
+    .gp-float-quiz {
+      inset: 0 auto auto calc(50% - 64px);
+    }
+
+    .gp-float-free {
+      inset: 32px auto auto 28px;
+    }
+
+    .gp-float-ai {
+      inset: 20px 40px auto auto;
+    }
+
+    .gp-float-cat {
+      inset: auto auto 0 16px;
+    }
+
+    .gp-float-cards {
+      inset: auto 16px 20px auto;
+    }
+  }
+
+  /* On a phone the text needs the full width: the cat and the cards get a band under it. */
+  @media (max-width: 720px) {
+    .gp-title {
+      width: min(440px, 100%);
+      margin-block: 28px 32px;
+      padding-block: 104px 68px;
+    }
+
+    .gp-floating .feat-sticker,
+    .gp-floating .feat-cat-mini {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+    }
+
+    .gp-floating .feat-ai-badge {
+      padding: 6px 10px;
+      font-size: 12px;
+    }
+
+    .gp-float-quiz {
+      left: calc(50% - 32px);
+    }
+
+    .gp-float-free {
+      inset: 62px auto auto 3%;
+    }
+
+    .gp-float-ai {
+      inset: 56px 3% auto auto;
+    }
+
+    .gp-float-cat {
+      inset: auto auto 0 16%;
+    }
+
+    .gp-float-cards {
+      inset: auto 16% 8px auto;
+    }
+  }
+
+  @media (max-width: 360px) {
+    .gp-float-free {
+      left: -4px;
+    }
+
+    .gp-float-ai {
+      right: -4px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gp-floating > * {
+      animation: none;
+    }
   }
 
   .gp-tool {
-    margin-top: clamp(28px, 3vw, 40px);
+    margin-top: 0;
+    scroll-margin-top: 100px;
   }
 
-  @media (max-width: 860px) {
-    .gp-hero-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .gp-facts {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 18px;
-    }
+  /* A heading and its text read as one block. */
+  .tl-split .tl-section-head {
+    gap: 12px;
   }
 </style>

@@ -4,7 +4,9 @@ import { join } from "node:path";
 import { describe, it } from "node:test";
 import { deckSchema, deckItems, type Deck } from "../../data/decks/deck-schema";
 import { deckCopyUk } from "../../data/tools/deck-copy-uk";
-import { cardsPerDay, deckCards, deckQuiz } from "./deck-practice";
+import { historyPeriods } from "../../data/tools/history-periods";
+import { dateLabel, hasYear } from "./date-label";
+import { cardsPerDay, deckCards, deckPeriods, deckQuiz } from "./deck-practice";
 import { seededRandom } from "./random";
 import { parseStress, stressHtml, vowelPositions } from "./stress";
 
@@ -138,7 +140,7 @@ describe("deckQuiz", () => {
     deckQuiz(deck, 40, seededRandom("dates"), deckCopyUk).forEach((question) => {
       const item = byKey.get(question.key)!;
       const right = textOf(question.options[question.correct[0]!]!);
-      assert.ok(right === item.back || right === item.front, `${question.key}: ${right}`);
+      assert.ok(right === item.back || right === dateLabel(item.front), `${question.key}: ${right}`);
     });
   });
 });
@@ -146,6 +148,13 @@ describe("deckQuiz", () => {
 describe("deckCards", () => {
   it("makes one card per item and escapes the data", () => {
     decks.forEach((deck) => assert.equal(deckCards(deck, deckCopyUk).length, deckItems(deck).length));
+  });
+
+  it("starts the dates of a period with exact years", () => {
+    const deck = decks.find((candidate) => candidate.kind === "date")!;
+    const ancient = deckCards(deck, deckCopyUk).filter((card) => card.topic === deck.topics[0]!.title);
+    assert.equal(textOf(ancient[0]!.front), dateLabel("860"));
+    assert.ok(!hasYear(ancient.at(-1)!.front));
   });
 });
 
@@ -162,5 +171,20 @@ describe("cardsPerDay", () => {
     assert.equal(cardsPerDay(250, 160), 4);
     assert.equal(cardsPerDay(214, 169), 3);
     assert.equal(cardsPerDay(100, 0), null);
+  });
+});
+
+describe("deck filters", () => {
+  it("put every topic of a deck into exactly one filter", () => {
+    decks.forEach((deck) => {
+      const periods = deckPeriods(deck, /^nmt-history-(dates|persons)$/.test(deck.slug) ? historyPeriods : undefined);
+      assert.deepEqual(periods.flatMap((period) => period.ids).sort(), deck.topics.map((topic) => topic.key).sort(), deck.slug);
+    });
+  });
+
+  it("join the parts of one long topic", () => {
+    const stress = decks.find((deck) => deck.slug === "nmt-ukrainian-stress");
+    assert.ok(stress);
+    assert.deepEqual(deckPeriods(stress).map((period) => period.label), ["Іменники", "Прикметники", "Дієслова", "Прислівники", "Числівники"]);
   });
 });

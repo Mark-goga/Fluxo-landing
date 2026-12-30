@@ -4,8 +4,10 @@
 // from data/tools/nmt-subjects-uk.ts and nmt-tiles-uk.ts, so every subject page is the same page.
 import ToolPage from "@site/components/tools/ToolPage.astro";
 import ExamCountdown from "@site/components/tools/ExamCountdown.astro";
+import RelatedCards from "@site/components/tools/RelatedCards.astro";
 import SaveToFluxo from "@site/components/tools/SaveToFluxo.astro";
 import SubjectTiles from "@site/components/tools/SubjectTiles.astro";
+import Tag from "@site/components/tools/Tag.astro";
 import Breadcrumb from "@kit/components/Breadcrumb.astro";
 import FaqAccordion from "@kit/components/FaqAccordion.astro";
 import { SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-official/subjects";
@@ -29,7 +31,7 @@ const primary = content.actions?.primary ?? (latest ? { label: `Пройти Н�
 const secondary =
   content.actions?.secondary ?? (firstDeck && firstDeck.type === "link" ? { label: `Колода: ${firstDeck.title.charAt(0).toLowerCase()}${firstDeck.title.slice(1)}`, href: firstDeck.href } : { label: "План по місяцях", href: "#plan" });
 const countdownHtml =
-  content.countdownHtml ?? "<b>Тести минулих років</b> → <b>один варіант</b> на тиждень з квітня, а до того — база щодня потроху.";
+  content.countdownHtml ?? "<b>Тести минулих років</b>: <b>один варіант</b> на тиждень з квітня, а до того – база щодня потроху.";
 const related = [subject === "history" ? relatedUk.tests : undefined, relatedUk.hub, relatedUk.generator].filter((link) => link !== undefined);
 const jsonLd = learningResourceLd({
   type: "LearningResource",
@@ -48,7 +50,6 @@ const jsonLd = learningResourceLd({
     <div class="tl-wrap tl-hero-grid subject-hero">
       <div class="tl-hero-copy">
         <Breadcrumb items={[{ label: "Fluxo", href: "/uk/" }, { label: "НМТ", href: toolPaths.hub }, { label: names.name }]} />
-        <span class="tl-eyebrow">НМТ-2027 · {content.mandatory ? "Обов'язковий предмет" : "Предмет на вибір"}</span>
         <h1 class="tl-h1" set:html={content.h1} />
         <p class="tl-lead">{content.lead}</p>
         <p class="tl-meta">
@@ -61,7 +62,10 @@ const jsonLd = learningResourceLd({
       </div>
 
       <div class="tl-facts tl-sheet">
-        <p class="tl-kicker">Тест {names.of}</p>
+        <div class="exam-head">
+          <p class="tl-kicker">Тест {names.of}</p>
+          <Tag color={content.mandatory ? "brand" : "gray"}>{content.mandatory ? "Обов'язковий предмет" : "Предмет на вибір"}</Tag>
+        </div>
         <div class="exam-stats">
           <p><span class="tl-num">{content.stats.tasks}</span> завдань</p>
           <p><span class="tl-num">{content.stats.points}</span> бали макс.</p>
@@ -114,9 +118,8 @@ const jsonLd = learningResourceLd({
   <section class="tl-section">
     <div class="tl-wrap">
       <SaveToFluxo
-        eyebrow="Вчити з нагадуваннями"
         title={content.saveTitle ?? "Вивчене забувають не на іспиті, <em>а за місяць до нього</em>"}
-        text="Встав конспект теми в генератор — отримаєш тест і картки. Збережи їх у Fluxo, і він нагадає повторити саме те, що ти починаєш забувати, — тільки в дні, які обереш."
+        text="Встав конспект теми в генератор – отримаєш тест і картки. Збережи їх у Fluxo, і він нагадає повторити саме те, що ти починаєш забувати, – тільки в дні, які обереш."
         cta="Тест зі свого конспекту"
         target={{ kind: "generator" }}
         fineprint="Безкоштовно і без реєстрації. Зберегти результат у Fluxo можна одним входом через Google, Apple або пошту."
@@ -139,16 +142,7 @@ const jsonLd = learningResourceLd({
       <div class="tl-section-head">
         <h2 class="tl-h2">Ще до НМТ</h2>
       </div>
-      <div class="tl-related">
-        {related.map((link) => (
-          <a class="tl-sheet" href={link.href}>
-            <span class="tl-related-kind">{link.kind}</span>
-            <h3>{link.title}</h3>
-            <p>{link.text}</p>
-            <span class="tl-related-go">{link.go} →</span>
-          </a>
-        ))}
-      </div>
+      <RelatedCards links={related} />
     </div>
   </section>
 </ToolPage>
@@ -166,12 +160,20 @@ const jsonLd = learningResourceLd({
     margin-top: clamp(32px, 4vw, 56px);
   }
 
+  .exam-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
   .exam-stats {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
     padding-bottom: 20px;
-    border-bottom: 1px solid var(--tl-line-strong);
+    border-bottom: 1px solid var(--tl-divider);
   }
 
   .exam-stats p {
@@ -222,8 +224,6 @@ const jsonLd = learningResourceLd({
 
   .month-when {
     font: var(--tl-kicker);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: var(--tl-violet);
   }
 

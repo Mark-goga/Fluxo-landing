@@ -1,0 +1,149 @@
+---
+// The first screen of every deck page, in Ukrainian (DeckPage) and in the other languages
+// (StudyDeckPage): the text and its buttons on the left, a square flashcard with the topic
+// dropdown on the right. The words come from the page; lib/tools/deck-page.ts runs the cards.
+import Breadcrumb from "@kit/components/Breadcrumb.astro";
+import { siteConfig } from "@kit/config/site";
+import { webAppAuth } from "@site/config/stores";
+import type { CardLabels } from "@site/data/tools/types";
+import type { DeckPeriod, PracticeCard } from "@site/lib/tools/deck-practice";
+import { saveHref } from "@site/lib/tools/save-target";
+import FlashcardStage from "./FlashcardStage.astro";
+import TopicPicker from "./TopicPicker.astro";
+
+interface Props {
+  breadcrumbs: { label: string; href?: string }[];
+  titleHtml: string;
+  lead: string;
+  // The deck's slug in the catalog, the page it is saved from, and where to go if it is gone.
+  slug: string;
+  page: string;
+  fallback: string;
+  saveLabel: string;
+  testLabel: string;
+  cards: PracticeCard[];
+  cardKind: "year" | "word" | "formula" | "text";
+  cardLabel: string;
+  cardLabels: CardLabels;
+  periods: DeckPeriod[];
+  topicLabel: string;
+  allTopics: string;
+  close: string;
+  updated: string;
+  source: { word: string; label: string; href: string };
+}
+
+const { breadcrumbs, titleHtml, lead, slug, page, fallback, saveLabel, testLabel, cards, cardKind, cardLabel, cardLabels, periods, topicLabel, allTopics, close, updated, source } =
+  Astro.props;
+const topics = [
+  { value: "", name: allTopics, count: cards.length },
+  ...periods.map(({ label, titles }) => ({ value: label, name: label, titles, count: cards.filter((card) => titles.includes(card.topic)).length })),
+];
+---
+
+<section class="tl-hero">
+  <div class="tl-wrap deck-hero">
+    <div class="deck-crumb"><Breadcrumb items={breadcrumbs} /></div>
+    <div class="tl-hero-center deck-copy">
+      <h1 class="tl-h1" set:html={titleHtml} />
+      <p class="tl-lead">{lead}</p>
+      <div class="tl-actions">
+        <a
+          class="tl-btn tl-btn--primary"
+          href={saveHref({ kind: "set", slug, page })}
+          data-web-app-link
+          data-deck-slug={slug}
+          data-deck-page={page}
+          data-deck-fallback={fallback}
+          data-api-base={siteConfig.leadsApiUrl}
+          data-site-key={siteConfig.turnstileSiteKey}
+          data-app-url={webAppAuth.appUrl}
+        >
+          {saveLabel}
+        </a>
+        <a class="tl-btn tl-btn--ghost" href="#test">{testLabel}</a>
+        <div class="tl-captcha" data-deck-captcha></div>
+      </div>
+    </div>
+    <div class="deck-stage" id="cards">
+      <FlashcardStage first={cards[0]} kind={cardKind} total={cards.length} labels={cardLabels} app={{ label: cardLabel, details: true }}>
+        {periods.length > 1 && <TopicPicker slot="head" label={topicLabel} close={close} topics={topics} />}
+      </FlashcardStage>
+      <p class="tl-meta deck-meta">
+        <span>{updated}</span>
+        <span>{source.word} <a href={source.href} rel="noopener" target="_blank">{source.label}</a></span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .tl-hero {
+    padding-top: 12px;
+  }
+
+  /* The text on the left, a square card on the right. The card gives way to a low screen, so the
+     whole block, with the header above it, fits the first screen from 720px of height up. */
+  .deck-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 20px clamp(32px, 5vw, 72px);
+    align-items: center;
+  }
+
+  .deck-crumb {
+    grid-column: 1 / -1;
+  }
+
+  .deck-copy {
+    justify-items: start;
+    text-align: left;
+  }
+
+  .deck-copy .tl-actions {
+    margin-top: 24px;
+  }
+
+  .deck-stage {
+    width: clamp(340px, 100svh - 340px, 480px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    min-width: 0;
+    scroll-margin-top: 100px;
+  }
+
+  .deck-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 12px;
+    max-width: none;
+    margin-top: 0;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: center;
+  }
+
+  @media (max-width: 960px) {
+    .deck-hero {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 32px;
+    }
+
+    .deck-stage {
+      width: min(480px, 100%);
+      justify-self: center;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .deck-hero {
+      row-gap: 28px;
+    }
+
+    .deck-copy .tl-actions {
+      width: 100%;
+    }
+  }
+</style>

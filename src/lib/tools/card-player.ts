@@ -101,8 +101,12 @@ export const mountCards = (root: HTMLElement, options: Options = {}) => {
     });
   };
 
+  const bar = root.querySelector<HTMLElement>('[data-fs="bar"]');
+  const tap = root.querySelector<HTMLElement>('[data-fs="tap"]');
+
   const render = () => {
     const current = queue[0];
+    if (bar) bar.style.width = `${(Math.min(remembered + 1, cards.length) / Math.max(1, cards.length)) * 100}%`;
     parts.play.hidden = !current;
     parts.done.hidden = Boolean(current);
     parts.total.textContent = String(cards.length);
@@ -112,6 +116,7 @@ export const mountCards = (root: HTMLElement, options: Options = {}) => {
     parts.kickerBack.innerHTML = current.kicker;
     parts.front.innerHTML = current.front;
     parts.hint.innerHTML = current.hint;
+    if (tap) tap.innerHTML = current.hint;
     parts.back.innerHTML = current.back;
     parts.backSub.innerHTML = current.backSub;
     parts.backSub.hidden = current.backSub === "";

@@ -1,0 +1,370 @@
+---
+// The topic of a deck's cards, chosen from a dropdown: on a computer the design system's
+// Menu/Popover (Figma 1765:57391) with List/Nav item rows (1697:58870), on a phone its bottom
+// sheet (1821:80783). One <dialog> serves both; deck-page.ts reads the rows ([data-deck-topic]).
+interface Props {
+  label: string;
+  close: string;
+  topics: { value: string; name: string; count: number; titles?: string[] }[];
+}
+
+const { label, close, topics } = Astro.props;
+---
+
+<div class="tp" data-topic-picker>
+  <button class="tp-trigger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label={`${label}: ${topics[0].name}`} data-tp-label={label} data-tp-open>
+    <span data-deck-topic-name>{topics[0].name}</span>
+    <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z" /></svg>
+  </button>
+
+  <dialog class="tp-panel" aria-label={label} data-lenis-prevent data-tp-panel>
+    <div class="tp-head" data-tp-head>
+      <span class="tp-grabber" aria-hidden="true"></span>
+      <p class="tp-title">{label}</p>
+      <button class="tp-close" type="button" aria-label={close} data-tp-close>
+        <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z" /></svg>
+      </button>
+    </div>
+    <ul class="tp-list" role="list">
+      {topics.map((topic, index) => (
+        <li>
+          <button
+            class="tp-row"
+            type="button"
+            aria-pressed={index === 0 ? "true" : "false"}
+            data-deck-topic={topic.value}
+            data-deck-topics={topic.titles && JSON.stringify(topic.titles)}
+          >
+            <span class="tp-name">{topic.name}</span>
+            <span class="tp-count">{topic.count}</span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  </dialog>
+</div>
+
+<script>
+  const phone = matchMedia("(max-width: 760px)");
+
+  document.querySelectorAll<HTMLElement>("[data-topic-picker]").forEach((root) => {
+    const open = root.querySelector<HTMLButtonElement>("[data-tp-open]");
+    const panel = root.querySelector<HTMLDialogElement>("[data-tp-panel]");
+    const head = root.querySelector<HTMLElement>("[data-tp-head]");
+    if (!open || !panel || !head) return;
+    const rows = Array.from(panel.querySelectorAll<HTMLButtonElement>("[data-deck-topic]"));
+
+    const show = () => {
+      if (phone.matches) panel.showModal();
+      else panel.show();
+      open.setAttribute("aria-expanded", "true");
+      rows.find((row) => row.getAttribute("aria-pressed") === "true")?.focus();
+    };
+    const hide = () => {
+      if (panel.open) panel.close();
+    };
+
+    open.addEventListener("click", () => (panel.open ? hide() : show()));
+    root.querySelector("[data-tp-close]")?.addEventListener("click", hide);
+    rows.forEach((row) =>
+      row.addEventListener("click", () => {
+        hide();
+        open.focus({ preventScroll: true });
+      }),
+    );
+    panel.addEventListener("close", () => {
+      open.setAttribute("aria-expanded", "false");
+      panel.style.translate = "";
+    });
+    // The sheet's backdrop belongs to the dialog itself, so a tap on it lands on the panel.
+    panel.addEventListener("click", (event) => {
+      if (event.target === panel) hide();
+    });
+    document.addEventListener("pointerdown", (event) => {
+      if (panel.open && !phone.matches && event.target instanceof Node && !root.contains(event.target)) hide();
+    });
+    root.addEventListener("focusout", (event) => {
+      if (!phone.matches && event.relatedTarget instanceof Node && !root.contains(event.relatedTarget)) hide();
+    });
+    root.addEventListener("keydown", (event) => {
+      if (!panel.open) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        hide();
+        open.focus({ preventScroll: true });
+      }
+      const step = event.key === "ArrowDown" ? 1 : event.key === "ArrowUp" ? -1 : 0;
+      if (!step) return;
+      event.preventDefault();
+      const at = rows.findIndex((row) => row === document.activeElement);
+      rows[(at + step + rows.length) % rows.length]?.focus();
+    });
+    // A layout change (a turned phone) would leave a sheet open as a dropdown, so it closes.
+    phone.addEventListener("change", hide);
+
+    // The sheet follows a finger pulling its head down and closes past a third of the way.
+    let from: number | null = null;
+    head.addEventListener("pointerdown", (event) => {
+      if (!phone.matches || (event.target instanceof Element && event.target.closest("button"))) return;
+      from = event.clientY;
+      head.setPointerCapture(event.pointerId);
+    });
+    head.addEventListener("pointermove", (event) => {
+      if (from !== null) panel.style.translate = `0 ${Math.max(0, event.clientY - from)}px`;
+    });
+    const release = (event: PointerEvent) => {
+      if (from === null) return;
+      const pulled = event.clientY - from;
+      from = null;
+      if (pulled > panel.offsetHeight / 3) hide();
+      else panel.style.translate = "";
+    };
+    head.addEventListener("pointerup", release);
+    head.addEventListener("pointercancel", release);
+  });
+</script>
+
+<style>
+  .tp {
+    --tp-surface: #ffffff;
+    --tp-line: #e8e8e8;
+    --tp-hover: #f4f4f4;
+    --tp-press: #e8e8e8;
+    --tp-ink: #1c1c1c;
+    --tp-ink-2: #383838;
+    --tp-count: #707070;
+    --tp-sheet: #f4f4f4;
+    --tp-grabber: #dddddd;
+    --tp-shadow: 0 0 32px rgba(16, 16, 18, 0.12);
+    position: relative;
+    min-width: 0;
+  }
+
+  :global(html[data-theme="dark"]) .tp {
+    --tp-surface: #2a2a2a;
+    --tp-line: #383838;
+    --tp-hover: #383838;
+    --tp-press: #464646;
+    --tp-ink: #f4f4f4;
+    --tp-ink-2: #dddddd;
+    --tp-count: #bababa;
+    --tp-sheet: #232323;
+    --tp-grabber: #545454;
+    --tp-shadow: 0 0 16px rgba(16, 16, 18, 0.32);
+  }
+
+  .tp button {
+    border: 0;
+    cursor: pointer;
+  }
+
+  .tp .tp-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    min-height: 40px;
+    padding: 9px 11px 9px 15px;
+    border: 1px solid var(--tp-line);
+    border-radius: 12px;
+    background: var(--tp-surface);
+    color: var(--tp-ink);
+    font: 500 14px/20px var(--tl-body);
+  }
+
+  .tp-trigger span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .tp-trigger svg {
+    flex-shrink: 0;
+    transition: rotate 0.2s ease;
+  }
+
+  .tp-trigger[aria-expanded="true"] svg {
+    rotate: 180deg;
+  }
+
+  .tp-trigger:hover {
+    background: var(--tp-hover);
+  }
+
+  .tp-panel {
+    position: absolute;
+    inset: calc(100% + 8px) auto auto 0;
+    z-index: 10;
+    width: 320px;
+    max-width: calc(100vw - 40px);
+    max-height: 420px;
+    margin: 0;
+    padding: 8px;
+    border: 1px solid var(--tp-hover);
+    border-radius: 12px;
+    background: var(--tp-surface);
+    box-shadow: var(--tp-shadow);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+
+  .tp-panel[open] {
+    animation: tp-drop 0.16s ease-out;
+  }
+
+  .tp-head {
+    display: none;
+  }
+
+  .tp-list {
+    display: grid;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .tp-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    min-height: 36px;
+    padding: 8px;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--tp-ink-2);
+    font: 500 14px/20px var(--tl-body);
+    text-align: left;
+  }
+
+  .tp-count {
+    flex-shrink: 0;
+    color: var(--tp-count);
+    font: 400 12px/16px var(--tl-body);
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (hover: hover) {
+    .tp-row:hover {
+      background: var(--tp-hover);
+    }
+  }
+
+  .tp-row:active {
+    background: var(--tp-press);
+  }
+
+  .tp-row[aria-pressed="true"] {
+    background: var(--tp-hover);
+    color: var(--tp-ink);
+    font-weight: 600;
+  }
+
+  @keyframes tp-drop {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+  }
+
+  @keyframes tp-rise {
+    from {
+      transform: translateY(100%);
+    }
+  }
+
+  @media (max-width: 760px) {
+    .tp .tp-trigger {
+      min-height: 44px;
+    }
+
+    .tp-panel {
+      position: fixed;
+      inset: auto 0 0;
+      width: 100%;
+      max-width: none;
+      max-height: 85dvh;
+      padding: 0 16px calc(16px + env(safe-area-inset-bottom));
+      border: 0;
+      border-radius: 24px 24px 0 0;
+      background: var(--tp-sheet);
+      box-shadow: 0 -8px 48px rgba(0, 0, 0, 0.18);
+    }
+
+    .tp-panel[open] {
+      animation: tp-rise 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .tp-panel::backdrop {
+      background: rgba(14, 14, 14, 0.4);
+    }
+
+    .tp-head {
+      position: sticky;
+      top: 0;
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr) 36px;
+      align-items: center;
+      gap: 4px 12px;
+      padding: 4px 0 8px;
+      background: var(--tp-sheet);
+      touch-action: none;
+    }
+
+    .tp-grabber {
+      grid-column: 1 / -1;
+      justify-self: center;
+      width: 56px;
+      height: 4px;
+      margin-block: 0 4px;
+      border-radius: 2px;
+      background: var(--tp-grabber);
+    }
+
+    .tp-title {
+      grid-column: 2;
+      color: var(--tp-ink-2);
+      font: 600 16px/20px var(--tl-body);
+      text-align: center;
+    }
+
+    .tp-close {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      padding: 0;
+      border-radius: 12px;
+      background: none;
+      color: var(--tp-ink-2);
+    }
+
+    .tp-list {
+      gap: 0;
+      padding: 8px;
+      border-radius: 16px;
+      background: var(--tp-surface);
+    }
+
+    .tp-row {
+      min-height: 48px;
+      padding: 12px 8px;
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+
+  /* The page behind the open sheet stands still. */
+  :global(html:has(.tp-panel:modal)) {
+    overflow: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tp-panel[open] {
+      animation: none;
+    }
+  }
+</style>

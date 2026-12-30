@@ -4,6 +4,7 @@ import ReturnCurve from "@site/components/tools/ReturnCurve.astro";
 import Breadcrumb from "@kit/components/Breadcrumb.astro";
 import FaqAccordion from "@kit/components/FaqAccordion.astro";
 import { UPDATED_UK, appHrefUk, curveUk, examUk, nmtOverviewSource, toolPaths } from "@site/data/tools/shared-uk";
+import SaveToFluxo from "@site/components/tools/SaveToFluxo.astro";
 import SubjectTiles from "@site/components/tools/SubjectTiles.astro";
 import { NMT_SUBJECTS, SUBJECT_NAMES } from "@site/data/nmt-official/subjects";
 import { subjectPath } from "@site/data/tools/nmt-subjects-uk";
@@ -39,10 +40,10 @@ const initialCards = decks.filter((deck) => deck.on).reduce((sum, deck) => sum +
 const initialNew = Math.ceil(initialCards / learnDays);
 
 const faq = [
-  { question: "Що потрібно здавати на НМТ-2027?", answer: "За моделлю НМТ-2026 — чотири тести: українська мова, математика й історія України обов'язкові, четвертий — на вибір (українська література, іноземна мова, біологія, хімія, фізика або географія). Модель 2027 ще не затверджена." },
-  { question: "Коли НМТ-2027?", answer: "УЦОЯО ще не оголосив дату. Лічильник рахує до 20 травня 2027 — у 2026 році основна сесія тривала з 20 травня до 25 червня. Дату оновимо, щойно МОН її затвердить." },
+  { question: "Що потрібно здавати на НМТ-2027?", answer: "За моделлю НМТ-2026 – чотири тести: українська мова, математика й історія України обов'язкові, четвертий – на вибір (українська література, іноземна мова, біологія, хімія, фізика або географія). Модель 2027 ще не затверджена." },
+  { question: "Коли НМТ-2027?", answer: "УЦОЯО ще не оголосив дату. Лічильник рахує до 20 травня 2027 – у 2026 році основна сесія тривала з 20 травня до 25 червня. Дату оновимо, щойно МОН її затвердить." },
   { question: "Як рахується план?", answer: "Беремо всі картки вибраних колод і ділимо на дні до іспиту, залишивши останні три тижні тільки на повторення. Повторення додаються за розкладом: що краще знаєш, то рідше картка повертається." },
-  { question: "А якщо почну пізно?", answer: "План перерахується: нових карток на день стане більше. Якщо до іспиту менше місяця, краще взяти одну колоду і пройти її, ніж три — наполовину." },
+  { question: "А якщо почну пізно?", answer: "План перерахується: нових карток на день стане більше. Якщо до іспиту менше місяця, краще взяти одну колоду і пройти її, ніж три – наполовину." },
   { question: "Чи можна підготуватися до НМТ безкоштовно?", answer: "Колоди НМТ, тести і план на цьому сайті безкоштовні й без реєстрації. Щоб Fluxo нагадував повторювати твої конспекти, потрібен вхід, теж безкоштовний." },
 ];
 ---
@@ -57,7 +58,6 @@ const faq = [
     <div class="tl-wrap tl-hero-grid hub-hero">
       <div class="tl-hero-copy">
         <Breadcrumb items={[{ label: "Fluxo", href: "/uk/" }, { label: "НМТ" }]} />
-        <span class="tl-eyebrow">НМТ-2027</span>
         <h1 class="tl-h1">Скільки днів до НМТ-2027 <em>і як усе встигнути</em></h1>
         <p class="tl-lead">Лічильник днів до НМТ-2027, план підготовки на кожен день, офіційні тести НМТ минулих років з усіх 12 предметів і готові колоди. Без реєстрації.</p>
         <p class="tl-meta">
@@ -74,7 +74,7 @@ const faq = [
           <span class="hub-days tl-num" data-days-to={examUk.examDate}>{days}</span>
           <span class="hub-days-label">днів<br />до НМТ-2027</span>
         </div>
-        <p class="hub-count-note">Орієнтовно до 20 травня · дату НМТ-2027 ще не затвердили</p>
+        <p class="hub-count-note">Орієнтовно до 20 травня. Дату НМТ-2027 ще не затвердили</p>
         <ol class="hub-weeks" aria-label={`${weeks} тижнів до іспиту`}>
           {weekMonths.map((month) => (
             <li class="hub-month">
@@ -152,25 +152,24 @@ const faq = [
         <div class="subject">
           <div class="subject-head">
             <h3 class="tl-h3">{SUBJECT_NAMES[subject].name}</h3>
-            <a href={subjectPath(subject)}>Усе {SUBJECT_NAMES[subject].of} →</a>
+            <a class="tl-more" href={subjectPath(subject)}>Усе {SUBJECT_NAMES[subject].of}</a>
           </div>
           <SubjectTiles tiles={subjectTilesUk(subject, "hub")} />
         </div>
       ))}
+    </div>
+  </section>
 
-      <div class="subject">
-        <div class="subject-head">
-          <h3 class="tl-h3">Будь-який предмет</h3>
-        </div>
-        <div class="decks">
-          <a class="deck deck--generator" href={toolPaths.generator}>
-            <span class="deck-kind">Свій конспект</span>
-            <span class="deck-title">Зроби колоду зі свого конспекту</span>
-            <span class="deck-meta">Встав текст з будь-якого предмета — отримаєш тест і картки за 20 секунд</span>
-            <span class="deck-go">Генератор тестів →</span>
-          </a>
-        </div>
-      </div>
+  <section class="tl-section">
+    <div class="tl-wrap">
+      <SaveToFluxo
+        title="Є свій конспект? <em>Зроби з нього колоду</em>"
+        text="Встав текст з будь-якого предмета й отримаєш тест і картки за 20 секунд. Збережи їх у Fluxo, і він нагадає повторити саме тоді, коли почнеш забувати."
+        cta="Зробити свою колоду"
+        target={{ kind: "generator" }}
+        fineprint="Спробувати можна без реєстрації. Застосунок Fluxo безкоштовний: він доступний у вебі, на Android та iPhone."
+        curve={curveUk}
+      />
     </div>
   </section>
 
@@ -183,18 +182,18 @@ const faq = [
       <ol class="tl-tips hub-steps" role="list">
         <li>
           <h3>Дізнайся формат</h3>
-          <p>За моделлю 2026 року НМТ — це чотири тести: українська мова, математика й історія України обов'язкові, четвертий предмет обираєш сам. Модель 2027 ще не затверджена, тож стеж за оновленнями УЦОЯО.</p>
+          <p>За моделлю 2026 року НМТ – це чотири тести: українська мова, математика й історія України обов'язкові, четвертий предмет обираєш сам. Модель 2027 ще не затверджена, тож стеж за оновленнями УЦОЯО.</p>
         </li>
         <li>
           <h3>Почни з того, що треба пам'ятати</h3>
-          <p>Дати, персоналії, наголоси, формули — це база, яку логікою не виведеш. Її вчать потроху щодня: 5–10 хвилин карток з грудня дають більше, ніж вихідні над підручником у травні.</p>
+          <p>Дати, персоналії, наголоси, формули – це база, яку логікою не виведеш. Її вчать потроху щодня: 5–10 хвилин карток з грудня дають більше, ніж вихідні над підручником у травні.</p>
         </li>
         <li>
-          <h3>З березня — тести за темами</h3>
-          <p>Коли база вже в пам'яті, переходь до тестів за темами, а у квітні — до демоваріантів і тестів минулих років на час. Так тренуєш формат завдань, а не лише факти.</p>
+          <h3>З березня – тести за темами</h3>
+          <p>Коли база вже в пам'яті, переходь до тестів за темами, а у квітні – до демоваріантів і тестів минулих років на час. Так тренуєш формат завдань, а не лише факти.</p>
         </li>
         <li>
-          <h3>Останні три тижні — тільки повторення</h3>
+          <h3>Останні три тижні – тільки повторення</h3>
           <p>Нового вже не бери, повторюй те, що починаєш забувати. Для цього план вище й залишає три тижні без нових карток.</p>
         </li>
       </ol>
@@ -329,9 +328,7 @@ const faq = [
   }
 
   .hub-month-label {
-    font: 600 12px/1 var(--tl-display);
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font: 500 12px/1 var(--tl-body);
     color: var(--tl-ink-3);
   }
 
@@ -407,8 +404,6 @@ const faq = [
 
   .plan-label {
     font: var(--tl-kicker);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: var(--tl-ink);
   }
 
@@ -500,18 +495,7 @@ const faq = [
     gap: 16px;
     padding-bottom: 12px;
     margin-bottom: 14px;
-    border-bottom: 2px solid var(--tl-ink);
-  }
-
-  .subject-head a {
-    color: var(--tl-violet);
-    font-weight: 500;
-    text-decoration: none;
-  }
-
-  .subject-head a:hover {
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    border-bottom: 1px solid var(--tl-divider);
   }
 
   .hub-steps {
@@ -525,7 +509,6 @@ const faq = [
   .hub-steps h3::before {
     content: counter(step) ".\00a0";
     color: var(--tl-violet);
-    font-family: var(--tl-display);
   }
 
   .hub-why {
@@ -558,12 +541,19 @@ const faq = [
     }
 
     .plan-big .tl-num {
-      font-size: 72px;
+      font-size: 64px;
     }
 
     .subject-head {
       flex-direction: column;
       gap: 6px;
+    }
+  }
+
+  /* Display/lg, the largest size of the design system: no bigger number on a phone. */
+  @media (max-width: 600px) {
+    .hub-days {
+      font-size: 64px;
     }
   }
 </style>

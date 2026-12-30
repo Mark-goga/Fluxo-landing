@@ -1,0 +1,28 @@
+---
+// The "read next" cards of every tool, deck and NMT page. The kind above the title is always
+// shown as the design system's tags ("Колода · Історія" → two tags), never as a capitals line.
+import Tag from "./Tag.astro";
+import { tagParts } from "@site/lib/tools/tag-label";
+import type { RelatedLink } from "@site/data/tools/shared-uk";
+
+interface Props {
+  links: RelatedLink[];
+}
+
+const { links } = Astro.props;
+---
+
+<div class="tl-related">
+  {links.map((link) => (
+    <a class="tl-sheet" href={link.href}>
+      <span class="tl-related-tags">
+        {tagParts(link.kind).map((label, index, all) => (
+          <Tag color={index === all.length - 1 ? "info" : "gray"}>{label}</Tag>
+        ))}
+      </span>
+      <h3>{link.title}</h3>
+      <p>{link.text}</p>
+      <span class="tl-related-go">{link.go}</span>
+    </a>
+  ))}
+</div>

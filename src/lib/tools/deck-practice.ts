@@ -2,6 +2,7 @@
 // page renders a first set at build time and the browser draws new sets from the same data.
 // Every string returned here is safe HTML.
 import type { Deck, DeckItem } from "@site/data/decks/deck-schema";
+import { dateLabel, hasYear, yearsLabel } from "./date-label";
 import { escapeHtml } from "./html";
 import { shuffled, type Random } from "./random";
 import { parseStress, stressedWordsHtml, stressHtml, stressTextHtml, vowelPositions } from "./stress";
@@ -50,8 +51,14 @@ const fill = (template: string, value: string): string => template.replace("{x}"
 
 type Located = { item: DeckItem; topic: number };
 
+// An item as the page writes it: the years of the date and person decks get their "р." or "рр.".
+const shown = (deck: Deck, item: DeckItem): DeckItem => {
+  if (deck.kind === "date") return { ...item, front: dateLabel(item.front) };
+  return deck.kind === "person" && item.extra ? { ...item, extra: yearsLabel(item.extra) } : item;
+};
+
 const locate = (deck: Deck): Located[] =>
-  deck.topics.flatMap((topic, index) => topic.items.map((item) => ({ item, topic: index })));
+  deck.topics.flatMap((topic, index) => topic.items.map((item) => ({ item: shown(deck, item), topic: index })));
 
 // Distractors come from the same period first, then from the nearest ones: a wrong answer
 // from the same century is what makes a date test worth taking.
@@ -200,12 +207,42 @@ const cardOf = (deck: Deck, item: DeckItem, topic: string, copy: DeckPracticeCop
   };
 };
 
+// The cards of a period start with exact years; those known only to the century come after them.
+// The table keeps the plain timeline.
+const cardOrder = (deck: Deck, items: DeckItem[]): DeckItem[] =>
+  deck.kind === "date" ? [...items.filter((item) => hasYear(item.front)), ...items.filter((item) => !hasYear(item.front))] : items;
+
 export const deckCards = (deck: Deck, copy: DeckPracticeCopy): PracticeCard[] =>
-  deck.topics.flatMap((topic) => topic.items.map((item) => cardOf(deck, item, topic.title, copy)));
+  deck.topics.flatMap((topic) => cardOrder(deck, topic.items).map((item) => cardOf(deck, shown(deck, item), topic.title, copy)));
 
 // Rule 32 of the plan: every item twice before the exam, rounded up.
 export const cardsPerDay = (items: number, daysLeft: number): number | null =>
   daysLeft > 0 ? Math.ceil((items * 2) / daysLeft) : null;
+
+// The filters over a deck: the page's own short periods, or one per topic, where the parts of a
+// long topic ("Іменники, частина 1", "Іменники, частина 2") are one filter.
+export type DeckPeriod = { label: string; ids: string[]; titles: string[] };
+
+export const deckPeriods = (deck: Deck, periods?: { label: string; topics: string[] }[]): DeckPeriod[] => {
+  const named =
+    periods ??
+    deck.topics.reduce<{ label: string; topics: string[] }[]>((all, topic) => {
+      const label = topic.title.replace(/, (частина|část|Teil|parte|partie|del|deel|część) \d+$/, "");
+      const same = all.find((period) => period.label === label);
+      return same
+        ? all.map((period) => (period === same ? { ...period, topics: [...period.topics, topic.key] } : period))
+        : [...all, { label, topics: [topic.key] }];
+    }, []);
+  return named.map(({ label, topics }) => ({
+    label,
+    ids: topics,
+    titles: topics.map((key) => {
+      const topic = deck.topics.find((entry) => entry.key === key);
+      if (!topic) throw new Error(`deck ${deck.slug} has no topic "${key}"`);
+      return topic.title;
+    }),
+  }));
+};
 
 export type DeckRow = { key: string; value: string; extra?: string };
 export type DeckGroup = { id: string; title: string; range: string; rows: DeckRow[] };
@@ -226,8 +263,8 @@ export const deckGroups = (deck: Deck, copy: DeckPracticeCopy): DeckGroup[] =>
   deck.topics.map((topic) => ({
     id: topic.key,
     title: topic.title,
-    range: topic.range,
-    rows: topic.items.map((item) => rowOf(deck, item, copy)),
+    range: deck.kind === "date" || deck.kind === "person" ? dateLabel(topic.range) : topic.range,
+    rows: topic.items.map((item) => rowOf(deck, shown(deck, item), copy)),
   }));
 
 export const pluralUk = (count: number, words: { one: string; few: string; many: string }): string => {

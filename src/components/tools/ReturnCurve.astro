@@ -244,8 +244,20 @@ const areaPath = `M0,${y(0)} L${withPoints.join(" L")} L${W},${y(0)} Z`;
   }
 
   @media (max-width: 560px) {
-    .rc-days li:nth-child(2) {
-      display: none;
+    /* All five labels do not fit in one line: every second one drops to the next. */
+    .rc-days {
+      height: 38px;
+      font-size: 12px;
+    }
+
+    .rc-days li:nth-child(even) {
+      top: 18px;
+    }
+  }
+
+  @media (max-width: 360px) {
+    .rc-days {
+      font-size: 11px;
     }
   }
 

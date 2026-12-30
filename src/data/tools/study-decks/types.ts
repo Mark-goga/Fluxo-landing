@@ -12,6 +12,10 @@ export type StudyDeckUi = {
   home: string;
   topicsAria: string;
   allTopics: string;
+  // The word before the count: "Karte 1 / 102".
+  card: string;
+  close: string;
+  clearSearch: string;
   updated: string;
   updatedDate: string;
   // With the language's colon: "Source :", "Źródło:".

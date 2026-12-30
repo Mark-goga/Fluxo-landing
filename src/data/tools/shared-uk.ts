@@ -91,8 +91,16 @@ export const flashcardLabelsUk = {
   forgot: "Не пам'ятаю",
   remember: "Пам'ятаю",
   of: "з",
-  done: "Усі картки цього кола запам'ятав. Ще коло — і вони протримаються довше.",
+  done: "Усі картки цього кола запам'ятав. Ще коло – і вони протримаються довше.",
   restart: "Ще коло",
+};
+
+// The cards and the test in the app's own look (`app` in FlashcardStage and QuizPlayer).
+export const appCardLabelsUk = {
+  ...flashcardLabelsUk,
+  forgot: "Повторити",
+  remember: "Знаю",
+  done: "Ти знаєш усі картки цього кола. Пройди ще раз, і вони запам'ятаються надовше.",
 };
 
 export const quizLabelsUk = {
@@ -109,15 +117,24 @@ export const quizLabelsUk = {
   again: "Новий набір",
   mistakesAgain: "Повторити помилки",
   mistakesTitle: "Варто повторити",
-  perfect: "Без жодної помилки. Повтори за кілька днів — тоді й видно, що залишилось надовго.",
+  perfect: "Без жодної помилки. Повтори за кілька днів – тоді й видно, що залишилось надовго.",
   zoomClose: "Закрити зображення",
+};
+
+export const appQuizLabelsUk = {
+  ...quizLabelsUk,
+  right: "Правильно",
+  wrong: "Не зовсім",
+  statQuestions: "Питань",
+  statAccuracy: "Точність",
+  statTime: "Час",
 };
 
 // The NMT-format test page adds hints for its matching, order and three-of-seven tasks.
 export const nmtQuizLabelsUk = {
   ...quizLabelsUk,
   multiple: "Обери три відповіді із семи.",
-  order: "Натискай події по черзі: першою — найдавнішу.",
+  order: "Натискай події по черзі: першою – найдавнішу.",
   match: "Для кожного рядка 1–4 обери одну літеру. Одна літера зайва.",
   result: "{ok} з {all} завдань правильно",
   again: "Новий набір",
@@ -127,8 +144,8 @@ export const nmtQuizLabelsUk = {
 export const officialCopyUk = {
   rightAnswer: "Правильна відповідь:",
   share: "Так відповіли {value} учасників НМТ.",
-  commonMistake: "Найчастіша помилка — {letter} ({value}).",
-  fullScore: "Повністю правильно — {value} учасників НМТ.",
+  commonMistake: "Найчастіша помилка – {letter} ({value}).",
+  fullScore: "Повністю правильно – {value} учасників НМТ.",
   noStats: "",
   context: "Текст до завдань {range}",
   groups: "У кожній колонці обери одну цифру.",
@@ -184,7 +201,7 @@ export const relatedUk: Record<keyof typeof toolPaths, RelatedLink> = {
   physicsInstruments: deckLink("physicsInstruments", "physics", "Вимірювальні прилади", "Що вимірює кожен прилад, картки і тест."),
   physicsScientists: deckLink("physicsScientists", "physics", "Вчені-фізики та їхні відкриття", "Закони і відкриття фізиків, картки і тест."),
   mathTrigonometry: deckLink("mathTrigonometry", "math", "Значення тригонометричних функцій", "sin, cos, tg і ctg основних кутів, картки і тест."),
-  englishForms: deckLink("englishForms", "english", "Неправильна множина і ступені порівняння", "Child — children, good — better — best: картки і тест."),
+  englishForms: deckLink("englishForms", "english", "Неправильна множина і ступені порівняння", "Child – children, good – better – best: картки і тест."),
   germanArticles: deckLink("germanArticles", "german", "Артиклі der, die, das", "Рід німецьких іменників з перекладом, картки і тест."),
   frenchGender: deckLink("frenchGender", "french", "Рід французьких іменників", "Le чи la: іменники, у яких легко помилитися."),
   spanishGender: deckLink("spanishGender", "spanish", "Рід іспанських іменників", "El чи la: іменники-винятки, картки і тест."),

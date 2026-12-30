@@ -108,8 +108,18 @@ export const mountDeckPage = (root: HTMLElement) => {
   const cards = mountCards(cardsRoot, { save: data.deck.slug });
   const showTopic = (topic: string | null) => {
     chips.forEach((chip) => chip.setAttribute("aria-pressed", String((chip.dataset.deckTopic || null) === topic)));
-    const chosen: PlayableCard[] = data.cards.filter((card) => topic === null || card.topic === topic);
+    // A chip may stand for several topics of the deck (data-deck-topics); its name is then only its own.
+    const chip = chips.find((entry) => topic !== null && entry.dataset.deckTopic === topic);
+    const topics = z.array(z.string()).parse(JSON.parse(chip?.dataset.deckTopics ?? JSON.stringify([topic ?? ""])));
+    const chosen: PlayableCard[] = data.cards.filter((card) => topic === null || topics.includes(card.topic));
     cards.load(chosen, topic ?? undefined);
+    // The dropdown (TopicPicker) shows the chosen topic on its button.
+    const name = root.querySelector<HTMLElement>("[data-deck-topic-name]");
+    const button = name?.closest<HTMLButtonElement>("button");
+    const picked = chips.find((entry) => (entry.dataset.deckTopic || null) === topic);
+    if (!name || !button || !picked) return;
+    name.textContent = topic ?? picked.firstElementChild?.textContent ?? "";
+    button.setAttribute("aria-label", `${button.dataset.tpLabel}: ${name.textContent}`);
   };
 
   const build = (draw: Draw) =>
@@ -121,6 +131,7 @@ export const mountDeckPage = (root: HTMLElement) => {
   };
 
   const quiz = mountQuiz(quizRoot, {
+    confirm: quizRoot.classList.contains("qp--app"),
     labels: data.quizLabels,
     letters: data.letters,
     onAnswer: (answer) => {
