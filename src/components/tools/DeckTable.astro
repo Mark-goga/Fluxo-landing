@@ -52,7 +52,7 @@ const { groups, columns, keyStyle = "number", source, tools } = Astro.props;
         <h3 id={`${group.id}-title`} class="tl-h3">{group.title}</h3>
         <span class="tl-num dt-range">{group.range}</span>
       </div>
-      <table class:list={["dt-table", `dt-table--${keyStyle}`]}>
+      <table class:list={["tl-table dt-table", `dt-table--${keyStyle}`]}>
         <thead>
           <tr>
             <th scope="col">{columns[0]}</th>
@@ -239,30 +239,12 @@ const { groups, columns, keyStyle = "number", source, tools } = Astro.props;
     white-space: nowrap;
   }
 
-  .dt-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 16px;
-    line-height: 1.45;
-  }
-
   .dt-table thead {
     position: absolute;
     width: 1px;
     height: 1px;
     overflow: hidden;
     clip: rect(0 0 0 0);
-  }
-
-  .dt-table tr {
-    border-bottom: 1px solid var(--tl-line-strong);
-  }
-
-  .dt-table th,
-  .dt-table td {
-    padding: 14px 12px 14px 0;
-    text-align: left;
-    vertical-align: baseline;
   }
 
   .dt-table tbody th {
@@ -303,11 +285,6 @@ const { groups, columns, keyStyle = "number", source, tools } = Astro.props;
 
   .dt-table td {
     color: var(--tl-ink-2);
-  }
-
-  .dt-table tr:hover td,
-  .dt-table tr:hover th {
-    background: var(--tl-sheet-glass);
   }
 
   .dt-extra {

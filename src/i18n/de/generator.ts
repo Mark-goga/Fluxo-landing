@@ -1,5 +1,6 @@
 import type { GeneratorPageContent } from "@site/components/tools/GeneratorPage.astro";
 import { localeConfig } from "@site/config/locales";
+import { gradePagePaths } from "@site/data/tools/grades/registry";
 
 const sampleText =
   "Die Französische Revolution\nDie Französische Revolution begann 1789. Am 14. Juli 1789 stürmten Pariser Bürger die Bastille, ein Gefängnis und Symbol der königlichen Macht. Im August 1789 verabschiedete die Nationalversammlung die Erklärung der Menschen- und Bürgerrechte.\n\n1791 erhielt Frankreich eine Verfassung und wurde eine konstitutionelle Monarchie. Im September 1792 wurde die Republik ausgerufen, und im Januar 1793 wurde König Ludwig XVI. hingerichtet.\n\nVon 1793 bis 1794 herrschte die Schreckensherrschaft unter Maximilien de Robespierre. Nach seinem Sturz übernahm 1795 das Direktorium die Regierung. 1799 ergriff Napoleon Bonaparte durch einen Staatsstreich die Macht.";
@@ -196,6 +197,13 @@ export const generator: GeneratorPageContent = {
   ],
   relatedTitle: "Mehr von Fluxo",
   related: [
+    {
+      kind: "Rechner",
+      title: "Notenrechner",
+      text: "Notendurchschnitt mit Gewichtung und die Note, die du in der nächsten Arbeit brauchst.",
+      href: gradePagePaths.deAverage,
+      go: "Schnitt berechnen",
+    },
     {
       kind: "Kostenlose Karteikarten",
       title: "Unregelmäßige Verben Englisch",

@@ -1,5 +1,6 @@
 import { storeLinks } from "@site/config/stores";
 import { aboutPath, blogLocales, downloadPath, homePath, localeConfig, type SiteLocale } from "@site/config/locales";
+import { gradePageEntries } from "@site/data/tools/grades/registry";
 
 // The header menu and the footer columns of every language, built here once: each language
 // gives only its words, so every one of them has the same menu, the same columns in the same
@@ -41,6 +42,7 @@ export function toolLinks(locale: SiteLocale, words: SiteLinkWords): Link[] {
     { label: words.tools.generator, href: config.generator },
     ...(config.englishVerbs && words.tools.englishVerbs ? [{ label: words.tools.englishVerbs, href: config.englishVerbs }] : []),
     ...(config.englishWords && words.tools.englishWords ? [{ label: words.tools.englishWords, href: config.englishWords }] : []),
+    ...gradePageEntries.filter((page) => page.locale === locale).map((page) => ({ label: page.footerLabel, href: page.path })),
     ...(words.tools.answers ?? []),
   ];
 }

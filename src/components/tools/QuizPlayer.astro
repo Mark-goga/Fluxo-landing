@@ -43,7 +43,7 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
       <ul class:list={["qp-options", firstHasMediaOptions && "qp-options--media", firstLetters && "qp-options--letters"]} role="list" data-qp="options">
         {!first?.open && !first?.rows && first?.options.map((option, index) => (
           <li>
-            <button class="qp-option" type="button" data-index={index} aria-pressed="false">
+            <button class="tl-option qp-option" type="button" data-index={index} aria-pressed="false">
               <span class="qp-letter">{(first?.letters ?? letters)[index]}</span>
               <span class="qp-text" set:html={option} />
               <span class="qp-verdict" aria-hidden="true"></span>
@@ -194,25 +194,10 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
     grid-template-columns: 34px minmax(0, 1fr) 24px;
     align-items: center;
     gap: 12px;
-    min-height: var(--tl-control);
     padding: 9px 12px;
-    border-radius: var(--tl-radius-sm);
-    border: 1px solid var(--tl-line-strong);
-    background: transparent;
-    color: var(--tl-ink);
     font: 400 16px/1.4 var(--tl-body);
     text-align: left;
     overflow-wrap: break-word;
-    cursor: pointer;
-  }
-
-  .qp-option:hover:not(:disabled) {
-    border-color: var(--tl-violet);
-    background: var(--tl-violet-soft);
-  }
-
-  .qp-option:disabled {
-    cursor: default;
   }
 
   .qp-letter {
@@ -226,11 +211,6 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
     color: var(--tl-ink-2);
   }
 
-  .qp-option.is-right {
-    border-color: var(--tl-ok);
-    background: var(--tl-ok-soft);
-  }
-
   .qp-option.is-right .qp-letter {
     background: var(--tl-ok);
     color: #fff;
@@ -240,11 +220,6 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
     content: "✓";
     color: var(--tl-ok);
     font-weight: 700;
-  }
-
-  .qp-option.is-wrong {
-    border-color: var(--tl-bad);
-    background: var(--tl-bad-soft);
   }
 
   .qp-option.is-wrong .qp-letter {
@@ -302,21 +277,6 @@ const firstHasMediaOptions = first?.options.some(hasMedia) ?? false;
   .qp-note {
     font-size: var(--tl-text-sm);
     color: var(--tl-violet);
-  }
-
-  .qp-option.is-picked {
-    border-color: var(--tl-violet);
-    background: var(--tl-violet-soft);
-  }
-
-  .qp-option.is-picked.is-right {
-    border-color: var(--tl-ok);
-    background: var(--tl-ok-soft);
-  }
-
-  .qp-option.is-picked.is-wrong {
-    border-color: var(--tl-bad);
-    background: var(--tl-bad-soft);
   }
 
   /* Where a task comes from (year, variant, number, topic): a caption line, not part of the

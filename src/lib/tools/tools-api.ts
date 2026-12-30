@@ -11,6 +11,7 @@ export type GenerateRequest = {
   text: string;
   kind: ToolKind;
   locale: string;
+  appLocale: string;
   page: string;
   turnstileToken: string;
 };

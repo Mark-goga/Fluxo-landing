@@ -2,6 +2,7 @@ import type { SeoLink } from "@kit/lib/pages/seo-links";
 import { localeConfig, siteLocales, type SiteLocale } from "@site/config/locales";
 import { NMT_SUBJECTS, SUBJECT_NAMES } from "@site/data/nmt-official/subjects";
 import { answerPages } from "@site/data/answers/registry";
+import { gradePageEntries } from "@site/data/tools/grades/registry";
 import { subjectPath } from "@site/data/tools/nmt-subjects-uk";
 
 // The /go link of every group of SEO pages (kit lib/pages/seo-links.ts): an NMT subject with all its
@@ -37,6 +38,7 @@ const groups: readonly Group[] = [
     const path = deckOf(locale, "englishWords");
     return path ? [{ slug: `s-fx-words-${locale}`, landingPath: path, note: `English words by topic · ${locale}` }] : [];
   }),
+  ...gradePageEntries.map(({ slug, path, note }) => ({ slug, landingPath: path, note })),
   ...answerPages.map((page) => ({
     slug: `s-fx-${page.group}-${page.locale}`,
     landingPath: page.path,

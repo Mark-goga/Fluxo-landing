@@ -5,6 +5,7 @@ import ToolPage from "./ToolPage.astro";
 import GeneratorTool from "./GeneratorTool.astro";
 import SaveToFluxo from "./SaveToFluxo.astro";
 import RelatedCards from "./RelatedCards.astro";
+import Steps from "./Steps.astro";
 import Breadcrumb from "@kit/components/Breadcrumb.astro";
 import FaqAccordion from "@kit/components/FaqAccordion.astro";
 import type { LocaleKey } from "@kit/config/site";
@@ -86,33 +87,7 @@ const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDe
       <div class="tl-section-head tl-section-head--center">
         <h2 class="tl-h2">{page.steps.title}</h2>
       </div>
-      <ol class="tl-steps" data-reveal>
-        {page.steps.items.map((step, index) => {
-          const last = index === page.steps.items.length - 1;
-          const beforeLast = index === page.steps.items.length - 2;
-          return (
-            <li class:list={["tl-step", last && "tl-step--last"]} style={`--step: ${index}`}>
-              <span class="tl-step-box" aria-hidden="true">
-                <svg class="tl-step-frame"><rect x="1" y="1" rx="19" /></svg>
-                <span class="tl-step-num">{index + 1}</span>
-              </span>
-              {!last && (
-                <span class="tl-step-link" aria-hidden="true">
-                  <svg class="tl-step-wave" viewBox="0 0 100 120" preserveAspectRatio="none">
-                    <path d={index % 2 === 0 ? "M0 36C38 14 56 84 100 84" : "M0 84C44 106 62 36 100 36"} />
-                  </svg>
-                  <svg class="tl-step-down" viewBox="0 0 2 100" preserveAspectRatio="none"><path d="M1 0V100" /></svg>
-                  {beforeLast && <svg class="tl-step-tip" width="10" height="16" viewBox="0 0 10 16"><path d="M1.5 1.5 8.5 8l-7 6.5" /></svg>}
-                </span>
-              )}
-              <div class="tl-step-copy">
-                <h3 class="tl-h3">{step.title}</h3>
-                <p>{step.text}</p>
-              </div>
-            </li>
-          );
-        })}
-      </ol>
+      <Steps steps={page.steps.items} />
     </div>
   </section>
 

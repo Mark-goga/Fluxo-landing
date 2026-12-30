@@ -16,6 +16,8 @@ describe("fluxo /go links", () => {
     assert.equal(seoCampaign("/pl/fiszki/czasowniki-nieregularne-angielski/"), "s-fx-verbs-pl");
     assert.equal(seoCampaign("/pl/fiszki/slowka-angielskie/"), "s-fx-words-pl");
     assert.equal(seoCampaign("/tools/notes-to-flashcards/"), "s-fx-cards-en");
+    assert.equal(seoCampaign("/de/notenrechner/"), "s-fx-calc-de");
+    assert.equal(seoCampaign("/de/notenpunkte-in-noten/"), "s-fx-points-de");
     assert.throws(() => seoCampaign("/uk/nmt/new-page/"));
   });
 

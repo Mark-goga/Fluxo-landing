@@ -152,7 +152,7 @@ const faq = [
         <div class="subject">
           <div class="subject-head">
             <h3 class="tl-h3">{SUBJECT_NAMES[subject].name}</h3>
-            <a class="tl-more" href={subjectPath(subject)}>Усе {SUBJECT_NAMES[subject].of}</a>
+            <a class="tl-caret-link" href={subjectPath(subject)}>Усе {SUBJECT_NAMES[subject].of}</a>
           </div>
           <SubjectTiles tiles={subjectTilesUk(subject, "hub")} />
         </div>

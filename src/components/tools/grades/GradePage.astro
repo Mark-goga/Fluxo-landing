@@ -1,0 +1,160 @@
+---
+// A grade calculator page: the tool on the first screen, a worked example, the country's tables and
+// sources, questions people ask, and the way on to a test from the visitor's own notes.
+import ToolPage from "../ToolPage.astro";
+import RelatedCards from "../RelatedCards.astro";
+import SaveToFluxo from "../SaveToFluxo.astro";
+import Steps from "../Steps.astro";
+import GradeCalculator from "./GradeCalculator.astro";
+import ScoreConverter from "./ScoreConverter.astro";
+import Breadcrumb from "@kit/components/Breadcrumb.astro";
+import FaqAccordion from "@kit/components/FaqAccordion.astro";
+import { webApplicationLd } from "@kit/lib/pages/structured-data";
+import { generatorPaths } from "@site/data/tools/pages";
+import { generatorTexts } from "@site/i18n";
+import type { GradePageContent } from "@site/data/tools/grades/types";
+
+interface Props {
+  page: GradePageContent;
+}
+
+const { page } = Astro.props;
+const onwardHref = generatorPaths[page.locale];
+const { curve } = generatorTexts[page.locale].save;
+const jsonLd = webApplicationLd({ name: page.metaTitle, description: page.metaDescription, path: page.path, inLanguage: page.locale, category: "EducationalApplication" });
+---
+
+<ToolPage locale={page.locale} title={page.metaTitle} description={page.metaDescription} routePath={page.path} jsonLd={jsonLd}>
+  <section class="tl-hero gp">
+    <div class="tl-wrap">
+      <div class="tl-hero-copy gp-copy">
+        <Breadcrumb items={page.breadcrumbs} />
+        <h1 class="tl-h1 gp-h1" set:html={page.titleHtml} />
+        <p class="tl-lead">{page.lead}</p>
+      </div>
+      {page.tools.map((tool, index) => (
+        <div class:list={["gp-tool", index > 0 && "gp-tool--next"]} id={index === 0 ? "tool" : undefined}>
+          {tool.kind === "average" ? (
+            <GradeCalculator rules={tool.rules} copy={tool.copy} onwardHref={onwardHref} routePath={page.path} />
+          ) : (
+            <ScoreConverter rules={tool.rules} copy={tool.copy} onwardHref={onwardHref} />
+          )}
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {page.tables.map((table) => (
+    <section class="tl-section" id={table.id}>
+      <div class="tl-wrap">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">{table.title}</h2>
+          <p>{table.text}</p>
+        </div>
+        <div class="gp-table-scroll">
+          <table class="tl-table gp-table">
+            <thead><tr>{table.columns.map((column) => <th scope="col">{column}</th>)}</tr></thead>
+            <tbody>
+              {table.rows.map(([first, ...cells]) => (
+                <tr><th scope="row">{first}</th>{cells.map((cell) => <td>{cell}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {table.note && <p class="tl-meta">{table.note}</p>}
+      </div>
+    </section>
+  ))}
+
+  <section class="tl-section">
+    <div class="tl-wrap">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">{page.example.title}</h2>
+        <p>{page.example.text}</p>
+      </div>
+      <Steps steps={page.example.steps} />
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap">
+      <SaveToFluxo {...page.save} curve={curve} ctaHref={onwardHref} />
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap tl-faq">
+      <div class="tl-section-head"><h2 class="tl-h2">{page.faqTitle}</h2></div>
+      <FaqAccordion items={page.faq} />
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap tl-split">
+      <div class="tl-section-head">
+        <h2 class="tl-h2">{page.sources.title}</h2>
+        <p>{page.sources.text}</p>
+      </div>
+      <ul class="tl-tips" role="list">
+        {page.sources.items.map((source) => (
+          <li><h3>{source.title}</h3><p>{source.text} <a href={source.href} rel="noopener" target="_blank">{source.link}</a></p></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="tl-section">
+    <div class="tl-wrap">
+      <div class="tl-section-head"><h2 class="tl-h2">{page.relatedTitle}</h2></div>
+      <RelatedCards links={page.related} />
+    </div>
+  </section>
+</ToolPage>
+
+<style>
+  .gp {
+    padding-top: clamp(20px, 2.4vw, 32px);
+  }
+
+  .gp-copy .crumb {
+    margin-bottom: 14px;
+  }
+
+  .gp-h1 {
+    margin: 0 0 12px;
+    font-size: clamp(34px, 4vw, 54px);
+  }
+
+  .gp-tool {
+    margin-top: clamp(20px, 2.2vw, 28px);
+  }
+
+  .gp-tool--next {
+    margin-top: clamp(40px, 5vw, 64px);
+  }
+
+  .gp-table-scroll {
+    overflow-x: auto;
+  }
+
+  .gp-table thead th {
+    font: var(--tl-kicker);
+    color: var(--tl-ink-3);
+    border-bottom: 1px solid var(--tl-line-strong);
+  }
+
+  .gp-table tbody th {
+    color: var(--tl-ink);
+    font-weight: 560;
+  }
+
+  @media (max-width: 640px) {
+    .gp-table {
+      font-size: 15px;
+    }
+
+    .gp-table thead th {
+      font-size: 12px;
+    }
+  }
+</style>

@@ -4,6 +4,7 @@ import { NMT_SUBJECTS, SUBJECT_NAMES, type NmtSubject } from "@site/data/nmt-off
 import { officialPath, subjectContentUk, subjectPath } from "./nmt-subjects-uk";
 import { toolPaths } from "./shared-uk";
 import { localeConfig, siteLocales } from "@site/config/locales";
+import { gradePageEntries } from "./grades/registry";
 
 // Every tool and NMT page: all of them are indexed, linked from the site and listed in the
 // sitemap with their priority. `cover` is the page's own OG image in public/assets/covers/
@@ -56,6 +57,7 @@ export const toolPages: ToolPageEntry[] = [
   { path: localeConfig.pt.englishWords, priority: "0.8", cover: "tool-words-pt", coverAlt: "Flashcards com palavras em inglês, tradução e pronúncia no Fluxo" },
   { path: localeConfig.cs.englishWords, priority: "0.8", cover: "tool-words-cs", coverAlt: "Kartičky s\u00a0anglickými slovíčky, překladem a výslovností ve Fluxo" },
   { path: localeConfig.nl.englishWords, priority: "0.8", cover: "tool-words-nl", coverAlt: "Flashcards met Engelse woordjes, vertaling en uitspraak in Fluxo" },
+  ...gradePageEntries.map(({ path, priority, cover, coverAlt }) => ({ path, priority, cover, coverAlt })),
   { path: toolPaths.englishVerbs, priority: "0.8", cover: "tool-nmt-english", coverAlt: officialCoverAlt("english") },
   { path: toolPaths.germanVerbs, priority: "0.7", cover: "tool-nmt-german", coverAlt: officialCoverAlt("german") },
   { path: toolPaths.frenchVerbs, priority: "0.7", cover: "tool-nmt-french", coverAlt: officialCoverAlt("french") },
