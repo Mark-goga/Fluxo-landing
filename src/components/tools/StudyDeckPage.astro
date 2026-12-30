@@ -123,8 +123,8 @@ const searchEmpty = page.table.searchEmpty.split("{x}");
           <p>{page.table.text}</p>
         </div>
         <div class="sd-search" data-sd-search>
-          <label class="sd-search-label" for="sd-search-input">{page.table.searchLabel}</label>
-          <div class="sd-search-field">
+          <label class="tl-field-label" for="sd-search-input">{page.table.searchLabel}</label>
+          <div class="tl-input sd-search-field">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
             <input id="sd-search-input" type="search" autocomplete="off" spellcheck="false" placeholder={page.table.searchPlaceholder} data-sd-search-input />
           </div>
@@ -263,28 +263,15 @@ const searchEmpty = page.table.searchEmpty.split("{x}");
     margin-bottom: 24px;
   }
 
-  .sd-search-label {
-    font: var(--tl-kicker);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--tl-ink-3);
-  }
-
   .sd-search-field {
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: 0 16px;
-    border: 1px solid var(--tl-line-strong);
-    border-radius: var(--tl-radius-sm);
-    background: var(--tl-sheet);
-    color: var(--tl-ink-3);
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
   }
 
-  .sd-search-field:focus-within {
-    border-color: var(--tl-violet);
-    box-shadow: 0 0 0 3px var(--tl-violet-soft);
+  .sd-search-field svg {
+    flex-shrink: 0;
+    color: var(--tl-ink-3);
   }
 
   .sd-search-field input {

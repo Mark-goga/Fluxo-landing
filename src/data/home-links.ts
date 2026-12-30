@@ -3,7 +3,7 @@ import { answerCopy } from "@site/data/answers";
 import { answerPages } from "@site/data/answers/registry";
 import { landingContent } from "@site/data/locales";
 import { relatedUk } from "@site/data/tools/shared-uk";
-import { generatorTexts, studyDeckTexts } from "@site/i18n";
+import { generatorTexts, gradePageTexts, studyDeckTexts } from "@site/i18n";
 
 // The cards on each language's home page that lead to its pages people search for: the verb deck,
 // the generator, the answer pages, and the NMT in Ukrainian. Titles and descriptions are the pages'
@@ -19,6 +19,11 @@ const deckLinks = (locale: SiteLocale): HomeLink[] =>
     .filter((deck) => deck.locale === locale)
     .map((deck) => ({ href: deck.path, title: deck.metaTitle, text: deck.metaDescription }));
 
+const gradeLinks = (locale: SiteLocale): HomeLink[] =>
+  gradePageTexts
+    .filter((page) => page.locale === locale)
+    .map((page) => ({ href: page.path, title: page.metaTitle, text: page.metaDescription }));
+
 const generatorLink = (locale: SiteLocale): HomeLink => {
   const page = generatorTexts[locale];
   return { href: page.routePath, title: page.metaTitle, text: page.metaDescription };
@@ -32,7 +37,7 @@ const answerLinks = (locale: SiteLocale): HomeLink[] =>
     .filter((page) => page.locale === locale && page.path !== NOT_ON_HOME)
     .map(({ path }) => ({ href: path, title: answerCopy[path].title, text: answerCopy[path].metaDescription }));
 
-const linksOf = (locale: SiteLocale) => [...(examLinks[locale] ?? []), ...deckLinks(locale), generatorLink(locale), ...answerLinks(locale)];
+const linksOf = (locale: SiteLocale) => [...(examLinks[locale] ?? []), ...deckLinks(locale), ...gradeLinks(locale), generatorLink(locale), ...answerLinks(locale)];
 
 // The section carries the name the footer already gives these pages: "Free tools".
 const titleOf = (locale: SiteLocale) => {

@@ -3,9 +3,12 @@ import type { GeneratorPageContent } from "@site/components/tools/GeneratorPage.
 import { siteLocales, type SiteLocale, type StudyLocale, type WordsLocale } from "@site/config/locales";
 import type { AboutContent } from "@site/data/about";
 import type { LandingContent } from "@site/data/locales";
+import type { GradePageContent } from "@site/data/tools/grades/types";
 import type { StudyDeckContent, StudyDeckUi } from "@site/data/tools/study-decks/types";
 import * as cs from "./cs";
 import * as de from "./de";
+import { gradeAverage as gradeAverageDe } from "./de/grade-average";
+import { gradePoints as gradePointsDe } from "./de/grade-points";
 import * as en from "./en";
 import * as es from "./es";
 import * as fr from "./fr";
@@ -58,3 +61,6 @@ export const studyDeckTexts: StudyDeckContent[] = [
   ...studyLocales.map((locale) => texts[locale].englishVerbs),
   ...siteLocales.filter(hasWords).map((locale) => texts[locale].englishWords),
 ];
+
+// The grade calculators: every country has its own rules, so a page exists only where it was written.
+export const gradePageTexts: GradePageContent[] = [gradeAverageDe, gradePointsDe];

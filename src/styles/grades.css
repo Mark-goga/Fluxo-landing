@@ -1,0 +1,506 @@
+/* Layout of the grade calculators (src/components/tools/grades/). Every control is a shared one from
+   tools.css. Global, because the changing parts are drawn from strings that scoped styles cannot reach. */
+.gc {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+.gc [hidden] {
+  display: none !important;
+}
+
+.gc-tabs {
+  justify-self: start;
+}
+
+.gc-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.gc-panel > .tl-sheet,
+.gc-output > .tl-sheet {
+  padding: var(--tl-pad);
+  background: var(--tl-sheet);
+}
+
+.gc-input {
+  display: grid;
+  gap: 22px;
+}
+
+.gc-output {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+.gc .tl-chip {
+  justify-content: center;
+  min-width: var(--tl-control-sm);
+  min-height: var(--tl-control-sm);
+  border-radius: 12px;
+}
+
+.gc-group + .gc-group,
+.gc-shares {
+  padding-top: 22px;
+  border-top: 1px solid var(--tl-line-strong);
+}
+
+.gc-group-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.gc-group-title {
+  font-size: var(--tl-text-lg);
+  font-weight: 560;
+  letter-spacing: -0.01em;
+}
+
+.gc-group-head .tl-num {
+  font-size: 18px;
+  color: var(--tl-violet);
+}
+
+.gc-hint,
+.gc-note,
+.gc-empty,
+.gc-outcomes-title {
+  font-size: var(--tl-text-sm);
+  line-height: 1.5;
+}
+
+/* ── Tapping grades in ── */
+.gc-keys {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.gc-keys--many {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+
+.gc-key {
+  font-size: 22px;
+}
+
+.gc-typed {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.gc-typed .tl-input {
+  flex: 1 1 120px;
+  max-width: 200px;
+}
+
+.gc-typed .tl-error {
+  flex-basis: 100%;
+}
+
+.gc-chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 14px;
+}
+
+.gc .gc-chip {
+  font: 600 20px/1 var(--tl-display);
+}
+
+.gc-editor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--tl-paper);
+  font-size: var(--tl-text-sm);
+}
+
+.gc-editor > b {
+  color: var(--tl-ink);
+  font-weight: 560;
+}
+
+.gc-editor .tl-chips {
+  align-items: center;
+}
+
+.gc-shares {
+  display: grid;
+  gap: 12px;
+}
+
+.gc-settings-body {
+  display: grid;
+  gap: 14px;
+  padding-top: 8px;
+}
+
+.gc-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.gc-saved {
+  font-size: var(--tl-text-xs);
+}
+
+/* ── The result ── */
+.gc-result {
+  position: relative;
+}
+
+.gc-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.gc-figures {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 8px 40px;
+}
+
+.gc-figure {
+  display: grid;
+  gap: 8px;
+}
+
+.gc-figure span {
+  font-size: var(--tl-text-sm);
+}
+
+.gc-figure b {
+  font-size: 72px;
+  line-height: 0.9;
+}
+
+.gc-figure--final b {
+  color: var(--tl-violet);
+}
+
+.gc-note {
+  margin-top: 16px;
+}
+
+.gc-peek {
+  display: none;
+}
+
+/* ── The next grade ── */
+.gc-goal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.gc-field-row {
+  display: grid;
+  gap: 8px;
+}
+
+.gc-next {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 110px;
+  gap: 10px;
+}
+
+.gc-next-weight:only-child {
+  grid-column: 1 / -1;
+}
+
+.gc-answer {
+  font-weight: 500;
+  text-wrap: pretty;
+}
+
+.gc-outcomes-title {
+  margin: 16px 0 8px;
+}
+
+.gc-outcomes {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(44px, 1fr));
+  gap: 6px;
+}
+
+.gc-outcome {
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+  padding: 10px 0;
+  color: var(--tl-ink-2);
+  font-size: var(--tl-text-xs);
+  line-height: 1;
+}
+
+.gc-outcome b {
+  font-size: 26px;
+}
+
+.gc-outcome.is-right b {
+  color: var(--tl-ok);
+}
+
+.gc-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.gc-onward {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  font-size: var(--tl-text-sm);
+  line-height: 1.5;
+}
+
+.gc-onward p {
+  flex: 1 1 200px;
+}
+
+.gc-print-foot {
+  display: none;
+}
+
+/* ── Points and percent ── */
+.gs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.gs-cell,
+.gc-limit {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 14px;
+  font: 500 var(--tl-text-sm)/50px var(--tl-body);
+}
+
+.gs-cell b {
+  font-size: 24px;
+}
+
+.gs-cell[aria-pressed="true"] b,
+.gc-limit.is-picked b {
+  color: var(--tl-violet);
+}
+
+.gs-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.gs-own-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.gs-own-grid label {
+  display: grid;
+  gap: 6px;
+  font-size: var(--tl-text-xs);
+}
+
+.gc-share-line {
+  margin-bottom: 12px;
+  color: var(--tl-ink);
+  font-weight: 500;
+}
+
+.gc-cards {
+  list-style: none;
+  display: grid;
+}
+
+.gc-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2px 20px;
+  padding: 14px 0;
+  border-top: 1px solid var(--tl-line-strong);
+}
+
+.gc-card:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.gc-card:last-child {
+  padding-bottom: 0;
+}
+
+.gc-card-name {
+  color: var(--tl-ink);
+  font-weight: 560;
+}
+
+.gc-card b {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  font-size: 52px;
+  line-height: 1;
+  color: var(--tl-violet);
+}
+
+.gc-card small,
+.gc-card-next {
+  font-size: var(--tl-text-sm);
+  line-height: 1.4;
+}
+
+.gc-limits {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(108px, 1fr));
+  gap: 6px;
+}
+
+.gc-limit {
+  padding: 0 12px;
+}
+
+.gc-limit b {
+  font-size: 19px;
+}
+
+@media (max-width: 900px) {
+  .gc-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .gc-peek {
+    position: sticky;
+    bottom: 10px;
+    z-index: 3;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0 -8px -8px;
+    padding: 10px 16px;
+    border-radius: 16px;
+    background: var(--tl-violet);
+    color: #fff;
+    font-size: var(--tl-text-sm);
+    box-shadow: 0 8px 22px rgba(76, 39, 227, 0.28);
+  }
+
+  .gc-peek span {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .gc-peek b {
+    font-size: 24px;
+    line-height: 1.1;
+    color: inherit;
+  }
+}
+
+@media (max-width: 640px) {
+  .gc-tabs {
+    justify-self: stretch;
+  }
+
+  .gc-figure b {
+    font-size: 60px;
+  }
+
+  .gc-keys--many {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .gs-cell {
+    padding: 0 10px;
+  }
+
+  .gc-onward .tl-btn {
+    flex: 1 1 100%;
+  }
+}
+
+/* ── Print: the calculator alone ── */
+@media print {
+  html[data-print="grades"] body :not(:has([data-gc]), [data-gc], [data-gc] *) {
+    display: none !important;
+  }
+
+  html[data-print="grades"],
+  html[data-print="grades"] body,
+  html[data-print="grades"] body :has([data-gc]) {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+  }
+
+  html[data-print="grades"] .gc {
+    --tl-ink: #0e0e0e;
+    --tl-ink-2: #333;
+    --tl-paper: #f3f3f3;
+    --tl-sheet: #fff;
+    --tl-line-strong: #ccc;
+    --tl-violet: #4c27e3;
+    --tl-violet-soft: #ece7ff;
+    --tl-violet-ink: #3a1fb0;
+    --tl-ok: #138a55;
+    --tl-ok-soft: #e3f5ec;
+    --tl-bad-soft: #fbe8e8;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  html[data-print="grades"] :is(.gc-tabs, .gc-keys, .gc-typed, .gc-editor, .tl-more, .gc-tools, .gc-onward, .gc-peek, .tl-range, .gc-next, [data-gc-share]:not([aria-pressed="true"]), [data-gc-goal]:not([aria-pressed="true"])) {
+    display: none !important;
+  }
+
+  html[data-print="grades"] .gc-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html[data-print="grades"] .gc .tl-sheet {
+    box-shadow: none;
+    border: 1px solid #ccc;
+  }
+
+  html[data-print="grades"] .gc-print-foot {
+    display: block;
+    font-size: 11px;
+  }
+}
