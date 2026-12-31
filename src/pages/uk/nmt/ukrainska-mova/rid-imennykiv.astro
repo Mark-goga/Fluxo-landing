@@ -1,6 +1,16 @@
 ---
 import DeckPage from "@site/components/tools/DeckPage.astro";
+import NounGenderList from "@site/components/tools/NounGenderList.astro";
+import NounGenderLookup from "@site/components/tools/NounGenderLookup.astro";
+import { decks } from "@site/data/decks";
 import { ukrainianGenderDeck } from "@site/data/tools/deck-subjects-uk";
+import { nounGenderCopyUk, nounGroupsUk } from "@site/data/tools/noun-gender-uk";
+import { nounAnswers } from "@site/lib/tools/noun-gender";
+
+const groups = nounAnswers(decks.ukrainianGender, nounGroupsUk, nounGenderCopyUk);
 ---
 
-<DeckPage deck={ukrainianGenderDeck} />
+<DeckPage deck={ukrainianGenderDeck}>
+  <NounGenderLookup slot="lookup" groups={groups} />
+  <NounGenderList slot="answers" groups={groups} />
+</DeckPage>

@@ -3,6 +3,7 @@ import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
 import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
+import { boostDollarLast as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 // The home page in this language. Its blog column links the site's own tools: there is no blog in this language.
 const links: SiteLinkWords = {
@@ -153,7 +154,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "9,99 $",
+        amount: boost.monthly,
         period: "/ mnd",
         description: "Få mest mulig ut av Fluxo",
         featured: true,
@@ -162,8 +163,8 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Betalingsperiode",
           defaultPlan: "monthly",
-          monthly: { label: "Månedlig", amount: "9,99 $", period: "/ mnd", note: "Betales hver måned" },
-          yearly: { label: "Årlig", amount: "95,99 $", period: "/ år", note: "Bare 8,00 $/mnd", saveLabel: "−20 %" },
+          monthly: { label: "Månedlig", amount: boost.monthly, period: "/ mnd", note: "Betales hver måned" },
+          yearly: { label: "Årlig", amount: boost.yearly, period: "/ år", note: `Bare ${boost.yearlyPerMonth}/mnd`, saveLabel: `−${boostSaving} %` },
         },
         features: [
           { text: "Ubegrenset med områder og notater", included: true },
@@ -293,15 +294,15 @@ export const landing: LandingContent = {
         },
         {
           name: "Boost (månedlig)",
-          price: "9.99",
+          price: boostOffer.monthly,
           priceCurrency: "USD",
           description: "Ubegrenset med områder og notater, opptil 10 000 bilder og filer og 25× mer KI. 7 dager gratis.",
         },
         {
           name: "Boost (årlig)",
-          price: "95.99",
+          price: boostOffer.yearly,
           priceCurrency: "USD",
-          description: "Boost med årlig betaling – 8,00 $/mnd, spar 20 %. 7 dager gratis.",
+          description: `Boost med årlig betaling – ${boost.yearlyPerMonth}/mnd, spar ${boostSaving} %. 7 dager gratis.`,
         },
       ],
     },

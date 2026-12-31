@@ -3,6 +3,7 @@ import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-link
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { siteConfig } from "@kit/config/site";
 import { storeLinks, webAppLinks } from "@site/config/stores";
+import { boostDollarLast as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 const links: SiteLinkWords = {
   columns: { product: "Produkt", company: "Unternehmen", tools: "Kostenlose Tools" },
@@ -163,7 +164,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "9,99 $",
+        amount: boost.monthly,
         period: "/ Monat",
         description: "Schöpfe dein volles Lernpotenzial aus",
         featured: true,
@@ -172,8 +173,8 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Abrechnungszeitraum",
           defaultPlan: "monthly",
-          monthly: { label: "Monatlich", amount: "9,99 $", period: "/ Monat", note: "Monatliche Abrechnung" },
-          yearly: { label: "Jährlich", amount: "95,99 $", period: "/ Jahr", note: "Nur 8,00 $/Monat", saveLabel: "−20 %" },
+          monthly: { label: "Monatlich", amount: boost.monthly, period: "/ Monat", note: "Monatliche Abrechnung" },
+          yearly: { label: "Jährlich", amount: boost.yearly, period: "/ Jahr", note: `Nur ${boost.yearlyPerMonth}/Monat`, saveLabel: `−${boostSaving} %` },
         },
         features: [
           { text: "Unbegrenzte Wissensräume und Notizen", included: true },
@@ -300,8 +301,8 @@ export const landing: LandingContent = {
       operatingSystem: "Web, iOS, Android",
       offers: [
         { name: "Free", price: "0", priceCurrency: "USD", description: "Perfekt für den Einstieg in Fluxo — 3 Wissensräume, 300 Notizen, 50 Fotos & Dateien, Importe und 400 KI-Credits pro Monat." },
-        { name: "Boost (monatlich)", price: "9.99", priceCurrency: "USD", description: "Unbegrenzte Wissensräume und Notizen, bis zu 10.000 Fotos & Dateien und 25× mehr KI. 7 Tage kostenlos." },
-        { name: "Boost (jährlich)", price: "95.99", priceCurrency: "USD", description: "Boost mit jährlicher Abrechnung — 8,00 $/Monat, 20 % gespart. 7 Tage kostenlos." },
+        { name: "Boost (monatlich)", price: boostOffer.monthly, priceCurrency: "USD", description: "Unbegrenzte Wissensräume und Notizen, bis zu 10.000 Fotos & Dateien und 25× mehr KI. 7 Tage kostenlos." },
+        { name: "Boost (jährlich)", price: boostOffer.yearly, priceCurrency: "USD", description: `Boost mit jährlicher Abrechnung — ${boost.yearlyPerMonth}/Monat, ${boostSaving} % gespart. 7 Tage kostenlos.` },
       ],
     },
   },

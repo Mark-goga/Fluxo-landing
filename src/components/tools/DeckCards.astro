@@ -1,0 +1,29 @@
+---
+// The flashcards of a deck page with the topic dropdown above them: beside the title, or in their
+// own section when the first screen holds a table.
+import type { CardLabels } from "@site/data/tools/types";
+import type { DeckPeriod, PracticeCard } from "@site/lib/tools/deck-practice";
+import FlashcardStage from "./FlashcardStage.astro";
+import TopicPicker from "./TopicPicker.astro";
+
+interface Props {
+  cards: PracticeCard[];
+  kind: "year" | "word" | "formula" | "text";
+  label: string;
+  labels: CardLabels;
+  periods: DeckPeriod[];
+  topicLabel: string;
+  allTopics: string;
+  close: string;
+}
+
+const { cards, kind, label, labels, periods, topicLabel, allTopics, close } = Astro.props;
+const topics = [
+  { value: "", name: allTopics, count: cards.length },
+  ...periods.map(({ label, titles }) => ({ value: label, name: label, titles, count: cards.filter((card) => titles.includes(card.topic)).length })),
+];
+---
+
+<FlashcardStage first={cards[0]} kind={kind} total={cards.length} labels={labels} app={{ label, details: true }}>
+  {periods.length > 1 && <TopicPicker slot="head" label={topicLabel} close={close} topics={topics} />}
+</FlashcardStage>

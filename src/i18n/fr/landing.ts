@@ -3,6 +3,7 @@ import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
 import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
+import { boostDollarLast as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 const links: SiteLinkWords = {
   columns: { product: "Produit", company: "Entreprise", tools: "Outils gratuits" },
@@ -144,7 +145,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "9,99 $",
+        amount: boost.monthly,
         period: "/ mois",
         description: "Pour aller plus loin dans tes révisions",
         featured: true,
@@ -153,13 +154,13 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Période de facturation",
           defaultPlan: "monthly",
-          monthly: { label: "Mensuel", amount: "9,99 $", period: "/ mois", note: "Facturé chaque mois" },
+          monthly: { label: "Mensuel", amount: boost.monthly, period: "/ mois", note: "Facturé chaque mois" },
           yearly: {
             label: "Annuel",
-            amount: "95,99 $",
+            amount: boost.yearly,
             period: "/ an",
-            note: "Soit 8,00 $/mois",
-            saveLabel: "−20 %",
+            note: `Soit ${boost.yearlyPerMonth}/mois`,
+            saveLabel: `−${boostSaving} %`,
           },
         },
         features: [
@@ -293,15 +294,15 @@ export const landing: LandingContent = {
         },
         {
           name: "Boost (mensuel)",
-          price: "9.99",
+          price: boostOffer.monthly,
           priceCurrency: "USD",
           description: "Espaces de connaissances et notes illimités, jusqu’à 10 000 photos et fichiers, et 25× plus d’IA. 7 jours gratuits.",
         },
         {
           name: "Boost (annuel)",
-          price: "95.99",
+          price: boostOffer.yearly,
           priceCurrency: "USD",
-          description: "Boost facturé à l’année : 8,00 $/mois, soit 20 % d’économie. 7 jours gratuits.",
+          description: `Boost facturé à l’année : ${boost.yearlyPerMonth}/mois, soit ${boostSaving} % d’économie. 7 jours gratuits.`,
         },
       ],
     },

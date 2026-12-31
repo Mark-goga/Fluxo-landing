@@ -3,6 +3,7 @@ import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
 import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
+import { boostDollarLast as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 const links: SiteLinkWords = {
   columns: { product: "Produkt", company: "Firma", tools: "Darmowe narzędzia" },
@@ -139,7 +140,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "9,99 $",
+        amount: boost.monthly,
         period: "/ mies.",
         description: "Ucz się na pełnych obrotach",
         featured: true,
@@ -148,13 +149,13 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Okres rozliczeniowy",
           defaultPlan: "monthly",
-          monthly: { label: "Miesięcznie", amount: "9,99 $", period: "/ mies.", note: "Płatność co miesiąc" },
+          monthly: { label: "Miesięcznie", amount: boost.monthly, period: "/ mies.", note: "Płatność co miesiąc" },
           yearly: {
             label: "Rocznie",
-            amount: "95,99 $",
+            amount: boost.yearly,
             period: "/ rok",
-            note: "Tylko 8,00 $ miesięcznie",
-            saveLabel: "−20%",
+            note: `Tylko ${boost.yearlyPerMonth} miesięcznie`,
+            saveLabel: `−${boostSaving}%`,
           },
         },
         features: [
@@ -288,15 +289,15 @@ export const landing: LandingContent = {
         },
         {
           name: "Boost (miesięcznie)",
-          price: "9.99",
+          price: boostOffer.monthly,
           priceCurrency: "USD",
           description: "Nieograniczona liczba przestrzeni wiedzy i notatek, do 10 000 zdjęć i plików oraz 25× więcej AI. 7 dni za darmo.",
         },
         {
           name: "Boost (rocznie)",
-          price: "95.99",
+          price: boostOffer.yearly,
           priceCurrency: "USD",
-          description: "Boost z płatnością roczną – 8,00 $ miesięcznie, 20% taniej. 7 dni za darmo.",
+          description: `Boost z płatnością roczną – ${boost.yearlyPerMonth} miesięcznie, ${boostSaving}% taniej. 7 dni za darmo.`,
         },
       ],
     },

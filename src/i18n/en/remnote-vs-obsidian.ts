@@ -1,4 +1,5 @@
 import type { AnswerCopy } from "@kit/lib/pages/answer-page";
+import { boostDollarFirst as boost } from "@site/config/pricing";
 
 export const remnoteVsObsidian: AnswerCopy = {
   metaTitle: "RemNote vs Obsidian: Which One to Study With",
@@ -55,7 +56,7 @@ export const remnoteVsObsidian: AnswerCopy = {
           "Built in: each note comes back when you start forgetting it",
           "On your device, synced to your account",
           "Web, iOS, Android",
-          "Free; Boost $9.99 a month",
+          `Free; Boost ${boost.monthly} a month`,
         ],
         own: true,
       },

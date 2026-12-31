@@ -8,8 +8,7 @@ import { webAppAuth } from "@site/config/stores";
 import type { CardLabels } from "@site/data/tools/types";
 import type { DeckPeriod, PracticeCard } from "@site/lib/tools/deck-practice";
 import { saveHref } from "@site/lib/tools/save-target";
-import FlashcardStage from "./FlashcardStage.astro";
-import TopicPicker from "./TopicPicker.astro";
+import DeckCards from "./DeckCards.astro";
 
 interface Props {
   breadcrumbs: { label: string; href?: string }[];
@@ -31,22 +30,22 @@ interface Props {
   close: string;
   updated: string;
   source: { word: string; label: string; href: string };
+  // With it the slot "aside" stands beside the title and the flashcards get their own section below.
+  cardsSection?: { title: string; text: string };
 }
 
-const { breadcrumbs, titleHtml, lead, slug, page, fallback, saveLabel, testLabel, cards, cardKind, cardLabel, cardLabels, periods, topicLabel, allTopics, close, updated, source } =
+const { breadcrumbs, titleHtml, lead, slug, page, fallback, saveLabel, testLabel, cards, cardKind, cardLabel, cardLabels, periods, topicLabel, allTopics, close, updated, source, cardsSection } =
   Astro.props;
-const topics = [
-  { value: "", name: allTopics, count: cards.length },
-  ...periods.map(({ label, titles }) => ({ value: label, name: label, titles, count: cards.filter((card) => titles.includes(card.topic)).length })),
-];
+const deckCards = { cards, kind: cardKind, label: cardLabel, labels: cardLabels, periods, topicLabel, allTopics, close };
 ---
 
 <section class="tl-hero">
-  <div class="tl-wrap deck-hero">
+  <div class:list={["tl-wrap deck-hero", cardsSection && "deck-hero--aside"]}>
     <div class="deck-crumb"><Breadcrumb items={breadcrumbs} /></div>
     <div class="tl-hero-center deck-copy">
       <h1 class="tl-h1" set:html={titleHtml} />
       <p class="tl-lead">{lead}</p>
+      <slot name="lookup" />
       <div class="tl-actions">
         <a
           class="tl-btn tl-btn--primary"
@@ -65,10 +64,8 @@ const topics = [
         <div class="tl-captcha" data-deck-captcha></div>
       </div>
     </div>
-    <div class="deck-stage" id="cards">
-      <FlashcardStage first={cards[0]} kind={cardKind} total={cards.length} labels={cardLabels} app={{ label: cardLabel, details: true }}>
-        {periods.length > 1 && <TopicPicker slot="head" label={topicLabel} close={close} topics={topics} />}
-      </FlashcardStage>
+    <div class="deck-stage" id={cardsSection ? undefined : "cards"}>
+      {cardsSection ? <slot name="aside" /> : <DeckCards {...deckCards} />}
       <p class="tl-meta deck-meta">
         <span>{updated}</span>
         <span>{source.word} <a href={source.href} rel="noopener" target="_blank">{source.label}</a></span>
@@ -76,6 +73,20 @@ const topics = [
     </div>
   </div>
 </section>
+
+{cardsSection && (
+  <section class="tl-section" id="cards">
+    <div class="tl-wrap tl-play">
+      <div class="tl-play-aside">
+        <div class="tl-section-head">
+          <h2 class="tl-h2">{cardsSection.title}</h2>
+          <p>{cardsSection.text}</p>
+        </div>
+      </div>
+      <div class="deck-own-cards"><DeckCards {...deckCards} /></div>
+    </div>
+  </section>
+)}
 
 <style>
   .tl-hero {
@@ -125,6 +136,16 @@ const topics = [
     text-align: center;
   }
 
+  .deck-hero--aside .deck-stage {
+    width: clamp(440px, 42vw, 560px);
+  }
+
+  .deck-own-cards {
+    width: min(480px, 100%);
+    min-width: 0;
+    justify-self: center;
+  }
+
   @media (max-width: 960px) {
     .deck-hero {
       grid-template-columns: minmax(0, 1fr);
@@ -137,8 +158,32 @@ const topics = [
     }
   }
 
+  /* On a phone the table comes right after the title and the lead, before the buttons. */
+  @media (max-width: 960px) {
+    .deck-hero--aside {
+      row-gap: 16px;
+      justify-items: start;
+    }
+
+    .deck-hero--aside .deck-copy {
+      display: contents;
+    }
+
+    .deck-hero--aside :is(.tl-h1, .tl-actions) {
+      margin: 0;
+    }
+
+    .deck-hero--aside .tl-actions {
+      order: 1;
+    }
+
+    .deck-hero--aside .deck-stage {
+      width: min(560px, 100%);
+    }
+  }
+
   @media (max-width: 600px) {
-    .deck-hero {
+    .deck-hero:not(.deck-hero--aside) {
       row-gap: 28px;
     }
 

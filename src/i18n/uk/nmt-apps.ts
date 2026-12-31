@@ -1,4 +1,5 @@
 import type { AnswerCopy } from "@kit/lib/pages/answer-page";
+import { boostDollarFirst as boost } from "@site/config/pricing";
 
 const appStore = (id: string) => `https://apps.apple.com/ua/app/id${id}`;
 
@@ -85,7 +86,7 @@ export const nmtApps: AnswerCopy = {
           "Тести з твого конспекту; офіційні НМТ минулих років є на сайті",
           "Немає, учиш за своїми нотатками",
           "Так, картки з конспекту і готові колоди з предметів",
-          "Безкоштовно; Boost — $9.99 на місяць",
+          `Безкоштовно; Boost — ${boost.monthly} на місяць`,
         ],
         href: appStore("6825772359"),
         own: true,

@@ -3,6 +3,7 @@ import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
 import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
+import { boostDollarLast as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 // The home page in this language. Its blog column links the site's own tools: there is no blog in this language.
 const links: SiteLinkWords = {
@@ -153,7 +154,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "9,99 $",
+        amount: boost.monthly,
         period: "/ mês",
         description: "Tire o máximo partido do Fluxo",
         featured: true,
@@ -162,8 +163,8 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Período de faturação",
           defaultPlan: "monthly",
-          monthly: { label: "Mensal", amount: "9,99 $", period: "/ mês", note: "Faturação mensal" },
-          yearly: { label: "Anual", amount: "95,99 $", period: "/ ano", note: "Só 8,00 $/mês", saveLabel: "−20%" },
+          monthly: { label: "Mensal", amount: boost.monthly, period: "/ mês", note: "Faturação mensal" },
+          yearly: { label: "Anual", amount: boost.yearly, period: "/ ano", note: `Só ${boost.yearlyPerMonth}/mês`, saveLabel: `−${boostSaving}%` },
         },
         features: [
           { text: "Espaços e notas ilimitados", included: true },
@@ -293,15 +294,15 @@ export const landing: LandingContent = {
         },
         {
           name: "Boost (mensal)",
-          price: "9.99",
+          price: boostOffer.monthly,
           priceCurrency: "USD",
           description: "Espaços e notas ilimitados, até 10 000 fotos e ficheiros e 25× mais IA. 7 dias grátis.",
         },
         {
           name: "Boost (anual)",
-          price: "95.99",
+          price: boostOffer.yearly,
           priceCurrency: "USD",
-          description: "Boost com faturação anual: 8,00 $/mês, poupe 20%. 7 dias grátis.",
+          description: `Boost com faturação anual: ${boost.yearlyPerMonth}/mês, poupe ${boostSaving}%. 7 dias grátis.`,
         },
       ],
     },

@@ -3,6 +3,7 @@ import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
 import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
+import { boostDollarLast as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 // The home page in this language. Its blog column links the site's own tools: there is no blog in this language.
 const links: SiteLinkWords = {
@@ -140,7 +141,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "9,99 $",
+        amount: boost.monthly,
         period: "/ měsíc",
         description: "Využij Fluxo naplno",
         featured: true,
@@ -149,13 +150,13 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Období platby",
           defaultPlan: "monthly",
-          monthly: { label: "Měsíčně", amount: "9,99 $", period: "/ měsíc", note: "Platba každý měsíc" },
+          monthly: { label: "Měsíčně", amount: boost.monthly, period: "/ měsíc", note: "Platba každý měsíc" },
           yearly: {
             label: "Ročně",
-            amount: "95,99 $",
+            amount: boost.yearly,
             period: "/ rok",
-            note: "Jen 8,00 $ měsíčně",
-            saveLabel: "−20 %",
+            note: `Jen ${boost.yearlyPerMonth} měsíčně`,
+            saveLabel: `−${boostSaving} %`,
           },
         },
         features: [
@@ -289,15 +290,15 @@ export const landing: LandingContent = {
         },
         {
           name: "Boost (měsíčně)",
-          price: "9.99",
+          price: boostOffer.monthly,
           priceCurrency: "USD",
           description: "Neomezené prostory a poznámky, až 10 000 fotek a souborů a 25× víc AI. 7 dní zdarma.",
         },
         {
           name: "Boost (ročně)",
-          price: "95.99",
+          price: boostOffer.yearly,
           priceCurrency: "USD",
-          description: "Boost placený ročně – 8,00 $ měsíčně, úspora 20 %. 7 dní zdarma.",
+          description: `Boost placený ročně – ${boost.yearlyPerMonth} měsíčně, úspora ${boostSaving} %. 7 dní zdarma.`,
         },
       ],
     },

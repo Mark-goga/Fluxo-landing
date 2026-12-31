@@ -3,6 +3,7 @@ import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
 import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
+import { boostDollarLast as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 // The home page in this language. Its blog column links the site's own tools: there is no blog in this language.
 const links: SiteLinkWords = {
@@ -153,7 +154,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "9,99 $",
+        amount: boost.monthly,
         period: "/ månad",
         description: "Få ut mer av ditt plugg",
         featured: true,
@@ -162,13 +163,13 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Betalningsperiod",
           defaultPlan: "monthly",
-          monthly: { label: "Månadsvis", amount: "9,99 $", period: "/ månad", note: "Betalas varje månad" },
+          monthly: { label: "Månadsvis", amount: boost.monthly, period: "/ månad", note: "Betalas varje månad" },
           yearly: {
             label: "Årsvis",
-            amount: "95,99 $",
+            amount: boost.yearly,
             period: "/ år",
-            note: "Bara 8,00 $/månad",
-            saveLabel: "−20 %",
+            note: `Bara ${boost.yearlyPerMonth}/månad`,
+            saveLabel: `−${boostSaving} %`,
           },
         },
         features: [
@@ -299,15 +300,15 @@ export const landing: LandingContent = {
         },
         {
           name: "Boost (månadsvis)",
-          price: "9.99",
+          price: boostOffer.monthly,
           priceCurrency: "USD",
           description: "Obegränsat med utrymmen och anteckningar, upp till 10 000 foton och filer och 25× mer AI. 7 dagar gratis.",
         },
         {
           name: "Boost (årsvis)",
-          price: "95.99",
+          price: boostOffer.yearly,
           priceCurrency: "USD",
-          description: "Boost med årsbetalning – 8,00 $/månad, spara 20 %. 7 dagar gratis.",
+          description: `Boost med årsbetalning – ${boost.yearlyPerMonth}/månad, spara ${boostSaving} %. 7 dagar gratis.`,
         },
       ],
     },

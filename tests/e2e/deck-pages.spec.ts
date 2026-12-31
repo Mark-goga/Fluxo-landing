@@ -70,7 +70,7 @@ for (const path of deckPages) {
     await expect(quiz.locator('[data-qp="next"]')).toBeVisible();
     await expect(quiz.locator('[data-qp="verdict"]')).not.toBeEmpty();
 
-    const search = page.locator("[data-sd-search-input], input[type=search]").first();
+    const search = page.locator("[data-sd-search-input]").first();
     if (await search.count()) {
       const firstCell = (await page.locator("table tbody tr td").first().textContent())?.trim() ?? "";
       const term = firstCell.split(/[\s,(]/)[0].slice(0, 6);

@@ -3,6 +3,7 @@ import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-link
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { siteConfig } from "@kit/config/site";
 import { storeLinks, webAppLinks } from "@site/config/stores";
+import { boostDollarFirst as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 const links: SiteLinkWords = {
   columns: { product: "Product", company: "Company", tools: "Free tools" },
@@ -163,7 +164,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "$9.99",
+        amount: boost.monthly,
         period: "/ month",
         description: "Unlock your full learning potential",
         featured: true,
@@ -172,8 +173,8 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Billing period",
           defaultPlan: "monthly",
-          monthly: { label: "Monthly", amount: "$9.99", period: "/ month", note: "Billed monthly" },
-          yearly: { label: "Yearly", amount: "$95.99", period: "/ year", note: "Just $8.00/month", saveLabel: "−20%" },
+          monthly: { label: "Monthly", amount: boost.monthly, period: "/ month", note: "Billed monthly" },
+          yearly: { label: "Yearly", amount: boost.yearly, period: "/ year", note: `Just ${boost.yearlyPerMonth}/month`, saveLabel: `−${boostSaving}%` },
         },
         features: [
           { text: "Unlimited Knowledge Spaces & notes", included: true },
@@ -300,8 +301,8 @@ export const landing: LandingContent = {
       operatingSystem: "Web, iOS, Android",
       offers: [
         { name: "Free", price: "0", priceCurrency: "USD", description: "Perfect for getting started with Fluxo — 3 knowledge spaces, 300 notes, 50 photos and files, imports, and 400 AI credits a month." },
-        { name: "Boost (monthly)", price: "9.99", priceCurrency: "USD", description: "Unlimited Knowledge Spaces and notes, up to 10,000 photos and files, and 25× more AI. 7 days free." },
-        { name: "Boost (yearly)", price: "95.99", priceCurrency: "USD", description: "Boost billed yearly — $8.00/month, save 20%. 7 days free." },
+        { name: "Boost (monthly)", price: boostOffer.monthly, priceCurrency: "USD", description: "Unlimited Knowledge Spaces and notes, up to 10,000 photos and files, and 25× more AI. 7 days free." },
+        { name: "Boost (yearly)", price: boostOffer.yearly, priceCurrency: "USD", description: `Boost billed yearly — ${boost.yearlyPerMonth}/month, save ${boostSaving}%. 7 days free.` },
       ],
     },
   },

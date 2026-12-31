@@ -1,0 +1,78 @@
+---
+// Every noun of the deck as a sentence, under the rule that gives its gender. Each has its own
+// anchor (#slovo-kenhuru), so a link can lead to one word.
+import { nounGenderCopyUk as copy } from "@site/data/tools/noun-gender-uk";
+import type { NounAnswerGroup } from "@site/lib/tools/noun-gender";
+import NounAnswerText from "./NounAnswerText.astro";
+
+interface Props {
+  groups: NounAnswerGroup[];
+}
+
+const { groups } = Astro.props;
+---
+
+<section class="tl-section" id="slova">
+  <div class="tl-wrap">
+    <div class="tl-section-head">
+      <h2 class="tl-h2">{copy.title}</h2>
+      <p>{copy.text}</p>
+    </div>
+    <div class="ngl-groups">
+      {groups.map((group) => (
+        <section class="ngl-group" aria-labelledby={`rule-${group.key}`} data-ng-group>
+          <h3 class="tl-h3" id={`rule-${group.key}`}>{group.title}</h3>
+          <p class="ngl-rule" data-ng-rule>{group.rule}</p>
+          <ul role="list">
+            {group.answers.map((answer) => (
+              <li id={answer.id} data-ng-answer={answer.word}><NounAnswerText {...answer} /></li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .ngl-groups {
+    columns: 2 400px;
+    column-gap: clamp(32px, 5vw, 80px);
+  }
+
+  .ngl-group {
+    padding-bottom: 40px;
+    break-inside: avoid;
+  }
+
+  .ngl-rule {
+    margin-top: 8px;
+    font-size: var(--tl-text-sm);
+    text-wrap: pretty;
+  }
+
+  .ngl-group ul {
+    margin-top: 12px;
+    list-style: none;
+    border-top: 1px solid var(--tl-line-strong);
+  }
+
+  .ngl-group li {
+    padding: 9px 0;
+    border-bottom: 1px solid var(--tl-line);
+    font-size: 16px;
+    line-height: 1.4;
+    scroll-margin-top: 120px;
+  }
+
+  .ngl-group li:target {
+    background: var(--tl-violet-soft);
+    box-shadow: 0 0 0 8px var(--tl-violet-soft);
+    border-radius: 2px;
+  }
+
+  .ngl-group li :global(b) {
+    font-weight: 560;
+    color: var(--tl-ink);
+  }
+</style>

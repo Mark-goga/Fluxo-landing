@@ -72,6 +72,9 @@ export const SOURCE_LABEL_UK = "програма і характеристика
 // The buttons of "Весь список" and the last line of its printed sheet.
 export const deckListCopyUk = { print: "Роздрукувати", pdf: "Завантажити PDF", printedFrom: "Картки і тест за цим списком:" };
 
+// The whole table of the trigonometry page (TrigTable).
+export const trigTableCopyUk = { title: "Таблиця значень sin, cos, tg і ctg від 0° до 360°", degrees: "Градуси", radians: "Радіани", none: "Риска означає, що значення не існує.", printedFrom: "Картки і тест за цією таблицею:" };
+
 export const curveUk = {
   labels: ["сьогодні", "+2 дні", "+6 днів", "+2 тижні", "+місяць"] as [string, string, string, string, string],
   withLabel: "з повтореннями у Fluxo",

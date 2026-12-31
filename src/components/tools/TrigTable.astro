@@ -1,0 +1,192 @@
+---
+// The whole table of sin, cos, tg and ctg on the first screen, 0°–360° in degrees and radians. The
+// print button prints this table alone.
+import { deckListCopyUk, trigTableCopyUk as copy } from "@site/data/tools/shared-uk";
+import { TRIG_FUNCTIONS, trigTable } from "@site/lib/tools/trig-table";
+import { absoluteUrl, siteConfig } from "@kit/config/site";
+
+interface Props {
+  routePath: string;
+}
+
+const pageUrl = absoluteUrl(Astro.props.routePath);
+const rows = trigTable();
+---
+
+<div class="tt" data-trig-table>
+  <div class="tt-sheet tl-sheet">
+    <table>
+      <caption>{copy.title}</caption>
+      <thead>
+        <tr>
+          <th scope="col">{copy.degrees}</th>
+          <th scope="col">{copy.radians}</th>
+          {TRIG_FUNCTIONS.map((name) => <th scope="col">{name}</th>)}
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((row) => (
+          <tr class:list={[row.degrees % 90 === 0 && "tt-axis"]}>
+            <th scope="row">{row.degrees}°</th>
+            <td>{row.radians}</td>
+            {row.values.map((value) => <td>{value ?? "—"}</td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <div class="tt-foot">
+    <p>{copy.none}</p>
+    <button class="tl-btn tl-btn--quiet tl-btn--sm" type="button" data-trig-print>{deckListCopyUk.print}</button>
+  </div>
+  <p class="tt-print">{siteConfig.name} · {copy.printedFrom} {pageUrl.replace(/^https?:\/\//, "")}</p>
+</div>
+
+<script>
+  const root = document.documentElement;
+  window.addEventListener("afterprint", () => delete root.dataset.print);
+  document.querySelector("[data-trig-print]")?.addEventListener("click", () => {
+    root.dataset.print = "trig";
+    window.print();
+  });
+</script>
+
+<style>
+  .tt-sheet {
+    padding: 14px 20px 8px;
+  }
+
+  table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    color: var(--tl-ink);
+    font: 400 15px/20px var(--tl-body);
+    font-variant-numeric: tabular-nums;
+  }
+
+  caption {
+    padding-bottom: 6px;
+    font-size: 15px;
+    font-weight: 560;
+    text-align: left;
+  }
+
+  :is(th, td) {
+    padding: 4px 2px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  :is(th, td):first-child {
+    text-align: left;
+  }
+
+  thead th {
+    font-weight: 560;
+  }
+
+  thead th:nth-child(-n + 2) {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--tl-ink-2);
+  }
+
+  tbody tr {
+    border-top: 1px solid var(--tl-line);
+  }
+
+  tbody tr:hover {
+    background: var(--tl-violet-soft);
+  }
+
+  tbody th {
+    font-weight: 560;
+  }
+
+  tbody td:nth-child(2) {
+    color: var(--tl-ink-2);
+  }
+
+  .tt-axis {
+    background: var(--tl-line);
+  }
+
+  .tt-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 10px;
+    font-size: var(--tl-text-xs);
+    line-height: 1.4;
+  }
+
+  .tt-print {
+    display: none;
+  }
+
+  @media (max-width: 600px) {
+    .tt-sheet {
+      padding: 12px 10px 6px;
+      border-radius: 16px;
+    }
+
+    table {
+      font-size: 14px;
+    }
+
+    thead th:nth-child(-n + 2) {
+      font-size: 11px;
+    }
+  }
+
+  @media print {
+    :global(html[data-print="trig"] body :not(:has([data-trig-table]), [data-trig-table], [data-trig-table] *)) {
+      display: none !important;
+    }
+
+    :global(html[data-print="trig"]),
+    :global(html[data-print="trig"] body),
+    :global(html[data-print="trig"] body :has([data-trig-table])) {
+      display: block !important;
+      width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      background: none !important;
+    }
+
+    :global(html[data-print="trig"]) .tt {
+      --tl-ink: #0e0e0e;
+      --tl-ink-2: #333;
+      --tl-line: #ddd;
+    }
+
+    :global(html[data-print="trig"]) .tt-sheet {
+      padding: 0;
+      border: 0;
+      background: none;
+      box-shadow: none;
+    }
+
+    :global(html[data-print="trig"]) table {
+      font-size: 17px;
+      line-height: 26px;
+    }
+
+    :global(html[data-print="trig"]) caption {
+      font-size: 20px;
+      padding-bottom: 12px;
+    }
+
+    :global(html[data-print="trig"]) .tt-foot button {
+      display: none;
+    }
+
+    :global(html[data-print="trig"]) .tt-print {
+      display: block;
+      margin-top: 12px;
+      font-size: 11px;
+    }
+  }
+</style>

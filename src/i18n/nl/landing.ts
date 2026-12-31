@@ -3,6 +3,7 @@ import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import type { LandingContent } from "@site/data/locales";
 import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-links";
+import { boostDollarLast as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 // The home page in this language. Its blog column links the site's own tools: there is no blog in this language.
 const links: SiteLinkWords = {
@@ -140,7 +141,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "9,99 $",
+        amount: boost.monthly,
         period: "/ maand",
         description: "Voor als je meer ruimte en meer AI nodig hebt",
         featured: true,
@@ -149,13 +150,13 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Betaalperiode",
           defaultPlan: "monthly",
-          monthly: { label: "Maandelijks", amount: "9,99 $", period: "/ maand", note: "Maandelijks betaald" },
+          monthly: { label: "Maandelijks", amount: boost.monthly, period: "/ maand", note: "Maandelijks betaald" },
           yearly: {
             label: "Jaarlijks",
-            amount: "95,99 $",
+            amount: boost.yearly,
             period: "/ jaar",
-            note: "Dat is 8,00 $ per maand",
-            saveLabel: "−20%",
+            note: `Dat is ${boost.yearlyPerMonth} per maand`,
+            saveLabel: `−${boostSaving}%`,
           },
         },
         features: [
@@ -289,15 +290,15 @@ export const landing: LandingContent = {
         },
         {
           name: "Boost (maandelijks)",
-          price: "9.99",
+          price: boostOffer.monthly,
           priceCurrency: "USD",
           description: "Onbeperkt ruimtes en notities, tot 10.000 foto’s en bestanden en 25× meer AI. 7 dagen gratis.",
         },
         {
           name: "Boost (jaarlijks)",
-          price: "95.99",
+          price: boostOffer.yearly,
           priceCurrency: "USD",
-          description: "Boost jaarlijks betaald: 8,00 $ per maand, 20% korting. 7 dagen gratis.",
+          description: `Boost jaarlijks betaald: ${boost.yearlyPerMonth} per maand, ${boostSaving}% korting. 7 dagen gratis.`,
         },
       ],
     },

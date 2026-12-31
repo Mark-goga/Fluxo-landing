@@ -1,0 +1,13 @@
+---
+interface Props {
+  word: string;
+  sentence: string;
+  note?: string;
+}
+
+const { word, sentence, note } = Astro.props;
+const name = sentence.slice(0, word.length);
+const rest = sentence.slice(word.length);
+---
+
+<b>{name}</b>{rest}{note && ` ${note}`}

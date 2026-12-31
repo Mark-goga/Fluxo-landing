@@ -107,7 +107,11 @@ const breadcrumbs = [
       close="Закрити"
       updated={`Оновлено ${UPDATED_UK}`}
       source={{ word: "Джерело:", label: SOURCE_LABEL_UK, href: data.source.url }}
-    />
+      cardsSection={deck.cards}
+    >
+      <slot name="lookup" slot="lookup" />
+      <slot name="aside" slot="aside" />
+    </DeckHero>
 
     <section class="tl-section">
       <div class="tl-wrap">
@@ -127,6 +131,8 @@ const breadcrumbs = [
         />
       )
     }
+
+    <slot name="answers" />
 
     <section class="tl-section" id="test">
       <div class="tl-wrap tl-play">

@@ -1,0 +1,91 @@
+---
+// "Якого роду слово?" on the first screen: the visitor types a noun and reads the answer as a
+// sentence. The first answer is in the HTML; lib/tools/noun-gender-lookup.ts shows the others.
+import { DICTIONARY_SEARCH, nounGenderCopyUk as copy } from "@site/data/tools/noun-gender-uk";
+import type { NounAnswerGroup } from "@site/lib/tools/noun-gender";
+import NounAnswerText from "./NounAnswerText.astro";
+
+interface Props {
+  groups: NounAnswerGroup[];
+}
+
+const { groups } = Astro.props;
+const [word] = copy.popular;
+const group = groups.find(({ answers }) => answers.some((answer) => answer.word === word));
+const answer = group?.answers.find((entry) => entry.word === word);
+if (!group || !answer) throw new Error(`no answer for ${word}`);
+const [before, after] = copy.notFound.split("{x}");
+---
+
+<div class="ng" data-ng-lookup>
+  <label class="tl-field">
+    <span class="tl-field-label">{copy.searchLabel}</span>
+    <input class="tl-input" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder={copy.placeholder} data-ng="input" />
+  </label>
+  <div class="ng-chips" role="group" aria-label={copy.searchLabel}>
+    {copy.popular.map((entry) => (
+      <button class="tl-filter" type="button" aria-pressed={entry === word ? "true" : "false"} data-ng-word={entry}>{entry}</button>
+    ))}
+  </div>
+  <div aria-live="polite">
+    <div class="ng-answer tl-sheet" data-ng="answer">
+      <p class="ng-sentence" data-ng="sentence"><NounAnswerText {...answer} /></p>
+      <p data-ng="rule">{group.rule}</p>
+      <a href={`#${answer.id}`} data-ng="more">{copy.more}</a>
+    </div>
+    <p class="ng-answer tl-sheet" data-ng="missing" hidden>
+      {before}<b data-ng="term"></b>{after} <a href={DICTIONARY_SEARCH} data-search={DICTIONARY_SEARCH} data-ng="dictionary" rel="noopener" target="_blank">{copy.dictionaryLink}</a>.
+    </p>
+  </div>
+</div>
+
+<script>
+  import { mountNounLookup } from "@site/lib/tools/noun-gender-lookup";
+
+  document.querySelectorAll<HTMLElement>("[data-ng-lookup]").forEach(mountNounLookup);
+</script>
+
+<style>
+  .ng {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    width: min(600px, 100%);
+    margin-top: 24px;
+  }
+
+  .ng-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .ng [hidden] {
+    display: none !important;
+  }
+
+  .ng-answer {
+    display: grid;
+    gap: 8px;
+    padding: 16px 20px;
+    border-radius: 16px;
+    font-size: var(--tl-text-sm);
+    line-height: 1.45;
+  }
+
+  p.ng-answer {
+    display: block;
+  }
+
+  .ng-sentence {
+    font-size: var(--tl-text-md);
+    color: var(--tl-ink);
+  }
+
+  .ng-answer a {
+    justify-self: start;
+    color: var(--tl-violet);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+</style>

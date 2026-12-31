@@ -1,4 +1,5 @@
 import type { AnswerCopy } from "@kit/lib/pages/answer-page";
+import { boostDollarFirst as boost } from "@site/config/pricing";
 
 export const notesApp: AnswerCopy = {
   metaTitle: "Notes App With Flashcards and Spaced Repetition",
@@ -22,7 +23,7 @@ export const notesApp: AnswerCopy = {
       ["Offline", "Notes, cards and reviews work offline and sync later. Fluxo AI needs the internet"],
       ["Platforms", "iPhone, iPad, Android and the web; 11 languages"],
       ["Free plan", "3 spaces, 300 notes, 50 photos and files, 400 AI credits a month"],
-      ["Fluxo Boost", "$9.99 a month or $95.99 a year: no limit on spaces and notes, 10,000 AI credits a month"],
+      ["Fluxo Boost", `${boost.monthly} a month or ${boost.yearly} a year: no limit on spaces and notes, 10,000 AI credits a month`],
     ],
   },
   sections: [

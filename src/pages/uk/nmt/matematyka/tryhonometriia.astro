@@ -1,6 +1,10 @@
 ---
 import DeckPage from "@site/components/tools/DeckPage.astro";
+import TrigTable from "@site/components/tools/TrigTable.astro";
 import { mathTrigonometryDeck } from "@site/data/tools/deck-subjects-uk";
+import { toolPaths } from "@site/data/tools/shared-uk";
 ---
 
-<DeckPage deck={mathTrigonometryDeck} />
+<DeckPage deck={mathTrigonometryDeck}>
+  <TrigTable slot="aside" routePath={toolPaths.mathTrigonometry} />
+</DeckPage>

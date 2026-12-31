@@ -6,6 +6,7 @@ import { officialYears } from "@site/data/nmt-official";
 import { siteConfig } from "@kit/config/site";
 import { storeLinks, webAppLinks } from "@site/config/stores";
 import { toolPaths } from "@site/data/tools/shared-uk";
+import { boostDollarFirst as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 const nmtFooterLinks = [
   { label: "Скільки днів до НМТ-2027", href: toolPaths.hub },
@@ -181,7 +182,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "$9.99",
+        amount: boost.monthly,
         period: "/ місяць",
         description: "Розкрий свій повний потенціал у навчанні",
         featured: true,
@@ -190,8 +191,8 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Період оплати",
           defaultPlan: "monthly",
-          monthly: { label: "Щомісяця", amount: "$9.99", period: "/ місяць", note: "Оплата щомісяця" },
-          yearly: { label: "Щороку", amount: "$95.99", period: "/ рік", note: "Лише $8.00/місяць", saveLabel: "−20%" },
+          monthly: { label: "Щомісяця", amount: boost.monthly, period: "/ місяць", note: "Оплата щомісяця" },
+          yearly: { label: "Щороку", amount: boost.yearly, period: "/ рік", note: `Лише ${boost.yearlyPerMonth}/місяць`, saveLabel: `−${boostSaving}%` },
         },
         features: [
           { text: "Необмежені простори знань і нотатки", included: true },
@@ -318,8 +319,8 @@ export const landing: LandingContent = {
       operatingSystem: "Web, iOS, Android",
       offers: [
         { name: "Безкоштовно", price: "0", priceCurrency: "USD", description: "Ідеально, щоб почати з Fluxo — 3 простори знань, 300 нотаток, 50 фото й файлів, імпорт і 400 ШІ-кредитів на місяць." },
-        { name: "Boost (щомісяця)", price: "9.99", priceCurrency: "USD", description: "Необмежені простори знань і нотатки, до 10 000 фото й файлів і у 25 разів більше ШІ. 7 днів безкоштовно." },
-        { name: "Boost (щороку)", price: "95.99", priceCurrency: "USD", description: "Boost з оплатою за рік — $8.00/місяць, економія 20%. 7 днів безкоштовно." },
+        { name: "Boost (щомісяця)", price: boostOffer.monthly, priceCurrency: "USD", description: "Необмежені простори знань і нотатки, до 10 000 фото й файлів і у 25 разів більше ШІ. 7 днів безкоштовно." },
+        { name: "Boost (щороку)", price: boostOffer.yearly, priceCurrency: "USD", description: `Boost з оплатою за рік — ${boost.yearlyPerMonth}/місяць, економія ${boostSaving}%. 7 днів безкоштовно.` },
       ],
     },
   },

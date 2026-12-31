@@ -3,6 +3,7 @@ import { footerColumns, siteNav, type SiteLinkWords } from "@site/data/site-link
 import { brandProfiles, footerSocials } from "@site/config/brand-profiles";
 import { siteConfig } from "@kit/config/site";
 import { storeLinks, webAppLinks } from "@site/config/stores";
+import { boostDollarFirst as boost, boostOffer, boostSaving } from "@site/config/pricing";
 
 const links: SiteLinkWords = {
   columns: { product: "Producto", company: "Empresa", tools: "Herramientas gratis" },
@@ -163,7 +164,7 @@ export const landing: LandingContent = {
       },
       {
         name: "Boost",
-        amount: "$9.99",
+        amount: boost.monthly,
         period: "/ mes",
         description: "Desbloquea todo tu potencial de aprendizaje",
         featured: true,
@@ -172,8 +173,8 @@ export const landing: LandingContent = {
         billing: {
           ariaLabel: "Periodo de facturación",
           defaultPlan: "monthly",
-          monthly: { label: "Mensual", amount: "$9.99", period: "/ mes", note: "Facturación mensual" },
-          yearly: { label: "Anual", amount: "$95.99", period: "/ año", note: "Solo $8.00/mes", saveLabel: "−20%" },
+          monthly: { label: "Mensual", amount: boost.monthly, period: "/ mes", note: "Facturación mensual" },
+          yearly: { label: "Anual", amount: boost.yearly, period: "/ año", note: `Solo ${boost.yearlyPerMonth}/mes`, saveLabel: `−${boostSaving}%` },
         },
         features: [
           { text: "Espacios de conocimiento y notas ilimitados", included: true },
@@ -300,8 +301,8 @@ export const landing: LandingContent = {
       operatingSystem: "Web, iOS, Android",
       offers: [
         { name: "Free", price: "0", priceCurrency: "USD", description: "Perfecto para empezar con Fluxo — 3 espacios de conocimiento, 300 notas, 50 fotos y archivos, importaciones y 400 créditos de IA al mes." },
-        { name: "Boost (mensual)", price: "9.99", priceCurrency: "USD", description: "Espacios y notas ilimitados, hasta 10.000 fotos y archivos y 25× más IA. 7 días gratis." },
-        { name: "Boost (anual)", price: "95.99", priceCurrency: "USD", description: "Boost con pago anual — $8.00/mes, ahorra un 20%. 7 días gratis." },
+        { name: "Boost (mensual)", price: boostOffer.monthly, priceCurrency: "USD", description: "Espacios y notas ilimitados, hasta 10.000 fotos y archivos y 25× más IA. 7 días gratis." },
+        { name: "Boost (anual)", price: boostOffer.yearly, priceCurrency: "USD", description: `Boost con pago anual — ${boost.yearlyPerMonth}/mes, ahorra un ${boostSaving}%. 7 días gratis.` },
       ],
     },
   },
